@@ -1,0 +1,87 @@
+# Footytube — Source Registry
+
+The resources Cano tracks and trusts. **These are the main sources** for the
+Footytube page: the daily refresh consults this file first, in the order
+listed within each category. Cano adds resources over time — when he names
+one, it gets added here in the right category with a note on what it's for.
+
+Rules:
+- Data (standings / scorers / assists) still requires an official or
+  cross-checked source — a registry entry never replaces the validation gate.
+- Links are always copied verbatim from a page actually read. No constructed
+  URLs, especially video links.
+- If a registry source disagrees with another, flag it in the page notes;
+  don't silently pick one.
+
+Last updated: 2026-12-05
+
+---
+
+## 🎬 Highlight videos
+
+| Resource | URL | Notes |
+|---|---|---|
+| Hoofoot | https://hoofoot.net | Highlight hub; also the design/logo reference for the page (Dec 5, 2026) |
+| UEFA.tv | https://www.uefa.tv | Official UCL highlights/playlists |
+| UEFA (YouTube) | via search results | Official UCL goals compilations per matchday |
+| Bundesliga (YouTube) | via search results | Official per-match highlights |
+| beIN SPORTS Türkiye (YouTube) | via search results | Süper Lig official highlights |
+| beIN SPORTS USA (YouTube) | via search results | Ligue 1 extended highlights |
+| Ligue 1 McDonald's (YouTube) | via search results | Ligue 1 official highlights |
+| NBC Sports | https://www.nbcsports.com | Premier League recap pages with embedded video (US rightsholder) |
+| Serie A (YouTube) | via search results | Official per-match highlights; may lag a day |
+
+<!-- Cano to add: YouTube channels and highlight sites he follows -->
+
+## 📰 News
+
+| Resource | URL | Notes |
+|---|---|---|
+| BBC Sport | https://www.bbc.com/sport/football | Cross-check standard |
+| ESPN | https://www.espn.com/soccer | Cross-check standard |
+| Football Italia | https://football-italia.net | Serie A primary news + match reports |
+| The Guardian Football | https://www.theguardian.com/football | European round-ups (note: page fetch was blocked once, Dec 5) |
+
+<!-- Cano to add: news outlets / journalists he follows -->
+
+## 📊 Standings & data
+
+| Resource | URL | Notes |
+|---|---|---|
+| UEFA.com | https://www.uefa.com/uefachampionsleague | UCL official tables/stats |
+| premierleague.com | https://www.premierleague.com | PL official (stats pages were stale in Dec 5 crawl — cross-check) |
+| laliga.com | https://www.laliga.com | La Liga official |
+| bundesliga.com | https://www.bundesliga.com | Bundesliga official |
+| legaseriea.it | https://www.legaseriea.it | Serie A official |
+| ligue1.com | https://ligue1.com | Ligue 1 official |
+| tff.org | https://www.tff.org | Süper Lig official (TFF) |
+| FBref | https://fbref.com | Cross-check tables |
+| FotMob | https://www.fotmob.com | Cross-check tables/stats |
+| Global Sports Archive | https://globalsportsarchive.com | Cross-check tables/scorers/assists |
+
+## 💬 Reddit
+
+| Resource | URL | Notes |
+|---|---|---|
+| r/soccer | https://www.reddit.com/r/soccer | Match threads, post-match threads, discussion |
+| r/ChampionsLeague | https://www.reddit.com/r/ChampionsLeague | UCL discussion |
+
+<!-- Cano to add: subreddits he tracks (club subs etc.) -->
+
+## 🐦 X / Twitter
+
+| Account | Handle | Notes |
+|---|---|---|
+| Fabrizio Romano | @FabrizioRomano | Transfers — read via search/syndication; no X account connection |
+
+<!-- Cano to add: accounts he follows -->
+
+## 📺 YouTube
+
+<!-- Cano to add: channels he watches — highlights, analysis, club channels -->
+
+## 🎨 Design references
+
+| Resource | URL | Notes |
+|---|---|---|
+| Hoofoot | https://hoofoot.net | Flair reference: league logos + team crests next to names (requested Dec 5, 2026; logo pull is a long-running workstream) |
