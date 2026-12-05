@@ -74,6 +74,10 @@ Last updated: 2026-12-05
 |---|---|---|
 | Fabrizio Romano | @FabrizioRomano | Transfers — read via search/syndication; no X account connection |
 
+**Cano's dedicated football account: @PES433** (Dec 5, 2026). Its Following list
+is the seed pool for X sources — accounts it follows are candidates for the
+news and highlights categories above, pending review.
+
 <!-- Cano to add: accounts he follows -->
 
 ## 📺 YouTube
