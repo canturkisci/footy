@@ -81,6 +81,11 @@ Access: no native X connector exists; access is via the browser session Cano
 signs into himself. Cano offered (Dec 5, 2026) full use of @PES433 including
 posting through that session — post only the exact copy he approves.
 
+**Cano's top pick for daily updates: YanPeronn** (named Dec 5, 2026 — "you
+won't miss him"). Exact handle/bio to be confirmed from the @PES433 Following
+list read; once confirmed, this account is the first X source checked in the
+daily refresh.
+
 <!-- Cano to add: accounts he follows -->
 
 ## 📺 YouTube
