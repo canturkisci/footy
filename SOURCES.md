@@ -90,11 +90,20 @@ refresh.
 
 Following-list read (Dec 5, 2026): 50 of 145 collected before X stopped
 paginating the list in that session (stalls after @M10 at #50); accounts
-51–145 still unseen — retry pending. Of the 50 seen, most are players, clubs
-and gaming accounts (junk for news purposes, per Cano); the plausible
-news/highlights candidates among them: @BBCSport, @Bundesliga_EN, @Inter,
-@juventusfc, @atletienglish, @bayer04_en, @FCBayernUS, @HullCity, @90sfootball
-(nostalgia, not news). Full triage once the list completes.
+51–145 still unseen. The cloud-browser retry failed outright — x.com returns
+403 for the whole domain from the cloud browsers — so the remaining 95 must
+be read from the phone browser session where Cano signed in.
+Of the 50 seen, most are players, clubs and gaming accounts (junk for news
+purposes, per Cano).
+
+**Approved picks (Cano, Dec 5, 2026 — "good choices"):**
+- News: @YanPeronn (top pick), @BBCSport, @Bundesliga_EN, **@MrDavidSkilling**
+  (Cano explicitly likes him for news — sport culture/brands/money angle)
+- Club-official pool (news + club-direct clips): @Inter, @juventusfc,
+  @atletienglish, @bayer04_en, @FCBayernUS, @HullCity, @LutonTown,
+  @MilliTakimlar, @TeamTurkiye
+- Expected in the unseen 51–145 (Cano, Dec 5): CBS / Golazo accounts for
+  highlights — confirm exact handles from the list when it completes.
 
 <!-- Cano to add: accounts he follows -->
 
