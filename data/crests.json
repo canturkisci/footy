@@ -1,6 +1,6 @@
 {
  "coverage": {
-  "bundesliga": "18/18 harvested (Wolfsburg via DFB Pokal page; Bayer Leverkusen id still missing)",
+  "bundesliga": "18/18 in our table complete (Leverkusen 131 verified; Wolfsburg 138 also mapped, not in our table)",
   "la-liga": "19 found + Málaga extra; Girona and Mallorca not present in hoofoot La Liga listings",
   "others": "harvest pending",
   "premier-league": "20/20 complete, verified 2026-12-05"
@@ -23,6 +23,7 @@
   "Athletic Club": 93,
   "Atlético Madrid": 1068,
   "Barcelona": 83,
+  "Bayer Leverkusen": 131,
   "Bayern Munich": 132,
   "Borussia Dortmund": 124,
   "Borussia Mönchengladbach": 268,
