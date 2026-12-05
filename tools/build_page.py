@@ -50,6 +50,38 @@ def standings_table(d):
     out.append('</tbody></table></div>')
     return "".join(out)
 
+def news_block(d):
+    rows = d.get("news") or []
+    if not rows: return ""
+    items = "".join(
+        f'<li><span class="n-date">{esc(r["date"])}</span> '
+        f'<a href="{esc(r["url"])}">{esc(r["headline"])}</a> '
+        f'<span class="n-src">{esc(r["source"])}</span></li>' for r in rows)
+    return f'<div class="news"><h3>📰 News reel</h3><ul>{items}</ul></div>'
+
+def fixtures_block(d):
+    rows = d.get("fixtures") or []
+    if not rows: return ""
+    note = f'<p class="fx-note">{esc(d["fixtures_note"])}</p>' if d.get("fixtures_note") else ""
+    out = ['<div class="fixtures"><h3>📅 Calendar — next fixtures</h3>', note,
+           '<table><tbody>']
+    for r in rows:
+        t = f' · {esc(r["time_et"])} ET' if r.get("time_et") else ""
+        v = f'<span class="club">{esc(r["venue"])}</span>' if r.get("venue") else ""
+        out.append(f'<tr><td class="fx-date">{esc(r["date"])}{t}</td>'
+                   f'<td>{esc(r["home"])} v {esc(r["away"])}{v}</td></tr>')
+    out.append('</tbody></table></div>')
+    return "".join(out)
+
+def highlights_block(d):
+    rows = d.get("highlights") or []
+    if not rows: return ""
+    items = "".join(
+        f'<li><span class="hl-match">{esc(r["match"])}</span> — '
+        f'<a href="{esc(r["url"])}">{esc(r["title"])}</a> '
+        f'<span class="n-src">{esc(r["source"])}</span></li>' for r in rows)
+    return f'<div class="highlights"><h3>🎬 Highlights</h3><ul>{items}</ul></div>'
+
 def leaders_table(rows, key, label):
     out = [f'<div class="leaders"><h3>{label}</h3><table><tbody>']
     for r in rows:
@@ -62,6 +94,8 @@ def leaders_table(rows, key, label):
 def section(d, as_of):
     srcs = " · ".join(f'<a href="{esc(u)}">{esc(u.split("/")[2])}</a>' for u in d["sources"][:4])
     notes = f'<p class="notes">{esc(d["notes"])}</p>' if d.get("notes") else ""
+    if d.get("sections_note"):
+        notes += f'<p class="notes">{esc(d["sections_note"])}</p>'
     zone_note = ('<p class="legend"><span class="dot z-top"></span> Round of 16 &nbsp;'
                  '<span class="dot z-mid"></span> Knockout play-offs</p>'
                  if d["slug"] == "champions-league" else
@@ -71,6 +105,7 @@ def section(d, as_of):
             f'{standings_table(d)}{zone_note}'
             f'<div class="leaders-grid">{leaders_table(d["scorers"], "goals", "Top scorers")}'
             f'{leaders_table(d["assists"], "assists", "Top assists")}</div>'
+            f'{news_block(d)}{fixtures_block(d)}{highlights_block(d)}'
             f'{notes}<p class="sources">Sources: {srcs}</p></section>')
 
 def main():
@@ -122,6 +157,15 @@ table{{width:100%;border-collapse:collapse}}
 .leaders .val{{text-align:right;font-weight:700;width:36px}}
 .leaders .club{{display:block;color:var(--muted);font-size:12px}}
 .notes{{color:var(--muted);font-size:12.5px;margin-top:14px}}
+.news,.highlights{{margin-top:16px}}
+.news ul,.highlights ul{{list-style:none;padding:0;margin:6px 0 0}}
+.news li,.highlights li{{padding:5px 0;border-bottom:1px solid var(--line);font-size:14px}}
+.n-date{{color:var(--muted);font-variant-numeric:tabular-nums;margin-right:6px}}
+.n-src{{color:var(--muted);font-size:12.5px}}
+.hl-match{{font-weight:600}}
+.fixtures{{margin-top:16px}}
+.fx-note{{color:var(--muted);font-size:12.5px;margin:4px 0 8px}}
+.fx-date{{white-space:nowrap;color:var(--muted);font-variant-numeric:tabular-nums}}
 .sources{{color:var(--muted);font-size:12px}}
 .sources a{{color:inherit}}
 footer{{margin-top:48px;border-top:1px solid var(--line);padding-top:16px;color:var(--muted);font-size:12.5px}}

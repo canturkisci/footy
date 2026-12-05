@@ -568,5 +568,143 @@
       "assists": 3
     }
   ],
-  "notes": "After Matchday 5 (played 24-25 Nov 2026); all 36 teams have played 5. Matchday 6 is 8-9 Dec 2026. Standings: FBref full table cross-checked against NBC Sports (all 36 positions, W-D-L and points agree; NBC text lists Arsenal GD as +3, an internal typo - FBref GF9/GA4 gives +5, used here). All 36 rows pass points=3W+D and GD=GF-GA validation. Scorers: UEFA.com official ranking has Douvikas, Luis Suarez and Mbappe tied at 6 (UEFA shared rank 1) and Tresoldi, Haaland, Malen tied at 5 (shared rank 4); sequential ranks used here. Eight players have 4 goals, so ranks 7-10 are a subset of that tie group (also on 4: Raphinha, Ermedin Demirovic, Serhou Guirassy, Aleksey Batrakov). Assists: per UEFA.com official stats, Arda Guler and Nico Paz are tied at 5 (UEFA shared rank 1), Yamal and Brahim Diaz tied at 4; note some non-official sources (FotMob-derived Forepitch, StatMuse, topscorersfootball) credit Guler with 4 assists, not 5 - UEFA's figure is used. At least 14 players have 3 assists (incl. Yvan Dibango and Rio Ngumoha, both in UEFA's top 6), so ranks 5-10 are a subset of that tie group. Some secondary lists (e.g. Vavel) mix in qualifying-round stats; those were excluded - all figures here are league phase only."
+  "notes": "After Matchday 5 (played 24-25 Nov 2026); all 36 teams have played 5. Matchday 6 is 8-9 Dec 2026. Standings: FBref full table cross-checked against NBC Sports (all 36 positions, W-D-L and points agree; NBC text lists Arsenal GD as +3, an internal typo - FBref GF9/GA4 gives +5, used here). All 36 rows pass points=3W+D and GD=GF-GA validation. Scorers: UEFA.com official ranking has Douvikas, Luis Suarez and Mbappe tied at 6 (UEFA shared rank 1) and Tresoldi, Haaland, Malen tied at 5 (shared rank 4); sequential ranks used here. Eight players have 4 goals, so ranks 7-10 are a subset of that tie group (also on 4: Raphinha, Ermedin Demirovic, Serhou Guirassy, Aleksey Batrakov). Assists: per UEFA.com official stats, Arda Guler and Nico Paz are tied at 5 (UEFA shared rank 1), Yamal and Brahim Diaz tied at 4; note some non-official sources (FotMob-derived Forepitch, StatMuse, topscorersfootball) credit Guler with 4 assists, not 5 - UEFA's figure is used. At least 14 players have 3 assists (incl. Yvan Dibango and Rio Ngumoha, both in UEFA's top 6), so ranks 5-10 are a subset of that tie group. Some secondary lists (e.g. Vavel) mix in qualifying-round stats; those were excluded - all figures here are league phase only.",
+  "news": [
+    {
+      "date": "2026-12-05",
+      "headline": "Bisseck misses Frosinone with ankle problem and is a doubt for Inter's Dortmund trip",
+      "source": "SempreInter",
+      "url": "https://sempreinter.com/2026/12/05/bisseck-misses-frosinone-with-ankle-problem-and-is-a-doubt-for-inters-dortmund-trip/"
+    },
+    {
+      "date": "2026-12-04",
+      "headline": "Champions League Matchday 6: decisive fixtures",
+      "source": "FootballVivo",
+      "url": "https://footballvivo.com/?p=3963"
+    },
+    {
+      "date": "2026-12-03",
+      "headline": "Champions League Fantasy Football: Who's in form?",
+      "source": "UEFA.com",
+      "url": "https://www.uefa.com/uefachampionsleague/news/02ac-2238149907f1-ca7f3d5340ca-1000--champions-league-fantasy-football-who-s-in-form/"
+    },
+    {
+      "date": "2026-12-03",
+      "headline": "Real Madrid Bring a Perfect Record to the Emirates With Arsenal's Top-Eight Place on the Line",
+      "source": "Gipedara",
+      "url": "https://gipedara.com/real-madrid-bring-a-perfect-record-to-the-emirates-with-arsenals-top-eight-place-on-the-line/"
+    },
+    {
+      "date": "2026-12-02",
+      "headline": "Juventus and Napoli face Champions League risk as Serie A top five pull clear",
+      "source": "Europe Dispatch",
+      "url": "https://europedispatch.com/topics/champions-league"
+    }
+  ],
+  "fixtures": [
+    {
+      "date": "2026-12-08",
+      "time_et": "12:45",
+      "home": "Viking",
+      "away": "Feyenoord",
+      "venue": "Viking Stadion"
+    },
+    {
+      "date": "2026-12-08",
+      "time_et": "12:45",
+      "home": "Villarreal",
+      "away": "Sabah",
+      "venue": "Estadio de la Cerámica"
+    },
+    {
+      "date": "2026-12-08",
+      "time_et": "15:00",
+      "home": "AEK Athens",
+      "away": "Galatasaray",
+      "venue": "OPAP Arena"
+    },
+    {
+      "date": "2026-12-08",
+      "time_et": "15:00",
+      "home": "Roma",
+      "away": "Sporting CP",
+      "venue": "Stadio Olimpico"
+    },
+    {
+      "date": "2026-12-08",
+      "time_et": "15:00",
+      "home": "Aston Villa",
+      "away": "Paris Saint-Germain",
+      "venue": "Villa Park"
+    },
+    {
+      "date": "2026-12-08",
+      "time_et": "15:00",
+      "home": "Bayern Munich",
+      "away": "Slavia Prague",
+      "venue": "Allianz Arena"
+    },
+    {
+      "date": "2026-12-08",
+      "time_et": "15:00",
+      "home": "Barcelona",
+      "away": "Manchester City",
+      "venue": "Camp Nou"
+    },
+    {
+      "date": "2026-12-08",
+      "time_et": "15:00",
+      "home": "Manchester United",
+      "away": "RB Leipzig",
+      "venue": "Old Trafford"
+    },
+    {
+      "date": "2026-12-08",
+      "time_et": "15:00",
+      "home": "Napoli",
+      "away": "Club Brugge",
+      "venue": "Stadio Diego Armando Maradona"
+    },
+    {
+      "date": "2026-12-09",
+      "time_et": "12:45",
+      "home": "Real Betis",
+      "away": "Como",
+      "venue": "Estadio de La Cartuja"
+    }
+  ],
+  "fixtures_note": "Matchday 6 (league phase), Tue 8 - Wed 9 Dec 2026: 18 matches in total, the 10 soonest in date order are listed. Kick-off times are ET as published in Paramount+/NBC/Sportradar listings (12:45 and 15:00 ET slots).",
+  "highlights": [
+    {
+      "match": "Matchday 5 - all 18 matches (goals compilation)",
+      "title": "EVERY Champions League Goal From Matchday 5 | Highlights",
+      "source": "UEFA (YouTube)",
+      "url": "https://www.youtube.com/watch?v=uJUN2WCrxuU"
+    },
+    {
+      "match": "Matchday 5 - Tuesday 24 Nov, 9 matches (incl. Real Madrid 5-1 PSV Eindhoven)",
+      "title": "Champions League highlights and round-up: Real Madrid stay perfect, Galatasaray and Como win again",
+      "source": "UEFA.com",
+      "url": "https://www.uefa.com/uefachampionsleague/news/02ab-222684fc8e44-2b1a32c90a7a-1000/"
+    },
+    {
+      "match": "Matchday 5 - all matches (highlights playlist)",
+      "title": "2026/27 UCL MATCHDAY 5 HIGHLIGHTS",
+      "source": "UEFA.tv",
+      "url": "https://www.uefa.tv/playlist/40699"
+    },
+    {
+      "match": "Matchday 5 - best moments",
+      "title": "Champions League Priceless Moments: Matchday 5",
+      "source": "UEFA.com",
+      "url": "https://www.uefa.com/uefachampionsleague/video/0293-1c73a562ecb1-814074546a10-1000--champions-league-priceless-moments-matchday-5/"
+    },
+    {
+      "match": "Matchday 5 - Tuesday 24 Nov, 9 matches",
+      "title": "UCL ACTION AT ITS BEST! | FULL UEFA Champions League 2026/27 League Phase Highlights",
+      "source": "TNT Sports (YouTube)",
+      "url": "https://www.youtube.com/watch?v=8O_SxKlsbbE"
+    }
+  ],
+  "sections_note": "News, fixtures and highlights added 2026-12-05. Fixtures: Matchday 6 has 18 matches, so only the 10 soonest are listed; kick-off times are ET as published (not converted ad hoc). Venue naming varies slightly by source (e.g. Viking's ground listed as both Viking Stadion and Lyse Arena; AEK's as OPAP Arena) - the most commonly listed name is used. Highlights: 5 verified links, all Matchday 5 (24-25 Nov). UEFA's per-match highlight videos are embedded inside UEFA.com round-up/match pages and did not expose standalone per-match URLs in the fetched text, so the highlights are the official UEFA goals compilation, the UEFA.com round-up article, the UEFA.tv Matchday 5 playlist, UEFA.com's Priceless Moments video and TNT Sports' Tuesday round-up rather than per-match videos; unofficial YouTube uploads were excluded."
 }

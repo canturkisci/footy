@@ -376,5 +376,143 @@
       "assists": 4
     }
   ],
-  "notes": "Mid-Matchweek 14 snapshot as of Dec 5, 2026: 134 matches played; 8 clubs have played 14 and 12 clubs 13 (remaining MW14 fixtures on Dec 6-7 not included). Standings from FootyRadar (crawled Dec 5, 2026 18:12 UTC), cross-checked for consistency against the completed MW13 table on GSA/NBC and the Dec 5 results implied by the deltas; all 20 rows pass points=3*won+drawn and gd=gf-ga. Scorers and assists from Global Sports Archive's competition page (crawled at the same time); NBC's scorer list was crawled before the Dec 5 matches finished and still had Calvert-Lewin on 6 (he scored on Dec 5 to reach 7). Assists: three players tied at 5; ranks 4-10 are all tied at 4, and other players also on 4 assists (e.g. Bradley Barcola and Jaidon Anthony per premierleague.com) fall outside GSA's top-10 cut, so the 4-assist ordering/cut is source-dependent."
+  "notes": "Mid-Matchweek 14 snapshot as of Dec 5, 2026: 134 matches played; 8 clubs have played 14 and 12 clubs 13 (remaining MW14 fixtures on Dec 6-7 not included). Standings from FootyRadar (crawled Dec 5, 2026 18:12 UTC), cross-checked for consistency against the completed MW13 table on GSA/NBC and the Dec 5 results implied by the deltas; all 20 rows pass points=3*won+drawn and gd=gf-ga. Scorers and assists from Global Sports Archive's competition page (crawled at the same time); NBC's scorer list was crawled before the Dec 5 matches finished and still had Calvert-Lewin on 6 (he scored on Dec 5 to reach 7). Assists: three players tied at 5; ranks 4-10 are all tied at 4, and other players also on 4 assists (e.g. Bradley Barcola and Jaidon Anthony per premierleague.com) fall outside GSA's top-10 cut, so the 4-assist ordering/cut is source-dependent.",
+  "news": [
+    {
+      "date": "2026-12-05",
+      "headline": "Manchester United game delayed as fans block club from leaving facility in shocking scene",
+      "source": "New York Post",
+      "url": "https://nypost.com/2026/12/05/sports/manchester-united-game-delayed-as-fans-block-club-from-leaving-facility-in-shocking-scene/"
+    },
+    {
+      "date": "2026-12-05",
+      "headline": "Man Utd vs Coventry LIVE! Premier League match updates, news and score",
+      "source": "Sky Sports",
+      "url": "https://www.skysports.com/football/manchester-united-vs-coventry-city/7728127439048259232"
+    },
+    {
+      "date": "2026-12-04",
+      "headline": "Premier League Gameweek 14 talking points: Xabi Alonso's Liverpool reunion with Chelsea, Mauricio Pochettino under pressure at Manchester United",
+      "source": "TNT Sports",
+      "url": "https://www.tntsports.co.uk/football/premier-league/2026-2027/gameweek-14-xabi-alonso-liverpool-chelsea-mauricio-pochettino-manchester-united-relegation-form-coventry-city-arsenal-mikel-arteta-tottenham-hotspur-newcastle-united-tyne-wear-derby_sto23361279/story.shtml"
+    },
+    {
+      "date": "2026-12-04",
+      "headline": "Premier League News Today: Man Utd Pressure, Dowman Stays",
+      "source": "dave.sport",
+      "url": "https://dave.sport/news/premier-league-news-today-4-december-2026/"
+    },
+    {
+      "date": "2026-12-03",
+      "headline": "The Premier League Title Race in December: Arsenal’s Lead Down to Four, a Referee Row and Five Games Each",
+      "source": "Yardbarker",
+      "url": "https://www.yardbarker.com/soccer/articles/the_premier_league_title_race_in_december_arsenals_lead_down_to_four_a_referee_row_and_five_games_each/s1_17668_44660007"
+    }
+  ],
+  "fixtures": [
+    {
+      "date": "2026-12-12",
+      "time_et": "10:00",
+      "home": "Fulham",
+      "away": "Brentford",
+      "venue": null
+    },
+    {
+      "date": "2026-12-12",
+      "time_et": "10:00",
+      "home": "Ipswich Town",
+      "away": "Newcastle United",
+      "venue": null
+    },
+    {
+      "date": "2026-12-12",
+      "time_et": "10:00",
+      "home": "Liverpool",
+      "away": "Leeds United",
+      "venue": null
+    },
+    {
+      "date": "2026-12-12",
+      "time_et": "12:30",
+      "home": "Manchester City",
+      "away": "Chelsea",
+      "venue": null
+    },
+    {
+      "date": "2026-12-13",
+      "time_et": "09:00",
+      "home": "Arsenal",
+      "away": "AFC Bournemouth",
+      "venue": null
+    },
+    {
+      "date": "2026-12-13",
+      "time_et": "09:00",
+      "home": "Brighton & Hove Albion",
+      "away": "Everton",
+      "venue": null
+    },
+    {
+      "date": "2026-12-13",
+      "time_et": "09:00",
+      "home": "Sunderland",
+      "away": "Nottingham Forest",
+      "venue": null
+    },
+    {
+      "date": "2026-12-13",
+      "time_et": "11:30",
+      "home": "Coventry City",
+      "away": "Aston Villa",
+      "venue": null
+    },
+    {
+      "date": "2026-12-13",
+      "time_et": "14:00",
+      "home": "Crystal Palace",
+      "away": "Manchester United",
+      "venue": null
+    },
+    {
+      "date": "2026-12-14",
+      "time_et": "15:00",
+      "home": "Hull City",
+      "away": "Tottenham Hotspur",
+      "venue": null
+    }
+  ],
+  "fixtures_note": "Matchweek 15 in full (12-14 Dec 2026); fixtures and kickoff times (ET) per NBC Sports' 2026-27 schedule page, which does not list venues, so venue is null. The rest of Matchweek 14 precedes these: Nottingham Forest v Brighton & Hove Albion and Brentford v Manchester City on Dec 5, then Everton v Fulham, Newcastle United v Sunderland and Tottenham Hotspur v Arsenal on Dec 6.",
+  "highlights": [
+    {
+      "match": "Chelsea 3–0 Liverpool",
+      "title": "Chelsea 3-0 Liverpool live updates: Reaction, goals, score, video highlights, analysis from Premier League",
+      "source": "NBC Sports",
+      "url": "https://www.nbcsports.com/soccer/live/chelsea-vs-liverpool-live-updates-score-goals-highlights-stats-2026-december-5"
+    },
+    {
+      "match": "Manchester United 3–1 Coventry City",
+      "title": "Manchester United 3-1 Coventry: Poch gets first win after protest delays bus, kickoff",
+      "source": "NBC Sports",
+      "url": "https://www.nbcsports.com/soccer/live/manchester-united-vs-coventry-live-updates-score-goals-highlights-stats-2026-december-5"
+    },
+    {
+      "match": "Newcastle United 2–1 Manchester United",
+      "title": "Newcastle 2-1 Manchester United: Harvey Barnes goal videos, video highlights, stats, manager reaction",
+      "source": "NBC Sports",
+      "url": "https://www.nbcsports.com/soccer/live/newcastle-vs-manchester-united-live-updates-score-goals-highlights-stats-2026-december-2"
+    },
+    {
+      "match": "Brentford 1–1 Arsenal",
+      "title": "Brentford vs Arsenal live updates: Latest score, goals, highlights",
+      "source": "NBC Sports",
+      "url": "https://www.nbcsports.com/soccer/live/brentford-vs-arsenal-live-updates-score-goals-highlights-stats-2026-december-2"
+    },
+    {
+      "match": "Chelsea 2–1 Crystal Palace",
+      "title": "Chelsea 2-1 Crystal Palace: Final score, goals, highlights, reaction from Premier League",
+      "source": "NBC Sports",
+      "url": "https://www.nbcsports.com/soccer/live/chelsea-vs-crystal-palace-live-updates-can-blues-stop-the-rot-against-last-place-eagles"
+    }
+  ],
+  "sections_note": "News, fixtures and highlights added as of Dec 5, 2026. News items are publisher-dated Dec 3-5, 2026. Fixtures list the next full matchweek (MW15) because MW14 was mid-round at snapshot time; ET kickoff times are as listed by NBC Sports. Highlights are NBC Sports (US rightsholder) recap pages with embedded video highlights, each opened and verified; no official Premier League YouTube links could be verified from the search results, so none are included."
 }

@@ -376,5 +376,143 @@
       "assists": 4
     }
   ],
-  "notes": "Snapshot read ~13:12 ET on Sat Dec 5, 2026. Standings include the Dec 5 results Racing Santander 1-2 Deportivo La Coruna and Rayo Vallecano 2-1 Levante; Sports Mole and Global Sports Archive (GSA) agree exactly on all 20 rows, and every row passes points=3W+D and GD=GF-GA validation. Villarreal v Real Sociedad was in progress when the pages were read and is NOT reflected (Villarreal still on 14 played); Barcelona v Celta Vigo (Dec 5, 15:00 ET) and the Dec 6-7 fixtures are also not included. Teams have played uneven matches (13-15) due to rescheduled/advanced fixtures (e.g. Barcelona and Atletico Madrid have played an advanced matchday-23 fixture). Scorers: goal counts agree across GSA, Vavel, SoccerNews and Sports Mole. Four players are tied on 7 goals (Boye, Camello, Aubameyang and Adrian Nino of Malaga); the top-10 list follows GSA's ordering, so Adrian Nino (7 goals) falls just outside at 11th - the cut among the 7-goal group is source-order dependent. Assists follow GSA's leaderboard (cross-checked vs Vavel): providers differ on assists - Vavel credits Jude Bellingham (Real Madrid) with 5 assists, which would put him in the 5-assist group, while GSA/SoccerNews credit him with 4; SoccerNews's assists list also omits Javi Hernandez (7 per GSA/Vavel). Assist rankings below the top 3 should be treated as provider-dependent. NBC Sports' table (updated Dec 4, 21:27 UTC) predates the Alaves-Espanyol draw and Dec 5 matches and was used only as a pre-matchday cross-check."
+  "notes": "Snapshot read ~13:12 ET on Sat Dec 5, 2026. Standings include the Dec 5 results Racing Santander 1-2 Deportivo La Coruna and Rayo Vallecano 2-1 Levante; Sports Mole and Global Sports Archive (GSA) agree exactly on all 20 rows, and every row passes points=3W+D and GD=GF-GA validation. Villarreal v Real Sociedad was in progress when the pages were read and is NOT reflected (Villarreal still on 14 played); Barcelona v Celta Vigo (Dec 5, 15:00 ET) and the Dec 6-7 fixtures are also not included. Teams have played uneven matches (13-15) due to rescheduled/advanced fixtures (e.g. Barcelona and Atletico Madrid have played an advanced matchday-23 fixture). Scorers: goal counts agree across GSA, Vavel, SoccerNews and Sports Mole. Four players are tied on 7 goals (Boye, Camello, Aubameyang and Adrian Nino of Malaga); the top-10 list follows GSA's ordering, so Adrian Nino (7 goals) falls just outside at 11th - the cut among the 7-goal group is source-order dependent. Assists follow GSA's leaderboard (cross-checked vs Vavel): providers differ on assists - Vavel credits Jude Bellingham (Real Madrid) with 5 assists, which would put him in the 5-assist group, while GSA/SoccerNews credit him with 4; SoccerNews's assists list also omits Javi Hernandez (7 per GSA/Vavel). Assist rankings below the top 3 should be treated as provider-dependent. NBC Sports' table (updated Dec 4, 21:27 UTC) predates the Alaves-Espanyol draw and Dec 5 matches and was used only as a pre-matchday cross-check.",
+  "news": [
+    {
+      "date": "2026-12-05",
+      "headline": "Why is Lamine Yamal not playing for Barcelona vs. Celta Vigo?",
+      "source": "USA TODAY",
+      "url": "https://www.usatoday.com/story/sports/soccer/2026/12/05/lamine-yamal-injury-barcelona-star-not-playing-vs-celta-vigo/93101748007/"
+    },
+    {
+      "date": "2026-12-04",
+      "headline": "La Liga standings: 2026-27 season table, latest scoring leaders as Barcelona lead the way",
+      "source": "NBC Sports",
+      "url": "https://www.nbcsports.com/soccer/news/la-liga-2026-27-season-table-latest-standings-scoring-leaders"
+    },
+    {
+      "date": "2026-12-04",
+      "headline": "Barcelona close in on Tito Vilanova's La Liga record as Hansi Flick's unstoppable leaders open six-point gap",
+      "source": "LiveScore",
+      "url": "https://www.livescore.com/en/news/football/laliga/barcelona-close-in-on-tito-vilanovas-la-liga-record-as-hansi-flicks-unstoppable-leaders-open-six-point-gap-goal/"
+    },
+    {
+      "date": "2026-12-04",
+      "headline": "Sevilla Were Written Off as Relegation Fodder, But Luis García Plaza's Scrappers Are Now Pushing for Europe",
+      "source": "Opta Analyst",
+      "url": "https://theanalyst.com/articles/sevilla-la-liga-turnaround-europe-push-stats"
+    },
+    {
+      "date": "2026-12-03",
+      "headline": "Yamal Inspires Barcelona Past Atletico As Real Madrid Hit Four",
+      "source": "Telecom Asia",
+      "url": "https://www.telecomasia.net/za/blog/yamal-inspires-barcelona-past-atletico-as-real-madrid-hit-four/"
+    }
+  ],
+  "fixtures": [
+    {
+      "date": "2026-12-05",
+      "time_et": "15:00",
+      "home": "Barcelona",
+      "away": "Celta Vigo",
+      "venue": "Spotify Camp Nou"
+    },
+    {
+      "date": "2026-12-06",
+      "time_et": "08:00",
+      "home": "Osasuna",
+      "away": "Elche",
+      "venue": "Estadio El Sadar"
+    },
+    {
+      "date": "2026-12-06",
+      "time_et": "10:15",
+      "home": "Athletic Club",
+      "away": "Real Madrid",
+      "venue": "San Mames Stadium"
+    },
+    {
+      "date": "2026-12-06",
+      "time_et": "12:30",
+      "home": "Getafe",
+      "away": "Valencia",
+      "venue": "Coliseum Alfonso Pérez"
+    },
+    {
+      "date": "2026-12-06",
+      "time_et": "15:00",
+      "home": "Atlético Madrid",
+      "away": "Real Betis",
+      "venue": "Riyadh Air Metropolitano"
+    },
+    {
+      "date": "2026-12-07",
+      "time_et": "15:00",
+      "home": "Sevilla",
+      "away": "Málaga",
+      "venue": "Ramon Sanchez Pizjuan"
+    },
+    {
+      "date": "2026-12-09",
+      "time_et": "14:00",
+      "home": "Rayo Vallecano",
+      "away": "Athletic Club",
+      "venue": "Estadio de Vallecas"
+    },
+    {
+      "date": "2026-12-11",
+      "time_et": "15:00",
+      "home": "Elche",
+      "away": "Sevilla",
+      "venue": "Estadio Martínez Valero"
+    },
+    {
+      "date": "2026-12-12",
+      "time_et": "08:00",
+      "home": "Levante",
+      "away": "Alavés",
+      "venue": "Ciutat de Valencia"
+    },
+    {
+      "date": "2026-12-12",
+      "time_et": "10:15",
+      "home": "Villarreal",
+      "away": "Rayo Vallecano",
+      "venue": "Estadio de la Cerámica"
+    }
+  ],
+  "fixtures_note": "Next 10 scheduled fixtures in date order from the Dec 5 snapshot: the rest of Matchday 15 (Barcelona v Celta Vigo on Dec 5 through Sevilla v Málaga on Dec 7), the rescheduled Matchday 8 fixture Rayo Vallecano v Athletic Club on Dec 9, then the first Matchday 16 fixtures on Dec 11-12. Villarreal v Real Sociedad (Dec 5, 12:30 ET) was already in progress at snapshot time and is not listed.",
+  "highlights": [
+    {
+      "match": "Racing Santander 1–2 Deportivo La Coruña",
+      "title": "Racing Santander vs Deportivo Highlights - December 05, 2026",
+      "source": "HooFoot",
+      "url": "https://hoofoot.net/full-matches/la-liga/racing-santander-vs-deportivo-highlights-december-05-2026/"
+    },
+    {
+      "match": "Deportivo Alavés 2–2 Espanyol",
+      "title": "DEPORTIVO ALAVÉS 2 - 2 RCD ESPANYOL | RESUMEN LALIGA EA SPORTS",
+      "source": "LALIGA EA SPORTS (YouTube)",
+      "url": "https://www.youtube.com/watch?v=DDOks7bVRQ4"
+    },
+    {
+      "match": "Barcelona 2–1 Atlético Madrid",
+      "title": "FC Barcelona vs Atlético de Madrid Video Highlights (2 Dec 2026) | La Liga",
+      "source": "FootyRoom",
+      "url": "https://footyroom.co/matches/80038637/fc-barcelona-vs-atletico-de-madrid/review"
+    },
+    {
+      "match": "Real Sociedad 0–4 Real Madrid",
+      "title": "REAL SOCIEDAD 0 - 4 REAL MADRID | RESUMEN LALIGA EA SPORTS",
+      "source": "LALIGA EA SPORTS (YouTube)",
+      "url": "https://www.youtube.com/watch?v=11YDVphjAog"
+    },
+    {
+      "match": "Espanyol 0–0 Getafe",
+      "title": "Espanyol vs Getafe Highlights｜La Liga 1st Tier Matchday 14",
+      "source": "GoalClip",
+      "url": "https://goalclip.jp/en/match-af1570467-en/"
+    }
+  ],
+  "sections_note": "Kick-off times are America/New_York as published in ET by Sportradar and VAVEL; laliga.com lists the same fixtures in CET, exactly 6 hours ahead in December, and the two agree — no manual conversion was needed. News dates are the publishers' own publication dates. Highlights: the Alavés-Espanyol and Real Sociedad-Real Madrid links are official LALIGA EA SPORTS YouTube uploads (surfaced via Kora Live match pages); the other three are highlights pages from HooFoot, FootyRoom and GoalClip. No official-channel link for the Dec 5 Racing-Deportivo highlights was surfaced in search results at snapshot time, so the HooFoot page is used for that match."
 }

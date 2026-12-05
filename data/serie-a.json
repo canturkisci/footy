@@ -39,12 +39,12 @@
       "team": "Inter",
       "played": 14,
       "won": 10,
-      "drawn": 2,
-      "lost": 2,
-      "gf": 37,
+      "drawn": 3,
+      "lost": 1,
+      "gf": 40,
       "ga": 21,
-      "gd": 16,
-      "points": 32
+      "gd": 19,
+      "points": 33
     },
     {
       "pos": 4,
@@ -74,13 +74,13 @@
       "pos": 6,
       "team": "Frosinone",
       "played": 14,
-      "won": 8,
-      "drawn": 2,
+      "won": 7,
+      "drawn": 3,
       "lost": 4,
       "gf": 32,
-      "ga": 21,
-      "gd": 11,
-      "points": 26
+      "ga": 24,
+      "gd": 8,
+      "points": 24
     },
     {
       "pos": 7,
@@ -284,32 +284,32 @@
     },
     {
       "rank": 6,
+      "player": "Francesco Esposito",
+      "team": "Inter",
+      "goals": 8
+    },
+    {
+      "rank": 7,
       "player": "Anastasios Douvikas",
       "team": "Como 1907",
       "goals": 7
     },
     {
-      "rank": 7,
+      "rank": 8,
       "player": "Alphadjo Cissè",
       "team": "Milan",
       "goals": 6
     },
     {
-      "rank": 8,
+      "rank": 9,
       "player": "Milutin Osmajić",
       "team": "Genoa",
       "goals": 6
     },
     {
-      "rank": 9,
+      "rank": 10,
       "player": "Adrien Rabiot",
       "team": "Milan",
-      "goals": 6
-    },
-    {
-      "rank": 10,
-      "player": "Francesco Esposito",
-      "team": "Inter",
       "goals": 6
     }
   ],
@@ -340,20 +340,20 @@
     },
     {
       "rank": 5,
+      "player": "Andy Diouf",
+      "team": "Inter",
+      "assists": 5
+    },
+    {
+      "rank": 6,
       "player": "Juan Miranda",
       "team": "Bologna",
       "assists": 5
     },
     {
-      "rank": 6,
+      "rank": 7,
       "player": "Giorgi Kvernadze",
       "team": "Frosinone",
-      "assists": 4
-    },
-    {
-      "rank": 7,
-      "player": "Andy Diouf",
-      "team": "Inter",
       "assists": 4
     },
     {
@@ -375,5 +375,137 @@
       "assists": 4
     }
   ],
-  "notes": "Snapshot as of Sat Dec 5, 2026 (America/New_York), during Matchday 14. Standings from OhMyFootball (data: football-data.org, 'Updated December 5, 2026 - Matchday 14'), crawled 2026-12-05 18:12 UTC; it includes the Dec 4 Bologna 1-0 Roma, Dec 5 Monza 2-0 Como and Frosinone 4-1 Inter results, so those clubs have played 14 while the rest of Matchday 14 (Dec 6-7 fixtures) had played 13. Napoli-Lecce (Dec 5, 20:45 CET) had not kicked off at crawl time. All 20 rows validated: points = 3*won + drawn and gd = gf - ga. Scorers/assists top-10 lists as published by Global Sports Archive (same crawl); leaders cross-checked on FBref and xGstats (Zaccagni and Zalewski tied on 7 assists; Malen top scorer on 13). Caveats: several players are tied at the top-10 cutoffs (6 goals, incl. Tijjani Noslin; 4 assists, incl. Diego Moreira, Fares Ghedjemis, Romano Schmid, Tijjani Noslin), so ranks 7-10 among tied players follow GSA's published ordering. Provider assist totals differ slightly between sources (e.g. oddalerts credits Juan Miranda with 6 assists vs 5 on GSA/FBref/xGstats); the majority/GSA figure was used. Official Lega Serie A site (legaseriea.it) was not successfully read, so no official-source confirmation."
+  "notes": "Snapshot as of Sat Dec 5, 2026 (America/New_York), during Matchday 14. Standings from OhMyFootball (data: football-data.org, 'Updated December 5, 2026 - Matchday 14'), crawled 2026-12-05 18:12 UTC; it includes the Dec 4 Bologna 1-0 Roma and Dec 5 Monza 2-0 Como results, so those clubs have played 14 while the rest of Matchday 14 (Dec 6-7 fixtures) had played 13. Napoli-Lecce (Dec 5, 20:45 CET) had not kicked off at crawl time. CORRECTION (same day, Dec 5, 2026): the original 18:12 UTC crawl caught Frosinone v Inter in progress at 4-1 and initially recorded it as a Frosinone win (Frosinone 4-1 Inter). The match finished Frosinone 4-4 Inter — Inter comeback from 4-1 down at half-time (Thuram 9'; Pio Esposito 73' and 90+1'; Luis Henrique 90'; Frosinone scorers Ghedjemis 2', Oyono 23', Bobcek 30', Zerbin 45+1'). The Inter and Frosinone standings rows have been corrected to the final draw (Inter 33 pts, GD +19; Frosinone 24 pts, GD +8; positions unchanged — Inter 3rd, Frosinone 6th), Francesco Esposito's scorer total corrected 6 -> 8 (now rank 6), and Andy Diouf's assist total corrected 4 -> 5 (he assisted the 90+1' equaliser; now rank 5), per the Football Italia match report and Global Sports Archive's post-match table and leader lists (re-checked 2026-12-05 ~19:17 UTC). All 20 rows validated: points = 3*won + drawn and gd = gf - ga. Scorers/assists top-10 lists as published by Global Sports Archive (same crawl); leaders cross-checked on FBref and xGstats (Zaccagni and Zalewski tied on 7 assists; Malen top scorer on 13). Caveats: several players are tied at the top-10 cutoffs (6 goals, incl. Tijjani Noslin; 4 assists, incl. Diego Moreira, Fares Ghedjemis, Romano Schmid, Tijjani Noslin), so ranks 7-10 among tied players follow GSA's published ordering. Provider assist totals differ slightly between sources (e.g. oddalerts credits Juan Miranda with 6 assists vs 5 on GSA/FBref/xGstats); the majority/GSA figure was used. Official Lega Serie A site (legaseriea.it) was not successfully read, so no official-source confirmation.",
+  "news": [
+    {
+      "date": "2026-12-05",
+      "headline": "Serie A | Frosinone 4-4 Inter: Epic comeback from 4-1 down",
+      "source": "Football Italia",
+      "url": "https://football-italia.net/serie-a-frosinone-4-4-inter-epic-comeback/"
+    },
+    {
+      "date": "2026-12-05",
+      "headline": "Serie A | Monza 2-0 Como: Nightmare week for Fabregas complete",
+      "source": "Football Italia",
+      "url": "https://football-italia.net/serie-a-monza-2-0-como-nightmare-week-fabregas/"
+    },
+    {
+      "date": "2026-12-05",
+      "headline": "Today's Papers - Bologna shake up Scudetto race, Sørloth waits for Juventus",
+      "source": "Football Italia",
+      "url": "https://football-italia.net/todays-papers-bologna-shake-up-scudetto-race/amp/"
+    },
+    {
+      "date": "2026-12-05",
+      "headline": "Serie A Week 14 Liveblog: Monza-Como, Frosinone-Inter, Napoli-Lecce",
+      "source": "Football Italia",
+      "url": "https://football-italia.net/serie-a-liveblog-mon-como-fro-inter-napoli-lec/"
+    },
+    {
+      "date": "2026-12-04",
+      "headline": "Serie A | Bologna 1-0 Roma: Gasperini's unbeaten run comes to an end",
+      "source": "Football Italia",
+      "url": "https://football-italia.net/serie-a-bologna-1-0-roma-unbeaten-run-over/"
+    }
+  ],
+  "fixtures": [
+    {
+      "date": "2026-12-11",
+      "time_et": "14:45",
+      "home": "Udinese",
+      "away": "Frosinone",
+      "venue": "Bluenergy Stadium"
+    },
+    {
+      "date": "2026-12-12",
+      "time_et": "09:00",
+      "home": "Cagliari",
+      "away": "Venezia FC",
+      "venue": "Unipol Domus"
+    },
+    {
+      "date": "2026-12-12",
+      "time_et": "12:00",
+      "home": "Lecce",
+      "away": "Sassuolo",
+      "venue": "Stadio Via del Mare"
+    },
+    {
+      "date": "2026-12-12",
+      "time_et": "14:45",
+      "home": "Como 1907",
+      "away": "Bologna",
+      "venue": "Stadio Giuseppe Sinigaglia"
+    },
+    {
+      "date": "2026-12-13",
+      "time_et": "06:30",
+      "home": "Lazio",
+      "away": "Roma",
+      "venue": "Stadio Olimpico"
+    },
+    {
+      "date": "2026-12-13",
+      "time_et": "09:00",
+      "home": "Inter",
+      "away": "Torino",
+      "venue": "Stadio Giuseppe Meazza"
+    },
+    {
+      "date": "2026-12-13",
+      "time_et": "12:00",
+      "home": "Parma",
+      "away": "Fiorentina",
+      "venue": "Stadio Ennio Tardini"
+    },
+    {
+      "date": "2026-12-13",
+      "time_et": "14:45",
+      "home": "Napoli",
+      "away": "Milan",
+      "venue": "Stadio Diego Armando Maradona"
+    },
+    {
+      "date": "2026-12-14",
+      "time_et": "12:30",
+      "home": "Atalanta",
+      "away": "Genoa",
+      "venue": "New Balance Arena"
+    },
+    {
+      "date": "2026-12-14",
+      "time_et": "14:45",
+      "home": "Juventus",
+      "away": "Monza",
+      "venue": "Allianz Stadium"
+    }
+  ],
+  "fixtures_note": "Matchday 15, Fri Dec 11 - Mon Dec 14, 2026 (full 10-match set). Matchday 14 was still in progress at snapshot time: Napoli-Lecce kicked off later on Dec 5 and the remaining Matchday 14 fixtures fall on Dec 6-7.",
+  "highlights": [
+    {
+      "match": "Frosinone 4–4 Inter",
+      "title": "Serie A | Frosinone 4-4 Inter: Epic comeback from 4-1 down (match report)",
+      "source": "Football Italia",
+      "url": "https://football-italia.net/serie-a-frosinone-4-4-inter-epic-comeback/"
+    },
+    {
+      "match": "Monza 2–0 Como 1907",
+      "title": "Como Stunned By Underdogs | MONZA-COMO | HIGHLIGHTS | Serie A 2026/27",
+      "source": "Serie A (YouTube)",
+      "url": "https://www.youtube.com/watch?v=XgGqDoamSvw"
+    },
+    {
+      "match": "Bologna 1–0 Roma",
+      "title": "Pobega Shocks Roma | BOLOGNA-ROMA | HIGHLIGHTS | Serie A 2026/27",
+      "source": "Serie A (YouTube)",
+      "url": "https://www.youtube.com/watch?v=6VWihE-oauc"
+    },
+    {
+      "match": "Serie A Round 13 goal collection",
+      "title": "GOAL SERIE A | SOULE Delivers a Work of ART! | Goal Collection | Round 13 | Serie A 2026/27",
+      "source": "Serie A (YouTube)",
+      "url": "https://www.youtube.com/embed/O46xb7AlF_o"
+    }
+  ],
+  "sections_note": "News, fixtures and highlights as of Sat Dec 5, 2026 (America/New_York). Fixture kick-off times are ET as published by Sportradar and MainEventTimes, converted from local CET (CET = ET + 6h in December) and cross-checked across both. News links are predominantly Football Italia: it was the publisher whose individual article URLs could be verified from search results and opened pages (The Guardian's European football round-up was blocked, and aggregator listings such as Stadiro/FootyRadar did not expose per-article URLs). Only 4 highlights are included: the official Serie A YouTube highlights for Frosinone 4-4 Inter (played Dec 5) had not been posted at snapshot time, so that match is linked via Football Italia's report instead; no unverified video links were added."
 }

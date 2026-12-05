@@ -352,5 +352,143 @@
       "assists": 4
     }
   ],
-  "notes": "18 teams. Snapshot includes all three Dec 5, 2026 fixtures (Konyaspor 2-0 Gaziantep FK, Amed SK 1-1 Alanyaspor, İstanbul Başakşehir 2-2 Fenerbahçe), so clubs have played 13 or 14 matches (121 matches total). Standings values are from Global Sports Archive, cross-checked against Sports Mole, DigiturkWeb, Sporkolik and Sportradar; GSA listed the three 14-point clubs (Konyaspor/Gençlerbirliği/Erzurumspor FK) in a different order than every other source, so positions 12-14 follow the consensus order (also the goal-difference order). No points deductions were mentioned by any source consulted. Scorers/assists are GSA's tournament-leader lists, corroborated by topscorersfootball.com (updated Dec 5, 18:56 CET): the four 6-assist leaders and Mason Greenwood's rise to 9 goals match both sources. Several more players are tied on 4 assists beyond the top-10 cut (e.g. Alexandros Kyziridis, Haris Hajradinović, Deniz Türüç per topscorersfootball.com); the top-10 cut follows GSA's ordering. Assist figures vary slightly between providers (e.g. Forepitch lists only two 6-assist players), so assists are the least certain of the three tables."
+  "notes": "18 teams. Snapshot includes all three Dec 5, 2026 fixtures (Konyaspor 2-0 Gaziantep FK, Amed SK 1-1 Alanyaspor, İstanbul Başakşehir 2-2 Fenerbahçe), so clubs have played 13 or 14 matches (121 matches total). Standings values are from Global Sports Archive, cross-checked against Sports Mole, DigiturkWeb, Sporkolik and Sportradar; GSA listed the three 14-point clubs (Konyaspor/Gençlerbirliği/Erzurumspor FK) in a different order than every other source, so positions 12-14 follow the consensus order (also the goal-difference order). No points deductions were mentioned by any source consulted. Scorers/assists are GSA's tournament-leader lists, corroborated by topscorersfootball.com (updated Dec 5, 18:56 CET): the four 6-assist leaders and Mason Greenwood's rise to 9 goals match both sources. Several more players are tied on 4 assists beyond the top-10 cut (e.g. Alexandros Kyziridis, Haris Hajradinović, Deniz Türüç per topscorersfootball.com); the top-10 cut follows GSA's ordering. Assist figures vary slightly between providers (e.g. Forepitch lists only two 6-assist players), so assists are the least certain of the three tables.",
+  "news": [
+    {
+      "date": "2026-12-05",
+      "headline": "Beşiktaş reportedly want to keep Junior Olaitan in January",
+      "source": "ForzaGolazo",
+      "url": "https://forzagolazo.com/lig/super-lig?lang=en&edition=manual"
+    },
+    {
+      "date": "2026-12-05",
+      "headline": "Vlahović reportedly has release clause above €50m at Beşiktaş",
+      "source": "ForzaGolazo",
+      "url": "https://forzagolazo.com/lig/super-lig?lang=en&edition=manual"
+    },
+    {
+      "date": "2026-12-04",
+      "headline": "Süper Lig Matchday 14 Previews: Title Pressure, Istanbul Showdowns and Crucial Relegation Battles",
+      "source": "Turkish Football",
+      "url": "https://turkish-football.com/super-lig-matchday-14-previews-title-pressure-istanbul-showdowns-and-crucial-relegation-battles/"
+    },
+    {
+      "date": "2026-12-02",
+      "headline": "Nine Süper Lig Clubs Face Disciplinary Board",
+      "source": "Digiturk",
+      "url": "https://digiturk.de/en/news/super-lig-de-9-takim-pfdk-ya-sevk-edildi-792e"
+    },
+    {
+      "date": "2026-11-30",
+      "headline": "Galatasaray stay top after 1–1 draw at Beşiktaş",
+      "source": "ForzaGolazo",
+      "url": "https://forzagolazo.com/lig/super-lig?lang=en&edition=manual"
+    }
+  ],
+  "fixtures_note": "Remainder of Matchweek 14 (Dec 6-7, five matches) followed by the first five fixtures of Matchweek 15 (Dec 11-13); 10 fixtures listed in date order.",
+  "fixtures": [
+    {
+      "date": "2026-12-06",
+      "time_et": "05:30",
+      "home": "Erzurumspor FK",
+      "away": "Kocaelispor",
+      "venue": "Kazım Karabekir Stadium"
+    },
+    {
+      "date": "2026-12-06",
+      "time_et": "08:00",
+      "home": "Gençlerbirliği",
+      "away": "Eyüpspor",
+      "venue": "Eryaman Stadium"
+    },
+    {
+      "date": "2026-12-06",
+      "time_et": "08:00",
+      "home": "Beşiktaş",
+      "away": "Samsunspor",
+      "venue": "Tüpraş Stadium"
+    },
+    {
+      "date": "2026-12-06",
+      "time_et": "11:00",
+      "home": "Trabzonspor",
+      "away": "Çorum FK",
+      "venue": "Papara Park"
+    },
+    {
+      "date": "2026-12-07",
+      "time_et": "12:00",
+      "home": "Kasımpaşa",
+      "away": "Göztepe",
+      "venue": "Recep Tayyip Erdoğan Stadium"
+    },
+    {
+      "date": "2026-12-11",
+      "time_et": "12:00",
+      "home": "Çorum FK",
+      "away": "Amed SK",
+      "venue": "Çorum Şehir Stadyumu"
+    },
+    {
+      "date": "2026-12-12",
+      "time_et": "05:30",
+      "home": "Erzurumspor FK",
+      "away": "Kasımpaşa",
+      "venue": "Kazım Karabekir Stadium"
+    },
+    {
+      "date": "2026-12-12",
+      "time_et": "08:00",
+      "home": "Alanyaspor",
+      "away": "Samsunspor",
+      "venue": "Alanya Oba Stadium"
+    },
+    {
+      "date": "2026-12-12",
+      "time_et": "11:00",
+      "home": "Eyüpspor",
+      "away": "Galatasaray",
+      "venue": "Esenyurt Necmi Kadıoğlu Stadı"
+    },
+    {
+      "date": "2026-12-13",
+      "time_et": "05:30",
+      "home": "Kocaelispor",
+      "away": "Gençlerbirliği",
+      "venue": "Turka Araç Muayene Kocaeli Stadyumu"
+    }
+  ],
+  "highlights": [
+    {
+      "match": "Amed SK 1–1 Alanyaspor",
+      "title": "Amed SF - Alanyaspor - Highlights/Özet | Trendyol Süper Lig - 2026/27",
+      "source": "beIN SPORTS Türkiye (YouTube)",
+      "url": "https://www.youtube.com/watch?v=EElUVvEds9k"
+    },
+    {
+      "match": "Konyaspor 2–0 Gaziantep FK",
+      "title": "Konyaspor vs Gaziantep FK — Highlights",
+      "source": "LineupsToday",
+      "url": "https://lineupstoday.com/super-lig/konyaspor-gaziantep-fk-05-12-2026/"
+    },
+    {
+      "match": "Galatasaray 3–2 Çaykur Rizespor",
+      "title": "Galatasaray - Çaykur Rizespor - Highlights/Özet | Trendyol Süper Lig - 2026/27",
+      "source": "beIN SPORTS Türkiye (YouTube)",
+      "url": "https://www.youtube.com/watch?v=ZZnY_snvE_A"
+    },
+    {
+      "match": "Beşiktaş 1–1 Galatasaray",
+      "title": "Beşiktaş - Galatasaray - Highlights/Özet | Trendyol Süper Lig - 2026/27",
+      "source": "beIN SPORTS Türkiye (YouTube)",
+      "url": "https://www.youtube.com/watch?v=IXBeWPAqBGk"
+    },
+    {
+      "match": "Göztepe 0–1 Trabzonspor",
+      "title": "Göztepe vs Trabzonspor Full Highlights - Super Lig (30 Nov 2026)",
+      "source": "GoalsArea",
+      "url": "https://goalsarea.com/2026/11/30/goztepe-vs-trabzonspor-full-highlights-turkish-super-lig/"
+    }
+  ],
+  "sections_note": "Kickoff times converted to America/New_York (ET) from published UTC/TRT listings (TRT = UTC+3; ET = UTC-5 in December). News headlines are kept in the language the source published them; three news items link to ForzaGolazo's Süper Lig competition-centre page, where the headlines appeared with their dates. Highlights are beIN SPORTS Türkiye's official YouTube uploads where available; the Konyaspor and Göztepe entries are highlights articles embedding the broadcast video. Snapshot is mid-Matchweek 14: four MW14 matches (Dec 4-5) were already played."
 }

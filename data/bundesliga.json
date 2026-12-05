@@ -350,5 +350,136 @@
       "assists": 4
     }
   ],
-  "notes": "Snapshot retrieved 2026-12-05 ~18:12 UTC: standings include the completed 5 Dec matchday-12 results (e.g. Leverkusen 3-1 Gladbach, Leipzig 1-3 Mainz, Union 1-2 Hamburg); Frankfurt v Bremen was in progress and the two 6 Dec fixtures (Schalke v Dortmund, Elversberg v Stuttgart) had not been played, so six teams are on 11 played and the rest on 12. Standings are identical across bundesliga.com, Global Sports Archive and xGstats, and all 18 rows pass points=3W+D and GD=GF-GA validation. Scorers/assists taken from Global Sports Archive, cross-checked against xGstats (scorer values match exactly). Caveats: (1) bundesliga.com's own player-stats pages appeared to lag one matchday at retrieval time (they still showed Schick on 10 goals and Kane on 7 assists), so its standings table was used but not its player lists. (2) Assist counts differ by provider: GSA credits Marco Grüll with 7 assists, xGstats and bundesliga.com with 6; GSA's figure is used. (3) The 6-goal scorer tie extends beyond the top 10 (Rômulo of RB Leipzig also has 6), so the top-10 cut is by source ordering."
+  "notes": "Snapshot retrieved 2026-12-05 ~18:12 UTC: standings include the completed 5 Dec matchday-12 results (e.g. Leverkusen 3-1 Gladbach, Leipzig 1-3 Mainz, Union 1-2 Hamburg); Frankfurt v Bremen was in progress and the two 6 Dec fixtures (Schalke v Dortmund, Elversberg v Stuttgart) had not been played, so six teams are on 11 played and the rest on 12. Standings are identical across bundesliga.com, Global Sports Archive and xGstats, and all 18 rows pass points=3W+D and GD=GF-GA validation. Scorers/assists taken from Global Sports Archive, cross-checked against xGstats (scorer values match exactly). Caveats: (1) bundesliga.com's own player-stats pages appeared to lag one matchday at retrieval time (they still showed Schick on 10 goals and Kane on 7 assists), so its standings table was used but not its player lists. (2) Assist counts differ by provider: GSA credits Marco Grüll with 7 assists, xGstats and bundesliga.com with 6; GSA's figure is used. (3) The 6-goal scorer tie extends beyond the top 10 (Rômulo of RB Leipzig also has 6), so the top-10 cut is by source ordering.",
+  "news": [
+    {
+      "date": "2026-12-05",
+      "headline": "Impressive hat-trick from supersub Schick sinks brave Gladbach",
+      "source": "Bundesliga",
+      "url": "https://www.bundesliga.com/en/bundesliga/news/bayer-leverkusen-borussia-monchengladbach-match-report-highlights-matchday-12-40295"
+    },
+    {
+      "date": "2026-12-05",
+      "headline": "Late Nicolás Capaldo heroics ensure defeat for Jess Thorup on Union Berlin debut",
+      "source": "Bundesliga",
+      "url": "https://www.bundesliga.com/en/bundesliga/news/union-berlin-hamburg-match-report-highlights-matchday-12-capaldo-thorup-heuer-fernandes-40299"
+    },
+    {
+      "date": "2026-12-05",
+      "headline": "Phillip Tietz strikes as Mainz stun RB Leipzig",
+      "source": "Bundesliga",
+      "url": "https://www.bundesliga.com/en/bundesliga/news/rb-leipzig-mainz-match-report-highlights-matchday-12-40294"
+    },
+    {
+      "date": "2026-12-05",
+      "headline": "Why this is the tightest Bundesliga title race in years",
+      "source": "Bundesliga",
+      "url": "https://www.bundesliga.com/en/bundesliga/news/most-exciting-bundesliga-title-race-in-years-dortmund-bayern-leipzig-freiburg-40096"
+    },
+    {
+      "date": "2026-12-05",
+      "headline": "Leverkusen go second with win over Moenchengladbach, Freiburg held by Hoffenheim",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/sports/soccer/leverkusen-go-second-with-win-over-moenchengladbach-freiburg-held-by-hoffenheim-2026-12-05/"
+    }
+  ],
+  "fixtures": [
+    {
+      "date": "2026-12-11",
+      "time_et": "14:30",
+      "home": "Hamburger SV",
+      "away": "Schalke 04",
+      "venue": "Volksparkstadion, Hamburg"
+    },
+    {
+      "date": "2026-12-12",
+      "time_et": "09:30",
+      "home": "SC Paderborn 07",
+      "away": "SV Elversberg",
+      "venue": "Home Deluxe Arena, Paderborn"
+    },
+    {
+      "date": "2026-12-12",
+      "time_et": "09:30",
+      "home": "1. FC Köln",
+      "away": "RB Leipzig",
+      "venue": "RheinEnergieStadion, Cologne"
+    },
+    {
+      "date": "2026-12-12",
+      "time_et": "09:30",
+      "home": "VfB Stuttgart",
+      "away": "Union Berlin",
+      "venue": "MHP Arena, Stuttgart"
+    },
+    {
+      "date": "2026-12-12",
+      "time_et": "09:30",
+      "home": "Borussia Dortmund",
+      "away": "FC Augsburg",
+      "venue": "Signal Iduna Park, Dortmund"
+    },
+    {
+      "date": "2026-12-12",
+      "time_et": "12:30",
+      "home": "Borussia Mönchengladbach",
+      "away": "Eintracht Frankfurt",
+      "venue": "Borussia-Park, Mönchengladbach"
+    },
+    {
+      "date": "2026-12-13",
+      "time_et": "09:30",
+      "home": "Mainz 05",
+      "away": "SC Freiburg",
+      "venue": "Mewa Arena, Mainz"
+    },
+    {
+      "date": "2026-12-13",
+      "time_et": "11:30",
+      "home": "TSG Hoffenheim",
+      "away": "Bayern Munich",
+      "venue": "SNP Arena, Sinsheim"
+    },
+    {
+      "date": "2026-12-13",
+      "time_et": "13:30",
+      "home": "Werder Bremen",
+      "away": "Bayer Leverkusen",
+      "venue": "Weserstadion, Bremen"
+    }
+  ],
+  "fixtures_note": "Matchday 13, Fri 11 - Sun 13 Dec 2026 (all 9 fixtures). Two Matchday 12 fixtures are played first, on Sun 6 Dec: Schalke 04 v Borussia Dortmund (09:30 ET, VELTINS-Arena, Gelsenkirchen) and SV Elversberg v VfB Stuttgart (11:30 ET).",
+  "highlights": [
+    {
+      "match": "Bayer Leverkusen 3–1 Borussia Mönchengladbach",
+      "title": "HAT-TRICK Drama By SCHICK! | BAYER LEVERKUSEN - M'GLADBACH | Highlights | MD 12 – Bundesliga",
+      "source": "Bundesliga (YouTube)",
+      "url": "https://www.youtube.com/watch?v=rWlWhgSneTs"
+    },
+    {
+      "match": "Bayern Munich 1–0 SC Paderborn 07",
+      "title": "Goalie Saves The Day! | FC BAYERN - SC PADERBORN | Highlights | Matchday 12 – Bundesliga 2026/27",
+      "source": "Bundesliga (YouTube)",
+      "url": "https://www.youtube.com/watch?v=rW5-5y7SI6w"
+    },
+    {
+      "match": "Borussia Dortmund 1–2 Bayer Leverkusen",
+      "title": "Game Turned Upside Down! | BORUSSIA DORTMUND - BAYER 04 LEVERKUSEN | Highlights | MD 11 – Bundesliga",
+      "source": "Bundesliga (YouTube)",
+      "url": "https://www.youtube.com/watch?v=o3RiaLXHCbs"
+    },
+    {
+      "match": "TSG Hoffenheim 0–4 FC Augsburg",
+      "title": "The Augsburg Express Is Unstoppable! | HOFFENHEIM - FC AUGSBURG | Highlights | MD 11 – Bundesliga",
+      "source": "Bundesliga (YouTube)",
+      "url": "https://www.youtube.com/watch?v=DX4tBHeCMFM"
+    },
+    {
+      "match": "Bayer Leverkusen 4–0 SC Paderborn 07",
+      "title": "Leverkusen 4-0 Paderborn",
+      "source": "Bundesliga",
+      "url": "https://www.bundesliga.com/en/bundesliga/videos/watch/leverkusen-4-0-paderborn-LUdj1T7s"
+    }
+  ],
+  "sections_note": "Fixture kick-offs are CET listings converted to ET (CET = ET + 6h in December) and cross-checked against US listings that state ET directly; venues as listed by Sportradar / MainEventTimes. News and highlights as of Dec 5, 2026: Matchday 12 was still in progress (Eintracht Frankfurt v Werder Bremen) when sources were read, so that match has no highlights yet; only highlight links actually seen in search results or on opened pages are included."
 }
