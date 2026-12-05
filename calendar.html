@@ -3,7 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Footytube Calendar — all competitions, one calendar</title>
+<title>FOOTY Calendar</title>
+<link rel="icon" type="image/svg+xml" href="assets/logo.svg">
+<link rel="icon" type="image/png" href="assets/logo.png">
 <script src="assets/fullcalendar/index.global.min.js"></script>
 <style>
 :root{
@@ -16,7 +18,9 @@ body{margin:0;background:var(--paper);color:var(--ink);
   font-family:system-ui,-apple-system,"Segoe UI",sans-serif;font-size:15px;line-height:1.45}
 .page{max-width:1180px;margin:0 auto;padding:clamp(16px,3.5vw,36px)}
 header.top{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap}
-.kicker{margin:0 0 4px;font-weight:700;letter-spacing:.08em;font-size:12px;
+.brand{display:flex;align-items:center;gap:9px;margin:0 0 4px}
+.brand-logo{width:30px;height:30px}
+.brand-name{font-weight:800;letter-spacing:.07em;font-size:16px;
   background:linear-gradient(90deg,var(--accent1),var(--accent2));
   -webkit-background-clip:text;background-clip:text;color:transparent}
 h1{margin:0;font-size:clamp(28px,4.5vw,42px);letter-spacing:-.02em}
@@ -29,6 +33,8 @@ h1{margin:0;font-size:clamp(28px,4.5vw,42px);letter-spacing:-.02em}
 .chip{cursor:pointer;border:1px solid var(--line);background:var(--surface);color:var(--ink);
   border-radius:999px;padding:6px 12px;font-size:13px;display:inline-flex;align-items:center;gap:7px}
 .chip .dot{width:10px;height:10px;border-radius:3px;display:inline-block}
+.chip .chip-badge{width:18px;height:18px;border-radius:4px;background:#fff;
+  padding:1px;object-fit:contain}
 .chip.off{opacity:.38}
 .chip.static{cursor:default}
 #teamSearch{background:var(--surface);border:1px solid var(--line);color:var(--ink);
@@ -75,7 +81,11 @@ footer a{color:inherit}
 .fx-badge.tbd{background:var(--surface2);color:var(--accent1);border:1px solid var(--line)}
 .fx-postponed .fx-title{text-decoration:line-through;opacity:.65}
 .fc .fc-daygrid-event.fx-postponed{opacity:.55;text-decoration:line-through}
-.pill-time{font-variant-numeric:tabular-nums;opacity:.85;margin-right:4px}
+.pill-time{font-variant-numeric:tabular-nums;opacity:.85;margin-right:4px;flex-shrink:0}
+.fc .fc-daygrid-event .fc-event-main-frame{display:flex;align-items:center;gap:2px;min-width:0}
+.pill-crest{width:14px;height:14px;flex-shrink:0;vertical-align:-3px;border-radius:3px}
+.pill-dash{opacity:.7;flex-shrink:0}
+.pill-abbr{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;min-width:0}
 @media(max-width:700px){ .fc .fc-toolbar{flex-wrap:wrap;gap:8px} }
 </style>
 </head>
@@ -83,7 +93,7 @@ footer a{color:inherit}
 <main class="page">
 <header class="top">
   <div>
-    <p class="kicker">⚽ FOOTYTUBE</p>
+    <div class="brand"><img class="brand-logo" src="assets/logo.svg" alt="FOOTY logo"><span class="brand-name">FOOTY</span></div>
     <h1>Calendar</h1>
     <p class="meta">All seven competitions in one place. <b>All times ET</b> (America/New_York).
       <span id="asOf"></span></p>
@@ -153,6 +163,11 @@ function crestImg(name){
   return u ? `<img class="fx-crest" src="${u}" alt="" loading="lazy" onerror="this.remove()">` : '';
 }
 
+function pillCrestImg(name){
+  const u = crestUrl(CRESTS[name]);
+  return u ? `<img class="pill-crest" src="${u}" alt="" loading="lazy" onerror="this.remove()">` : '';
+}
+
 function badges(fx){
   let b = '';
   if (fx.status === 'postponed') b += '<span class="fx-badge postponed">POSTPONED</span>';
@@ -166,7 +181,7 @@ function buildChips(){
   let html = '';
   for (const [slug, name] of Object.entries(COMP_NAMES)){
     const c = COMP_COLORS[slug];
-    html += `<button class="chip" data-comp="${slug}"><span class="dot" style="background:${c.bg}"></span>${name}</button>`;
+    html += `<button class="chip" data-comp="${slug}"><img class="chip-badge" src="assets/leagues/${slug}.png" alt="" loading="lazy" onerror="this.remove()"><span class="dot" style="background:${c.bg}"></span>${name}</button>`;
   }
   html += `<button class="chip" id="chipAll">All</button><button class="chip" id="chipNone">None</button>`;
   html += `<input id="teamSearch" type="search" placeholder="Filter by team…" aria-label="Filter by team">`;
@@ -226,7 +241,10 @@ document.addEventListener('DOMContentLoaded', async () => {
       if (arg.view.type === 'dayGridMonth'){
         const when = fx.tbd || !fx.kickoffUtc ? 'TBD'
           : timeFmt.format(new Date(fx.kickoffUtc));
-        return { html: `<span class="pill-time">${when}</span>${fx.homeAbbr || fx.home}–${fx.awayAbbr || fx.away}` };
+        return { html: `<span class="pill-time">${when}</span>` +
+          `<span class="pill-abbr">${fx.homeAbbr || fx.home}</span>${pillCrestImg(fx.home)}` +
+          `<span class="pill-dash">–</span>${pillCrestImg(fx.away)}` +
+          `<span class="pill-abbr">${fx.awayAbbr || fx.away}</span>` };
       }
       return { html: `${crestImg(fx.home)}<span class="fx-title">${fx.home} v ${fx.away}</span>${crestImg(fx.away)}` +
                      `${badges(fx)}<span class="fx-comp">${COMP_NAMES[fx.competition] || ''}${fx.round ? ' · ' + fx.round : ''}</span>` };

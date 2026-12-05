@@ -123,7 +123,9 @@ def main():
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="light dark">
-<title>Footytube — standings, scorers, assists</title>
+<title>FOOTY — Football, kept up with</title>
+<link rel="icon" type="image/svg+xml" href="assets/logo.svg">
+<link rel="icon" type="image/png" href="assets/logo.png">
 <style>
 :root{{color-scheme:light dark;--paper:#f4f6f3;--surface:#fff;--surface2:#e9efe9;--ink:#14201a;--muted:#55645a;--line:#ccd6cd;--green:#157347;--amber:#9b5d05}}
 @media(prefers-color-scheme:dark){{:root{{--paper:#0f1511;--surface:#18211b;--surface2:#212c24;--ink:#ecf4ee;--muted:#a9bbae;--line:#33453a;--green:#6ed39c;--amber:#f1bf63}}}}
@@ -131,6 +133,9 @@ def main():
 .page{{max-width:1080px;margin:0 auto;padding:clamp(18px,4vw,44px)}}
 h1{{font-size:clamp(32px,5vw,50px);margin:0;letter-spacing:-.02em}}
 .kicker{{color:var(--green);font-weight:600;margin:0 0 6px}}
+.brand{{display:flex;align-items:center;gap:9px;margin:0 0 6px}}
+.brand img{{width:30px;height:30px}}
+.brand .wordmark{{font-weight:800;letter-spacing:.06em;font-size:17px;color:var(--green)}}
 .lede{{color:var(--muted);max-width:640px}}
 .snapshot{{color:var(--muted);font-size:13px}}
 nav{{position:sticky;top:0;background:var(--paper);padding:10px 0;border-bottom:1px solid var(--line);display:flex;gap:8px;flex-wrap:wrap;z-index:5}}
@@ -174,7 +179,7 @@ footer{{margin-top:48px;border-top:1px solid var(--line);padding-top:16px;color:
 </head>
 <body>
 <main class="page">
-<p class="kicker">⚽ FOOTYTUBE</p>
+<div class="brand"><img src="assets/logo.svg" alt="FOOTY logo"><span class="wordmark">FOOTY</span></div>
 <h1>Standings, scorers, assists</h1>
 <p class="lede">Seven competitions, one page — the tables and the Golden Boot / playmaker races, refreshed daily at 4am ET.</p>
 <p class="snapshot">Snapshot · {as_of} (America/New_York) · Leaders — {leaders_line}</p>

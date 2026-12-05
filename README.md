@@ -1,6 +1,7 @@
-# footy
+# ♥ FOOTY
 
-⚽ Footytube — Cano's football fan page, published via GitHub Pages.
+♥ FOOTY — Cano's football fan page (repo: `footy`), published via GitHub Pages.
+Brand mark: `assets/logo.svg` — a heart filled with the black-and-white soccer-ball pattern.
 
 Live: https://canturkisci.github.io/footy/
 
