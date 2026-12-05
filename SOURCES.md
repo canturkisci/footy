@@ -109,14 +109,19 @@ finds in 51–145:
   French account, Man City's French account, Juventus's English account) —
   flagged, not guessed; verify before citing them.
 
-**Approved picks (Cano, Dec 5, 2026 — "good choices"):**
+**Approved picks (Cano, Dec 5, 2026 — "good choices", extended same day with
+"all sounds great" on the full-list recommendations):**
 - News: @YanPeronn (top pick), @BBCSport, @Bundesliga_EN, **@MrDavidSkilling**
-  (Cano explicitly likes him for news — sport culture/brands/money angle)
+  (Cano explicitly likes him for news — sport culture/brands/money angle),
+  @DeadlineDayLive (transfer aggregator, a tier below Romano)
+- Official competition accounts: @ChampionsLeague (UCL), @premierleague
+  (PL), @LaLigaEN + @LaLiga (La Liga), @UEFAEURO, @FIFAWorldCup (tournaments)
+- Highlights/clips: @goal (GOAL — news + clips), @433 (clips machine)
 - Club-official pool (news + club-direct clips): @Inter, @juventusfc,
   @atletienglish, @bayer04_en, @FCBayernUS, @HullCity, @LutonTown,
-  @MilliTakimlar, @TeamTurkiye
-- Expected in the unseen 51–145 (Cano, Dec 5): CBS / Golazo accounts for
-  highlights — confirm exact handles from the list when it completes.
+  @MilliTakimlar, @TeamTurkiye, plus the 51–145 club bench (Arsenal, Chelsea,
+  Liverpool, Man City, Spurs, Newcastle, Barcelona, Real Madrid, Bayern,
+  Dortmund, AC Milan, most other PL clubs)
 
 <!-- Cano to add: accounts he follows -->
 
