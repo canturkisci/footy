@@ -92,7 +92,13 @@ Following-list read (Dec 5, 2026): 50 of 145 collected before X stopped
 paginating the list in that session (stalls after @M10 at #50); accounts
 51–145 still unseen. The cloud-browser retry failed outright — x.com returns
 403 for the whole domain from the cloud browsers — so the remaining 95 must
-be read from the phone browser session where Cano signed in.
+be read from the phone browser session where Cano signed in. A second phone-
+browser attempt (Dec 5, 2026) stalled at #50 again across three separate
+loads — the wall is consistent, not a one-off. Remaining route: Cano scrolls
+the list in the X app itself, or a later retry. Not blocking: every account
+Cano has named (YanPeronn, MrDavidSkilling, BBC, Bundesliga_EN, club
+officials) is inside the first 50, and CBS Golazo is already captured via
+YouTube.
 Of the 50 seen, most are players, clubs and gaming accounts (junk for news
 purposes, per Cano).
 
@@ -116,7 +122,7 @@ purposes, per Cano).
 | NBC Sports | https://youtu.be/uaApj-2ubIs?si=pj1oimFKu0dga_td (example video, as supplied) | EPL and other highlights — US rightsholder |
 | ESPN FC | https://youtu.be/EWWhyCE_KFk (example video, as supplied) | Highlights + analysis |
 | CBS Sports Golazo | https://youtube.com/playlist?list=PLWvDauQBKnvI&si=PE_YxBXGZHeUbB9K | **UCL highlights playlist — verified Dec 5, 2026:** "2026/27 UEFA Champions League Highlights", 100+ videos: per-match extended highlights + ALL GOALS per matchday. Cano: "for sure" |
-| FOX Soccer | channel URL pending | Named by Cano Dec 5, 2026; message cut off before the link |
+| FOX Soccer | https://www.youtube.com/@Foxsoccer | Official channel (handle @Foxsoccer, channel ID UCooTLkxcpnTNx6vfOovfBFA, ~1.58M subs) — found and verified Dec 5, 2026 at Cano's request; MLS, World Cup, Nations League highlights + analysis |
 
 <!-- Cano to add: more channels he watches — analysis, club channels -->
 
