@@ -1,0 +1,380 @@
+{
+  "league": "La Liga",
+  "slug": "la-liga",
+  "season": "2026-27",
+  "as_of": "2026-12-05",
+  "sources": [
+    "https://www.sportsmole.co.uk/football/la-liga/",
+    "https://globalsportsarchive.com/en/soccer/competition/la-liga-ea-sports-2026-2027/80342",
+    "https://www.vavel.com/en/data/laliga/stats/",
+    "https://www.soccernews.com/soccer-stats/la-liga/top-scorers-assists/",
+    "https://www.nbcsports.com/soccer/news/la-liga-2026-27-season-table-latest-standings-scoring-leaders"
+  ],
+  "standings": [
+    {
+      "pos": 1,
+      "team": "Barcelona",
+      "played": 15,
+      "won": 14,
+      "drawn": 0,
+      "lost": 1,
+      "gf": 58,
+      "ga": 17,
+      "gd": 41,
+      "points": 42
+    },
+    {
+      "pos": 2,
+      "team": "Real Madrid",
+      "played": 15,
+      "won": 12,
+      "drawn": 0,
+      "lost": 3,
+      "gf": 38,
+      "ga": 13,
+      "gd": 25,
+      "points": 36
+    },
+    {
+      "pos": 3,
+      "team": "Atlético Madrid",
+      "played": 15,
+      "won": 11,
+      "drawn": 1,
+      "lost": 3,
+      "gf": 30,
+      "ga": 14,
+      "gd": 16,
+      "points": 34
+    },
+    {
+      "pos": 4,
+      "team": "Real Betis",
+      "played": 14,
+      "won": 8,
+      "drawn": 3,
+      "lost": 3,
+      "gf": 21,
+      "ga": 17,
+      "gd": 4,
+      "points": 27
+    },
+    {
+      "pos": 5,
+      "team": "Sevilla",
+      "played": 14,
+      "won": 6,
+      "drawn": 4,
+      "lost": 4,
+      "gf": 22,
+      "ga": 22,
+      "gd": 0,
+      "points": 22
+    },
+    {
+      "pos": 6,
+      "team": "Real Sociedad",
+      "played": 15,
+      "won": 7,
+      "drawn": 1,
+      "lost": 7,
+      "gf": 25,
+      "ga": 31,
+      "gd": -6,
+      "points": 22
+    },
+    {
+      "pos": 7,
+      "team": "Alavés",
+      "played": 15,
+      "won": 5,
+      "drawn": 5,
+      "lost": 5,
+      "gf": 22,
+      "ga": 21,
+      "gd": 1,
+      "points": 20
+    },
+    {
+      "pos": 8,
+      "team": "Racing Santander",
+      "played": 15,
+      "won": 6,
+      "drawn": 2,
+      "lost": 7,
+      "gf": 24,
+      "ga": 35,
+      "gd": -11,
+      "points": 20
+    },
+    {
+      "pos": 9,
+      "team": "Athletic Club",
+      "played": 13,
+      "won": 5,
+      "drawn": 4,
+      "lost": 4,
+      "gf": 19,
+      "ga": 15,
+      "gd": 4,
+      "points": 19
+    },
+    {
+      "pos": 10,
+      "team": "Villarreal",
+      "played": 14,
+      "won": 5,
+      "drawn": 3,
+      "lost": 6,
+      "gf": 21,
+      "ga": 19,
+      "gd": 2,
+      "points": 18
+    },
+    {
+      "pos": 11,
+      "team": "Deportivo La Coruña",
+      "played": 15,
+      "won": 4,
+      "drawn": 6,
+      "lost": 5,
+      "gf": 19,
+      "ga": 23,
+      "gd": -4,
+      "points": 18
+    },
+    {
+      "pos": 12,
+      "team": "Rayo Vallecano",
+      "played": 14,
+      "won": 5,
+      "drawn": 3,
+      "lost": 6,
+      "gf": 18,
+      "ga": 23,
+      "gd": -5,
+      "points": 18
+    },
+    {
+      "pos": 13,
+      "team": "Espanyol",
+      "played": 15,
+      "won": 4,
+      "drawn": 5,
+      "lost": 6,
+      "gf": 16,
+      "ga": 16,
+      "gd": 0,
+      "points": 17
+    },
+    {
+      "pos": 14,
+      "team": "Osasuna",
+      "played": 14,
+      "won": 4,
+      "drawn": 4,
+      "lost": 6,
+      "gf": 14,
+      "ga": 24,
+      "gd": -10,
+      "points": 16
+    },
+    {
+      "pos": 15,
+      "team": "Celta Vigo",
+      "played": 14,
+      "won": 2,
+      "drawn": 7,
+      "lost": 5,
+      "gf": 12,
+      "ga": 14,
+      "gd": -2,
+      "points": 13
+    },
+    {
+      "pos": 16,
+      "team": "Valencia",
+      "played": 14,
+      "won": 3,
+      "drawn": 4,
+      "lost": 7,
+      "gf": 10,
+      "ga": 21,
+      "gd": -11,
+      "points": 13
+    },
+    {
+      "pos": 17,
+      "team": "Getafe",
+      "played": 14,
+      "won": 3,
+      "drawn": 4,
+      "lost": 7,
+      "gf": 8,
+      "ga": 21,
+      "gd": -13,
+      "points": 13
+    },
+    {
+      "pos": 18,
+      "team": "Levante",
+      "played": 15,
+      "won": 2,
+      "drawn": 6,
+      "lost": 7,
+      "gf": 19,
+      "ga": 27,
+      "gd": -8,
+      "points": 12
+    },
+    {
+      "pos": 19,
+      "team": "Elche",
+      "played": 14,
+      "won": 2,
+      "drawn": 5,
+      "lost": 7,
+      "gf": 17,
+      "ga": 24,
+      "gd": -7,
+      "points": 11
+    },
+    {
+      "pos": 20,
+      "team": "Málaga",
+      "played": 14,
+      "won": 0,
+      "drawn": 5,
+      "lost": 9,
+      "gf": 12,
+      "ga": 28,
+      "gd": -16,
+      "points": 5
+    }
+  ],
+  "scorers": [
+    {
+      "rank": 1,
+      "player": "Raphinha",
+      "team": "Barcelona",
+      "goals": 19
+    },
+    {
+      "rank": 2,
+      "player": "Kylian Mbappé",
+      "team": "Real Madrid",
+      "goals": 14
+    },
+    {
+      "rank": 3,
+      "player": "Yassir Zabiri",
+      "team": "Racing Santander",
+      "goals": 12
+    },
+    {
+      "rank": 4,
+      "player": "Lamine Yamal",
+      "team": "Barcelona",
+      "goals": 12
+    },
+    {
+      "rank": 5,
+      "player": "Ante Budimir",
+      "team": "Osasuna",
+      "goals": 9
+    },
+    {
+      "rank": 6,
+      "player": "Fermín López",
+      "team": "Barcelona",
+      "goals": 8
+    },
+    {
+      "rank": 7,
+      "player": "Roberto Fernández",
+      "team": "Espanyol",
+      "goals": 8
+    },
+    {
+      "rank": 8,
+      "player": "Lucas Boyé",
+      "team": "Alavés",
+      "goals": 7
+    },
+    {
+      "rank": 9,
+      "player": "Sergio Camello",
+      "team": "Rayo Vallecano",
+      "goals": 7
+    },
+    {
+      "rank": 10,
+      "player": "Pierre-Emerick Aubameyang",
+      "team": "Deportivo La Coruña",
+      "goals": 7
+    }
+  ],
+  "assists": [
+    {
+      "rank": 1,
+      "player": "Lamine Yamal",
+      "team": "Barcelona",
+      "assists": 11
+    },
+    {
+      "rank": 2,
+      "player": "Javi Hernández",
+      "team": "Espanyol",
+      "assists": 7
+    },
+    {
+      "rank": 3,
+      "player": "Arda Güler",
+      "team": "Real Madrid",
+      "assists": 6
+    },
+    {
+      "rank": 4,
+      "player": "Mariano Díaz",
+      "team": "Alavés",
+      "assists": 5
+    },
+    {
+      "rank": 5,
+      "player": "Julián Álvarez",
+      "team": "Atlético Madrid",
+      "assists": 5
+    },
+    {
+      "rank": 6,
+      "player": "Anthony Gordon",
+      "team": "Barcelona",
+      "assists": 5
+    },
+    {
+      "rank": 7,
+      "player": "Fermín López",
+      "team": "Barcelona",
+      "assists": 5
+    },
+    {
+      "rank": 8,
+      "player": "Alberto Moleiro",
+      "team": "Villarreal",
+      "assists": 5
+    },
+    {
+      "rank": 9,
+      "player": "Ángel Pérez",
+      "team": "Alavés",
+      "assists": 4
+    },
+    {
+      "rank": 10,
+      "player": "Álex Baena",
+      "team": "Atlético Madrid",
+      "assists": 4
+    }
+  ],
+  "notes": "Snapshot read ~13:12 ET on Sat Dec 5, 2026. Standings include the Dec 5 results Racing Santander 1-2 Deportivo La Coruna and Rayo Vallecano 2-1 Levante; Sports Mole and Global Sports Archive (GSA) agree exactly on all 20 rows, and every row passes points=3W+D and GD=GF-GA validation. Villarreal v Real Sociedad was in progress when the pages were read and is NOT reflected (Villarreal still on 14 played); Barcelona v Celta Vigo (Dec 5, 15:00 ET) and the Dec 6-7 fixtures are also not included. Teams have played uneven matches (13-15) due to rescheduled/advanced fixtures (e.g. Barcelona and Atletico Madrid have played an advanced matchday-23 fixture). Scorers: goal counts agree across GSA, Vavel, SoccerNews and Sports Mole. Four players are tied on 7 goals (Boye, Camello, Aubameyang and Adrian Nino of Malaga); the top-10 list follows GSA's ordering, so Adrian Nino (7 goals) falls just outside at 11th - the cut among the 7-goal group is source-order dependent. Assists follow GSA's leaderboard (cross-checked vs Vavel): providers differ on assists - Vavel credits Jude Bellingham (Real Madrid) with 5 assists, which would put him in the 5-assist group, while GSA/SoccerNews credit him with 4; SoccerNews's assists list also omits Javi Hernandez (7 per GSA/Vavel). Assist rankings below the top 3 should be treated as provider-dependent. NBC Sports' table (updated Dec 4, 21:27 UTC) predates the Alaves-Espanyol draw and Dec 5 matches and was used only as a pre-matchday cross-check."
+}

@@ -1,0 +1,356 @@
+{
+  "league": "Süper Lig",
+  "slug": "super-lig",
+  "season": "2026-27",
+  "as_of": "2026-12-05",
+  "sources": [
+    "https://globalsportsarchive.com/en/soccer/competition/trendyol-super-lig-2026-2027/80283",
+    "https://www.sportsmole.co.uk/football/super-lig/table.html",
+    "https://www.topscorersfootball.com/super-lig",
+    "https://www.digiturkweb.net/super-lig-puan-durumu",
+    "https://tr.wikipedia.org/wiki/2026-27_S%C3%BCper_Lig"
+  ],
+  "standings": [
+    {
+      "pos": 1,
+      "team": "Galatasaray",
+      "played": 14,
+      "won": 11,
+      "drawn": 2,
+      "lost": 1,
+      "gf": 33,
+      "ga": 19,
+      "gd": 14,
+      "points": 35
+    },
+    {
+      "pos": 2,
+      "team": "Trabzonspor",
+      "played": 13,
+      "won": 10,
+      "drawn": 1,
+      "lost": 2,
+      "gf": 28,
+      "ga": 8,
+      "gd": 20,
+      "points": 31
+    },
+    {
+      "pos": 3,
+      "team": "Amed SK",
+      "played": 14,
+      "won": 8,
+      "drawn": 3,
+      "lost": 3,
+      "gf": 31,
+      "ga": 19,
+      "gd": 12,
+      "points": 27
+    },
+    {
+      "pos": 4,
+      "team": "Beşiktaş",
+      "played": 13,
+      "won": 8,
+      "drawn": 2,
+      "lost": 3,
+      "gf": 28,
+      "ga": 15,
+      "gd": 13,
+      "points": 26
+    },
+    {
+      "pos": 5,
+      "team": "Fenerbahçe",
+      "played": 14,
+      "won": 7,
+      "drawn": 3,
+      "lost": 4,
+      "gf": 36,
+      "ga": 14,
+      "gd": 22,
+      "points": 24
+    },
+    {
+      "pos": 6,
+      "team": "İstanbul Başakşehir",
+      "played": 14,
+      "won": 7,
+      "drawn": 3,
+      "lost": 4,
+      "gf": 30,
+      "ga": 22,
+      "gd": 8,
+      "points": 24
+    },
+    {
+      "pos": 7,
+      "team": "Kasımpaşa",
+      "played": 13,
+      "won": 6,
+      "drawn": 5,
+      "lost": 2,
+      "gf": 21,
+      "ga": 15,
+      "gd": 6,
+      "points": 23
+    },
+    {
+      "pos": 8,
+      "team": "Kocaelispor",
+      "played": 13,
+      "won": 7,
+      "drawn": 2,
+      "lost": 4,
+      "gf": 16,
+      "ga": 11,
+      "gd": 5,
+      "points": 23
+    },
+    {
+      "pos": 9,
+      "team": "Çaykur Rizespor",
+      "played": 14,
+      "won": 6,
+      "drawn": 2,
+      "lost": 6,
+      "gf": 20,
+      "ga": 21,
+      "gd": -1,
+      "points": 20
+    },
+    {
+      "pos": 10,
+      "team": "Göztepe",
+      "played": 13,
+      "won": 5,
+      "drawn": 3,
+      "lost": 5,
+      "gf": 23,
+      "ga": 20,
+      "gd": 3,
+      "points": 18
+    },
+    {
+      "pos": 11,
+      "team": "Çorum FK",
+      "played": 13,
+      "won": 5,
+      "drawn": 1,
+      "lost": 7,
+      "gf": 23,
+      "ga": 26,
+      "gd": -3,
+      "points": 16
+    },
+    {
+      "pos": 12,
+      "team": "Konyaspor",
+      "played": 14,
+      "won": 4,
+      "drawn": 2,
+      "lost": 8,
+      "gf": 12,
+      "ga": 19,
+      "gd": -7,
+      "points": 14
+    },
+    {
+      "pos": 13,
+      "team": "Gençlerbirliği",
+      "played": 13,
+      "won": 4,
+      "drawn": 2,
+      "lost": 7,
+      "gf": 14,
+      "ga": 24,
+      "gd": -10,
+      "points": 14
+    },
+    {
+      "pos": 14,
+      "team": "Erzurumspor FK",
+      "played": 13,
+      "won": 4,
+      "drawn": 2,
+      "lost": 7,
+      "gf": 10,
+      "ga": 21,
+      "gd": -11,
+      "points": 14
+    },
+    {
+      "pos": 15,
+      "team": "Alanyaspor",
+      "played": 14,
+      "won": 3,
+      "drawn": 4,
+      "lost": 7,
+      "gf": 12,
+      "ga": 23,
+      "gd": -11,
+      "points": 13
+    },
+    {
+      "pos": 16,
+      "team": "Samsunspor",
+      "played": 13,
+      "won": 3,
+      "drawn": 1,
+      "lost": 9,
+      "gf": 15,
+      "ga": 29,
+      "gd": -14,
+      "points": 10
+    },
+    {
+      "pos": 17,
+      "team": "Gaziantep FK",
+      "played": 14,
+      "won": 2,
+      "drawn": 2,
+      "lost": 10,
+      "gf": 10,
+      "ga": 24,
+      "gd": -14,
+      "points": 8
+    },
+    {
+      "pos": 18,
+      "team": "Eyüpspor",
+      "played": 13,
+      "won": 1,
+      "drawn": 0,
+      "lost": 12,
+      "gf": 4,
+      "ga": 36,
+      "gd": -32,
+      "points": 3
+    }
+  ],
+  "scorers": [
+    {
+      "rank": 1,
+      "player": "Gift Orban",
+      "team": "Amed SK",
+      "goals": 12
+    },
+    {
+      "rank": 2,
+      "player": "Dušan Vlahović",
+      "team": "Beşiktaş",
+      "goals": 12
+    },
+    {
+      "rank": 3,
+      "player": "Adrian Benedyczak",
+      "team": "Kasımpaşa",
+      "goals": 9
+    },
+    {
+      "rank": 4,
+      "player": "Eldor Shomurodov",
+      "team": "İstanbul Başakşehir",
+      "goals": 9
+    },
+    {
+      "rank": 5,
+      "player": "Victor Osimhen",
+      "team": "Galatasaray",
+      "goals": 9
+    },
+    {
+      "rank": 6,
+      "player": "Mohamed Salah",
+      "team": "Trabzonspor",
+      "goals": 9
+    },
+    {
+      "rank": 7,
+      "player": "Mason Greenwood",
+      "team": "Fenerbahçe",
+      "goals": 9
+    },
+    {
+      "rank": 8,
+      "player": "Vedat Muriqi",
+      "team": "Fenerbahçe",
+      "goals": 7
+    },
+    {
+      "rank": 9,
+      "player": "Jesús Ramírez",
+      "team": "Çorum FK",
+      "goals": 7
+    },
+    {
+      "rank": 10,
+      "player": "Juan Santos",
+      "team": "Göztepe",
+      "goals": 7
+    }
+  ],
+  "assists": [
+    {
+      "rank": 1,
+      "player": "Ernest Muçi",
+      "team": "Trabzonspor",
+      "assists": 6
+    },
+    {
+      "rank": 2,
+      "player": "Oğuz Aydın",
+      "team": "Fenerbahçe",
+      "assists": 6
+    },
+    {
+      "rank": 3,
+      "player": "Gabriel Sara",
+      "team": "Galatasaray",
+      "assists": 6
+    },
+    {
+      "rank": 4,
+      "player": "Ivan Brnić",
+      "team": "İstanbul Başakşehir",
+      "assists": 6
+    },
+    {
+      "rank": 5,
+      "player": "Kerem Aktürkoğlu",
+      "team": "Fenerbahçe",
+      "assists": 5
+    },
+    {
+      "rank": 6,
+      "player": "İrfan Kahveci",
+      "team": "Fenerbahçe",
+      "assists": 4
+    },
+    {
+      "rank": 7,
+      "player": "Mason Greenwood",
+      "team": "Fenerbahçe",
+      "assists": 4
+    },
+    {
+      "rank": 8,
+      "player": "Gift Orban",
+      "team": "Amed SK",
+      "assists": 4
+    },
+    {
+      "rank": 9,
+      "player": "Leandro Trossard",
+      "team": "Beşiktaş",
+      "assists": 4
+    },
+    {
+      "rank": 10,
+      "player": "Mohamed Salah",
+      "team": "Trabzonspor",
+      "assists": 4
+    }
+  ],
+  "notes": "18 teams. Snapshot includes all three Dec 5, 2026 fixtures (Konyaspor 2-0 Gaziantep FK, Amed SK 1-1 Alanyaspor, İstanbul Başakşehir 2-2 Fenerbahçe), so clubs have played 13 or 14 matches (121 matches total). Standings values are from Global Sports Archive, cross-checked against Sports Mole, DigiturkWeb, Sporkolik and Sportradar; GSA listed the three 14-point clubs (Konyaspor/Gençlerbirliği/Erzurumspor FK) in a different order than every other source, so positions 12-14 follow the consensus order (also the goal-difference order). No points deductions were mentioned by any source consulted. Scorers/assists are GSA's tournament-leader lists, corroborated by topscorersfootball.com (updated Dec 5, 18:56 CET): the four 6-assist leaders and Mason Greenwood's rise to 9 goals match both sources. Several more players are tied on 4 assists beyond the top-10 cut (e.g. Alexandros Kyziridis, Haris Hajradinović, Deniz Türüç per topscorersfootball.com); the top-10 cut follows GSA's ordering. Assist figures vary slightly between providers (e.g. Forepitch lists only two 6-assist players), so assists are the least certain of the three tables."
+}

@@ -1,0 +1,379 @@
+{
+  "league": "Serie A",
+  "slug": "serie-a",
+  "season": "2026-27",
+  "as_of": "2026-12-05",
+  "sources": [
+    "https://ohmyfootball.com/seriea/table",
+    "https://globalsportsarchive.com/en/soccer/competition/serie-a-enilive-2026-2027/80361",
+    "https://xgstats.com/leagues/serie-a",
+    "https://fbref.com/en/comps/11/2026-2027/2026-2027-Serie-A-M-Stats"
+  ],
+  "standings": [
+    {
+      "pos": 1,
+      "team": "Lazio",
+      "played": 13,
+      "won": 11,
+      "drawn": 2,
+      "lost": 0,
+      "gf": 30,
+      "ga": 10,
+      "gd": 20,
+      "points": 35
+    },
+    {
+      "pos": 2,
+      "team": "Roma",
+      "played": 14,
+      "won": 10,
+      "drawn": 3,
+      "lost": 1,
+      "gf": 40,
+      "ga": 12,
+      "gd": 28,
+      "points": 33
+    },
+    {
+      "pos": 3,
+      "team": "Inter",
+      "played": 14,
+      "won": 10,
+      "drawn": 2,
+      "lost": 2,
+      "gf": 37,
+      "ga": 21,
+      "gd": 16,
+      "points": 32
+    },
+    {
+      "pos": 4,
+      "team": "Milan",
+      "played": 13,
+      "won": 9,
+      "drawn": 3,
+      "lost": 1,
+      "gf": 29,
+      "ga": 14,
+      "gd": 15,
+      "points": 30
+    },
+    {
+      "pos": 5,
+      "team": "Como 1907",
+      "played": 14,
+      "won": 9,
+      "drawn": 2,
+      "lost": 3,
+      "gf": 23,
+      "ga": 12,
+      "gd": 11,
+      "points": 29
+    },
+    {
+      "pos": 6,
+      "team": "Frosinone",
+      "played": 14,
+      "won": 8,
+      "drawn": 2,
+      "lost": 4,
+      "gf": 32,
+      "ga": 21,
+      "gd": 11,
+      "points": 26
+    },
+    {
+      "pos": 7,
+      "team": "Bologna",
+      "played": 14,
+      "won": 6,
+      "drawn": 4,
+      "lost": 4,
+      "gf": 18,
+      "ga": 15,
+      "gd": 3,
+      "points": 22
+    },
+    {
+      "pos": 8,
+      "team": "Juventus",
+      "played": 13,
+      "won": 6,
+      "drawn": 3,
+      "lost": 4,
+      "gf": 19,
+      "ga": 15,
+      "gd": 4,
+      "points": 21
+    },
+    {
+      "pos": 9,
+      "team": "Napoli",
+      "played": 13,
+      "won": 5,
+      "drawn": 4,
+      "lost": 4,
+      "gf": 19,
+      "ga": 14,
+      "gd": 5,
+      "points": 19
+    },
+    {
+      "pos": 10,
+      "team": "Atalanta",
+      "played": 13,
+      "won": 5,
+      "drawn": 3,
+      "lost": 5,
+      "gf": 23,
+      "ga": 25,
+      "gd": -2,
+      "points": 18
+    },
+    {
+      "pos": 11,
+      "team": "Genoa",
+      "played": 13,
+      "won": 5,
+      "drawn": 1,
+      "lost": 7,
+      "gf": 13,
+      "ga": 20,
+      "gd": -7,
+      "points": 16
+    },
+    {
+      "pos": 12,
+      "team": "Cagliari",
+      "played": 13,
+      "won": 5,
+      "drawn": 1,
+      "lost": 7,
+      "gf": 10,
+      "ga": 18,
+      "gd": -8,
+      "points": 16
+    },
+    {
+      "pos": 13,
+      "team": "Torino",
+      "played": 13,
+      "won": 4,
+      "drawn": 2,
+      "lost": 7,
+      "gf": 16,
+      "ga": 20,
+      "gd": -4,
+      "points": 14
+    },
+    {
+      "pos": 14,
+      "team": "Monza",
+      "played": 14,
+      "won": 4,
+      "drawn": 1,
+      "lost": 9,
+      "gf": 22,
+      "ga": 29,
+      "gd": -7,
+      "points": 13
+    },
+    {
+      "pos": 15,
+      "team": "Lecce",
+      "played": 13,
+      "won": 3,
+      "drawn": 1,
+      "lost": 9,
+      "gf": 13,
+      "ga": 27,
+      "gd": -14,
+      "points": 10
+    },
+    {
+      "pos": 16,
+      "team": "Fiorentina",
+      "played": 13,
+      "won": 2,
+      "drawn": 3,
+      "lost": 8,
+      "gf": 17,
+      "ga": 29,
+      "gd": -12,
+      "points": 9
+    },
+    {
+      "pos": 17,
+      "team": "Udinese",
+      "played": 13,
+      "won": 2,
+      "drawn": 3,
+      "lost": 8,
+      "gf": 14,
+      "ga": 26,
+      "gd": -12,
+      "points": 9
+    },
+    {
+      "pos": 18,
+      "team": "Sassuolo",
+      "played": 13,
+      "won": 2,
+      "drawn": 3,
+      "lost": 8,
+      "gf": 16,
+      "ga": 31,
+      "gd": -15,
+      "points": 9
+    },
+    {
+      "pos": 19,
+      "team": "Parma",
+      "played": 13,
+      "won": 2,
+      "drawn": 2,
+      "lost": 9,
+      "gf": 10,
+      "ga": 25,
+      "gd": -15,
+      "points": 8
+    },
+    {
+      "pos": 20,
+      "team": "Venezia FC",
+      "played": 13,
+      "won": 2,
+      "drawn": 1,
+      "lost": 10,
+      "gf": 8,
+      "ga": 25,
+      "gd": -17,
+      "points": 7
+    }
+  ],
+  "scorers": [
+    {
+      "rank": 1,
+      "player": "Donyell Malen",
+      "team": "Roma",
+      "goals": 13
+    },
+    {
+      "rank": 2,
+      "player": "Gustavo Varela",
+      "team": "Monza",
+      "goals": 12
+    },
+    {
+      "rank": 3,
+      "player": "Marcus Thuram",
+      "team": "Inter",
+      "goals": 9
+    },
+    {
+      "rank": 4,
+      "player": "Nikola Krstović",
+      "team": "Atalanta",
+      "goals": 8
+    },
+    {
+      "rank": 5,
+      "player": "Antonio Raimondo",
+      "team": "Frosinone",
+      "goals": 8
+    },
+    {
+      "rank": 6,
+      "player": "Anastasios Douvikas",
+      "team": "Como 1907",
+      "goals": 7
+    },
+    {
+      "rank": 7,
+      "player": "Alphadjo Cissè",
+      "team": "Milan",
+      "goals": 6
+    },
+    {
+      "rank": 8,
+      "player": "Milutin Osmajić",
+      "team": "Genoa",
+      "goals": 6
+    },
+    {
+      "rank": 9,
+      "player": "Adrien Rabiot",
+      "team": "Milan",
+      "goals": 6
+    },
+    {
+      "rank": 10,
+      "player": "Francesco Esposito",
+      "team": "Inter",
+      "goals": 6
+    }
+  ],
+  "assists": [
+    {
+      "rank": 1,
+      "player": "Mattia Zaccagni",
+      "team": "Lazio",
+      "assists": 7
+    },
+    {
+      "rank": 2,
+      "player": "Nicola Zalewski",
+      "team": "Atalanta",
+      "assists": 7
+    },
+    {
+      "rank": 3,
+      "player": "Adrien Rabiot",
+      "team": "Milan",
+      "assists": 6
+    },
+    {
+      "rank": 4,
+      "player": "Wesley",
+      "team": "Roma",
+      "assists": 5
+    },
+    {
+      "rank": 5,
+      "player": "Juan Miranda",
+      "team": "Bologna",
+      "assists": 5
+    },
+    {
+      "rank": 6,
+      "player": "Giorgi Kvernadze",
+      "team": "Frosinone",
+      "assists": 4
+    },
+    {
+      "rank": 7,
+      "player": "Andy Diouf",
+      "team": "Inter",
+      "assists": 4
+    },
+    {
+      "rank": 8,
+      "player": "Nico Paz",
+      "team": "Como 1907",
+      "assists": 4
+    },
+    {
+      "rank": 9,
+      "player": "Yan Couto",
+      "team": "Como 1907",
+      "assists": 4
+    },
+    {
+      "rank": 10,
+      "player": "Paulo Dybala",
+      "team": "Roma",
+      "assists": 4
+    }
+  ],
+  "notes": "Snapshot as of Sat Dec 5, 2026 (America/New_York), during Matchday 14. Standings from OhMyFootball (data: football-data.org, 'Updated December 5, 2026 - Matchday 14'), crawled 2026-12-05 18:12 UTC; it includes the Dec 4 Bologna 1-0 Roma, Dec 5 Monza 2-0 Como and Frosinone 4-1 Inter results, so those clubs have played 14 while the rest of Matchday 14 (Dec 6-7 fixtures) had played 13. Napoli-Lecce (Dec 5, 20:45 CET) had not kicked off at crawl time. All 20 rows validated: points = 3*won + drawn and gd = gf - ga. Scorers/assists top-10 lists as published by Global Sports Archive (same crawl); leaders cross-checked on FBref and xGstats (Zaccagni and Zalewski tied on 7 assists; Malen top scorer on 13). Caveats: several players are tied at the top-10 cutoffs (6 goals, incl. Tijjani Noslin; 4 assists, incl. Diego Moreira, Fares Ghedjemis, Romano Schmid, Tijjani Noslin), so ranks 7-10 among tied players follow GSA's published ordering. Provider assist totals differ slightly between sources (e.g. oddalerts credits Juan Miranda with 6 assists vs 5 on GSA/FBref/xGstats); the majority/GSA figure was used. Official Lega Serie A site (legaseriea.it) was not successfully read, so no official-source confirmation."
+}

@@ -1,0 +1,2778 @@
+{
+ "bundesliga": {
+  "league": "Bundesliga",
+  "slug": "bundesliga",
+  "season": "2026-27",
+  "as_of": "2026-12-05",
+  "sources": [
+   "https://www.bundesliga.com/en/bundesliga/table",
+   "https://globalsportsarchive.com/en/soccer/competition/bundesliga-2026-2027/80261",
+   "https://xgstats.com/leagues/bundesliga"
+  ],
+  "standings": [
+   {
+    "pos": 1,
+    "team": "Bayern Munich",
+    "played": 12,
+    "won": 7,
+    "drawn": 5,
+    "lost": 0,
+    "gf": 31,
+    "ga": 10,
+    "gd": 21,
+    "points": 26
+   },
+   {
+    "pos": 2,
+    "team": "Bayer Leverkusen",
+    "played": 12,
+    "won": 8,
+    "drawn": 1,
+    "lost": 3,
+    "gf": 29,
+    "ga": 19,
+    "gd": 10,
+    "points": 25
+   },
+   {
+    "pos": 3,
+    "team": "SC Freiburg",
+    "played": 12,
+    "won": 7,
+    "drawn": 3,
+    "lost": 2,
+    "gf": 24,
+    "ga": 13,
+    "gd": 11,
+    "points": 24
+   },
+   {
+    "pos": 4,
+    "team": "Borussia Dortmund",
+    "played": 11,
+    "won": 7,
+    "drawn": 3,
+    "lost": 1,
+    "gf": 18,
+    "ga": 9,
+    "gd": 9,
+    "points": 24
+   },
+   {
+    "pos": 5,
+    "team": "RB Leipzig",
+    "played": 12,
+    "won": 7,
+    "drawn": 1,
+    "lost": 4,
+    "gf": 35,
+    "ga": 19,
+    "gd": 16,
+    "points": 22
+   },
+   {
+    "pos": 6,
+    "team": "Werder Bremen",
+    "played": 11,
+    "won": 5,
+    "drawn": 4,
+    "lost": 2,
+    "gf": 24,
+    "ga": 18,
+    "gd": 6,
+    "points": 19
+   },
+   {
+    "pos": 7,
+    "team": "FC Augsburg",
+    "played": 12,
+    "won": 5,
+    "drawn": 3,
+    "lost": 4,
+    "gf": 29,
+    "ga": 21,
+    "gd": 8,
+    "points": 18
+   },
+   {
+    "pos": 8,
+    "team": "Mainz 05",
+    "played": 12,
+    "won": 5,
+    "drawn": 1,
+    "lost": 6,
+    "gf": 24,
+    "ga": 24,
+    "gd": 0,
+    "points": 16
+   },
+   {
+    "pos": 9,
+    "team": "Eintracht Frankfurt",
+    "played": 11,
+    "won": 4,
+    "drawn": 4,
+    "lost": 3,
+    "gf": 18,
+    "ga": 22,
+    "gd": -4,
+    "points": 16
+   },
+   {
+    "pos": 10,
+    "team": "Hamburger SV",
+    "played": 12,
+    "won": 5,
+    "drawn": 1,
+    "lost": 6,
+    "gf": 12,
+    "ga": 25,
+    "gd": -13,
+    "points": 16
+   },
+   {
+    "pos": 11,
+    "team": "VfB Stuttgart",
+    "played": 11,
+    "won": 4,
+    "drawn": 2,
+    "lost": 5,
+    "gf": 17,
+    "ga": 17,
+    "gd": 0,
+    "points": 14
+   },
+   {
+    "pos": 12,
+    "team": "1. FC Köln",
+    "played": 12,
+    "won": 3,
+    "drawn": 4,
+    "lost": 5,
+    "gf": 16,
+    "ga": 17,
+    "gd": -1,
+    "points": 13
+   },
+   {
+    "pos": 13,
+    "team": "SC Paderborn 07",
+    "played": 12,
+    "won": 3,
+    "drawn": 4,
+    "lost": 5,
+    "gf": 16,
+    "ga": 17,
+    "gd": -1,
+    "points": 13
+   },
+   {
+    "pos": 14,
+    "team": "TSG Hoffenheim",
+    "played": 12,
+    "won": 4,
+    "drawn": 1,
+    "lost": 7,
+    "gf": 17,
+    "ga": 23,
+    "gd": -6,
+    "points": 13
+   },
+   {
+    "pos": 15,
+    "team": "SV Elversberg",
+    "played": 11,
+    "won": 4,
+    "drawn": 1,
+    "lost": 6,
+    "gf": 17,
+    "ga": 24,
+    "gd": -7,
+    "points": 13
+   },
+   {
+    "pos": 16,
+    "team": "Schalke 04",
+    "played": 11,
+    "won": 1,
+    "drawn": 4,
+    "lost": 6,
+    "gf": 6,
+    "ga": 19,
+    "gd": -13,
+    "points": 7
+   },
+   {
+    "pos": 17,
+    "team": "Union Berlin",
+    "played": 12,
+    "won": 1,
+    "drawn": 4,
+    "lost": 7,
+    "gf": 10,
+    "ga": 30,
+    "gd": -20,
+    "points": 7
+   },
+   {
+    "pos": 18,
+    "team": "Borussia Mönchengladbach",
+    "played": 12,
+    "won": 1,
+    "drawn": 2,
+    "lost": 9,
+    "gf": 16,
+    "ga": 32,
+    "gd": -16,
+    "points": 5
+   }
+  ],
+  "scorers": [
+   {
+    "rank": 1,
+    "player": "Patrik Schick",
+    "team": "Bayer Leverkusen",
+    "goals": 13
+   },
+   {
+    "rank": 2,
+    "player": "Niclas Füllkrug",
+    "team": "Werder Bremen",
+    "goals": 11
+   },
+   {
+    "rank": 3,
+    "player": "Phillip Tietz",
+    "team": "Mainz 05",
+    "goals": 8
+   },
+   {
+    "rank": 4,
+    "player": "Michael Gregoritsch",
+    "team": "FC Augsburg",
+    "goals": 7
+   },
+   {
+    "rank": 5,
+    "player": "Michael Olise",
+    "team": "Bayern Munich",
+    "goals": 7
+   },
+   {
+    "rank": 6,
+    "player": "Younes Ebnoutalib",
+    "team": "Eintracht Frankfurt",
+    "goals": 7
+   },
+   {
+    "rank": 7,
+    "player": "Jonathan Burkardt",
+    "team": "Eintracht Frankfurt",
+    "goals": 6
+   },
+   {
+    "rank": 8,
+    "player": "Felix Nmecha",
+    "team": "Borussia Dortmund",
+    "goals": 6
+   },
+   {
+    "rank": 9,
+    "player": "Christopher Nkunku",
+    "team": "RB Leipzig",
+    "goals": 6
+   },
+   {
+    "rank": 10,
+    "player": "Igor Matanović",
+    "team": "SC Freiburg",
+    "goals": 6
+   }
+  ],
+  "assists": [
+   {
+    "rank": 1,
+    "player": "Harry Kane",
+    "team": "Bayern Munich",
+    "assists": 8
+   },
+   {
+    "rank": 2,
+    "player": "Antonio Nusa",
+    "team": "RB Leipzig",
+    "assists": 7
+   },
+   {
+    "rank": 3,
+    "player": "Marco Grüll",
+    "team": "Werder Bremen",
+    "assists": 7
+   },
+   {
+    "rank": 4,
+    "player": "Fabian Rieder",
+    "team": "FC Augsburg",
+    "assists": 6
+   },
+   {
+    "rank": 5,
+    "player": "Albert Grønbæk",
+    "team": "Hamburger SV",
+    "assists": 5
+   },
+   {
+    "rank": 6,
+    "player": "Brajan Gruda",
+    "team": "RB Leipzig",
+    "assists": 5
+   },
+   {
+    "rank": 7,
+    "player": "Derry Scherhant",
+    "team": "SC Freiburg",
+    "assists": 4
+   },
+   {
+    "rank": 8,
+    "player": "Sheraldo Becker",
+    "team": "Mainz 05",
+    "assists": 4
+   },
+   {
+    "rank": 9,
+    "player": "Tidiam Gomis",
+    "team": "RB Leipzig",
+    "assists": 4
+   },
+   {
+    "rank": 10,
+    "player": "Miguel Gutiérrez",
+    "team": "Bayer Leverkusen",
+    "assists": 4
+   }
+  ],
+  "notes": "Snapshot retrieved 2026-12-05 ~18:12 UTC: standings include the completed 5 Dec matchday-12 results (e.g. Leverkusen 3-1 Gladbach, Leipzig 1-3 Mainz, Union 1-2 Hamburg); Frankfurt v Bremen was in progress and the two 6 Dec fixtures (Schalke v Dortmund, Elversberg v Stuttgart) had not been played, so six teams are on 11 played and the rest on 12. Standings are identical across bundesliga.com, Global Sports Archive and xGstats, and all 18 rows pass points=3W+D and GD=GF-GA validation. Scorers/assists taken from Global Sports Archive, cross-checked against xGstats (scorer values match exactly). Caveats: (1) bundesliga.com's own player-stats pages appeared to lag one matchday at retrieval time (they still showed Schick on 10 goals and Kane on 7 assists), so its standings table was used but not its player lists. (2) Assist counts differ by provider: GSA credits Marco Grüll with 7 assists, xGstats and bundesliga.com with 6; GSA's figure is used. (3) The 6-goal scorer tie extends beyond the top 10 (Rômulo of RB Leipzig also has 6), so the top-10 cut is by source ordering."
+ },
+ "champions-league": {
+  "league": "UEFA Champions League",
+  "slug": "champions-league",
+  "season": "2026-27",
+  "as_of": "2026-12-05",
+  "sources": [
+   "https://fbref.com/en/comps/8/Statistiques-Champions-League",
+   "https://www.uefa.com/uefachampionsleague/statistics/",
+   "https://www.nbcsports.com/soccer/news/uefa-champions-league-2026-27-league-phase-table-latest-standings",
+   "https://forepitch.com/football/champions-league/players/",
+   "https://www.topscorersfootball.com/champions-league"
+  ],
+  "standings": [
+   {
+    "pos": 1,
+    "team": "Real Madrid",
+    "played": 5,
+    "won": 5,
+    "drawn": 0,
+    "lost": 0,
+    "gf": 18,
+    "ga": 8,
+    "gd": 10,
+    "points": 15
+   },
+   {
+    "pos": 2,
+    "team": "Paris Saint-Germain",
+    "played": 5,
+    "won": 4,
+    "drawn": 1,
+    "lost": 0,
+    "gf": 22,
+    "ga": 7,
+    "gd": 15,
+    "points": 13
+   },
+   {
+    "pos": 3,
+    "team": "Como",
+    "played": 5,
+    "won": 4,
+    "drawn": 0,
+    "lost": 1,
+    "gf": 20,
+    "ga": 6,
+    "gd": 14,
+    "points": 12
+   },
+   {
+    "pos": 4,
+    "team": "Barcelona",
+    "played": 5,
+    "won": 4,
+    "drawn": 0,
+    "lost": 1,
+    "gf": 18,
+    "ga": 7,
+    "gd": 11,
+    "points": 12
+   },
+   {
+    "pos": 5,
+    "team": "Liverpool",
+    "played": 5,
+    "won": 4,
+    "drawn": 0,
+    "lost": 1,
+    "gf": 17,
+    "ga": 10,
+    "gd": 7,
+    "points": 12
+   },
+   {
+    "pos": 6,
+    "team": "Real Betis",
+    "played": 5,
+    "won": 4,
+    "drawn": 0,
+    "lost": 1,
+    "gf": 10,
+    "ga": 6,
+    "gd": 4,
+    "points": 12
+   },
+   {
+    "pos": 7,
+    "team": "Arsenal",
+    "played": 5,
+    "won": 3,
+    "drawn": 2,
+    "lost": 0,
+    "gf": 9,
+    "ga": 4,
+    "gd": 5,
+    "points": 11
+   },
+   {
+    "pos": 8,
+    "team": "Manchester City",
+    "played": 5,
+    "won": 3,
+    "drawn": 1,
+    "lost": 1,
+    "gf": 14,
+    "ga": 9,
+    "gd": 5,
+    "points": 10
+   },
+   {
+    "pos": 9,
+    "team": "Sporting CP",
+    "played": 5,
+    "won": 3,
+    "drawn": 1,
+    "lost": 1,
+    "gf": 10,
+    "ga": 6,
+    "gd": 4,
+    "points": 10
+   },
+   {
+    "pos": 10,
+    "team": "Borussia Dortmund",
+    "played": 5,
+    "won": 3,
+    "drawn": 1,
+    "lost": 1,
+    "gf": 8,
+    "ga": 6,
+    "gd": 2,
+    "points": 10
+   },
+   {
+    "pos": 11,
+    "team": "Aston Villa",
+    "played": 5,
+    "won": 3,
+    "drawn": 0,
+    "lost": 2,
+    "gf": 12,
+    "ga": 7,
+    "gd": 5,
+    "points": 9
+   },
+   {
+    "pos": 12,
+    "team": "Inter",
+    "played": 5,
+    "won": 3,
+    "drawn": 0,
+    "lost": 2,
+    "gf": 10,
+    "ga": 6,
+    "gd": 4,
+    "points": 9
+   },
+   {
+    "pos": 13,
+    "team": "Club Brugge",
+    "played": 5,
+    "won": 3,
+    "drawn": 0,
+    "lost": 2,
+    "gf": 11,
+    "ga": 10,
+    "gd": 1,
+    "points": 9
+   },
+   {
+    "pos": 14,
+    "team": "Galatasaray",
+    "played": 5,
+    "won": 3,
+    "drawn": 0,
+    "lost": 2,
+    "gf": 9,
+    "ga": 9,
+    "gd": 0,
+    "points": 9
+   },
+   {
+    "pos": 15,
+    "team": "Bayern Munich",
+    "played": 5,
+    "won": 2,
+    "drawn": 2,
+    "lost": 1,
+    "gf": 13,
+    "ga": 7,
+    "gd": 6,
+    "points": 8
+   },
+   {
+    "pos": 16,
+    "team": "Fenerbahçe",
+    "played": 5,
+    "won": 2,
+    "drawn": 2,
+    "lost": 1,
+    "gf": 7,
+    "ga": 11,
+    "gd": -4,
+    "points": 8
+   },
+   {
+    "pos": 17,
+    "team": "Stuttgart",
+    "played": 5,
+    "won": 2,
+    "drawn": 1,
+    "lost": 2,
+    "gf": 7,
+    "ga": 6,
+    "gd": 1,
+    "points": 7
+   },
+   {
+    "pos": 18,
+    "team": "Atlético Madrid",
+    "played": 5,
+    "won": 2,
+    "drawn": 1,
+    "lost": 2,
+    "gf": 6,
+    "ga": 5,
+    "gd": 1,
+    "points": 7
+   },
+   {
+    "pos": 19,
+    "team": "Manchester United",
+    "played": 5,
+    "won": 2,
+    "drawn": 1,
+    "lost": 2,
+    "gf": 10,
+    "ga": 10,
+    "gd": 0,
+    "points": 7
+   },
+   {
+    "pos": 20,
+    "team": "Bodø/Glimt",
+    "played": 5,
+    "won": 2,
+    "drawn": 1,
+    "lost": 2,
+    "gf": 5,
+    "ga": 9,
+    "gd": -4,
+    "points": 7
+   },
+   {
+    "pos": 21,
+    "team": "LASK",
+    "played": 5,
+    "won": 2,
+    "drawn": 0,
+    "lost": 3,
+    "gf": 10,
+    "ga": 10,
+    "gd": 0,
+    "points": 6
+   },
+   {
+    "pos": 22,
+    "team": "Porto",
+    "played": 5,
+    "won": 2,
+    "drawn": 0,
+    "lost": 3,
+    "gf": 7,
+    "ga": 7,
+    "gd": 0,
+    "points": 6
+   },
+   {
+    "pos": 23,
+    "team": "RB Leipzig",
+    "played": 5,
+    "won": 2,
+    "drawn": 0,
+    "lost": 3,
+    "gf": 8,
+    "ga": 12,
+    "gd": -4,
+    "points": 6
+   },
+   {
+    "pos": 24,
+    "team": "Villarreal",
+    "played": 5,
+    "won": 2,
+    "drawn": 0,
+    "lost": 3,
+    "gf": 9,
+    "ga": 14,
+    "gd": -5,
+    "points": 6
+   },
+   {
+    "pos": 25,
+    "team": "Roma",
+    "played": 5,
+    "won": 1,
+    "drawn": 2,
+    "lost": 2,
+    "gf": 12,
+    "ga": 10,
+    "gd": 2,
+    "points": 5
+   },
+   {
+    "pos": 26,
+    "team": "Shakhtar Donetsk",
+    "played": 5,
+    "won": 1,
+    "drawn": 1,
+    "lost": 3,
+    "gf": 4,
+    "ga": 5,
+    "gd": -1,
+    "points": 4
+   },
+   {
+    "pos": 27,
+    "team": "Viking",
+    "played": 5,
+    "won": 1,
+    "drawn": 1,
+    "lost": 3,
+    "gf": 9,
+    "ga": 12,
+    "gd": -3,
+    "points": 4
+   },
+   {
+    "pos": 28,
+    "team": "Napoli",
+    "played": 5,
+    "won": 1,
+    "drawn": 1,
+    "lost": 3,
+    "gf": 8,
+    "ga": 13,
+    "gd": -5,
+    "points": 4
+   },
+   {
+    "pos": 29,
+    "team": "Lille",
+    "played": 5,
+    "won": 1,
+    "drawn": 1,
+    "lost": 3,
+    "gf": 6,
+    "ga": 11,
+    "gd": -5,
+    "points": 4
+   },
+   {
+    "pos": 30,
+    "team": "PSV Eindhoven",
+    "played": 5,
+    "won": 1,
+    "drawn": 1,
+    "lost": 3,
+    "gf": 4,
+    "ga": 9,
+    "gd": -5,
+    "points": 4
+   },
+   {
+    "pos": 31,
+    "team": "AEK Athens",
+    "played": 5,
+    "won": 1,
+    "drawn": 0,
+    "lost": 4,
+    "gf": 5,
+    "ga": 12,
+    "gd": -7,
+    "points": 3
+   },
+   {
+    "pos": 32,
+    "team": "Feyenoord",
+    "played": 5,
+    "won": 1,
+    "drawn": 0,
+    "lost": 4,
+    "gf": 4,
+    "ga": 12,
+    "gd": -8,
+    "points": 3
+   },
+   {
+    "pos": 33,
+    "team": "Sabah",
+    "played": 5,
+    "won": 1,
+    "drawn": 0,
+    "lost": 4,
+    "gf": 5,
+    "ga": 14,
+    "gd": -9,
+    "points": 3
+   },
+   {
+    "pos": 34,
+    "team": "Lens",
+    "played": 5,
+    "won": 1,
+    "drawn": 0,
+    "lost": 4,
+    "gf": 5,
+    "ga": 19,
+    "gd": -14,
+    "points": 3
+   },
+   {
+    "pos": 35,
+    "team": "Slavia Prague",
+    "played": 5,
+    "won": 0,
+    "drawn": 1,
+    "lost": 4,
+    "gf": 5,
+    "ga": 10,
+    "gd": -5,
+    "points": 1
+   },
+   {
+    "pos": 36,
+    "team": "Slovan Bratislava",
+    "played": 5,
+    "won": 0,
+    "drawn": 0,
+    "lost": 5,
+    "gf": 1,
+    "ga": 19,
+    "gd": -18,
+    "points": 0
+   }
+  ],
+  "scorers": [
+   {
+    "rank": 1,
+    "player": "Anastasios Douvikas",
+    "team": "Como",
+    "goals": 6
+   },
+   {
+    "rank": 2,
+    "player": "Luis Suárez",
+    "team": "Sporting CP",
+    "goals": 6
+   },
+   {
+    "rank": 3,
+    "player": "Kylian Mbappé",
+    "team": "Real Madrid",
+    "goals": 6
+   },
+   {
+    "rank": 4,
+    "player": "Donyell Malen",
+    "team": "Roma",
+    "goals": 5
+   },
+   {
+    "rank": 5,
+    "player": "Erling Haaland",
+    "team": "Manchester City",
+    "goals": 5
+   },
+   {
+    "rank": 6,
+    "player": "Nicolò Tresoldi",
+    "team": "Club Brugge",
+    "goals": 5
+   },
+   {
+    "rank": 7,
+    "player": "Ousmane Dembélé",
+    "team": "Paris Saint-Germain",
+    "goals": 4
+   },
+   {
+    "rank": 8,
+    "player": "Harry Kane",
+    "team": "Bayern Munich",
+    "goals": 4
+   },
+   {
+    "rank": 9,
+    "player": "Bruno Fernandes",
+    "team": "Manchester United",
+    "goals": 4
+   },
+   {
+    "rank": 10,
+    "player": "Fabián Ruiz",
+    "team": "Paris Saint-Germain",
+    "goals": 4
+   }
+  ],
+  "assists": [
+   {
+    "rank": 1,
+    "player": "Arda Güler",
+    "team": "Real Madrid",
+    "assists": 5
+   },
+   {
+    "rank": 2,
+    "player": "Nico Paz",
+    "team": "Como",
+    "assists": 5
+   },
+   {
+    "rank": 3,
+    "player": "Lamine Yamal",
+    "team": "Barcelona",
+    "assists": 4
+   },
+   {
+    "rank": 4,
+    "player": "Brahim Díaz",
+    "team": "Real Madrid",
+    "assists": 4
+   },
+   {
+    "rank": 5,
+    "player": "Donyell Malen",
+    "team": "Roma",
+    "assists": 3
+   },
+   {
+    "rank": 6,
+    "player": "Ousmane Dembélé",
+    "team": "Paris Saint-Germain",
+    "assists": 3
+   },
+   {
+    "rank": 7,
+    "player": "Harry Kane",
+    "team": "Bayern Munich",
+    "assists": 3
+   },
+   {
+    "rank": 8,
+    "player": "Zlatko Tripić",
+    "team": "Viking",
+    "assists": 3
+   },
+   {
+    "rank": 9,
+    "player": "Carlos Forbs",
+    "team": "Club Brugge",
+    "assists": 3
+   },
+   {
+    "rank": 10,
+    "player": "João Neves",
+    "team": "Paris Saint-Germain",
+    "assists": 3
+   }
+  ],
+  "notes": "After Matchday 5 (played 24-25 Nov 2026); all 36 teams have played 5. Matchday 6 is 8-9 Dec 2026. Standings: FBref full table cross-checked against NBC Sports (all 36 positions, W-D-L and points agree; NBC text lists Arsenal GD as +3, an internal typo - FBref GF9/GA4 gives +5, used here). All 36 rows pass points=3W+D and GD=GF-GA validation. Scorers: UEFA.com official ranking has Douvikas, Luis Suarez and Mbappe tied at 6 (UEFA shared rank 1) and Tresoldi, Haaland, Malen tied at 5 (shared rank 4); sequential ranks used here. Eight players have 4 goals, so ranks 7-10 are a subset of that tie group (also on 4: Raphinha, Ermedin Demirovic, Serhou Guirassy, Aleksey Batrakov). Assists: per UEFA.com official stats, Arda Guler and Nico Paz are tied at 5 (UEFA shared rank 1), Yamal and Brahim Diaz tied at 4; note some non-official sources (FotMob-derived Forepitch, StatMuse, topscorersfootball) credit Guler with 4 assists, not 5 - UEFA's figure is used. At least 14 players have 3 assists (incl. Yvan Dibango and Rio Ngumoha, both in UEFA's top 6), so ranks 5-10 are a subset of that tie group. Some secondary lists (e.g. Vavel) mix in qualifying-round stats; those were excluded - all figures here are league phase only."
+ },
+ "la-liga": {
+  "league": "La Liga",
+  "slug": "la-liga",
+  "season": "2026-27",
+  "as_of": "2026-12-05",
+  "sources": [
+   "https://www.sportsmole.co.uk/football/la-liga/",
+   "https://globalsportsarchive.com/en/soccer/competition/la-liga-ea-sports-2026-2027/80342",
+   "https://www.vavel.com/en/data/laliga/stats/",
+   "https://www.soccernews.com/soccer-stats/la-liga/top-scorers-assists/",
+   "https://www.nbcsports.com/soccer/news/la-liga-2026-27-season-table-latest-standings-scoring-leaders"
+  ],
+  "standings": [
+   {
+    "pos": 1,
+    "team": "Barcelona",
+    "played": 15,
+    "won": 14,
+    "drawn": 0,
+    "lost": 1,
+    "gf": 58,
+    "ga": 17,
+    "gd": 41,
+    "points": 42
+   },
+   {
+    "pos": 2,
+    "team": "Real Madrid",
+    "played": 15,
+    "won": 12,
+    "drawn": 0,
+    "lost": 3,
+    "gf": 38,
+    "ga": 13,
+    "gd": 25,
+    "points": 36
+   },
+   {
+    "pos": 3,
+    "team": "Atlético Madrid",
+    "played": 15,
+    "won": 11,
+    "drawn": 1,
+    "lost": 3,
+    "gf": 30,
+    "ga": 14,
+    "gd": 16,
+    "points": 34
+   },
+   {
+    "pos": 4,
+    "team": "Real Betis",
+    "played": 14,
+    "won": 8,
+    "drawn": 3,
+    "lost": 3,
+    "gf": 21,
+    "ga": 17,
+    "gd": 4,
+    "points": 27
+   },
+   {
+    "pos": 5,
+    "team": "Sevilla",
+    "played": 14,
+    "won": 6,
+    "drawn": 4,
+    "lost": 4,
+    "gf": 22,
+    "ga": 22,
+    "gd": 0,
+    "points": 22
+   },
+   {
+    "pos": 6,
+    "team": "Real Sociedad",
+    "played": 15,
+    "won": 7,
+    "drawn": 1,
+    "lost": 7,
+    "gf": 25,
+    "ga": 31,
+    "gd": -6,
+    "points": 22
+   },
+   {
+    "pos": 7,
+    "team": "Alavés",
+    "played": 15,
+    "won": 5,
+    "drawn": 5,
+    "lost": 5,
+    "gf": 22,
+    "ga": 21,
+    "gd": 1,
+    "points": 20
+   },
+   {
+    "pos": 8,
+    "team": "Racing Santander",
+    "played": 15,
+    "won": 6,
+    "drawn": 2,
+    "lost": 7,
+    "gf": 24,
+    "ga": 35,
+    "gd": -11,
+    "points": 20
+   },
+   {
+    "pos": 9,
+    "team": "Athletic Club",
+    "played": 13,
+    "won": 5,
+    "drawn": 4,
+    "lost": 4,
+    "gf": 19,
+    "ga": 15,
+    "gd": 4,
+    "points": 19
+   },
+   {
+    "pos": 10,
+    "team": "Villarreal",
+    "played": 14,
+    "won": 5,
+    "drawn": 3,
+    "lost": 6,
+    "gf": 21,
+    "ga": 19,
+    "gd": 2,
+    "points": 18
+   },
+   {
+    "pos": 11,
+    "team": "Deportivo La Coruña",
+    "played": 15,
+    "won": 4,
+    "drawn": 6,
+    "lost": 5,
+    "gf": 19,
+    "ga": 23,
+    "gd": -4,
+    "points": 18
+   },
+   {
+    "pos": 12,
+    "team": "Rayo Vallecano",
+    "played": 14,
+    "won": 5,
+    "drawn": 3,
+    "lost": 6,
+    "gf": 18,
+    "ga": 23,
+    "gd": -5,
+    "points": 18
+   },
+   {
+    "pos": 13,
+    "team": "Espanyol",
+    "played": 15,
+    "won": 4,
+    "drawn": 5,
+    "lost": 6,
+    "gf": 16,
+    "ga": 16,
+    "gd": 0,
+    "points": 17
+   },
+   {
+    "pos": 14,
+    "team": "Osasuna",
+    "played": 14,
+    "won": 4,
+    "drawn": 4,
+    "lost": 6,
+    "gf": 14,
+    "ga": 24,
+    "gd": -10,
+    "points": 16
+   },
+   {
+    "pos": 15,
+    "team": "Celta Vigo",
+    "played": 14,
+    "won": 2,
+    "drawn": 7,
+    "lost": 5,
+    "gf": 12,
+    "ga": 14,
+    "gd": -2,
+    "points": 13
+   },
+   {
+    "pos": 16,
+    "team": "Valencia",
+    "played": 14,
+    "won": 3,
+    "drawn": 4,
+    "lost": 7,
+    "gf": 10,
+    "ga": 21,
+    "gd": -11,
+    "points": 13
+   },
+   {
+    "pos": 17,
+    "team": "Getafe",
+    "played": 14,
+    "won": 3,
+    "drawn": 4,
+    "lost": 7,
+    "gf": 8,
+    "ga": 21,
+    "gd": -13,
+    "points": 13
+   },
+   {
+    "pos": 18,
+    "team": "Levante",
+    "played": 15,
+    "won": 2,
+    "drawn": 6,
+    "lost": 7,
+    "gf": 19,
+    "ga": 27,
+    "gd": -8,
+    "points": 12
+   },
+   {
+    "pos": 19,
+    "team": "Elche",
+    "played": 14,
+    "won": 2,
+    "drawn": 5,
+    "lost": 7,
+    "gf": 17,
+    "ga": 24,
+    "gd": -7,
+    "points": 11
+   },
+   {
+    "pos": 20,
+    "team": "Málaga",
+    "played": 14,
+    "won": 0,
+    "drawn": 5,
+    "lost": 9,
+    "gf": 12,
+    "ga": 28,
+    "gd": -16,
+    "points": 5
+   }
+  ],
+  "scorers": [
+   {
+    "rank": 1,
+    "player": "Raphinha",
+    "team": "Barcelona",
+    "goals": 19
+   },
+   {
+    "rank": 2,
+    "player": "Kylian Mbappé",
+    "team": "Real Madrid",
+    "goals": 14
+   },
+   {
+    "rank": 3,
+    "player": "Yassir Zabiri",
+    "team": "Racing Santander",
+    "goals": 12
+   },
+   {
+    "rank": 4,
+    "player": "Lamine Yamal",
+    "team": "Barcelona",
+    "goals": 12
+   },
+   {
+    "rank": 5,
+    "player": "Ante Budimir",
+    "team": "Osasuna",
+    "goals": 9
+   },
+   {
+    "rank": 6,
+    "player": "Fermín López",
+    "team": "Barcelona",
+    "goals": 8
+   },
+   {
+    "rank": 7,
+    "player": "Roberto Fernández",
+    "team": "Espanyol",
+    "goals": 8
+   },
+   {
+    "rank": 8,
+    "player": "Lucas Boyé",
+    "team": "Alavés",
+    "goals": 7
+   },
+   {
+    "rank": 9,
+    "player": "Sergio Camello",
+    "team": "Rayo Vallecano",
+    "goals": 7
+   },
+   {
+    "rank": 10,
+    "player": "Pierre-Emerick Aubameyang",
+    "team": "Deportivo La Coruña",
+    "goals": 7
+   }
+  ],
+  "assists": [
+   {
+    "rank": 1,
+    "player": "Lamine Yamal",
+    "team": "Barcelona",
+    "assists": 11
+   },
+   {
+    "rank": 2,
+    "player": "Javi Hernández",
+    "team": "Espanyol",
+    "assists": 7
+   },
+   {
+    "rank": 3,
+    "player": "Arda Güler",
+    "team": "Real Madrid",
+    "assists": 6
+   },
+   {
+    "rank": 4,
+    "player": "Mariano Díaz",
+    "team": "Alavés",
+    "assists": 5
+   },
+   {
+    "rank": 5,
+    "player": "Julián Álvarez",
+    "team": "Atlético Madrid",
+    "assists": 5
+   },
+   {
+    "rank": 6,
+    "player": "Anthony Gordon",
+    "team": "Barcelona",
+    "assists": 5
+   },
+   {
+    "rank": 7,
+    "player": "Fermín López",
+    "team": "Barcelona",
+    "assists": 5
+   },
+   {
+    "rank": 8,
+    "player": "Alberto Moleiro",
+    "team": "Villarreal",
+    "assists": 5
+   },
+   {
+    "rank": 9,
+    "player": "Ángel Pérez",
+    "team": "Alavés",
+    "assists": 4
+   },
+   {
+    "rank": 10,
+    "player": "Álex Baena",
+    "team": "Atlético Madrid",
+    "assists": 4
+   }
+  ],
+  "notes": "Snapshot read ~13:12 ET on Sat Dec 5, 2026. Standings include the Dec 5 results Racing Santander 1-2 Deportivo La Coruna and Rayo Vallecano 2-1 Levante; Sports Mole and Global Sports Archive (GSA) agree exactly on all 20 rows, and every row passes points=3W+D and GD=GF-GA validation. Villarreal v Real Sociedad was in progress when the pages were read and is NOT reflected (Villarreal still on 14 played); Barcelona v Celta Vigo (Dec 5, 15:00 ET) and the Dec 6-7 fixtures are also not included. Teams have played uneven matches (13-15) due to rescheduled/advanced fixtures (e.g. Barcelona and Atletico Madrid have played an advanced matchday-23 fixture). Scorers: goal counts agree across GSA, Vavel, SoccerNews and Sports Mole. Four players are tied on 7 goals (Boye, Camello, Aubameyang and Adrian Nino of Malaga); the top-10 list follows GSA's ordering, so Adrian Nino (7 goals) falls just outside at 11th - the cut among the 7-goal group is source-order dependent. Assists follow GSA's leaderboard (cross-checked vs Vavel): providers differ on assists - Vavel credits Jude Bellingham (Real Madrid) with 5 assists, which would put him in the 5-assist group, while GSA/SoccerNews credit him with 4; SoccerNews's assists list also omits Javi Hernandez (7 per GSA/Vavel). Assist rankings below the top 3 should be treated as provider-dependent. NBC Sports' table (updated Dec 4, 21:27 UTC) predates the Alaves-Espanyol draw and Dec 5 matches and was used only as a pre-matchday cross-check."
+ },
+ "ligue-1": {
+  "league": "Ligue 1",
+  "slug": "ligue-1",
+  "season": "2026-27",
+  "as_of": "2026-12-05",
+  "sources": [
+   "https://fbref.com/en/comps/13/2024/",
+   "https://globalsportsarchive.com/en/soccer/competition/ligue-1-mcdonalds-2026-2027/80398",
+   "https://www.vavel.com/en/data/ligue-1/stats/",
+   "https://www.myfootballfacts.com/season/french-ligue-1-2026-2027/"
+  ],
+  "standings": [
+   {
+    "pos": 1,
+    "team": "Paris Saint-Germain",
+    "played": 13,
+    "won": 10,
+    "drawn": 2,
+    "lost": 1,
+    "gf": 29,
+    "ga": 12,
+    "gd": 17,
+    "points": 32
+   },
+   {
+    "pos": 2,
+    "team": "Paris FC",
+    "played": 12,
+    "won": 7,
+    "drawn": 2,
+    "lost": 3,
+    "gf": 21,
+    "ga": 11,
+    "gd": 10,
+    "points": 23
+   },
+   {
+    "pos": 3,
+    "team": "Olympique Marseille",
+    "played": 12,
+    "won": 7,
+    "drawn": 0,
+    "lost": 5,
+    "gf": 26,
+    "ga": 17,
+    "gd": 9,
+    "points": 21
+   },
+   {
+    "pos": 4,
+    "team": "Stade Brest 29",
+    "played": 12,
+    "won": 6,
+    "drawn": 3,
+    "lost": 3,
+    "gf": 20,
+    "ga": 12,
+    "gd": 8,
+    "points": 21
+   },
+   {
+    "pos": 5,
+    "team": "Lille OSC",
+    "played": 12,
+    "won": 6,
+    "drawn": 3,
+    "lost": 3,
+    "gf": 15,
+    "ga": 10,
+    "gd": 5,
+    "points": 21
+   },
+   {
+    "pos": 6,
+    "team": "Olympique Lyonnais",
+    "played": 12,
+    "won": 6,
+    "drawn": 2,
+    "lost": 4,
+    "gf": 17,
+    "ga": 12,
+    "gd": 5,
+    "points": 20
+   },
+   {
+    "pos": 7,
+    "team": "OGC Nice",
+    "played": 12,
+    "won": 6,
+    "drawn": 2,
+    "lost": 4,
+    "gf": 21,
+    "ga": 16,
+    "gd": 5,
+    "points": 20
+   },
+   {
+    "pos": 8,
+    "team": "AS Monaco",
+    "played": 12,
+    "won": 5,
+    "drawn": 5,
+    "lost": 2,
+    "gf": 17,
+    "ga": 13,
+    "gd": 4,
+    "points": 20
+   },
+   {
+    "pos": 9,
+    "team": "RC Lens",
+    "played": 12,
+    "won": 5,
+    "drawn": 2,
+    "lost": 5,
+    "gf": 23,
+    "ga": 18,
+    "gd": 5,
+    "points": 17
+   },
+   {
+    "pos": 10,
+    "team": "Toulouse FC",
+    "played": 13,
+    "won": 4,
+    "drawn": 5,
+    "lost": 4,
+    "gf": 19,
+    "ga": 19,
+    "gd": 0,
+    "points": 17
+   },
+   {
+    "pos": 11,
+    "team": "Stade Rennais",
+    "played": 12,
+    "won": 5,
+    "drawn": 2,
+    "lost": 5,
+    "gf": 24,
+    "ga": 25,
+    "gd": -1,
+    "points": 17
+   },
+   {
+    "pos": 12,
+    "team": "FC Lorient",
+    "played": 12,
+    "won": 4,
+    "drawn": 4,
+    "lost": 4,
+    "gf": 10,
+    "ga": 11,
+    "gd": -1,
+    "points": 16
+   },
+   {
+    "pos": 13,
+    "team": "Le Mans FC",
+    "played": 12,
+    "won": 3,
+    "drawn": 5,
+    "lost": 4,
+    "gf": 17,
+    "ga": 22,
+    "gd": -5,
+    "points": 14
+   },
+   {
+    "pos": 14,
+    "team": "RC Strasbourg",
+    "played": 12,
+    "won": 4,
+    "drawn": 1,
+    "lost": 7,
+    "gf": 21,
+    "ga": 24,
+    "gd": -3,
+    "points": 13
+   },
+   {
+    "pos": 15,
+    "team": "ESTAC Troyes",
+    "played": 12,
+    "won": 3,
+    "drawn": 2,
+    "lost": 7,
+    "gf": 11,
+    "ga": 22,
+    "gd": -11,
+    "points": 11
+   },
+   {
+    "pos": 16,
+    "team": "AJ Auxerre",
+    "played": 12,
+    "won": 3,
+    "drawn": 2,
+    "lost": 7,
+    "gf": 14,
+    "ga": 27,
+    "gd": -13,
+    "points": 11
+   },
+   {
+    "pos": 17,
+    "team": "Angers SCO",
+    "played": 12,
+    "won": 2,
+    "drawn": 2,
+    "lost": 8,
+    "gf": 11,
+    "ga": 28,
+    "gd": -17,
+    "points": 8
+   },
+   {
+    "pos": 18,
+    "team": "Le Havre AC",
+    "played": 12,
+    "won": 0,
+    "drawn": 2,
+    "lost": 10,
+    "gf": 11,
+    "ga": 28,
+    "gd": -17,
+    "points": 2
+   }
+  ],
+  "scorers": [
+   {
+    "rank": 1,
+    "player": "Lassine Sinayoko",
+    "team": "Paris FC",
+    "goals": 9
+   },
+   {
+    "rank": 2,
+    "player": "Amine Gouiri",
+    "team": "Olympique Marseille",
+    "goals": 9
+   },
+   {
+    "rank": 3,
+    "player": "Elye Wahi",
+    "team": "OGC Nice",
+    "goals": 9
+   },
+   {
+    "rank": 4,
+    "player": "Estéban Lepaul",
+    "team": "Stade Rennais",
+    "goals": 9
+   },
+   {
+    "rank": 5,
+    "player": "Casper Tengstedt",
+    "team": "Toulouse FC",
+    "goals": 6
+   },
+   {
+    "rank": 6,
+    "player": "Abdallah Sima",
+    "team": "RC Lens",
+    "goals": 6
+   },
+   {
+    "rank": 7,
+    "player": "Louis Mafouta",
+    "team": "Le Mans FC",
+    "goals": 6
+   },
+   {
+    "rank": 8,
+    "player": "Ferran Torres",
+    "team": "Paris Saint-Germain",
+    "goals": 6
+   },
+   {
+    "rank": 9,
+    "player": "Cameron Archer",
+    "team": "AJ Auxerre",
+    "goals": 6
+   },
+   {
+    "rank": 10,
+    "player": "Boulaye Dia",
+    "team": "Stade Rennais",
+    "goals": 6
+   }
+  ],
+  "assists": [
+   {
+    "rank": 1,
+    "player": "Florian Thauvin",
+    "team": "RC Lens",
+    "assists": 9
+   },
+   {
+    "rank": 2,
+    "player": "Cristian Cásseres Jr.",
+    "team": "Toulouse FC",
+    "assists": 6
+   },
+   {
+    "rank": 3,
+    "player": "Lassine Sinayoko",
+    "team": "Paris FC",
+    "assists": 5
+   },
+   {
+    "rank": 4,
+    "player": "Amine Gouiri",
+    "team": "Olympique Marseille",
+    "assists": 4
+   },
+   {
+    "rank": 5,
+    "player": "Gessime Yassine",
+    "team": "RC Strasbourg",
+    "assists": 4
+   },
+   {
+    "rank": 6,
+    "player": "Jonathan Clauss",
+    "team": "OGC Nice",
+    "assists": 4
+   },
+   {
+    "rank": 7,
+    "player": "Mika Godts",
+    "team": "Paris Saint-Germain",
+    "assists": 4
+   },
+   {
+    "rank": 8,
+    "player": "Aleksandr Golovin",
+    "team": "AS Monaco",
+    "assists": 4
+   },
+   {
+    "rank": 9,
+    "player": "Kamory Doumbia",
+    "team": "Stade Brest 29",
+    "assists": 3
+   },
+   {
+    "rank": 10,
+    "player": "Achraf Hakimi",
+    "team": "Paris Saint-Germain",
+    "assists": 3
+   }
+  ],
+  "notes": "Standings reflect matches through Thu Dec 4, 2026 (Toulouse 0-2 PSG was the only matchweek-13 game played so far, hence PSG and Toulouse on 13 played, all others on 12); Dec 5 fixtures had not kicked off at time of reading. Standings cross-checked: FBref and Global Sports Archive agree on all 18 rows; every row passes points == 3*won + drawn and gd == gf - ga. Scorers/assists primary source VAVEL (Sportmonks data), corroborated by MyFootballFacts (updated Nov 29) and Sportradar leaders; VAVEL lists Paris FC simply as 'Paris' — normalized to Paris FC here. Minor tie-order differences exist below the top spots between providers (e.g. several players tied on 6 goals / 3-4 assists); order follows VAVEL. One stale search snippet (Sportradar) showed Lille on 13 played — superseded by FBref/GSA showing 12; not used."
+ },
+ "premier-league": {
+  "league": "Premier League",
+  "slug": "premier-league",
+  "season": "2026-27",
+  "as_of": "2026-12-05",
+  "sources": [
+   "https://footyradar.co.uk/standings/premier-league/",
+   "https://globalsportsarchive.com/en/soccer/competition/premier-league-2026-2027/80278",
+   "https://www.nbcsports.com/soccer/news/premier-league-table-for-2026-27-season",
+   "https://www.nbcsports.com/soccer/news/premier-league-2026-27-scoring-leaders-the-race-for-the-golden-boot-begins",
+   "https://www.premierleague.com/en/news/4737173/premier-league-assists-table-playmaker-award-2026-27"
+  ],
+  "standings": [
+   {
+    "pos": 1,
+    "team": "Arsenal",
+    "played": 13,
+    "won": 9,
+    "drawn": 3,
+    "lost": 1,
+    "gf": 20,
+    "ga": 10,
+    "gd": 10,
+    "points": 30
+   },
+   {
+    "pos": 2,
+    "team": "Manchester City",
+    "played": 13,
+    "won": 8,
+    "drawn": 2,
+    "lost": 3,
+    "gf": 26,
+    "ga": 16,
+    "gd": 10,
+    "points": 26
+   },
+   {
+    "pos": 3,
+    "team": "Liverpool",
+    "played": 14,
+    "won": 7,
+    "drawn": 4,
+    "lost": 3,
+    "gf": 21,
+    "ga": 15,
+    "gd": 6,
+    "points": 25
+   },
+   {
+    "pos": 4,
+    "team": "Brighton & Hove Albion",
+    "played": 13,
+    "won": 7,
+    "drawn": 2,
+    "lost": 4,
+    "gf": 26,
+    "ga": 10,
+    "gd": 16,
+    "points": 23
+   },
+   {
+    "pos": 5,
+    "team": "Leeds United",
+    "played": 14,
+    "won": 6,
+    "drawn": 5,
+    "lost": 3,
+    "gf": 19,
+    "ga": 12,
+    "gd": 7,
+    "points": 23
+   },
+   {
+    "pos": 6,
+    "team": "Chelsea",
+    "played": 14,
+    "won": 7,
+    "drawn": 1,
+    "lost": 6,
+    "gf": 27,
+    "ga": 24,
+    "gd": 3,
+    "points": 22
+   },
+   {
+    "pos": 7,
+    "team": "AFC Bournemouth",
+    "played": 14,
+    "won": 6,
+    "drawn": 4,
+    "lost": 4,
+    "gf": 20,
+    "ga": 17,
+    "gd": 3,
+    "points": 22
+   },
+   {
+    "pos": 8,
+    "team": "Brentford",
+    "played": 13,
+    "won": 5,
+    "drawn": 6,
+    "lost": 2,
+    "gf": 25,
+    "ga": 12,
+    "gd": 13,
+    "points": 21
+   },
+   {
+    "pos": 9,
+    "team": "Hull City",
+    "played": 14,
+    "won": 5,
+    "drawn": 6,
+    "lost": 3,
+    "gf": 19,
+    "ga": 14,
+    "gd": 5,
+    "points": 21
+   },
+   {
+    "pos": 10,
+    "team": "Tottenham Hotspur",
+    "played": 13,
+    "won": 5,
+    "drawn": 4,
+    "lost": 4,
+    "gf": 15,
+    "ga": 12,
+    "gd": 3,
+    "points": 19
+   },
+   {
+    "pos": 11,
+    "team": "Newcastle United",
+    "played": 13,
+    "won": 5,
+    "drawn": 4,
+    "lost": 4,
+    "gf": 18,
+    "ga": 19,
+    "gd": -1,
+    "points": 19
+   },
+   {
+    "pos": 12,
+    "team": "Aston Villa",
+    "played": 14,
+    "won": 4,
+    "drawn": 7,
+    "lost": 3,
+    "gf": 21,
+    "ga": 23,
+    "gd": -2,
+    "points": 19
+   },
+   {
+    "pos": 13,
+    "team": "Everton",
+    "played": 13,
+    "won": 4,
+    "drawn": 5,
+    "lost": 4,
+    "gf": 14,
+    "ga": 17,
+    "gd": -3,
+    "points": 17
+   },
+   {
+    "pos": 14,
+    "team": "Coventry City",
+    "played": 13,
+    "won": 5,
+    "drawn": 0,
+    "lost": 8,
+    "gf": 15,
+    "ga": 24,
+    "gd": -9,
+    "points": 15
+   },
+   {
+    "pos": 15,
+    "team": "Nottingham Forest",
+    "played": 13,
+    "won": 3,
+    "drawn": 4,
+    "lost": 6,
+    "gf": 13,
+    "ga": 18,
+    "gd": -5,
+    "points": 13
+   },
+   {
+    "pos": 16,
+    "team": "Fulham",
+    "played": 13,
+    "won": 2,
+    "drawn": 6,
+    "lost": 5,
+    "gf": 13,
+    "ga": 16,
+    "gd": -3,
+    "points": 12
+   },
+   {
+    "pos": 17,
+    "team": "Ipswich Town",
+    "played": 14,
+    "won": 3,
+    "drawn": 3,
+    "lost": 8,
+    "gf": 18,
+    "ga": 28,
+    "gd": -10,
+    "points": 12
+   },
+   {
+    "pos": 18,
+    "team": "Sunderland",
+    "played": 13,
+    "won": 2,
+    "drawn": 3,
+    "lost": 8,
+    "gf": 9,
+    "ga": 21,
+    "gd": -12,
+    "points": 9
+   },
+   {
+    "pos": 19,
+    "team": "Manchester United",
+    "played": 13,
+    "won": 1,
+    "drawn": 5,
+    "lost": 7,
+    "gf": 15,
+    "ga": 29,
+    "gd": -14,
+    "points": 8
+   },
+   {
+    "pos": 20,
+    "team": "Crystal Palace",
+    "played": 14,
+    "won": 2,
+    "drawn": 2,
+    "lost": 10,
+    "gf": 18,
+    "ga": 35,
+    "gd": -17,
+    "points": 8
+   }
+  ],
+  "scorers": [
+   {
+    "rank": 1,
+    "player": "Erling Haaland",
+    "team": "Manchester City",
+    "goals": 11
+   },
+   {
+    "rank": 2,
+    "player": "Alexander Isak",
+    "team": "Liverpool",
+    "goals": 7
+   },
+   {
+    "rank": 3,
+    "player": "Dominic Calvert-Lewin",
+    "team": "Leeds United",
+    "goals": 7
+   },
+   {
+    "rank": 4,
+    "player": "Oliver McBurnie",
+    "team": "Hull City",
+    "goals": 6
+   },
+   {
+    "rank": 5,
+    "player": "Marcus Tavernier",
+    "team": "AFC Bournemouth",
+    "goals": 6
+   },
+   {
+    "rank": 6,
+    "player": "Thierno Barry",
+    "team": "Everton",
+    "goals": 6
+   },
+   {
+    "rank": 7,
+    "player": "Evanilson",
+    "team": "AFC Bournemouth",
+    "goals": 6
+   },
+   {
+    "rank": 8,
+    "player": "Nicolas Jackson",
+    "team": "Aston Villa",
+    "goals": 6
+   },
+   {
+    "rank": 9,
+    "player": "Harvey Barnes",
+    "team": "Newcastle United",
+    "goals": 6
+   },
+   {
+    "rank": 10,
+    "player": "Rayan Cherki",
+    "team": "Manchester City",
+    "goals": 5
+   }
+  ],
+  "assists": [
+   {
+    "rank": 1,
+    "player": "Florian Wirtz",
+    "team": "Liverpool",
+    "assists": 5
+   },
+   {
+    "rank": 2,
+    "player": "Declan Rice",
+    "team": "Arsenal",
+    "assists": 5
+   },
+   {
+    "rank": 3,
+    "player": "Evanilson",
+    "team": "AFC Bournemouth",
+    "assists": 5
+   },
+   {
+    "rank": 4,
+    "player": "Johan Manzambi",
+    "team": "Aston Villa",
+    "assists": 4
+   },
+   {
+    "rank": 5,
+    "player": "Morgan Gibbs-White",
+    "team": "Nottingham Forest",
+    "assists": 4
+   },
+   {
+    "rank": 6,
+    "player": "Bruno Fernandes",
+    "team": "Manchester United",
+    "assists": 4
+   },
+   {
+    "rank": 7,
+    "player": "Iliman Ndiaye",
+    "team": "Everton",
+    "assists": 4
+   },
+   {
+    "rank": 8,
+    "player": "John McGinn",
+    "team": "Aston Villa",
+    "assists": 4
+   },
+   {
+    "rank": 9,
+    "player": "Pascal Gross",
+    "team": "Brighton & Hove Albion",
+    "assists": 4
+   },
+   {
+    "rank": 10,
+    "player": "Josko Gvardiol",
+    "team": "Manchester City",
+    "assists": 4
+   }
+  ],
+  "notes": "Mid-Matchweek 14 snapshot as of Dec 5, 2026: 134 matches played; 8 clubs have played 14 and 12 clubs 13 (remaining MW14 fixtures on Dec 6-7 not included). Standings from FootyRadar (crawled Dec 5, 2026 18:12 UTC), cross-checked for consistency against the completed MW13 table on GSA/NBC and the Dec 5 results implied by the deltas; all 20 rows pass points=3*won+drawn and gd=gf-ga. Scorers and assists from Global Sports Archive's competition page (crawled at the same time); NBC's scorer list was crawled before the Dec 5 matches finished and still had Calvert-Lewin on 6 (he scored on Dec 5 to reach 7). Assists: three players tied at 5; ranks 4-10 are all tied at 4, and other players also on 4 assists (e.g. Bradley Barcola and Jaidon Anthony per premierleague.com) fall outside GSA's top-10 cut, so the 4-assist ordering/cut is source-dependent."
+ },
+ "serie-a": {
+  "league": "Serie A",
+  "slug": "serie-a",
+  "season": "2026-27",
+  "as_of": "2026-12-05",
+  "sources": [
+   "https://ohmyfootball.com/seriea/table",
+   "https://globalsportsarchive.com/en/soccer/competition/serie-a-enilive-2026-2027/80361",
+   "https://xgstats.com/leagues/serie-a",
+   "https://fbref.com/en/comps/11/2026-2027/2026-2027-Serie-A-M-Stats"
+  ],
+  "standings": [
+   {
+    "pos": 1,
+    "team": "Lazio",
+    "played": 13,
+    "won": 11,
+    "drawn": 2,
+    "lost": 0,
+    "gf": 30,
+    "ga": 10,
+    "gd": 20,
+    "points": 35
+   },
+   {
+    "pos": 2,
+    "team": "Roma",
+    "played": 14,
+    "won": 10,
+    "drawn": 3,
+    "lost": 1,
+    "gf": 40,
+    "ga": 12,
+    "gd": 28,
+    "points": 33
+   },
+   {
+    "pos": 3,
+    "team": "Inter",
+    "played": 14,
+    "won": 10,
+    "drawn": 2,
+    "lost": 2,
+    "gf": 37,
+    "ga": 21,
+    "gd": 16,
+    "points": 32
+   },
+   {
+    "pos": 4,
+    "team": "Milan",
+    "played": 13,
+    "won": 9,
+    "drawn": 3,
+    "lost": 1,
+    "gf": 29,
+    "ga": 14,
+    "gd": 15,
+    "points": 30
+   },
+   {
+    "pos": 5,
+    "team": "Como 1907",
+    "played": 14,
+    "won": 9,
+    "drawn": 2,
+    "lost": 3,
+    "gf": 23,
+    "ga": 12,
+    "gd": 11,
+    "points": 29
+   },
+   {
+    "pos": 6,
+    "team": "Frosinone",
+    "played": 14,
+    "won": 8,
+    "drawn": 2,
+    "lost": 4,
+    "gf": 32,
+    "ga": 21,
+    "gd": 11,
+    "points": 26
+   },
+   {
+    "pos": 7,
+    "team": "Bologna",
+    "played": 14,
+    "won": 6,
+    "drawn": 4,
+    "lost": 4,
+    "gf": 18,
+    "ga": 15,
+    "gd": 3,
+    "points": 22
+   },
+   {
+    "pos": 8,
+    "team": "Juventus",
+    "played": 13,
+    "won": 6,
+    "drawn": 3,
+    "lost": 4,
+    "gf": 19,
+    "ga": 15,
+    "gd": 4,
+    "points": 21
+   },
+   {
+    "pos": 9,
+    "team": "Napoli",
+    "played": 13,
+    "won": 5,
+    "drawn": 4,
+    "lost": 4,
+    "gf": 19,
+    "ga": 14,
+    "gd": 5,
+    "points": 19
+   },
+   {
+    "pos": 10,
+    "team": "Atalanta",
+    "played": 13,
+    "won": 5,
+    "drawn": 3,
+    "lost": 5,
+    "gf": 23,
+    "ga": 25,
+    "gd": -2,
+    "points": 18
+   },
+   {
+    "pos": 11,
+    "team": "Genoa",
+    "played": 13,
+    "won": 5,
+    "drawn": 1,
+    "lost": 7,
+    "gf": 13,
+    "ga": 20,
+    "gd": -7,
+    "points": 16
+   },
+   {
+    "pos": 12,
+    "team": "Cagliari",
+    "played": 13,
+    "won": 5,
+    "drawn": 1,
+    "lost": 7,
+    "gf": 10,
+    "ga": 18,
+    "gd": -8,
+    "points": 16
+   },
+   {
+    "pos": 13,
+    "team": "Torino",
+    "played": 13,
+    "won": 4,
+    "drawn": 2,
+    "lost": 7,
+    "gf": 16,
+    "ga": 20,
+    "gd": -4,
+    "points": 14
+   },
+   {
+    "pos": 14,
+    "team": "Monza",
+    "played": 14,
+    "won": 4,
+    "drawn": 1,
+    "lost": 9,
+    "gf": 22,
+    "ga": 29,
+    "gd": -7,
+    "points": 13
+   },
+   {
+    "pos": 15,
+    "team": "Lecce",
+    "played": 13,
+    "won": 3,
+    "drawn": 1,
+    "lost": 9,
+    "gf": 13,
+    "ga": 27,
+    "gd": -14,
+    "points": 10
+   },
+   {
+    "pos": 16,
+    "team": "Fiorentina",
+    "played": 13,
+    "won": 2,
+    "drawn": 3,
+    "lost": 8,
+    "gf": 17,
+    "ga": 29,
+    "gd": -12,
+    "points": 9
+   },
+   {
+    "pos": 17,
+    "team": "Udinese",
+    "played": 13,
+    "won": 2,
+    "drawn": 3,
+    "lost": 8,
+    "gf": 14,
+    "ga": 26,
+    "gd": -12,
+    "points": 9
+   },
+   {
+    "pos": 18,
+    "team": "Sassuolo",
+    "played": 13,
+    "won": 2,
+    "drawn": 3,
+    "lost": 8,
+    "gf": 16,
+    "ga": 31,
+    "gd": -15,
+    "points": 9
+   },
+   {
+    "pos": 19,
+    "team": "Parma",
+    "played": 13,
+    "won": 2,
+    "drawn": 2,
+    "lost": 9,
+    "gf": 10,
+    "ga": 25,
+    "gd": -15,
+    "points": 8
+   },
+   {
+    "pos": 20,
+    "team": "Venezia FC",
+    "played": 13,
+    "won": 2,
+    "drawn": 1,
+    "lost": 10,
+    "gf": 8,
+    "ga": 25,
+    "gd": -17,
+    "points": 7
+   }
+  ],
+  "scorers": [
+   {
+    "rank": 1,
+    "player": "Donyell Malen",
+    "team": "Roma",
+    "goals": 13
+   },
+   {
+    "rank": 2,
+    "player": "Gustavo Varela",
+    "team": "Monza",
+    "goals": 12
+   },
+   {
+    "rank": 3,
+    "player": "Marcus Thuram",
+    "team": "Inter",
+    "goals": 9
+   },
+   {
+    "rank": 4,
+    "player": "Nikola Krstović",
+    "team": "Atalanta",
+    "goals": 8
+   },
+   {
+    "rank": 5,
+    "player": "Antonio Raimondo",
+    "team": "Frosinone",
+    "goals": 8
+   },
+   {
+    "rank": 6,
+    "player": "Anastasios Douvikas",
+    "team": "Como 1907",
+    "goals": 7
+   },
+   {
+    "rank": 7,
+    "player": "Alphadjo Cissè",
+    "team": "Milan",
+    "goals": 6
+   },
+   {
+    "rank": 8,
+    "player": "Milutin Osmajić",
+    "team": "Genoa",
+    "goals": 6
+   },
+   {
+    "rank": 9,
+    "player": "Adrien Rabiot",
+    "team": "Milan",
+    "goals": 6
+   },
+   {
+    "rank": 10,
+    "player": "Francesco Esposito",
+    "team": "Inter",
+    "goals": 6
+   }
+  ],
+  "assists": [
+   {
+    "rank": 1,
+    "player": "Mattia Zaccagni",
+    "team": "Lazio",
+    "assists": 7
+   },
+   {
+    "rank": 2,
+    "player": "Nicola Zalewski",
+    "team": "Atalanta",
+    "assists": 7
+   },
+   {
+    "rank": 3,
+    "player": "Adrien Rabiot",
+    "team": "Milan",
+    "assists": 6
+   },
+   {
+    "rank": 4,
+    "player": "Wesley",
+    "team": "Roma",
+    "assists": 5
+   },
+   {
+    "rank": 5,
+    "player": "Juan Miranda",
+    "team": "Bologna",
+    "assists": 5
+   },
+   {
+    "rank": 6,
+    "player": "Giorgi Kvernadze",
+    "team": "Frosinone",
+    "assists": 4
+   },
+   {
+    "rank": 7,
+    "player": "Andy Diouf",
+    "team": "Inter",
+    "assists": 4
+   },
+   {
+    "rank": 8,
+    "player": "Nico Paz",
+    "team": "Como 1907",
+    "assists": 4
+   },
+   {
+    "rank": 9,
+    "player": "Yan Couto",
+    "team": "Como 1907",
+    "assists": 4
+   },
+   {
+    "rank": 10,
+    "player": "Paulo Dybala",
+    "team": "Roma",
+    "assists": 4
+   }
+  ],
+  "notes": "Snapshot as of Sat Dec 5, 2026 (America/New_York), during Matchday 14. Standings from OhMyFootball (data: football-data.org, 'Updated December 5, 2026 - Matchday 14'), crawled 2026-12-05 18:12 UTC; it includes the Dec 4 Bologna 1-0 Roma, Dec 5 Monza 2-0 Como and Frosinone 4-1 Inter results, so those clubs have played 14 while the rest of Matchday 14 (Dec 6-7 fixtures) had played 13. Napoli-Lecce (Dec 5, 20:45 CET) had not kicked off at crawl time. All 20 rows validated: points = 3*won + drawn and gd = gf - ga. Scorers/assists top-10 lists as published by Global Sports Archive (same crawl); leaders cross-checked on FBref and xGstats (Zaccagni and Zalewski tied on 7 assists; Malen top scorer on 13). Caveats: several players are tied at the top-10 cutoffs (6 goals, incl. Tijjani Noslin; 4 assists, incl. Diego Moreira, Fares Ghedjemis, Romano Schmid, Tijjani Noslin), so ranks 7-10 among tied players follow GSA's published ordering. Provider assist totals differ slightly between sources (e.g. oddalerts credits Juan Miranda with 6 assists vs 5 on GSA/FBref/xGstats); the majority/GSA figure was used. Official Lega Serie A site (legaseriea.it) was not successfully read, so no official-source confirmation."
+ },
+ "super-lig": {
+  "league": "Süper Lig",
+  "slug": "super-lig",
+  "season": "2026-27",
+  "as_of": "2026-12-05",
+  "sources": [
+   "https://globalsportsarchive.com/en/soccer/competition/trendyol-super-lig-2026-2027/80283",
+   "https://www.sportsmole.co.uk/football/super-lig/table.html",
+   "https://www.topscorersfootball.com/super-lig",
+   "https://www.digiturkweb.net/super-lig-puan-durumu",
+   "https://tr.wikipedia.org/wiki/2026-27_S%C3%BCper_Lig"
+  ],
+  "standings": [
+   {
+    "pos": 1,
+    "team": "Galatasaray",
+    "played": 14,
+    "won": 11,
+    "drawn": 2,
+    "lost": 1,
+    "gf": 33,
+    "ga": 19,
+    "gd": 14,
+    "points": 35
+   },
+   {
+    "pos": 2,
+    "team": "Trabzonspor",
+    "played": 13,
+    "won": 10,
+    "drawn": 1,
+    "lost": 2,
+    "gf": 28,
+    "ga": 8,
+    "gd": 20,
+    "points": 31
+   },
+   {
+    "pos": 3,
+    "team": "Amed SK",
+    "played": 14,
+    "won": 8,
+    "drawn": 3,
+    "lost": 3,
+    "gf": 31,
+    "ga": 19,
+    "gd": 12,
+    "points": 27
+   },
+   {
+    "pos": 4,
+    "team": "Beşiktaş",
+    "played": 13,
+    "won": 8,
+    "drawn": 2,
+    "lost": 3,
+    "gf": 28,
+    "ga": 15,
+    "gd": 13,
+    "points": 26
+   },
+   {
+    "pos": 5,
+    "team": "Fenerbahçe",
+    "played": 14,
+    "won": 7,
+    "drawn": 3,
+    "lost": 4,
+    "gf": 36,
+    "ga": 14,
+    "gd": 22,
+    "points": 24
+   },
+   {
+    "pos": 6,
+    "team": "İstanbul Başakşehir",
+    "played": 14,
+    "won": 7,
+    "drawn": 3,
+    "lost": 4,
+    "gf": 30,
+    "ga": 22,
+    "gd": 8,
+    "points": 24
+   },
+   {
+    "pos": 7,
+    "team": "Kasımpaşa",
+    "played": 13,
+    "won": 6,
+    "drawn": 5,
+    "lost": 2,
+    "gf": 21,
+    "ga": 15,
+    "gd": 6,
+    "points": 23
+   },
+   {
+    "pos": 8,
+    "team": "Kocaelispor",
+    "played": 13,
+    "won": 7,
+    "drawn": 2,
+    "lost": 4,
+    "gf": 16,
+    "ga": 11,
+    "gd": 5,
+    "points": 23
+   },
+   {
+    "pos": 9,
+    "team": "Çaykur Rizespor",
+    "played": 14,
+    "won": 6,
+    "drawn": 2,
+    "lost": 6,
+    "gf": 20,
+    "ga": 21,
+    "gd": -1,
+    "points": 20
+   },
+   {
+    "pos": 10,
+    "team": "Göztepe",
+    "played": 13,
+    "won": 5,
+    "drawn": 3,
+    "lost": 5,
+    "gf": 23,
+    "ga": 20,
+    "gd": 3,
+    "points": 18
+   },
+   {
+    "pos": 11,
+    "team": "Çorum FK",
+    "played": 13,
+    "won": 5,
+    "drawn": 1,
+    "lost": 7,
+    "gf": 23,
+    "ga": 26,
+    "gd": -3,
+    "points": 16
+   },
+   {
+    "pos": 12,
+    "team": "Konyaspor",
+    "played": 14,
+    "won": 4,
+    "drawn": 2,
+    "lost": 8,
+    "gf": 12,
+    "ga": 19,
+    "gd": -7,
+    "points": 14
+   },
+   {
+    "pos": 13,
+    "team": "Gençlerbirliği",
+    "played": 13,
+    "won": 4,
+    "drawn": 2,
+    "lost": 7,
+    "gf": 14,
+    "ga": 24,
+    "gd": -10,
+    "points": 14
+   },
+   {
+    "pos": 14,
+    "team": "Erzurumspor FK",
+    "played": 13,
+    "won": 4,
+    "drawn": 2,
+    "lost": 7,
+    "gf": 10,
+    "ga": 21,
+    "gd": -11,
+    "points": 14
+   },
+   {
+    "pos": 15,
+    "team": "Alanyaspor",
+    "played": 14,
+    "won": 3,
+    "drawn": 4,
+    "lost": 7,
+    "gf": 12,
+    "ga": 23,
+    "gd": -11,
+    "points": 13
+   },
+   {
+    "pos": 16,
+    "team": "Samsunspor",
+    "played": 13,
+    "won": 3,
+    "drawn": 1,
+    "lost": 9,
+    "gf": 15,
+    "ga": 29,
+    "gd": -14,
+    "points": 10
+   },
+   {
+    "pos": 17,
+    "team": "Gaziantep FK",
+    "played": 14,
+    "won": 2,
+    "drawn": 2,
+    "lost": 10,
+    "gf": 10,
+    "ga": 24,
+    "gd": -14,
+    "points": 8
+   },
+   {
+    "pos": 18,
+    "team": "Eyüpspor",
+    "played": 13,
+    "won": 1,
+    "drawn": 0,
+    "lost": 12,
+    "gf": 4,
+    "ga": 36,
+    "gd": -32,
+    "points": 3
+   }
+  ],
+  "scorers": [
+   {
+    "rank": 1,
+    "player": "Gift Orban",
+    "team": "Amed SK",
+    "goals": 12
+   },
+   {
+    "rank": 2,
+    "player": "Dušan Vlahović",
+    "team": "Beşiktaş",
+    "goals": 12
+   },
+   {
+    "rank": 3,
+    "player": "Adrian Benedyczak",
+    "team": "Kasımpaşa",
+    "goals": 9
+   },
+   {
+    "rank": 4,
+    "player": "Eldor Shomurodov",
+    "team": "İstanbul Başakşehir",
+    "goals": 9
+   },
+   {
+    "rank": 5,
+    "player": "Victor Osimhen",
+    "team": "Galatasaray",
+    "goals": 9
+   },
+   {
+    "rank": 6,
+    "player": "Mohamed Salah",
+    "team": "Trabzonspor",
+    "goals": 9
+   },
+   {
+    "rank": 7,
+    "player": "Mason Greenwood",
+    "team": "Fenerbahçe",
+    "goals": 9
+   },
+   {
+    "rank": 8,
+    "player": "Vedat Muriqi",
+    "team": "Fenerbahçe",
+    "goals": 7
+   },
+   {
+    "rank": 9,
+    "player": "Jesús Ramírez",
+    "team": "Çorum FK",
+    "goals": 7
+   },
+   {
+    "rank": 10,
+    "player": "Juan Santos",
+    "team": "Göztepe",
+    "goals": 7
+   }
+  ],
+  "assists": [
+   {
+    "rank": 1,
+    "player": "Ernest Muçi",
+    "team": "Trabzonspor",
+    "assists": 6
+   },
+   {
+    "rank": 2,
+    "player": "Oğuz Aydın",
+    "team": "Fenerbahçe",
+    "assists": 6
+   },
+   {
+    "rank": 3,
+    "player": "Gabriel Sara",
+    "team": "Galatasaray",
+    "assists": 6
+   },
+   {
+    "rank": 4,
+    "player": "Ivan Brnić",
+    "team": "İstanbul Başakşehir",
+    "assists": 6
+   },
+   {
+    "rank": 5,
+    "player": "Kerem Aktürkoğlu",
+    "team": "Fenerbahçe",
+    "assists": 5
+   },
+   {
+    "rank": 6,
+    "player": "İrfan Kahveci",
+    "team": "Fenerbahçe",
+    "assists": 4
+   },
+   {
+    "rank": 7,
+    "player": "Mason Greenwood",
+    "team": "Fenerbahçe",
+    "assists": 4
+   },
+   {
+    "rank": 8,
+    "player": "Gift Orban",
+    "team": "Amed SK",
+    "assists": 4
+   },
+   {
+    "rank": 9,
+    "player": "Leandro Trossard",
+    "team": "Beşiktaş",
+    "assists": 4
+   },
+   {
+    "rank": 10,
+    "player": "Mohamed Salah",
+    "team": "Trabzonspor",
+    "assists": 4
+   }
+  ],
+  "notes": "18 teams. Snapshot includes all three Dec 5, 2026 fixtures (Konyaspor 2-0 Gaziantep FK, Amed SK 1-1 Alanyaspor, İstanbul Başakşehir 2-2 Fenerbahçe), so clubs have played 13 or 14 matches (121 matches total). Standings values are from Global Sports Archive, cross-checked against Sports Mole, DigiturkWeb, Sporkolik and Sportradar; GSA listed the three 14-point clubs (Konyaspor/Gençlerbirliği/Erzurumspor FK) in a different order than every other source, so positions 12-14 follow the consensus order (also the goal-difference order). No points deductions were mentioned by any source consulted. Scorers/assists are GSA's tournament-leader lists, corroborated by topscorersfootball.com (updated Dec 5, 18:56 CET): the four 6-assist leaders and Mason Greenwood's rise to 9 goals match both sources. Several more players are tied on 4 assists beyond the top-10 cut (e.g. Alexandros Kyziridis, Haris Hajradinović, Deniz Türüç per topscorersfootball.com); the top-10 cut follows GSA's ordering. Assist figures vary slightly between providers (e.g. Forepitch lists only two 6-assist players), so assists are the least certain of the three tables."
+ }
+}
