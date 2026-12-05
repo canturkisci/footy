@@ -28,8 +28,9 @@ COMPETITIONS = [
     ("ligue-1",          "Ligue 1",          "#a3d426", "#16260a"),
     ("super-lig",        "Süper Lig",        "#8e2434", "#ffffff"),
 ]
-# crests.json flags this id as wrong (collides with Parma 115) — never render it.
-CREST_EXCLUDE = {"Club Brugge"}
+# Fixture (UCL short) names -> crests.json keys, where they differ.
+CREST_ALIASES = {"Como": "Como 1907", "Lens": "RC Lens", "Lille": "Lille OSC", "Stuttgart": "VfB Stuttgart"}
+CREST_EXCLUDE = set()  # was {"Club Brugge"} — its id 570 verified Dec 5, 2026; exclusion removed
 
 TEMPLATE = r"""<!doctype html>
 <html lang="en">
@@ -278,6 +279,9 @@ def main():
     data = json.loads(fx_path.read_text())
     crests = json.loads((ROOT / "data" / "crests.json").read_text())["teams"]
     crest_map = {t: i for t, i in crests.items() if t not in CREST_EXCLUDE}
+    for short, full in CREST_ALIASES.items():
+        if full in crest_map:
+            crest_map[short] = crest_map[full]
 
     colors = {slug: {"bg": bg, "fg": fg} for slug, _, bg, fg in COMPETITIONS}
     names = {slug: name for slug, name, _, _ in COMPETITIONS}
