@@ -15,6 +15,16 @@ Rules:
 
 Last updated: 2026-12-05
 
+## 🗓️ Staged for later
+
+- **National teams & international competitions** (Cano, Dec 5, 2026 — stage
+  it, don't build yet): extend the page beyond the 7 club competitions with
+  national-team coverage — World Cup 2026, UEFA Euro, Copa América, Nations
+  League, AFCON, World Cup qualifiers. Seed accounts already in the @PES433
+  list and approved above: @FIFAWorldCup, @UEFAEURO, @MilliTakimlar,
+  @TeamTurkiye; also followed: @FrenchTeam, @England, @equipedefrance.
+  Design/scope TBD when Cano green-lights the stage.
+
 ---
 
 ## 🎬 Highlight videos
