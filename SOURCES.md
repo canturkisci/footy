@@ -77,6 +77,9 @@ Last updated: 2026-12-05
 **Cano's dedicated football account: @PES433** (Dec 5, 2026). Its Following list
 is the seed pool for X sources — accounts it follows are candidates for the
 news and highlights categories above, pending review.
+Access: no native X connector exists; access is via the browser session Cano
+signs into himself. Cano offered (Dec 5, 2026) full use of @PES433 including
+posting through that session — post only the exact copy he approves.
 
 <!-- Cano to add: accounts he follows -->
 
