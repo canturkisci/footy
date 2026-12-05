@@ -88,19 +88,26 @@ won't miss him"). Confirmed from the @PES433 Following list (position #1 of
 Seahawks & action". This account is the first X source checked in the daily
 refresh.
 
-Following-list read (Dec 5, 2026): 50 of 145 collected before X stopped
-paginating the list in that session (stalls after @M10 at #50); accounts
-51–145 still unseen. The cloud-browser retry failed outright — x.com returns
-403 for the whole domain from the cloud browsers — so the remaining 95 must
-be read from the phone browser session where Cano signed in. A second phone-
-browser attempt (Dec 5, 2026) stalled at #50 again across three separate
-loads — the wall is consistent, not a one-off. Remaining route: Cano scrolls
-the list in the X app itself, or a later retry. Not blocking: every account
-Cano has named (YanPeronn, MrDavidSkilling, BBC, Bundesliga_EN, club
-officials) is inside the first 50, and CBS Golazo is already captured via
-YouTube.
-Of the 50 seen, most are players, clubs and gaming accounts (junk for news
-purposes, per Cano).
+Following-list read: **complete, 145/145** (Dec 5, 2026). The browser reads
+stalled at #50 (@M10) every time and x.com 403s the cloud browsers, so Cano
+sent a screen-capture video of his own scroll through the X app; accounts
+51–145 were extracted from the frames and the count ties out exactly
+(50 + 95 = 145). The back half is mostly players (~45) and club officials,
+plus gaming (@eFootballMobi, @Konami, @we_konami, @PlayStation). Notable
+finds in 51–145:
+- @FabrizioRomano (already a registry source), @DeadlineDayLive (Transfer
+  News Live — transfer-news aggregator), @goal (GOAL — news + clips),
+  @433 (clips/highlights entertainment), @ChampionsLeague (official UCL),
+  @premierleague (official PL), @LaLiga + @LaLigaEN (official La Liga),
+  @UEFAEURO, @FIFAWorldCup (tournament officials)
+- Club officials multiply: Arsenal, Chelsea, Liverpool, Man City, Spurs,
+  Newcastle, Barcelona, Real Madrid, Bayern, Dortmund, AC Milan and most
+  other PL clubs — all in the club-official pool.
+- **No CBS/Golazo X account is among the 145** — Golazo coverage comes via
+  its YouTube playlist (above).
+- Three handles were partially obscured in the video frames (Real Madrid's
+  French account, Man City's French account, Juventus's English account) —
+  flagged, not guessed; verify before citing them.
 
 **Approved picks (Cano, Dec 5, 2026 — "good choices"):**
 - News: @YanPeronn (top pick), @BBCSport, @Bundesliga_EN, **@MrDavidSkilling**
