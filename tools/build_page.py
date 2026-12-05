@@ -112,6 +112,7 @@ def main():
     leagues = load()
     as_of = sys.argv[1] if len(sys.argv) > 1 else leagues[0]["as_of"]
     nav = "".join(f'<a href="#{d["slug"]}">{esc(d["league"].replace("UEFA ", ""))}</a>' for d in leagues)
+    nav += '<a href="calendar.html">📅 Calendar</a>'
     leaders_line = " · ".join(
         f'{esc(d["league"].replace("UEFA ",""))}: {esc(d["standings"][0]["team"])} ({d["standings"][0]["points"]} pts)'
         for d in leagues)
