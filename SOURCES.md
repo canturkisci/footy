@@ -63,6 +63,7 @@ Last updated: 2026-12-05
 
 | Resource | URL | Notes |
 |---|---|---|
+| r/footballhighlights | https://www.reddit.com/r/footballhighlights | **The GOAT for highlights** (Cano, Dec 5, 2026) — first Reddit stop for highlight videos |
 | r/soccer | https://www.reddit.com/r/soccer | Match threads, post-match threads, discussion |
 | r/ChampionsLeague | https://www.reddit.com/r/ChampionsLeague | UCL discussion |
 
@@ -81,10 +82,19 @@ Access: no native X connector exists; access is via the browser session Cano
 signs into himself. Cano offered (Dec 5, 2026) full use of @PES433 including
 posting through that session — post only the exact copy he approves.
 
-**Cano's top pick for daily updates: YanPeronn** (named Dec 5, 2026 — "you
-won't miss him"). Exact handle/bio to be confirmed from the @PES433 Following
-list read; once confirmed, this account is the first X source checked in the
-daily refresh.
+**Cano's top pick for daily updates: @YanPeronn** (named Dec 5, 2026 — "you
+won't miss him"). Confirmed from the @PES433 Following list (position #1 of
+145): display name "Yan", bio "first 30 @ polymarket | biased toward Spurs,
+Seahawks & action". This account is the first X source checked in the daily
+refresh.
+
+Following-list read (Dec 5, 2026): 50 of 145 collected before X stopped
+paginating the list in that session (stalls after @M10 at #50); accounts
+51–145 still unseen — retry pending. Of the 50 seen, most are players, clubs
+and gaming accounts (junk for news purposes, per Cano); the plausible
+news/highlights candidates among them: @BBCSport, @Bundesliga_EN, @Inter,
+@juventusfc, @atletienglish, @bayer04_en, @FCBayernUS, @HullCity, @90sfootball
+(nostalgia, not news). Full triage once the list completes.
 
 <!-- Cano to add: accounts he follows -->
 
