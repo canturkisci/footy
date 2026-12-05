@@ -109,7 +109,16 @@ purposes, per Cano).
 
 ## 📺 YouTube
 
-<!-- Cano to add: channels he watches — highlights, analysis, club channels -->
+**Cano's picks for highlights (Dec 5, 2026):**
+
+| Channel | Link | Notes |
+|---|---|---|
+| NBC Sports | https://youtu.be/uaApj-2ubIs?si=pj1oimFKu0dga_td (example video, as supplied) | EPL and other highlights — US rightsholder |
+| ESPN FC | https://youtu.be/EWWhyCE_KFk (example video, as supplied) | Highlights + analysis |
+| CBS Sports Golazo | https://youtube.com/playlist?list=PLWvDauQBKnvI&si=PE_YxBXGZHeUbB9K | **UCL highlights playlist — verified Dec 5, 2026:** "2026/27 UEFA Champions League Highlights", 100+ videos: per-match extended highlights + ALL GOALS per matchday. Cano: "for sure" |
+| FOX Soccer | channel URL pending | Named by Cano Dec 5, 2026; message cut off before the link |
+
+<!-- Cano to add: more channels he watches — analysis, club channels -->
 
 ## 🎨 Design references
 
