@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-05T16:17:18-05:00",
+ "generatedAt": "2026-12-06T04:05:20-05:00",
  "season": "2026-27",
  "source": "ESPN public scoreboard endpoints (site.api.espn.com)",
  "competitions": {
@@ -13530,7 +13530,7 @@
    "kickoffUtc": "2026-12-05T19:45Z",
    "date": "2026-12-05",
    "tbd": false,
-   "status": "live",
+   "status": "played",
    "round": null,
    "venue": "Stade Louis II"
   },
@@ -13546,7 +13546,7 @@
    "kickoffUtc": "2026-12-05T19:45Z",
    "date": "2026-12-05",
    "tbd": false,
-   "status": "live",
+   "status": "played",
    "round": null,
    "venue": "Stade Jean Bouin"
   },
@@ -13562,7 +13562,7 @@
    "kickoffUtc": "2026-12-05T19:45Z",
    "date": "2026-12-05",
    "tbd": false,
-   "status": "live",
+   "status": "played",
    "round": null,
    "venue": "Stade Bollaert-Delelis"
   },
@@ -13578,7 +13578,7 @@
    "kickoffUtc": "2026-12-05T19:45Z",
    "date": "2026-12-05",
    "tbd": false,
-   "status": "live",
+   "status": "played",
    "round": null,
    "venue": "Stade de la Meinau"
   },
@@ -13594,7 +13594,7 @@
    "kickoffUtc": "2026-12-05T19:45Z",
    "date": "2026-12-05",
    "tbd": false,
-   "status": "live",
+   "status": "played",
    "round": null,
    "venue": "Stadio Diego Armando Maradona"
   },
@@ -13610,7 +13610,7 @@
    "kickoffUtc": "2026-12-05T20:00Z",
    "date": "2026-12-05",
    "tbd": false,
-   "status": "live",
+   "status": "played",
    "round": null,
    "venue": "Spotify Camp Nou"
   },
@@ -13626,7 +13626,7 @@
    "kickoffUtc": "2026-12-05T20:00Z",
    "date": "2026-12-05",
    "tbd": false,
-   "status": "live",
+   "status": "played",
    "round": null,
    "venue": "Gtech Community Stadium"
   },
