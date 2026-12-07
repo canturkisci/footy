@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-06T04:05:20-05:00",
+ "generatedAt": "2026-12-07T04:02:37-05:00",
  "season": "2026-27",
  "source": "ESPN public scoreboard endpoints (site.api.espn.com)",
  "competitions": {
@@ -13642,7 +13642,7 @@
    "kickoffUtc": "2026-12-06T10:30Z",
    "date": "2026-12-06",
    "tbd": false,
-   "status": "scheduled",
+   "status": "played",
    "round": null,
    "venue": "Erzurum Kazim Karabekir"
   },
@@ -13658,7 +13658,7 @@
    "kickoffUtc": "2026-12-06T11:30Z",
    "date": "2026-12-06",
    "tbd": false,
-   "status": "scheduled",
+   "status": "played",
    "round": null,
    "venue": "Stadio Luigi Ferraris"
   },
@@ -13674,7 +13674,7 @@
    "kickoffUtc": "2026-12-06T13:00Z",
    "date": "2026-12-06",
    "tbd": false,
-   "status": "scheduled",
+   "status": "played",
    "round": null,
    "venue": "El Sadar"
   },
@@ -13690,7 +13690,7 @@
    "kickoffUtc": "2026-12-06T13:00Z",
    "date": "2026-12-06",
    "tbd": false,
-   "status": "scheduled",
+   "status": "played",
    "round": null,
    "venue": "Vodafone Park"
   },
@@ -13706,7 +13706,7 @@
    "kickoffUtc": "2026-12-06T13:00Z",
    "date": "2026-12-06",
    "tbd": false,
-   "status": "scheduled",
+   "status": "played",
    "round": null,
    "venue": "Eryaman Stadium"
   },
@@ -13722,7 +13722,7 @@
    "kickoffUtc": "2026-12-06T14:00Z",
    "date": "2026-12-06",
    "tbd": false,
-   "status": "scheduled",
+   "status": "played",
    "round": null,
    "venue": "Stade de l'Aube"
   },
@@ -13738,7 +13738,7 @@
    "kickoffUtc": "2026-12-06T14:00Z",
    "date": "2026-12-06",
    "tbd": false,
-   "status": "scheduled",
+   "status": "played",
    "round": null,
    "venue": "Hill Dickinson Stadium"
   },
@@ -13754,7 +13754,7 @@
    "kickoffUtc": "2026-12-06T14:00Z",
    "date": "2026-12-06",
    "tbd": false,
-   "status": "scheduled",
+   "status": "played",
    "round": null,
    "venue": "St. James' Park"
   },
@@ -13770,7 +13770,7 @@
    "kickoffUtc": "2026-12-06T14:00Z",
    "date": "2026-12-06",
    "tbd": false,
-   "status": "scheduled",
+   "status": "played",
    "round": null,
    "venue": "Olimpico"
   },
@@ -13786,7 +13786,7 @@
    "kickoffUtc": "2026-12-06T14:30Z",
    "date": "2026-12-06",
    "tbd": false,
-   "status": "scheduled",
+   "status": "played",
    "round": null,
    "venue": "Veltins Arena"
   },
@@ -13802,7 +13802,7 @@
    "kickoffUtc": "2026-12-06T15:15Z",
    "date": "2026-12-06",
    "tbd": false,
-   "status": "scheduled",
+   "status": "played",
    "round": null,
    "venue": "San Mamés"
   },
@@ -13818,7 +13818,7 @@
    "kickoffUtc": "2026-12-06T16:00Z",
    "date": "2026-12-06",
    "tbd": false,
-   "status": "scheduled",
+   "status": "played",
    "round": null,
    "venue": "Papara Park"
   },
@@ -13834,7 +13834,7 @@
    "kickoffUtc": "2026-12-06T16:15Z",
    "date": "2026-12-06",
    "tbd": false,
-   "status": "scheduled",
+   "status": "played",
    "round": null,
    "venue": "Roazhon Park"
   },
@@ -13850,7 +13850,7 @@
    "kickoffUtc": "2026-12-06T16:30Z",
    "date": "2026-12-06",
    "tbd": false,
-   "status": "scheduled",
+   "status": "played",
    "round": null,
    "venue": "URSAPHARM-Arena an der Kaiserlinde"
   },
@@ -13866,7 +13866,7 @@
    "kickoffUtc": "2026-12-06T16:30Z",
    "date": "2026-12-06",
    "tbd": false,
-   "status": "scheduled",
+   "status": "played",
    "round": null,
    "venue": "Tottenham Hotspur Stadium"
   },
@@ -13882,7 +13882,7 @@
    "kickoffUtc": "2026-12-06T17:00Z",
    "date": "2026-12-06",
    "tbd": false,
-   "status": "scheduled",
+   "status": "played",
    "round": null,
    "venue": "Allianz Stadium"
   },
@@ -13898,7 +13898,7 @@
    "kickoffUtc": "2026-12-06T17:30Z",
    "date": "2026-12-06",
    "tbd": false,
-   "status": "scheduled",
+   "status": "played",
    "round": null,
    "venue": "Estadio Coliseum"
   },
@@ -13914,7 +13914,7 @@
    "kickoffUtc": "2026-12-06T19:45Z",
    "date": "2026-12-06",
    "tbd": false,
-   "status": "scheduled",
+   "status": "played",
    "round": null,
    "venue": "Stade Vélodrome"
   },
@@ -13930,7 +13930,7 @@
    "kickoffUtc": "2026-12-06T19:45Z",
    "date": "2026-12-06",
    "tbd": false,
-   "status": "scheduled",
+   "status": "played",
    "round": null,
    "venue": "San Siro"
   },
@@ -13946,7 +13946,7 @@
    "kickoffUtc": "2026-12-06T20:00Z",
    "date": "2026-12-06",
    "tbd": false,
-   "status": "scheduled",
+   "status": "played",
    "round": null,
    "venue": "Riyadh Air Metropolitano"
   },
