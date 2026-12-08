@@ -1,0 +1,3722 @@
+{
+  "champions-league": {
+    "league": "UEFA Champions League",
+    "slug": "champions-league",
+    "season": "2026-27",
+    "as_of": "2026-12-08",
+    "sources": [
+      "https://fbref.com/en/comps/8/Champions-League-Stats.html",
+      "https://www.uefa.com/uefachampionsleague/news/02a9-218f8e669a0a-debba167a199-1000--champions-league-top-scorer-nicolo-tresoldi/",
+      "https://www.uefa.com/uefachampionsleague/news/02ac-22406cc8be03-28f221c9daf2-1000--champions-league-fantasy-football-scout-notes-8-december/",
+      "https://www.fcbarcelona.com/en/football/first-team/news/4620063/rodri-faces-former-club-manchester-city",
+      "https://www.sportsmole.co.uk/football/arsenal/champions-league/preview/arsenal-vs-real-madrid-prediction-team-news-lineups_610692.html",
+      "https://www.sportsmole.co.uk/football/barcelona/champions-league/preview/barcelona-vs-man-city-prediction-team-news-lineups_610623.html",
+      "https://www.sportsmole.co.uk/football/aston-villa/champions-league/preview/aston-villa-vs-psg-prediction-team-news-lineups_610665.html",
+      "https://www.sportbusy.com/standings/uefa-champions-league",
+      "https://www.vegasodds.com/soccer/picks/champions-league-matchday-6-predictions-odds-best-bets/"
+    ],
+    "standings": [
+      {
+        "pos": 1,
+        "team": "Real Madrid",
+        "played": 5,
+        "won": 5,
+        "drawn": 0,
+        "lost": 0,
+        "gf": 18,
+        "ga": 8,
+        "gd": 10,
+        "points": 15
+      },
+      {
+        "pos": 2,
+        "team": "Paris Saint-Germain",
+        "played": 5,
+        "won": 4,
+        "drawn": 1,
+        "lost": 0,
+        "gf": 22,
+        "ga": 7,
+        "gd": 15,
+        "points": 13
+      },
+      {
+        "pos": 3,
+        "team": "Como",
+        "played": 5,
+        "won": 4,
+        "drawn": 0,
+        "lost": 1,
+        "gf": 20,
+        "ga": 6,
+        "gd": 14,
+        "points": 12
+      },
+      {
+        "pos": 4,
+        "team": "Barcelona",
+        "played": 5,
+        "won": 4,
+        "drawn": 0,
+        "lost": 1,
+        "gf": 18,
+        "ga": 7,
+        "gd": 11,
+        "points": 12
+      },
+      {
+        "pos": 5,
+        "team": "Liverpool",
+        "played": 5,
+        "won": 4,
+        "drawn": 0,
+        "lost": 1,
+        "gf": 17,
+        "ga": 10,
+        "gd": 7,
+        "points": 12
+      },
+      {
+        "pos": 6,
+        "team": "Real Betis",
+        "played": 5,
+        "won": 4,
+        "drawn": 0,
+        "lost": 1,
+        "gf": 10,
+        "ga": 6,
+        "gd": 4,
+        "points": 12
+      },
+      {
+        "pos": 7,
+        "team": "Arsenal",
+        "played": 5,
+        "won": 3,
+        "drawn": 2,
+        "lost": 0,
+        "gf": 9,
+        "ga": 4,
+        "gd": 5,
+        "points": 11
+      },
+      {
+        "pos": 8,
+        "team": "Manchester City",
+        "played": 5,
+        "won": 3,
+        "drawn": 1,
+        "lost": 1,
+        "gf": 14,
+        "ga": 9,
+        "gd": 5,
+        "points": 10
+      },
+      {
+        "pos": 9,
+        "team": "Sporting CP",
+        "played": 5,
+        "won": 3,
+        "drawn": 1,
+        "lost": 1,
+        "gf": 10,
+        "ga": 6,
+        "gd": 4,
+        "points": 10
+      },
+      {
+        "pos": 10,
+        "team": "Borussia Dortmund",
+        "played": 5,
+        "won": 3,
+        "drawn": 1,
+        "lost": 1,
+        "gf": 8,
+        "ga": 6,
+        "gd": 2,
+        "points": 10
+      },
+      {
+        "pos": 11,
+        "team": "Aston Villa",
+        "played": 5,
+        "won": 3,
+        "drawn": 0,
+        "lost": 2,
+        "gf": 12,
+        "ga": 7,
+        "gd": 5,
+        "points": 9
+      },
+      {
+        "pos": 12,
+        "team": "Inter",
+        "played": 5,
+        "won": 3,
+        "drawn": 0,
+        "lost": 2,
+        "gf": 10,
+        "ga": 6,
+        "gd": 4,
+        "points": 9
+      },
+      {
+        "pos": 13,
+        "team": "Club Brugge",
+        "played": 5,
+        "won": 3,
+        "drawn": 0,
+        "lost": 2,
+        "gf": 11,
+        "ga": 10,
+        "gd": 1,
+        "points": 9
+      },
+      {
+        "pos": 14,
+        "team": "Galatasaray",
+        "played": 5,
+        "won": 3,
+        "drawn": 0,
+        "lost": 2,
+        "gf": 9,
+        "ga": 9,
+        "gd": 0,
+        "points": 9
+      },
+      {
+        "pos": 15,
+        "team": "Bayern Munich",
+        "played": 5,
+        "won": 2,
+        "drawn": 2,
+        "lost": 1,
+        "gf": 13,
+        "ga": 7,
+        "gd": 6,
+        "points": 8
+      },
+      {
+        "pos": 16,
+        "team": "Fenerbahçe",
+        "played": 5,
+        "won": 2,
+        "drawn": 2,
+        "lost": 1,
+        "gf": 7,
+        "ga": 11,
+        "gd": -4,
+        "points": 8
+      },
+      {
+        "pos": 17,
+        "team": "Stuttgart",
+        "played": 5,
+        "won": 2,
+        "drawn": 1,
+        "lost": 2,
+        "gf": 7,
+        "ga": 6,
+        "gd": 1,
+        "points": 7
+      },
+      {
+        "pos": 18,
+        "team": "Atlético Madrid",
+        "played": 5,
+        "won": 2,
+        "drawn": 1,
+        "lost": 2,
+        "gf": 6,
+        "ga": 5,
+        "gd": 1,
+        "points": 7
+      },
+      {
+        "pos": 19,
+        "team": "Manchester United",
+        "played": 5,
+        "won": 2,
+        "drawn": 1,
+        "lost": 2,
+        "gf": 10,
+        "ga": 10,
+        "gd": 0,
+        "points": 7
+      },
+      {
+        "pos": 20,
+        "team": "Bodø/Glimt",
+        "played": 5,
+        "won": 2,
+        "drawn": 1,
+        "lost": 2,
+        "gf": 5,
+        "ga": 9,
+        "gd": -4,
+        "points": 7
+      },
+      {
+        "pos": 21,
+        "team": "LASK",
+        "played": 5,
+        "won": 2,
+        "drawn": 0,
+        "lost": 3,
+        "gf": 10,
+        "ga": 10,
+        "gd": 0,
+        "points": 6
+      },
+      {
+        "pos": 22,
+        "team": "Porto",
+        "played": 5,
+        "won": 2,
+        "drawn": 0,
+        "lost": 3,
+        "gf": 7,
+        "ga": 7,
+        "gd": 0,
+        "points": 6
+      },
+      {
+        "pos": 23,
+        "team": "RB Leipzig",
+        "played": 5,
+        "won": 2,
+        "drawn": 0,
+        "lost": 3,
+        "gf": 8,
+        "ga": 12,
+        "gd": -4,
+        "points": 6
+      },
+      {
+        "pos": 24,
+        "team": "Villarreal",
+        "played": 5,
+        "won": 2,
+        "drawn": 0,
+        "lost": 3,
+        "gf": 9,
+        "ga": 14,
+        "gd": -5,
+        "points": 6
+      },
+      {
+        "pos": 25,
+        "team": "Roma",
+        "played": 5,
+        "won": 1,
+        "drawn": 2,
+        "lost": 2,
+        "gf": 12,
+        "ga": 10,
+        "gd": 2,
+        "points": 5
+      },
+      {
+        "pos": 26,
+        "team": "Shakhtar Donetsk",
+        "played": 5,
+        "won": 1,
+        "drawn": 1,
+        "lost": 3,
+        "gf": 4,
+        "ga": 5,
+        "gd": -1,
+        "points": 4
+      },
+      {
+        "pos": 27,
+        "team": "Viking",
+        "played": 5,
+        "won": 1,
+        "drawn": 1,
+        "lost": 3,
+        "gf": 9,
+        "ga": 12,
+        "gd": -3,
+        "points": 4
+      },
+      {
+        "pos": 28,
+        "team": "Napoli",
+        "played": 5,
+        "won": 1,
+        "drawn": 1,
+        "lost": 3,
+        "gf": 8,
+        "ga": 13,
+        "gd": -5,
+        "points": 4
+      },
+      {
+        "pos": 29,
+        "team": "Lille",
+        "played": 5,
+        "won": 1,
+        "drawn": 1,
+        "lost": 3,
+        "gf": 6,
+        "ga": 11,
+        "gd": -5,
+        "points": 4
+      },
+      {
+        "pos": 30,
+        "team": "PSV Eindhoven",
+        "played": 5,
+        "won": 1,
+        "drawn": 1,
+        "lost": 3,
+        "gf": 4,
+        "ga": 9,
+        "gd": -5,
+        "points": 4
+      },
+      {
+        "pos": 31,
+        "team": "AEK Athens",
+        "played": 5,
+        "won": 1,
+        "drawn": 0,
+        "lost": 4,
+        "gf": 5,
+        "ga": 12,
+        "gd": -7,
+        "points": 3
+      },
+      {
+        "pos": 32,
+        "team": "Feyenoord",
+        "played": 5,
+        "won": 1,
+        "drawn": 0,
+        "lost": 4,
+        "gf": 4,
+        "ga": 12,
+        "gd": -8,
+        "points": 3
+      },
+      {
+        "pos": 33,
+        "team": "Sabah",
+        "played": 5,
+        "won": 1,
+        "drawn": 0,
+        "lost": 4,
+        "gf": 5,
+        "ga": 14,
+        "gd": -9,
+        "points": 3
+      },
+      {
+        "pos": 34,
+        "team": "Lens",
+        "played": 5,
+        "won": 1,
+        "drawn": 0,
+        "lost": 4,
+        "gf": 5,
+        "ga": 19,
+        "gd": -14,
+        "points": 3
+      },
+      {
+        "pos": 35,
+        "team": "Slavia Prague",
+        "played": 5,
+        "won": 0,
+        "drawn": 1,
+        "lost": 4,
+        "gf": 5,
+        "ga": 10,
+        "gd": -5,
+        "points": 1
+      },
+      {
+        "pos": 36,
+        "team": "Slovan Bratislava",
+        "played": 5,
+        "won": 0,
+        "drawn": 0,
+        "lost": 5,
+        "gf": 1,
+        "ga": 19,
+        "gd": -18,
+        "points": 0
+      }
+    ],
+    "scorers": [
+      {
+        "rank": 1,
+        "player": "Anastasios Douvikas",
+        "team": "Como",
+        "goals": 6
+      },
+      {
+        "rank": 2,
+        "player": "Luis Suárez",
+        "team": "Sporting CP",
+        "goals": 6
+      },
+      {
+        "rank": 3,
+        "player": "Kylian Mbappé",
+        "team": "Real Madrid",
+        "goals": 6
+      },
+      {
+        "rank": 4,
+        "player": "Donyell Malen",
+        "team": "Roma",
+        "goals": 5
+      },
+      {
+        "rank": 5,
+        "player": "Erling Haaland",
+        "team": "Manchester City",
+        "goals": 5
+      },
+      {
+        "rank": 6,
+        "player": "Nicolò Tresoldi",
+        "team": "Club Brugge",
+        "goals": 5
+      },
+      {
+        "rank": 7,
+        "player": "Ousmane Dembélé",
+        "team": "Paris Saint-Germain",
+        "goals": 4
+      },
+      {
+        "rank": 8,
+        "player": "Harry Kane",
+        "team": "Bayern Munich",
+        "goals": 4
+      },
+      {
+        "rank": 9,
+        "player": "Bruno Fernandes",
+        "team": "Manchester United",
+        "goals": 4
+      },
+      {
+        "rank": 10,
+        "player": "Fabián Ruiz",
+        "team": "Paris Saint-Germain",
+        "goals": 4
+      }
+    ],
+    "assists": [
+      {
+        "rank": 1,
+        "player": "Arda Güler",
+        "team": "Real Madrid",
+        "assists": 5
+      },
+      {
+        "rank": 2,
+        "player": "Nico Paz",
+        "team": "Como",
+        "assists": 5
+      },
+      {
+        "rank": 3,
+        "player": "Lamine Yamal",
+        "team": "Barcelona",
+        "assists": 4
+      },
+      {
+        "rank": 4,
+        "player": "Brahim Díaz",
+        "team": "Real Madrid",
+        "assists": 4
+      },
+      {
+        "rank": 5,
+        "player": "Donyell Malen",
+        "team": "Roma",
+        "assists": 3
+      },
+      {
+        "rank": 6,
+        "player": "Ousmane Dembélé",
+        "team": "Paris Saint-Germain",
+        "assists": 3
+      },
+      {
+        "rank": 7,
+        "player": "Harry Kane",
+        "team": "Bayern Munich",
+        "assists": 3
+      },
+      {
+        "rank": 8,
+        "player": "Zlatko Tripić",
+        "team": "Viking",
+        "assists": 3
+      },
+      {
+        "rank": 9,
+        "player": "Carlos Forbs",
+        "team": "Club Brugge",
+        "assists": 3
+      },
+      {
+        "rank": 10,
+        "player": "João Neves",
+        "team": "Paris Saint-Germain",
+        "assists": 3
+      }
+    ],
+    "notes": "After Matchday 5 (played 24-25 Nov 2026); all 36 teams have played 5. No UCL match was played 26 Nov-7 Dec, so the table, scorers and assists are unchanged from the Dec 7 edition and were re-verified live for this snapshot (FBref full 36-team table crawled 08:59 UTC Dec 8, i.e. 03:59 ET; cross-checked against Sportradar, Squawka, Flashscore, myKhel and football-uefa.com - all agree). Snapshot as of 04:00 ET Tue 8 Dec 2026; Matchday 6 starts later today (first kick-offs 12:45 ET) so no MD6 result is included. Scorers: UEFA.com official ranking (updated 25 Nov) has Douvikas, Luis Suarez and Mbappe tied at 6 (UEFA shared rank 1) and Tresoldi, Haaland, Malen tied at 5 (shared rank 4); sequential ranks used here. Eight players have 4 goals, so ranks 7-10 are a subset of that tie group (also on 4: Raphinha, Ermedin Demirovic, Serhou Guirassy, Aleksey Batrakov - all confirmed via FBref top-team-scorer lines). Assists: per UEFA.com official stats, Arda Guler and Nico Paz are tied at 5 (UEFA shared rank 1), Yamal and Brahim Diaz tied at 4; UEFA's top-6 widget shows Dibango and Ngumoha at 3 (shared rank 5) and truncates there, so ranks 5-10 are a subset of the large 3-assist tie group (at least 14 players on 3, incl. Ayoze Perez, Nkunku, Soule, Kane, Dembele, Tripic, Forbs, Malen, Joao Neves). CONFLICT FLAG: FotMob-derived sources (StatMuse, TheFootballTube) credit Guler with 4 assists, not 5, and Malen, Forbs and Joao Neves with 2, not 3; PerformanceOdds and GolVolt credit Malen with 3. TheFootballTube's list also mixes in qualifying-round players (e.g. Sabah, KI Klaksvik), so it is not league-phase-only and was not used. UEFA's figures are used, as primary source. Some secondary lists (e.g. Vavel) mix in qualifying-round stats; those were excluded - all figures here are league phase only.",
+    "news": [
+      {
+        "date": "2026-12-07",
+        "headline": "Rodri faces former club Manchester City",
+        "source": "FC Barcelona",
+        "url": "https://www.fcbarcelona.com/en/football/first-team/news/4620063/rodri-faces-former-club-manchester-city"
+      },
+      {
+        "date": "2026-12-07",
+        "headline": "Champions League Fantasy Football: Scout notes 8 December",
+        "source": "UEFA.com",
+        "url": "https://www.uefa.com/uefachampionsleague/news/02ac-22406cc8be03-28f221c9daf2-1000--champions-league-fantasy-football-scout-notes-8-december/"
+      },
+      {
+        "date": "2026-12-07",
+        "headline": "Preview: Arsenal vs Real Madrid - prediction, team news, lineups",
+        "source": "Sports Mole",
+        "url": "https://www.sportsmole.co.uk/football/arsenal/champions-league/preview/arsenal-vs-real-madrid-prediction-team-news-lineups_610692.html"
+      },
+      {
+        "date": "2026-12-06",
+        "headline": "Preview: Barcelona vs Manchester City - prediction, team news, lineups",
+        "source": "Sports Mole",
+        "url": "https://www.sportsmole.co.uk/football/barcelona/champions-league/preview/barcelona-vs-man-city-prediction-team-news-lineups_610623.html"
+      },
+      {
+        "date": "2026-12-06",
+        "headline": "Preview: Aston Villa vs Paris Saint-Germain - prediction, team news, lineups",
+        "source": "Sports Mole",
+        "url": "https://www.sportsmole.co.uk/football/aston-villa/champions-league/preview/aston-villa-vs-psg-prediction-team-news-lineups_610665.html"
+      }
+    ],
+    "fixtures": [
+      {
+        "date": "2026-12-08",
+        "time_et": "12:45",
+        "home": "Viking",
+        "away": "Feyenoord",
+        "venue": "Viking Stadion"
+      },
+      {
+        "date": "2026-12-08",
+        "time_et": "12:45",
+        "home": "Villarreal",
+        "away": "Sabah",
+        "venue": "Estadio de la Cerámica"
+      },
+      {
+        "date": "2026-12-08",
+        "time_et": "15:00",
+        "home": "AEK Athens",
+        "away": "Galatasaray",
+        "venue": "OPAP Arena"
+      },
+      {
+        "date": "2026-12-08",
+        "time_et": "15:00",
+        "home": "Roma",
+        "away": "Sporting CP",
+        "venue": "Stadio Olimpico"
+      },
+      {
+        "date": "2026-12-08",
+        "time_et": "15:00",
+        "home": "Aston Villa",
+        "away": "Paris Saint-Germain",
+        "venue": "Villa Park"
+      },
+      {
+        "date": "2026-12-08",
+        "time_et": "15:00",
+        "home": "Bayern Munich",
+        "away": "Slavia Prague",
+        "venue": "Allianz Arena"
+      },
+      {
+        "date": "2026-12-08",
+        "time_et": "15:00",
+        "home": "Barcelona",
+        "away": "Manchester City",
+        "venue": "Camp Nou"
+      },
+      {
+        "date": "2026-12-08",
+        "time_et": "15:00",
+        "home": "Manchester United",
+        "away": "RB Leipzig",
+        "venue": "Old Trafford"
+      },
+      {
+        "date": "2026-12-08",
+        "time_et": "15:00",
+        "home": "Napoli",
+        "away": "Club Brugge",
+        "venue": "Stadio Diego Armando Maradona"
+      },
+      {
+        "date": "2026-12-09",
+        "time_et": "12:45",
+        "home": "Real Betis",
+        "away": "Como",
+        "venue": "Estadio de La Cartuja"
+      }
+    ],
+    "fixtures_note": "Matchday 6 (league phase), Tue 8 - Wed 9 Dec 2026: 18 matches in total, the 10 soonest in date order are listed. Kick-off times are ET as published (12:45 and 15:00 ET slots); the full 18-match list was cross-checked against UEFA.com scout notes (18:45/21:00 CET), Sportradar, SportBusy and VegasOdds - all agree. Note: the Dec 7 edition listed the same 10 fixtures; MD6 had not started at snapshot time (first kick-off 12:45 ET today).",
+    "highlights": [
+      {
+        "match": "Matchday 5 - all 18 matches (goals compilation)",
+        "title": "EVERY Champions League Goal From Matchday 5 | Highlights",
+        "source": "UEFA (YouTube)",
+        "url": "https://www.youtube.com/watch?v=uJUN2WCrxuU"
+      },
+      {
+        "match": "Matchday 5 - Tuesday 24 Nov, 9 matches (incl. Real Madrid 5-1 PSV Eindhoven)",
+        "title": "Champions League highlights and round-up: Real Madrid stay perfect, Galatasaray and Como win again",
+        "source": "UEFA.com",
+        "url": "https://www.uefa.com/uefachampionsleague/news/02ab-222684fc8e44-2b1a32c90a7a-1000/"
+      },
+      {
+        "match": "Matchday 5 - all matches (highlights playlist)",
+        "title": "2026/27 UCL MATCHDAY 5 HIGHLIGHTS",
+        "source": "UEFA.tv",
+        "url": "https://www.uefa.tv/playlist/40699"
+      },
+      {
+        "match": "Matchday 5 - best moments",
+        "title": "Champions League Priceless Moments: Matchday 5",
+        "source": "UEFA.com",
+        "url": "https://www.uefa.com/uefachampionsleague/video/0293-1c73a562ecb1-814074546a10-1000--champions-league-priceless-moments-matchday-5/"
+      },
+      {
+        "match": "Matchday 5 - Tuesday 24 Nov, 9 matches",
+        "title": "UCL ACTION AT ITS BEST! | FULL UEFA Champions League 2026/27 League Phase Highlights",
+        "source": "TNT Sports (YouTube)",
+        "url": "https://www.youtube.com/watch?v=8O_SxKlsbbE"
+      }
+    ],
+    "sections_note": "News refreshed 2026-12-08 (5 items, Dec 6-7; three Matchday 6 previews, FC Barcelona on Rodri facing his former club, and UEFA's Fantasy scout notes). Fixtures: Matchday 6 has 18 matches, so only the 10 soonest are listed; kick-off times are ET as published (not converted ad hoc). Venue naming varies slightly by source (e.g. Viking's ground listed as both Viking Stadion and Lyse Arena; AEK's as OPAP Arena / AEK Arena / Allywn Arena) - the most commonly listed name is used. Highlights: 5 verified links, all Matchday 5 (24-25 Nov). No UCL match has been played since, so these remain the most recent highlights. UEFA's per-match highlight videos are embedded inside UEFA.com round-up/match pages and did not expose standalone per-match URLs in the fetched text, so the highlights are the official UEFA goals compilation, the UEFA.com round-up article, the UEFA.tv Matchday 5 playlist, UEFA.com's Priceless Moments video and TNT Sports' Tuesday round-up rather than per-match videos; unofficial YouTube uploads were excluded."
+  },
+  "premier-league": {
+    "as_of": "2026-12-08",
+    "assists": [
+      {
+        "assists": 6,
+        "player": "Declan Rice",
+        "rank": 1,
+        "team": "Arsenal"
+      },
+      {
+        "assists": 5,
+        "player": "Florian Wirtz",
+        "rank": 2,
+        "team": "Liverpool"
+      },
+      {
+        "assists": 5,
+        "player": "Evanilson",
+        "rank": 3,
+        "team": "AFC Bournemouth"
+      },
+      {
+        "assists": 4,
+        "player": "Johan Manzambi",
+        "rank": 4,
+        "team": "Aston Villa"
+      },
+      {
+        "assists": 4,
+        "player": "Jaidon Anthony",
+        "rank": 5,
+        "team": "Brentford"
+      },
+      {
+        "assists": 4,
+        "player": "Bradley Barcola",
+        "rank": 6,
+        "team": "Liverpool"
+      },
+      {
+        "assists": 4,
+        "player": "Andrew Robertson",
+        "rank": 7,
+        "team": "Tottenham Hotspur"
+      },
+      {
+        "assists": 4,
+        "player": "Josko Gvardiol",
+        "rank": 8,
+        "team": "Manchester City"
+      },
+      {
+        "assists": 4,
+        "player": "Iliman Ndiaye",
+        "rank": 9,
+        "team": "Manchester City"
+      },
+      {
+        "assists": 4,
+        "player": "John McGinn",
+        "rank": 10,
+        "team": "Aston Villa"
+      }
+    ],
+    "fixtures": [
+      {
+        "away": "Brentford",
+        "date": "2026-12-12",
+        "home": "Fulham",
+        "time_et": "10:00",
+        "venue": "Craven Cottage"
+      },
+      {
+        "away": "Newcastle United",
+        "date": "2026-12-12",
+        "home": "Ipswich Town",
+        "time_et": "10:00",
+        "venue": "Portman Road"
+      },
+      {
+        "away": "Leeds United",
+        "date": "2026-12-12",
+        "home": "Liverpool",
+        "time_et": "10:00",
+        "venue": "Anfield"
+      },
+      {
+        "away": "Chelsea",
+        "date": "2026-12-12",
+        "home": "Manchester City",
+        "time_et": "12:30",
+        "venue": "Etihad Stadium"
+      },
+      {
+        "away": "AFC Bournemouth",
+        "date": "2026-12-13",
+        "home": "Arsenal",
+        "time_et": "09:00",
+        "venue": "Emirates Stadium"
+      },
+      {
+        "away": "Everton",
+        "date": "2026-12-13",
+        "home": "Brighton & Hove Albion",
+        "time_et": "09:00",
+        "venue": "American Express Stadium"
+      },
+      {
+        "away": "Nottingham Forest",
+        "date": "2026-12-13",
+        "home": "Sunderland",
+        "time_et": "09:00",
+        "venue": "Stadium of Light"
+      },
+      {
+        "away": "Aston Villa",
+        "date": "2026-12-13",
+        "home": "Coventry City",
+        "time_et": "11:30",
+        "venue": "Coventry Building Society Arena"
+      },
+      {
+        "away": "Manchester United",
+        "date": "2026-12-13",
+        "home": "Crystal Palace",
+        "time_et": "14:00",
+        "venue": "Selhurst Park"
+      },
+      {
+        "away": "Tottenham Hotspur",
+        "date": "2026-12-14",
+        "home": "Hull City",
+        "time_et": "15:00",
+        "venue": "MKM Stadium"
+      }
+    ],
+    "fixtures_note": "Matchweek 15 in full (12-14 Dec 2026); kickoff times (ET) per NBC Sports' 2026-27 schedule page, cross-checked against premierleague.com, VAVEL and LiveScore (GMT times converted: GMT = ET + 5h); venues per SuperSport's fixture listing. Hull City v Tottenham Hotspur is the Monday-night closer (20:00 GMT / 15:00 ET).",
+    "highlights": [
+      {
+        "match": "Tottenham Hotspur 1–1 Arsenal",
+        "source": "NBC Sports",
+        "title": "Extended HLs: Tottenham v. Arsenal Matchweek 14",
+        "url": "https://www.nbcsports.com/watch/watch/premier-league/extended-highlights-tottenham-hotspur-1-arsenal-1-matchweek-14"
+      },
+      {
+        "match": "Newcastle United 0–1 Sunderland",
+        "source": "NBC Sports",
+        "title": "Extended HLs: Newcastle v. Sunderland Matchweek 14",
+        "url": "https://www.nbcsports.com/watch/watch/premier-league/extended-highlights-newcastle-united-0-sunderland-1-matchweek-14"
+      },
+      {
+        "match": "Everton 2–2 Fulham",
+        "source": "NBC Sports",
+        "title": "Extended HLs: Everton v. Fulham Matchweek 14",
+        "url": "https://www.nbcsports.com/watch/watch/premier-league/extended-highlights-everton-2-fulham-2-matchweek-14"
+      },
+      {
+        "match": "Manchester United 3–1 Coventry City",
+        "source": "NBC Sports",
+        "title": "Extended HLs: Man United v. Coventry Matchweek 14",
+        "url": "https://www.nbcsports.com/watch/watch/premier-league/extended-highlights-manchester-united-3-coventry-city-1-matchweek-14"
+      },
+      {
+        "match": "Matchweek 14 — all goals",
+        "source": "NBC Sports",
+        "title": "Every Premier League goal from Matchweek 14",
+        "url": "https://www.nbcsports.com/watch/watch/premier-league/every-premier-league-goal-from-matchweek-14-2026-27"
+      }
+    ],
+    "league": "Premier League",
+    "news": [
+      {
+        "date": "2026-12-07",
+        "headline": "Mikel Arteta defends Arsenal's five-match winless run after draw with Tottenham",
+        "source": "PA Media (via Newsquest)",
+        "url": "https://martini-auth.newsquest.co.uk/sport/national/26793215.mikel-arteta-defends-arsenals-five-match-winless-run-draw-tottenham/"
+      },
+      {
+        "date": "2026-12-07",
+        "headline": "Premier League publishes full 958-page ruling that found Manchester City guilty",
+        "source": "Associated Press (via theScore)",
+        "url": "https://www.thescore.com/epl/news/3677064"
+      },
+      {
+        "date": "2026-12-07",
+        "headline": "Arsenal: Four draws, zero panic - why Man City, Liverpool and Brighton are failing to capitalise on Premier League slump",
+        "source": "Sports Mole",
+        "url": "https://www.sportsmole.co.uk/football/arsenal/title-race/feature/flawed-faltering-yet-still-favourites-why-nobody-can-catch-arsenal_610722.html"
+      },
+      {
+        "date": "2026-12-06",
+        "headline": "Gabriel equaliser earns Arsenal derby draw at Tottenham",
+        "source": "Reuters",
+        "url": "https://www.reuters.com/sports/soccer/gabriel-equaliser-earns-arsenal-derby-draw-tottenham-2026-12-06/"
+      },
+      {
+        "date": "2026-12-06",
+        "headline": "Sunderland maintain dominance of Newcastle to claim vital win",
+        "source": "Reuters",
+        "url": "https://www.reuters.com/sports/soccer/sunderland-maintain-dominance-newcastle-claim-vital-win-2026-12-06/"
+      }
+    ],
+    "notes": "Matchweek 14 snapshot as of Dec 8, 2026 (04:00 ET): 140 matches played; all 10 MW14 fixtures complete (last played Dec 6); no Premier League matches were played Dec 7, so the table is unchanged from the Dec 7 edition. Arsenal lead on 31 points, four clear of Manchester City; Arsenal have now drawn four straight league games. Standings from TheStatsAPI (updated Dec 8, 2026 08:51 UTC), cross-checked against NBC, swisherpost and Tippwise. Scorers: the top-10 cut changes from yesterday — Joao Pedro (5 goals, 521 min) replaces Rayan Cherki at #10 on plstats' fewest-minutes ordering among the four players on 5 goals (Joao Pedro, Cherki, Bruno Fernandes, Morgan Rogers). PROVIDER DISAGREEMENT — scorers: NBC's scoring-leaders page credits Evanilson with 5 goals, but premierleague.com's official Golden Boot page, FotMob, Opta Analyst and StatMuse all credit 6; followed plstats/official (6). Assists: ten players sit on 4 assists; plstats' minutes ordering fills ranks 4-10 with Manzambi, Anthony, Barcola, Robertson, Gvardiol, Ndiaye and McGinn, while other orderings swap in Bruno Fernandes, Morgan Gibbs-White and Pascal Gross. Followed plstats (fresh Dec 8 crawl). No matches in progress at snapshot time.",
+    "scorers": [
+      {
+        "goals": 12,
+        "player": "Erling Haaland",
+        "rank": 1,
+        "team": "Manchester City"
+      },
+      {
+        "goals": 8,
+        "player": "Dominic Calvert-Lewin",
+        "rank": 2,
+        "team": "Leeds United"
+      },
+      {
+        "goals": 7,
+        "player": "Alexander Isak",
+        "rank": 3,
+        "team": "Liverpool"
+      },
+      {
+        "goals": 7,
+        "player": "Thierno Barry",
+        "rank": 4,
+        "team": "Everton"
+      },
+      {
+        "goals": 6,
+        "player": "Nicolas Jackson",
+        "rank": 5,
+        "team": "Aston Villa"
+      },
+      {
+        "goals": 6,
+        "player": "Marcus Tavernier",
+        "rank": 6,
+        "team": "AFC Bournemouth"
+      },
+      {
+        "goals": 6,
+        "player": "Oliver McBurnie",
+        "rank": 7,
+        "team": "Hull City"
+      },
+      {
+        "goals": 6,
+        "player": "Evanilson",
+        "rank": 8,
+        "team": "AFC Bournemouth"
+      },
+      {
+        "goals": 6,
+        "player": "Harvey Barnes",
+        "rank": 9,
+        "team": "Newcastle United"
+      },
+      {
+        "goals": 5,
+        "player": "Joao Pedro",
+        "rank": 10,
+        "team": "Chelsea"
+      }
+    ],
+    "season": "2026-27",
+    "sections_note": "News (5), fixtures (MW15, 10) and highlights (5) added as of Dec 8, 2026. News leads with Dec 7 reaction — Arteta's defiant response to the derby draw and the Premier League's publication of the full 958-page Manchester City ruling — plus the Dec 6 Reuters derby reports. Highlights are NBC Sports (US rightsholder) extended highlights for four MW14 games, including Manchester United's 3-1 win over Coventry, plus the all-goals Matchweek 14 reel, each verified from search results. No Premier League matches were played Dec 7, so standings, scorers and assists are unchanged from the Dec 7 edition except the #10 scorer slot (Joao Pedro replaces Cherki).",
+    "slug": "premier-league",
+    "sources": [
+      "https://www.thestatsapi.com/football/league/premier-league/standings",
+      "https://plstats.uk/stats/top-scorers/",
+      "https://plstats.uk/stats/assists/",
+      "https://www.nbcsports.com/soccer/news/premier-league-2026-27-scoring-leaders-the-race-for-the-golden-boot-begins",
+      "https://www.nbcsports.com/soccer/news/premier-league-schedule-for-2026-27-season-released",
+      "https://www.premierleague.com/en/news/4737300/premier-league-top-scorers-golden-boot-race-2026-27/",
+      "https://martini-auth.newsquest.co.uk/sport/national/26793215.mikel-arteta-defends-arsenals-five-match-winless-run-draw-tottenham/",
+      "https://www.thescore.com/epl/news/3677064",
+      "https://www.sportsmole.co.uk/football/arsenal/title-race/feature/flawed-faltering-yet-still-favourites-why-nobody-can-catch-arsenal_610722.html",
+      "https://www.reuters.com/sports/soccer/gabriel-equaliser-earns-arsenal-derby-draw-tottenham-2026-12-06/",
+      "https://www.reuters.com/sports/soccer/sunderland-maintain-dominance-newcastle-claim-vital-win-2026-12-06/"
+    ],
+    "standings": [
+      {
+        "drawn": 4,
+        "ga": 11,
+        "gd": 10,
+        "gf": 21,
+        "lost": 1,
+        "played": 14,
+        "points": 31,
+        "pos": 1,
+        "team": "Arsenal",
+        "won": 9
+      },
+      {
+        "drawn": 3,
+        "ga": 17,
+        "gd": 10,
+        "gf": 27,
+        "lost": 3,
+        "played": 14,
+        "points": 27,
+        "pos": 2,
+        "team": "Manchester City",
+        "won": 8
+      },
+      {
+        "drawn": 4,
+        "ga": 15,
+        "gd": 6,
+        "gf": 21,
+        "lost": 3,
+        "played": 14,
+        "points": 25,
+        "pos": 3,
+        "team": "Liverpool",
+        "won": 7
+      },
+      {
+        "drawn": 3,
+        "ga": 10,
+        "gd": 16,
+        "gf": 26,
+        "lost": 4,
+        "played": 14,
+        "points": 24,
+        "pos": 4,
+        "team": "Brighton & Hove Albion",
+        "won": 7
+      },
+      {
+        "drawn": 5,
+        "ga": 12,
+        "gd": 7,
+        "gf": 19,
+        "lost": 3,
+        "played": 14,
+        "points": 23,
+        "pos": 5,
+        "team": "Leeds United",
+        "won": 6
+      },
+      {
+        "drawn": 7,
+        "ga": 13,
+        "gd": 13,
+        "gf": 26,
+        "lost": 2,
+        "played": 14,
+        "points": 22,
+        "pos": 6,
+        "team": "Brentford",
+        "won": 5
+      },
+      {
+        "drawn": 1,
+        "ga": 24,
+        "gd": 3,
+        "gf": 27,
+        "lost": 6,
+        "played": 14,
+        "points": 22,
+        "pos": 7,
+        "team": "Chelsea",
+        "won": 7
+      },
+      {
+        "drawn": 4,
+        "ga": 17,
+        "gd": 3,
+        "gf": 20,
+        "lost": 4,
+        "played": 14,
+        "points": 22,
+        "pos": 8,
+        "team": "AFC Bournemouth",
+        "won": 6
+      },
+      {
+        "drawn": 6,
+        "ga": 14,
+        "gd": 5,
+        "gf": 19,
+        "lost": 3,
+        "played": 14,
+        "points": 21,
+        "pos": 9,
+        "team": "Hull City",
+        "won": 5
+      },
+      {
+        "drawn": 5,
+        "ga": 13,
+        "gd": 3,
+        "gf": 16,
+        "lost": 4,
+        "played": 14,
+        "points": 20,
+        "pos": 10,
+        "team": "Tottenham Hotspur",
+        "won": 5
+      },
+      {
+        "drawn": 7,
+        "ga": 23,
+        "gd": -2,
+        "gf": 21,
+        "lost": 3,
+        "played": 14,
+        "points": 19,
+        "pos": 11,
+        "team": "Aston Villa",
+        "won": 4
+      },
+      {
+        "drawn": 4,
+        "ga": 20,
+        "gd": -2,
+        "gf": 18,
+        "lost": 5,
+        "played": 14,
+        "points": 19,
+        "pos": 12,
+        "team": "Newcastle United",
+        "won": 5
+      },
+      {
+        "drawn": 6,
+        "ga": 19,
+        "gd": -3,
+        "gf": 16,
+        "lost": 4,
+        "played": 14,
+        "points": 18,
+        "pos": 13,
+        "team": "Everton",
+        "won": 4
+      },
+      {
+        "drawn": 0,
+        "ga": 27,
+        "gd": -11,
+        "gf": 16,
+        "lost": 9,
+        "played": 14,
+        "points": 15,
+        "pos": 14,
+        "team": "Coventry City",
+        "won": 5
+      },
+      {
+        "drawn": 5,
+        "ga": 18,
+        "gd": -5,
+        "gf": 13,
+        "lost": 6,
+        "played": 14,
+        "points": 14,
+        "pos": 15,
+        "team": "Nottingham Forest",
+        "won": 3
+      },
+      {
+        "drawn": 7,
+        "ga": 18,
+        "gd": -3,
+        "gf": 15,
+        "lost": 5,
+        "played": 14,
+        "points": 13,
+        "pos": 16,
+        "team": "Fulham",
+        "won": 2
+      },
+      {
+        "drawn": 3,
+        "ga": 28,
+        "gd": -10,
+        "gf": 18,
+        "lost": 8,
+        "played": 14,
+        "points": 12,
+        "pos": 17,
+        "team": "Ipswich Town",
+        "won": 3
+      },
+      {
+        "drawn": 3,
+        "ga": 21,
+        "gd": -11,
+        "gf": 10,
+        "lost": 8,
+        "played": 14,
+        "points": 12,
+        "pos": 18,
+        "team": "Sunderland",
+        "won": 3
+      },
+      {
+        "drawn": 5,
+        "ga": 30,
+        "gd": -12,
+        "gf": 18,
+        "lost": 7,
+        "played": 14,
+        "points": 11,
+        "pos": 19,
+        "team": "Manchester United",
+        "won": 2
+      },
+      {
+        "drawn": 2,
+        "ga": 35,
+        "gd": -17,
+        "gf": 18,
+        "lost": 10,
+        "played": 14,
+        "points": 8,
+        "pos": 20,
+        "team": "Crystal Palace",
+        "won": 2
+      }
+    ]
+  },
+  "la-liga": {
+    "as_of": "2026-12-08",
+    "assists": [
+      {
+        "assists": 11,
+        "player": "Lamine Yamal",
+        "rank": 1,
+        "team": "Barcelona"
+      },
+      {
+        "assists": 7,
+        "player": "Javi Hernández",
+        "rank": 2,
+        "team": "Espanyol"
+      },
+      {
+        "assists": 6,
+        "player": "Arda Güler",
+        "rank": 3,
+        "team": "Real Madrid"
+      },
+      {
+        "assists": 6,
+        "player": "Julián Álvarez",
+        "rank": 4,
+        "team": "Atlético Madrid"
+      },
+      {
+        "assists": 6,
+        "player": "Fermín López",
+        "rank": 5,
+        "team": "Barcelona"
+      },
+      {
+        "assists": 6,
+        "player": "Alberto Moleiro",
+        "rank": 6,
+        "team": "Villarreal"
+      },
+      {
+        "assists": 5,
+        "player": "Mariano Díaz",
+        "rank": 7,
+        "team": "Alavés"
+      },
+      {
+        "assists": 5,
+        "player": "Javi Guerra",
+        "rank": 8,
+        "team": "Valencia"
+      },
+      {
+        "assists": 5,
+        "player": "Mikel Oyarzabal",
+        "rank": 9,
+        "team": "Real Sociedad"
+      },
+      {
+        "assists": 5,
+        "player": "Anthony Gordon",
+        "rank": 10,
+        "team": "Barcelona"
+      }
+    ],
+    "fixtures": [
+      {
+        "away": "Athletic Club",
+        "date": "2026-12-09",
+        "home": "Rayo Vallecano",
+        "time_et": "14:00",
+        "venue": "Estadio de Vallecas"
+      },
+      {
+        "away": "Sevilla",
+        "date": "2026-12-11",
+        "home": "Elche",
+        "time_et": "15:00",
+        "venue": "Estadio Martínez Valero"
+      },
+      {
+        "away": "Alavés",
+        "date": "2026-12-12",
+        "home": "Levante",
+        "time_et": "08:00",
+        "venue": "Ciutat de Valencia"
+      },
+      {
+        "away": "Rayo Vallecano",
+        "date": "2026-12-12",
+        "home": "Villarreal",
+        "time_et": "10:15",
+        "venue": "Estadio de la Cerámica"
+      },
+      {
+        "away": "Barcelona",
+        "date": "2026-12-12",
+        "home": "Málaga",
+        "time_et": "12:30",
+        "venue": "La Rosaleda"
+      },
+      {
+        "away": "Racing Santander",
+        "date": "2026-12-12",
+        "home": "Real Betis",
+        "time_et": "15:00",
+        "venue": "Estadio Benito Villamarín"
+      },
+      {
+        "away": "Valencia",
+        "date": "2026-12-13",
+        "home": "Atlético Madrid",
+        "time_et": "08:00",
+        "venue": "Riyadh Air Metropolitano"
+      },
+      {
+        "away": "Athletic Club",
+        "date": "2026-12-13",
+        "home": "Deportivo La Coruña",
+        "time_et": "10:15",
+        "venue": "Estadio Riazor"
+      },
+      {
+        "away": "Getafe",
+        "date": "2026-12-13",
+        "home": "Real Sociedad",
+        "time_et": "12:30",
+        "venue": "Reale Arena"
+      },
+      {
+        "away": "Osasuna",
+        "date": "2026-12-13",
+        "home": "Real Madrid",
+        "time_et": "15:00",
+        "venue": "Santiago Bernabéu"
+      }
+    ],
+    "fixtures_note": "Next 10 scheduled fixtures in date order from the Dec 8 snapshot: the rescheduled Matchday 8 fixture Rayo Vallecano v Athletic Club on Dec 9 (abandoned Oct 10, resuming at 0-0), then the first Matchday 16 fixtures on Dec 11-13 (through Real Madrid v Osasuna; Espanyol v Celta Vigo on Dec 14 falls outside the next 10). Kickoff times are Vavel's America/New_York times.",
+    "highlights": [
+      {
+        "match": "Sevilla 6–1 Málaga",
+        "source": "LALIGA EA SPORTS (YouTube)",
+        "title": "SEVILLA FC 6 - 1 MÁLAGA CF | RESUMEN LALIGA EA SPORTS",
+        "url": "https://www.youtube.com/watch?v=_vy_w-CNvvg"
+      },
+      {
+        "match": "Atlético Madrid 5–6 Real Betis",
+        "source": "LALIGA EA SPORTS (YouTube)",
+        "title": "ATLÉTICO DE MADRID 5 - 6 REAL BETIS | RESUMEN LALIGA EA SPORTS",
+        "url": "https://www.youtube.com/watch?v=z1Uoo9P8qxE"
+      },
+      {
+        "match": "Athletic Club 1–1 Real Madrid",
+        "source": "LALIGA EA SPORTS (YouTube)",
+        "title": "ATHLETIC CLUB 1 - 1 REAL MADRID | RESUMEN LALIGA EA SPORTS",
+        "url": "https://www.youtube.com/watch?v=4g9wAIiR9yk"
+      },
+      {
+        "match": "Osasuna 2–0 Elche",
+        "source": "LALIGA EA SPORTS (YouTube)",
+        "title": "CA OSASUNA 2 - 0 ELCHE CF | RESUMEN LALIGA EA SPORTS",
+        "url": "https://www.youtube.com/watch?v=tcI4UI7dmR8"
+      },
+      {
+        "match": "Getafe 0–3 Valencia",
+        "source": "LALIGA EA SPORTS (YouTube)",
+        "title": "GETAFE CF 0 - 3 VALENCIA CF | RESUMEN LALIGA EA SPORTS",
+        "url": "https://www.youtube.com/watch?v=46oGugXahrY"
+      }
+    ],
+    "league": "La Liga",
+    "news": [
+      {
+        "date": "2026-12-08",
+        "headline": "Sevilla Dismantle Malaga 6-1 in Andalusian Derby",
+        "source": "Sportingpedia",
+        "url": "https://www.sportingpedia.com/2026/12/08/sevilla-dismantle-malaga-6-1-in-andalusian-derby/"
+      },
+      {
+        "date": "2026-12-08",
+        "headline": "Ten-man Real Madrid draw 1-1 at Athletic and fall eight points behind Barcelona",
+        "source": "Football España",
+        "url": "https://www.football-espana.net/2026/12/08/ten-man-real-madrid-draw-1-1-at-athletic-and-fall-eight-points-behind-barcelona"
+      },
+      {
+        "date": "2026-12-08",
+        "headline": "Mourinho falls into the Ancelotti trap: Real Madrid repeat past mistakes as gap to Barcelona doubles",
+        "source": "Yardbarker",
+        "url": "https://www.yardbarker.com/soccer/articles/mourinho_falls_into_the_ancelotti_trap_real_madrid_repeat_past_mistakes_as_gap_to_barcelona_doubles/s1_17790_44681032"
+      },
+      {
+        "date": "2026-12-07",
+        "headline": "Ezzalzouli grabs late winner as Betis beat Atletico 6-5 in thriller",
+        "source": "Reuters",
+        "url": "https://www.reuters.com/sports/soccer/ezzalzouli-grabs-late-winner-betis-beat-atletico-6-5-thriller-2026-12-06/"
+      },
+      {
+        "date": "2026-12-07",
+        "headline": "Struggling Elche sack coach Martin Anselmi",
+        "source": "theScore",
+        "url": "https://www.thescore.com/news/3677320"
+      }
+    ],
+    "notes": "Snapshot read ~04:05 ET on Tue Dec 8, 2026. Table reflects Matchday 15 COMPLETE: the last fixture, Sevilla 6-1 Málaga (Dec 7, 21:00 CET / 15:00 ET), is now included — Rubén Vargas scored twice, Chidera Ejuke set up two off the bench, and Málaga's only goal was a Kike Salas own goal. Sevilla rise to 25 pts (5th, 28-23), five behind Real Betis; Málaga remain bottom on 5 pts, winless in 15 (D5, L10). Global Sports Archive and Wikipedia (sourced to LaLiga EA Sports) agree exactly on all 20 rows, and every row passes points=3W+D, GD=GF-GA and played=W+D+L validation; sum(GF)=sum(GA)=459. Athletic Club remain on 14 played — their Matchday 8 fixture at Rayo Vallecano was abandoned on Oct 10 and resumes Dec 9 at 0-0. Matchday 16 starts Dec 11 (Elche v Sevilla). Scorers: no top-10 scorer found the net in the Sevilla-Málaga game, so goal totals are unchanged from Dec 7; GSA now orders Zabiri 3rd ahead of Yamal (both 12) and Baena 8th, Camello 9th, Aubameyang 10th — Lucas Boyé (7) drops out of GSA's top 10. Assists: unchanged from Dec 7 (no top-10 assister involved on Dec 7). Provider disagreements: SoccerNews's 7-goal scorer ordering puts Adrián Niño (Málaga) and Alejandro Grimaldo (Atlético) in the top 10 ahead of Baena, Camello and Aubameyang, and has Boyé 10th — GSA is followed for consistency with yesterday. SoccerNews's assists list again omits Javi Hernández (7 per GSA) and Javi Guerra (5 per GSA) and has Álex Berenguer on 5 (GSA: 4, outside the cut). Assist rankings below the top 3 should be treated as provider-dependent.",
+    "scorers": [
+      {
+        "goals": 21,
+        "player": "Raphinha",
+        "rank": 1,
+        "team": "Barcelona"
+      },
+      {
+        "goals": 14,
+        "player": "Kylian Mbappé",
+        "rank": 2,
+        "team": "Real Madrid"
+      },
+      {
+        "goals": 12,
+        "player": "Yassir Zabiri",
+        "rank": 3,
+        "team": "Racing Santander"
+      },
+      {
+        "goals": 12,
+        "player": "Lamine Yamal",
+        "rank": 4,
+        "team": "Barcelona"
+      },
+      {
+        "goals": 10,
+        "player": "Ante Budimir",
+        "rank": 5,
+        "team": "Osasuna"
+      },
+      {
+        "goals": 8,
+        "player": "Fermín López",
+        "rank": 6,
+        "team": "Barcelona"
+      },
+      {
+        "goals": 8,
+        "player": "Roberto Fernández",
+        "rank": 7,
+        "team": "Espanyol"
+      },
+      {
+        "goals": 7,
+        "player": "Álex Baena",
+        "rank": 8,
+        "team": "Atlético Madrid"
+      },
+      {
+        "goals": 7,
+        "player": "Sergio Camello",
+        "rank": 9,
+        "team": "Rayo Vallecano"
+      },
+      {
+        "goals": 7,
+        "player": "Pierre-Emerick Aubameyang",
+        "rank": 10,
+        "team": "Deportivo La Coruña"
+      }
+    ],
+    "season": "2026-27",
+    "sections_note": "Highlights: all five most recent matches via official LALIGA EA SPORTS YouTube uploads — Sevilla-Málaga (Dec 7) verified via the Kora Live match page, the four Dec 6 matches carried from the Dec 7 edition with their verified URLs. News: three Dec 8 items (Sportingpedia, Football España, Yardbarker) plus the Dec 7 Reuters Betis-Atlético piece and the Dec 7 theScore Elche sacking piece carried from the Dec 7 edition; all within the last 7 days. Fixture kickoff times are Vavel's America/New_York times.",
+    "slug": "la-liga",
+    "sources": [
+      "https://globalsportsarchive.com/en/soccer/competition/la-liga-ea-sports-2026-2027/80342",
+      "https://en.wikipedia.org/wiki/Template:2026%E2%80%9327_La_Liga_table",
+      "https://www.soccernews.com/soccer-stats/la-liga/top-scorers-assists/",
+      "https://www.vavel.com/en-us/data/laliga/fixtures/",
+      "https://koralive.com/en/match/4750763"
+    ],
+    "standings": [
+      {
+        "drawn": 0,
+        "ga": 18,
+        "gd": 44,
+        "gf": 62,
+        "lost": 1,
+        "played": 16,
+        "points": 45,
+        "pos": 1,
+        "team": "Barcelona",
+        "won": 15
+      },
+      {
+        "drawn": 1,
+        "ga": 14,
+        "gd": 25,
+        "gf": 39,
+        "lost": 3,
+        "played": 16,
+        "points": 37,
+        "pos": 2,
+        "team": "Real Madrid",
+        "won": 12
+      },
+      {
+        "drawn": 1,
+        "ga": 20,
+        "gd": 15,
+        "gf": 35,
+        "lost": 4,
+        "played": 16,
+        "points": 34,
+        "pos": 3,
+        "team": "Atlético Madrid",
+        "won": 11
+      },
+      {
+        "drawn": 3,
+        "ga": 22,
+        "gd": 5,
+        "gf": 27,
+        "lost": 3,
+        "played": 15,
+        "points": 30,
+        "pos": 4,
+        "team": "Real Betis",
+        "won": 9
+      },
+      {
+        "drawn": 4,
+        "ga": 23,
+        "gd": 5,
+        "gf": 28,
+        "lost": 4,
+        "played": 15,
+        "points": 25,
+        "pos": 5,
+        "team": "Sevilla",
+        "won": 7
+      },
+      {
+        "drawn": 1,
+        "ga": 34,
+        "gd": -8,
+        "gf": 26,
+        "lost": 8,
+        "played": 16,
+        "points": 22,
+        "pos": 6,
+        "team": "Real Sociedad",
+        "won": 7
+      },
+      {
+        "drawn": 3,
+        "ga": 20,
+        "gd": 4,
+        "gf": 24,
+        "lost": 6,
+        "played": 15,
+        "points": 21,
+        "pos": 7,
+        "team": "Villarreal",
+        "won": 6
+      },
+      {
+        "drawn": 5,
+        "ga": 16,
+        "gd": 4,
+        "gf": 20,
+        "lost": 4,
+        "played": 14,
+        "points": 20,
+        "pos": 8,
+        "team": "Athletic Club",
+        "won": 5
+      },
+      {
+        "drawn": 5,
+        "ga": 21,
+        "gd": 1,
+        "gf": 22,
+        "lost": 5,
+        "played": 15,
+        "points": 20,
+        "pos": 9,
+        "team": "Alavés",
+        "won": 5
+      },
+      {
+        "drawn": 2,
+        "ga": 35,
+        "gd": -11,
+        "gf": 24,
+        "lost": 7,
+        "played": 15,
+        "points": 20,
+        "pos": 10,
+        "team": "Racing Santander",
+        "won": 6
+      },
+      {
+        "drawn": 4,
+        "ga": 24,
+        "gd": -8,
+        "gf": 16,
+        "lost": 6,
+        "played": 15,
+        "points": 19,
+        "pos": 11,
+        "team": "Osasuna",
+        "won": 5
+      },
+      {
+        "drawn": 6,
+        "ga": 23,
+        "gd": -4,
+        "gf": 19,
+        "lost": 5,
+        "played": 15,
+        "points": 18,
+        "pos": 12,
+        "team": "Deportivo La Coruña",
+        "won": 4
+      },
+      {
+        "drawn": 3,
+        "ga": 23,
+        "gd": -5,
+        "gf": 18,
+        "lost": 6,
+        "played": 14,
+        "points": 18,
+        "pos": 13,
+        "team": "Rayo Vallecano",
+        "won": 5
+      },
+      {
+        "drawn": 5,
+        "ga": 16,
+        "gd": 0,
+        "gf": 16,
+        "lost": 6,
+        "played": 15,
+        "points": 17,
+        "pos": 14,
+        "team": "Espanyol",
+        "won": 4
+      },
+      {
+        "drawn": 4,
+        "ga": 21,
+        "gd": -8,
+        "gf": 13,
+        "lost": 7,
+        "played": 15,
+        "points": 16,
+        "pos": 15,
+        "team": "Valencia",
+        "won": 4
+      },
+      {
+        "drawn": 7,
+        "ga": 18,
+        "gd": -5,
+        "gf": 13,
+        "lost": 6,
+        "played": 15,
+        "points": 13,
+        "pos": 16,
+        "team": "Celta Vigo",
+        "won": 2
+      },
+      {
+        "drawn": 4,
+        "ga": 24,
+        "gd": -16,
+        "gf": 8,
+        "lost": 8,
+        "played": 15,
+        "points": 13,
+        "pos": 17,
+        "team": "Getafe",
+        "won": 3
+      },
+      {
+        "drawn": 6,
+        "ga": 27,
+        "gd": -8,
+        "gf": 19,
+        "lost": 7,
+        "played": 15,
+        "points": 12,
+        "pos": 18,
+        "team": "Levante",
+        "won": 2
+      },
+      {
+        "drawn": 5,
+        "ga": 26,
+        "gd": -9,
+        "gf": 17,
+        "lost": 8,
+        "played": 15,
+        "points": 11,
+        "pos": 19,
+        "team": "Elche",
+        "won": 2
+      },
+      {
+        "drawn": 5,
+        "ga": 34,
+        "gd": -21,
+        "gf": 13,
+        "lost": 10,
+        "played": 15,
+        "points": 5,
+        "pos": 20,
+        "team": "Málaga",
+        "won": 0
+      }
+    ]
+  },
+  "bundesliga": {
+    "as_of": "2026-12-08",
+    "assists": [
+      {
+        "assists": 8,
+        "player": "Harry Kane",
+        "rank": 1,
+        "team": "Bayern Munich"
+      },
+      {
+        "assists": 7,
+        "player": "Antonio Nusa",
+        "rank": 2,
+        "team": "RB Leipzig"
+      },
+      {
+        "assists": 7,
+        "player": "Marco Grüll",
+        "rank": 3,
+        "team": "Werder Bremen"
+      },
+      {
+        "assists": 6,
+        "player": "Fabian Rieder",
+        "rank": 4,
+        "team": "FC Augsburg"
+      },
+      {
+        "assists": 5,
+        "player": "Albert Grønbæk",
+        "rank": 5,
+        "team": "Hamburger SV"
+      },
+      {
+        "assists": 5,
+        "player": "Brajan Gruda",
+        "rank": 6,
+        "team": "RB Leipzig"
+      },
+      {
+        "assists": 4,
+        "player": "Derry Scherhant",
+        "rank": 7,
+        "team": "SC Freiburg"
+      },
+      {
+        "assists": 4,
+        "player": "Miguel Gutiérrez",
+        "rank": 8,
+        "team": "Bayer Leverkusen"
+      },
+      {
+        "assists": 4,
+        "player": "Maximilian Beier",
+        "rank": 9,
+        "team": "Borussia Dortmund"
+      },
+      {
+        "assists": 4,
+        "player": "Tidiam Gomis",
+        "rank": 10,
+        "team": "RB Leipzig"
+      }
+    ],
+    "fixtures": [
+      {
+        "away": "Schalke 04",
+        "date": "2026-12-11",
+        "home": "Hamburger SV",
+        "time_et": "14:30",
+        "venue": "Volksparkstadion, Hamburg"
+      },
+      {
+        "away": "SV Elversberg",
+        "date": "2026-12-12",
+        "home": "SC Paderborn 07",
+        "time_et": "09:30",
+        "venue": "Home Deluxe Arena, Paderborn"
+      },
+      {
+        "away": "RB Leipzig",
+        "date": "2026-12-12",
+        "home": "1. FC Köln",
+        "time_et": "09:30",
+        "venue": "RheinEnergieStadion, Cologne"
+      },
+      {
+        "away": "Union Berlin",
+        "date": "2026-12-12",
+        "home": "VfB Stuttgart",
+        "time_et": "09:30",
+        "venue": "MHP Arena, Stuttgart"
+      },
+      {
+        "away": "FC Augsburg",
+        "date": "2026-12-12",
+        "home": "Borussia Dortmund",
+        "time_et": "09:30",
+        "venue": "Signal Iduna Park, Dortmund"
+      },
+      {
+        "away": "Eintracht Frankfurt",
+        "date": "2026-12-12",
+        "home": "Borussia Mönchengladbach",
+        "time_et": "12:30",
+        "venue": "Borussia-Park, Mönchengladbach"
+      },
+      {
+        "away": "SC Freiburg",
+        "date": "2026-12-13",
+        "home": "Mainz 05",
+        "time_et": "09:30",
+        "venue": "Mewa Arena, Mainz"
+      },
+      {
+        "away": "Bayern Munich",
+        "date": "2026-12-13",
+        "home": "TSG Hoffenheim",
+        "time_et": "11:30",
+        "venue": "SNP Arena, Sinsheim"
+      },
+      {
+        "away": "Bayer Leverkusen",
+        "date": "2026-12-13",
+        "home": "Werder Bremen",
+        "time_et": "13:30",
+        "venue": "Weserstadion, Bremen"
+      }
+    ],
+    "fixtures_note": "Matchday 13, Fri 11 - Sun 13 Dec 2026 (all 9 fixtures).",
+    "highlights": [
+      {
+        "match": "Schalke 04 0–1 Borussia Dortmund",
+        "source": "Bundesliga (YouTube)",
+        "title": "Guirassy Goal Wins The REVIERDERBY! | SCHALKE 04 - BORUSSIA DORTMUND | Highlights | Bundesliga",
+        "url": "https://www.youtube.com/watch?v=_jrb7N98y_M"
+      },
+      {
+        "match": "SV Elversberg 5–2 VfB Stuttgart",
+        "source": "Bundesliga (YouTube)",
+        "title": "Absolute MADNESS! | SV ELVERSBERG - VFB STUTTGART | Highlights | Matchday 12 – Bundesliga 2026/27",
+        "url": "https://www.youtube.com/watch?v=6uzznwsFAYw"
+      },
+      {
+        "match": "Eintracht Frankfurt 2–1 Werder Bremen",
+        "source": "Bundesliga (YouTube)",
+        "title": "Comeback! Another WIN! | EINTRACHT FRANKFURT - WERDER BREMEN | Highlights | Matchday 12 – Bundesliga",
+        "url": "https://www.youtube.com/watch?v=YZradnSYexs"
+      },
+      {
+        "match": "Bayer Leverkusen 3–1 Borussia Mönchengladbach",
+        "source": "Bundesliga (YouTube)",
+        "title": "HAT-TRICK SCHICK! | BAYER LEVERKUSEN - M'GLADBACH | Highlights | MD 12 – Bundesliga",
+        "url": "https://www.youtube.com/watch?v=rWlWhgSneTs"
+      },
+      {
+        "match": "Bayern Munich 1–0 SC Paderborn 07",
+        "source": "Bundesliga (YouTube)",
+        "title": "Goalie Saves The Day! | FC BAYERN - SC PADERBORN | Highlights | Matchday 12 – Bundesliga 2026/27",
+        "url": "https://www.youtube.com/watch?v=rW5-5y7SI6w"
+      }
+    ],
+    "league": "Bundesliga",
+    "news": [
+      {
+        "date": "2026-12-08",
+        "headline": "Tighter than ever at the top",
+        "source": "Bundesliga",
+        "url": "https://www.bundesliga.com/en/bundesliga/news/most-exciting-bundesliga-title-race-in-years-dortmund-bayern-leipzig-freiburg-40096"
+      },
+      {
+        "date": "2026-12-07",
+        "headline": "Schick leading race to oust Kane",
+        "source": "Bundesliga",
+        "url": "https://www.bundesliga.com/en/bundesliga/news/top-scorer-race-without-harry-kane-olise-fullkrug-schick-40120"
+      },
+      {
+        "date": "2026-12-08",
+        "headline": "Why Leipzig will beat Man Utd",
+        "source": "Bundesliga",
+        "url": "https://www.bundesliga.com/en/bundesliga/news/why-leipzig-beat-manchester-united-uefa-champions-league-nusa-demichelis-baumgartner-40248"
+      },
+      {
+        "date": "2026-12-05",
+        "headline": "Why Dortmund will beat Inter",
+        "source": "Bundesliga",
+        "url": "https://www.bundesliga.com/en/bundesliga/news/why-borussia-dortmund-beat-inter-milan-uefa-champions-league-nmecha-guirassy-40241"
+      },
+      {
+        "date": "2026-12-07",
+        "headline": "Team of the Week: Matchday 12",
+        "source": "Bundesliga",
+        "url": "https://www.bundesliga.com/en/bundesliga/news/fantasy-team-of-the-week-2026-27-38914"
+      }
+    ],
+    "notes": "Snapshot as of 2026-12-08 04:00 ET: Matchday 12 is complete (all 9 fixtures, last played Sun 6 Dec); no Bundesliga matches were played on Mon 7 Dec, so standings, scorers and assists are unchanged from the 2026-12-07 snapshot. Dortmund lead on 27 points, one ahead of Bayern; only five points separate 1st from 5th. 1. FC Köln and SC Paderborn are tied on every tiebreaker (13 pts, 3-4-5, 16:17, -1); bundesliga.com lists both at 13th, so there is no 14th place — GSA and xGstats order them 13th/14th sequentially. Standings are identical across bundesliga.com, Global Sports Archive and xGstats. Scorers unchanged (Schick 13, Füllkrug 11, Tietz 8); the 6-goal tie still extends beyond the top 10 (Rômulo of RB Leipzig also has 6), so the top-10 cut is by source ordering — GSA and xGstats list the same ten players but order the 6-goal group differently. Assist counts differ by provider and GSA's figures are used, as before: Kane GSA/xGstats 8 vs bundesliga.com 7; Grüll GSA 7 vs bundesliga.com/xGstats 6; Scherhant GSA/xGstats 4 vs bundesliga.com 5; Maximilian Beier is in GSA's top 10 at 4 assists, while xGstats does not list him in its top 20 and Sheraldo Becker (4 per xGstats) drops out of GSA's top 10 on source ordering. Harry Kane is out injured (ankle), per bundesliga.com.",
+    "scorers": [
+      {
+        "goals": 13,
+        "player": "Patrik Schick",
+        "rank": 1,
+        "team": "Bayer Leverkusen"
+      },
+      {
+        "goals": 11,
+        "player": "Niclas Füllkrug",
+        "rank": 2,
+        "team": "Werder Bremen"
+      },
+      {
+        "goals": 8,
+        "player": "Phillip Tietz",
+        "rank": 3,
+        "team": "Mainz 05"
+      },
+      {
+        "goals": 7,
+        "player": "Michael Gregoritsch",
+        "rank": 4,
+        "team": "FC Augsburg"
+      },
+      {
+        "goals": 7,
+        "player": "Michael Olise",
+        "rank": 5,
+        "team": "Bayern Munich"
+      },
+      {
+        "goals": 7,
+        "player": "Younes Ebnoutalib",
+        "rank": 6,
+        "team": "Eintracht Frankfurt"
+      },
+      {
+        "goals": 6,
+        "player": "Jonathan Burkardt",
+        "rank": 7,
+        "team": "Eintracht Frankfurt"
+      },
+      {
+        "goals": 6,
+        "player": "Felix Nmecha",
+        "rank": 8,
+        "team": "Borussia Dortmund"
+      },
+      {
+        "goals": 6,
+        "player": "Christopher Nkunku",
+        "rank": 9,
+        "team": "RB Leipzig"
+      },
+      {
+        "goals": 6,
+        "player": "Igor Matanović",
+        "rank": 10,
+        "team": "SC Freiburg"
+      }
+    ],
+    "season": "2026-27",
+    "sections_note": "Fixture kick-offs are CET listings converted to ET (CET = ET + 6h in December) and cross-checked against Sportradar's ET listings; venues as listed by bundesliga.com. Highlights: all five are verified official Bundesliga YouTube videos from Matchday 12 — the two Sunday fixtures (Schalke–Dortmund, Elversberg–Stuttgart) plus three from Fri/Sat (Frankfurt–Bremen, Leverkusen–Gladbach, Bayern–Paderborn). No Bundesliga matches were played on Mon 7 Dec, so no newer highlights exist.",
+    "slug": "bundesliga",
+    "sources": [
+      "https://www.bundesliga.com/en/bundesliga/table",
+      "https://globalsportsarchive.com/en/soccer/competition/bundesliga-2026-2027/80261",
+      "https://www.bundesliga.com/en/bundesliga/stats/players",
+      "https://xgstats.com/leagues/bundesliga"
+    ],
+    "standings": [
+      {
+        "drawn": 3,
+        "ga": 9,
+        "gd": 10,
+        "gf": 19,
+        "lost": 1,
+        "played": 12,
+        "points": 27,
+        "pos": 1,
+        "team": "Borussia Dortmund",
+        "won": 8
+      },
+      {
+        "drawn": 5,
+        "ga": 10,
+        "gd": 21,
+        "gf": 31,
+        "lost": 0,
+        "played": 12,
+        "points": 26,
+        "pos": 2,
+        "team": "Bayern Munich",
+        "won": 7
+      },
+      {
+        "drawn": 1,
+        "ga": 19,
+        "gd": 10,
+        "gf": 29,
+        "lost": 3,
+        "played": 12,
+        "points": 25,
+        "pos": 3,
+        "team": "Bayer Leverkusen",
+        "won": 8
+      },
+      {
+        "drawn": 3,
+        "ga": 13,
+        "gd": 11,
+        "gf": 24,
+        "lost": 2,
+        "played": 12,
+        "points": 24,
+        "pos": 4,
+        "team": "SC Freiburg",
+        "won": 7
+      },
+      {
+        "drawn": 1,
+        "ga": 19,
+        "gd": 16,
+        "gf": 35,
+        "lost": 4,
+        "played": 12,
+        "points": 22,
+        "pos": 5,
+        "team": "RB Leipzig",
+        "won": 7
+      },
+      {
+        "drawn": 4,
+        "ga": 20,
+        "gd": 5,
+        "gf": 25,
+        "lost": 3,
+        "played": 12,
+        "points": 19,
+        "pos": 6,
+        "team": "Werder Bremen",
+        "won": 5
+      },
+      {
+        "drawn": 4,
+        "ga": 23,
+        "gd": -3,
+        "gf": 20,
+        "lost": 3,
+        "played": 12,
+        "points": 19,
+        "pos": 7,
+        "team": "Eintracht Frankfurt",
+        "won": 5
+      },
+      {
+        "drawn": 3,
+        "ga": 21,
+        "gd": 8,
+        "gf": 29,
+        "lost": 4,
+        "played": 12,
+        "points": 18,
+        "pos": 8,
+        "team": "FC Augsburg",
+        "won": 5
+      },
+      {
+        "drawn": 1,
+        "ga": 24,
+        "gd": 0,
+        "gf": 24,
+        "lost": 6,
+        "played": 12,
+        "points": 16,
+        "pos": 9,
+        "team": "Mainz 05",
+        "won": 5
+      },
+      {
+        "drawn": 1,
+        "ga": 26,
+        "gd": -4,
+        "gf": 22,
+        "lost": 6,
+        "played": 12,
+        "points": 16,
+        "pos": 10,
+        "team": "SV Elversberg",
+        "won": 5
+      },
+      {
+        "drawn": 1,
+        "ga": 25,
+        "gd": -13,
+        "gf": 12,
+        "lost": 6,
+        "played": 12,
+        "points": 16,
+        "pos": 11,
+        "team": "Hamburger SV",
+        "won": 5
+      },
+      {
+        "drawn": 2,
+        "ga": 22,
+        "gd": -3,
+        "gf": 19,
+        "lost": 6,
+        "played": 12,
+        "points": 14,
+        "pos": 12,
+        "team": "VfB Stuttgart",
+        "won": 4
+      },
+      {
+        "drawn": 4,
+        "ga": 17,
+        "gd": -1,
+        "gf": 16,
+        "lost": 5,
+        "played": 12,
+        "points": 13,
+        "pos": 13,
+        "team": "1. FC Köln",
+        "won": 3
+      },
+      {
+        "drawn": 4,
+        "ga": 17,
+        "gd": -1,
+        "gf": 16,
+        "lost": 5,
+        "played": 12,
+        "points": 13,
+        "pos": 13,
+        "team": "SC Paderborn 07",
+        "won": 3
+      },
+      {
+        "drawn": 1,
+        "ga": 23,
+        "gd": -6,
+        "gf": 17,
+        "lost": 7,
+        "played": 12,
+        "points": 13,
+        "pos": 15,
+        "team": "TSG Hoffenheim",
+        "won": 4
+      },
+      {
+        "drawn": 4,
+        "ga": 20,
+        "gd": -14,
+        "gf": 6,
+        "lost": 7,
+        "played": 12,
+        "points": 7,
+        "pos": 16,
+        "team": "Schalke 04",
+        "won": 1
+      },
+      {
+        "drawn": 4,
+        "ga": 30,
+        "gd": -20,
+        "gf": 10,
+        "lost": 7,
+        "played": 12,
+        "points": 7,
+        "pos": 17,
+        "team": "Union Berlin",
+        "won": 1
+      },
+      {
+        "drawn": 2,
+        "ga": 32,
+        "gd": -16,
+        "gf": 16,
+        "lost": 9,
+        "played": 12,
+        "points": 5,
+        "pos": 18,
+        "team": "Borussia Mönchengladbach",
+        "won": 1
+      }
+    ]
+  },
+  "serie-a": {
+    "as_of": "2026-12-08",
+    "assists": [
+      {
+        "assists": 7,
+        "player": "Nicola Zalewski",
+        "rank": 1,
+        "team": "Atalanta"
+      },
+      {
+        "assists": 7,
+        "player": "Mattia Zaccagni",
+        "rank": 2,
+        "team": "Lazio"
+      },
+      {
+        "assists": 6,
+        "player": "Adrien Rabiot",
+        "rank": 3,
+        "team": "Milan"
+      },
+      {
+        "assists": 5,
+        "player": "Wesley",
+        "rank": 4,
+        "team": "Roma"
+      },
+      {
+        "assists": 5,
+        "player": "Tijjani Noslin",
+        "rank": 5,
+        "team": "Lazio"
+      },
+      {
+        "assists": 5,
+        "player": "Andy Diouf",
+        "rank": 6,
+        "team": "Inter"
+      },
+      {
+        "assists": 5,
+        "player": "Juan Miranda",
+        "rank": 7,
+        "team": "Bologna"
+      },
+      {
+        "assists": 4,
+        "player": "Giorgi Kvernadze",
+        "rank": 8,
+        "team": "Frosinone"
+      },
+      {
+        "assists": 4,
+        "player": "Yan Couto",
+        "rank": 9,
+        "team": "Como 1907"
+      },
+      {
+        "assists": 4,
+        "player": "Paulo Dybala",
+        "rank": 10,
+        "team": "Roma"
+      }
+    ],
+    "fixtures": [
+      {
+        "away": "Frosinone",
+        "date": "2026-12-11",
+        "home": "Udinese",
+        "time_et": "14:45",
+        "venue": "Bluenergy Stadium"
+      },
+      {
+        "away": "Venezia FC",
+        "date": "2026-12-12",
+        "home": "Cagliari",
+        "time_et": "09:00",
+        "venue": "Unipol Domus"
+      },
+      {
+        "away": "Sassuolo",
+        "date": "2026-12-12",
+        "home": "Lecce",
+        "time_et": "12:00",
+        "venue": "Stadio Via del Mare"
+      },
+      {
+        "away": "Bologna",
+        "date": "2026-12-12",
+        "home": "Como 1907",
+        "time_et": "14:45",
+        "venue": "Stadio Giuseppe Sinigaglia"
+      },
+      {
+        "away": "Roma",
+        "date": "2026-12-13",
+        "home": "Lazio",
+        "time_et": "06:30",
+        "venue": "Stadio Olimpico"
+      },
+      {
+        "away": "Torino",
+        "date": "2026-12-13",
+        "home": "Inter",
+        "time_et": "09:00",
+        "venue": "Stadio Giuseppe Meazza"
+      },
+      {
+        "away": "Fiorentina",
+        "date": "2026-12-13",
+        "home": "Parma",
+        "time_et": "12:00",
+        "venue": "Stadio Ennio Tardini"
+      },
+      {
+        "away": "Milan",
+        "date": "2026-12-13",
+        "home": "Napoli",
+        "time_et": "14:45",
+        "venue": "Stadio Diego Armando Maradona"
+      },
+      {
+        "away": "Genoa",
+        "date": "2026-12-14",
+        "home": "Atalanta",
+        "time_et": "12:30",
+        "venue": "New Balance Arena"
+      },
+      {
+        "away": "Monza",
+        "date": "2026-12-14",
+        "home": "Juventus",
+        "time_et": "14:45",
+        "venue": "Allianz Stadium"
+      }
+    ],
+    "fixtures_note": "Full Matchday 15 set (10 fixtures, Fri Dec 11 - Mon Dec 14). Kick-off times ET, converted from CET (CET = ET + 6h in December); cross-checked across vivasport (GMT), soccernews (UTC), VAVEL (ET) and worldvibes (CET) — all agree. Headline fixture: the Derby della Capitale, Lazio vs Roma, Sun Dec 13, 06:30 ET.",
+    "highlights": [
+      {
+        "match": "Venezia 2–1 Sassuolo",
+        "source": "Serie A (YouTube)",
+        "title": "Adorante Turns It Around! | VENEZIA-SASSUOLO | HIGHLIGHTS | Serie A 2026/27",
+        "url": "https://www.youtube.com/watch?v=MpTPWGuoWnk"
+      },
+      {
+        "match": "Fiorentina 3–1 Cagliari",
+        "source": "Serie A (YouTube)",
+        "title": "La Viola End Winless Run | FIORENTINA-CAGLIARI | HIGHLIGHTS | Serie A 2026/27",
+        "url": "https://www.youtube.com/watch?v=v40Llh_RziQ"
+      }
+    ],
+    "league": "Serie A",
+    "news": [
+      {
+        "date": "2026-12-07",
+        "headline": "Venezia 2-1 Sassuolo: Adorante double sinks 10-man Neroverdi",
+        "source": "Football Italia",
+        "url": "https://football-italia.net/venezia-2-1-sassuolo-adorante-double-neroverdi/"
+      },
+      {
+        "date": "2026-12-07",
+        "headline": "Fiorentina 3-1 Cagliari: Pellegrino double lifts Viola",
+        "source": "Football Italia",
+        "url": "https://football-italia.net/fiorentina-cagliari-pellegrino-double-viola/"
+      },
+      {
+        "date": "2026-12-07",
+        "headline": "The best football games in Italy in December 2026",
+        "source": "Football Italia",
+        "url": "https://football-italia.net/the-best-football-games-italy-december-2026/"
+      },
+      {
+        "date": "2026-12-06",
+        "headline": "Serie A | Lazio 2-2 Atalanta: Aquile rescue a point in thrilling draw despite red card",
+        "source": "Football Italia",
+        "url": "https://football-italia.net/serie-a-lazio-2-2-atalanta-aquile-rescue-point/"
+      },
+      {
+        "date": "2026-12-06",
+        "headline": "Juventus 4-0 Udinese - Player Ratings: Conceição and Woltemade inspire stellar display",
+        "source": "Football Italia",
+        "url": "https://football-italia.net/juventus-4-0-udinese-player-ratings-conceicao/"
+      }
+    ],
+    "notes": "Snapshot as of Tue Dec 8, 2026 (America/New_York). Matchday 14 now COMPLETE — all 10 results included. Final two results, Mon Dec 7: Venezia 2-1 Sassuolo (Bowie 11'; Adorante 48', 73'; Bowie sent off 18') and Fiorentina 3-1 Cagliari (Adopo 14'; Pellegrino 39', 44'; Inao Oulaï 90+2'; Mendy sent off 87'). Changes vs Dec 7: Fiorentina climb to 16th (12 pts, first home league win of the season); Venezia out of the relegation zone, 17th (10 pts); Sassuolo drop to 18th; Udinese 19th; Parma 20th (8 pts). Sassuolo, Udinese and Parma are all on GD -16 and are ordered on goals scored (17 / 14 / 10). Scorers: Mateo Pellegrino enters the top 10 with 6 goals (9th) after his brace; Milutin Osmajić drops out (tied on 6, GSA ordering); Andrea Adorante also reaches 6 with his brace but sits below the cut on GSA ordering. Assists unchanged from Dec 7. Standings from Global Sports Archive, crawled 2026-12-08 08:59 UTC (03:59 ET), cross-checked row-for-row against myKhel (updated Dec 8, 2:15 PM IST) — identical on all 20 rows. PROVIDER DISAGREEMENTS (carried from Dec 7): Italian Soccer Serie A still claims Varela has 13 goals (joint-top with Malen) — rejected, GSA's 12 followed; same source credits Zaccagni with 9 assists vs GSA's 7 — GSA followed for consistency. LiveScore ordering differs on tied pairs — followed the GSA/myKhel majority. SOURCE TYPO: Football Italia's Fiorentina report lists Oulaï's goal as 42' in its scorers line; the correct time is 90+2' per the article body and multiple other sources. Caveats: several players are tied at the top-10 cutoffs (6 goals, incl. Osmajić and Adorante; 4 assists, incl. Nico Paz, Diego Moreira, Fares Ghedjemis, Romano Schmid), so ranks 8-10 among tied players follow GSA's published ordering. Official Lega Serie A site (legaseriea.it) was not successfully read, so no official-source confirmation.",
+    "scorers": [
+      {
+        "goals": 13,
+        "player": "Donyell Malen",
+        "rank": 1,
+        "team": "Roma"
+      },
+      {
+        "goals": 12,
+        "player": "Gustavo Varela",
+        "rank": 2,
+        "team": "Monza"
+      },
+      {
+        "goals": 9,
+        "player": "Nikola Krstović",
+        "rank": 3,
+        "team": "Atalanta"
+      },
+      {
+        "goals": 9,
+        "player": "Marcus Thuram",
+        "rank": 4,
+        "team": "Inter"
+      },
+      {
+        "goals": 8,
+        "player": "Antonio Raimondo",
+        "rank": 5,
+        "team": "Frosinone"
+      },
+      {
+        "goals": 8,
+        "player": "Francesco Esposito",
+        "rank": 6,
+        "team": "Inter"
+      },
+      {
+        "goals": 7,
+        "player": "Anastasios Douvikas",
+        "rank": 7,
+        "team": "Como 1907"
+      },
+      {
+        "goals": 6,
+        "player": "Alphadjo Cissè",
+        "rank": 8,
+        "team": "Milan"
+      },
+      {
+        "goals": 6,
+        "player": "Mateo Pellegrino",
+        "rank": 9,
+        "team": "Fiorentina"
+      },
+      {
+        "goals": 6,
+        "player": "Adrien Rabiot",
+        "rank": 10,
+        "team": "Milan"
+      }
+    ],
+    "season": "2026-27",
+    "sections_note": "News, fixtures and highlights as of Tue Dec 8, 2026 (America/New_York). All 5 news items are Football Italia articles (3 from Dec 7, 2 from Dec 6), URLs verified from search results. Only 2 highlights are included (not 5): the two Dec 7 matches are the only new official Serie A YouTube highlights posted since yesterday's snapshot; no verified fifth highlight (e.g. a Round 14 goal collection) had appeared by snapshot time, so the list was not padded with a reused or unverified link.",
+    "slug": "serie-a",
+    "sources": [
+      "https://globalsportsarchive.com/en/soccer/competition/serie-a-enilive-2026-2027/80361",
+      "https://www.mykhel.com/football/serie-a-table-lg21/",
+      "https://vivasport.com/football/serie-a/fixtures?round=406985",
+      "https://www.soccernews.com/soccer-stats/serie-a/fixtures-and-results/"
+    ],
+    "standings": [
+      {
+        "drawn": 3,
+        "ga": 12,
+        "gd": 20,
+        "gf": 32,
+        "lost": 0,
+        "played": 14,
+        "points": 36,
+        "pos": 1,
+        "team": "Lazio",
+        "won": 11
+      },
+      {
+        "drawn": 3,
+        "ga": 12,
+        "gd": 28,
+        "gf": 40,
+        "lost": 1,
+        "played": 14,
+        "points": 33,
+        "pos": 2,
+        "team": "Roma",
+        "won": 10
+      },
+      {
+        "drawn": 3,
+        "ga": 21,
+        "gd": 19,
+        "gf": 40,
+        "lost": 1,
+        "played": 14,
+        "points": 33,
+        "pos": 3,
+        "team": "Inter",
+        "won": 10
+      },
+      {
+        "drawn": 3,
+        "ga": 14,
+        "gd": 16,
+        "gf": 30,
+        "lost": 1,
+        "played": 14,
+        "points": 33,
+        "pos": 4,
+        "team": "Milan",
+        "won": 10
+      },
+      {
+        "drawn": 2,
+        "ga": 12,
+        "gd": 11,
+        "gf": 23,
+        "lost": 3,
+        "played": 14,
+        "points": 29,
+        "pos": 5,
+        "team": "Como 1907",
+        "won": 9
+      },
+      {
+        "drawn": 3,
+        "ga": 24,
+        "gd": 8,
+        "gf": 32,
+        "lost": 4,
+        "played": 14,
+        "points": 24,
+        "pos": 6,
+        "team": "Frosinone",
+        "won": 7
+      },
+      {
+        "drawn": 3,
+        "ga": 15,
+        "gd": 8,
+        "gf": 23,
+        "lost": 4,
+        "played": 14,
+        "points": 24,
+        "pos": 7,
+        "team": "Juventus",
+        "won": 7
+      },
+      {
+        "drawn": 4,
+        "ga": 15,
+        "gd": 3,
+        "gf": 18,
+        "lost": 4,
+        "played": 14,
+        "points": 22,
+        "pos": 8,
+        "team": "Bologna",
+        "won": 6
+      },
+      {
+        "drawn": 4,
+        "ga": 15,
+        "gd": 4,
+        "gf": 19,
+        "lost": 5,
+        "played": 14,
+        "points": 19,
+        "pos": 9,
+        "team": "Napoli",
+        "won": 5
+      },
+      {
+        "drawn": 4,
+        "ga": 27,
+        "gd": -2,
+        "gf": 25,
+        "lost": 5,
+        "played": 14,
+        "points": 19,
+        "pos": 10,
+        "team": "Atalanta",
+        "won": 5
+      },
+      {
+        "drawn": 2,
+        "ga": 22,
+        "gd": -7,
+        "gf": 15,
+        "lost": 7,
+        "played": 14,
+        "points": 17,
+        "pos": 11,
+        "team": "Genoa",
+        "won": 5
+      },
+      {
+        "drawn": 1,
+        "ga": 21,
+        "gd": -10,
+        "gf": 11,
+        "lost": 8,
+        "played": 14,
+        "points": 16,
+        "pos": 12,
+        "team": "Cagliari",
+        "won": 5
+      },
+      {
+        "drawn": 3,
+        "ga": 22,
+        "gd": -4,
+        "gf": 18,
+        "lost": 7,
+        "played": 14,
+        "points": 15,
+        "pos": 13,
+        "team": "Torino",
+        "won": 4
+      },
+      {
+        "drawn": 1,
+        "ga": 29,
+        "gd": -7,
+        "gf": 22,
+        "lost": 9,
+        "played": 14,
+        "points": 13,
+        "pos": 14,
+        "team": "Monza",
+        "won": 4
+      },
+      {
+        "drawn": 1,
+        "ga": 27,
+        "gd": -13,
+        "gf": 14,
+        "lost": 9,
+        "played": 14,
+        "points": 13,
+        "pos": 15,
+        "team": "Lecce",
+        "won": 4
+      },
+      {
+        "drawn": 3,
+        "ga": 30,
+        "gd": -10,
+        "gf": 20,
+        "lost": 8,
+        "played": 14,
+        "points": 12,
+        "pos": 16,
+        "team": "Fiorentina",
+        "won": 3
+      },
+      {
+        "drawn": 1,
+        "ga": 26,
+        "gd": -16,
+        "gf": 10,
+        "lost": 10,
+        "played": 14,
+        "points": 10,
+        "pos": 17,
+        "team": "Venezia FC",
+        "won": 3
+      },
+      {
+        "drawn": 3,
+        "ga": 33,
+        "gd": -16,
+        "gf": 17,
+        "lost": 9,
+        "played": 14,
+        "points": 9,
+        "pos": 18,
+        "team": "Sassuolo",
+        "won": 2
+      },
+      {
+        "drawn": 3,
+        "ga": 30,
+        "gd": -16,
+        "gf": 14,
+        "lost": 9,
+        "played": 14,
+        "points": 9,
+        "pos": 19,
+        "team": "Udinese",
+        "won": 2
+      },
+      {
+        "drawn": 2,
+        "ga": 26,
+        "gd": -16,
+        "gf": 10,
+        "lost": 10,
+        "played": 14,
+        "points": 8,
+        "pos": 20,
+        "team": "Parma",
+        "won": 2
+      }
+    ]
+  },
+  "ligue-1": {
+    "as_of": "2026-12-08",
+    "assists": [
+      {
+        "assists": 8,
+        "player": "Florian Thauvin",
+        "rank": 1,
+        "team": "RC Lens"
+      },
+      {
+        "assists": 6,
+        "player": "Cristian Cásseres Jr.",
+        "rank": 2,
+        "team": "Toulouse FC"
+      },
+      {
+        "assists": 5,
+        "player": "Lassine Sinayoko",
+        "rank": 3,
+        "team": "Paris FC"
+      },
+      {
+        "assists": 4,
+        "player": "Amine Gouiri",
+        "rank": 4,
+        "team": "Olympique Marseille"
+      },
+      {
+        "assists": 4,
+        "player": "Corentin Tolisso",
+        "rank": 5,
+        "team": "Olympique Lyonnais"
+      },
+      {
+        "assists": 4,
+        "player": "Gessime Yassine",
+        "rank": 6,
+        "team": "RC Strasbourg"
+      },
+      {
+        "assists": 4,
+        "player": "Jonathan Clauss",
+        "rank": 7,
+        "team": "OGC Nice"
+      },
+      {
+        "assists": 3,
+        "player": "Achraf Hakimi",
+        "rank": 8,
+        "team": "Paris Saint-Germain"
+      },
+      {
+        "assists": 3,
+        "player": "Adrien Thomasson",
+        "rank": 9,
+        "team": "Stade Rennais"
+      },
+      {
+        "assists": 3,
+        "player": "Aleksandr Golovin",
+        "rank": 10,
+        "team": "AS Monaco"
+      }
+    ],
+    "fixtures": [
+      {
+        "away": "Toulouse FC",
+        "date": "2026-12-11",
+        "home": "AJ Auxerre",
+        "time_et": "14:45",
+        "venue": "Stade de l'Abbé-Deschamps"
+      },
+      {
+        "away": "Paris FC",
+        "date": "2026-12-12",
+        "home": "Paris Saint-Germain",
+        "time_et": "11:15",
+        "venue": "Parc des Princes"
+      },
+      {
+        "away": "RC Lens",
+        "date": "2026-12-12",
+        "home": "OGC Nice",
+        "time_et": "14:45",
+        "venue": "Allianz Riviera"
+      },
+      {
+        "away": "Le Mans FC",
+        "date": "2026-12-12",
+        "home": "Le Havre AC",
+        "time_et": "14:45",
+        "venue": "Stade Océane"
+      },
+      {
+        "away": "ESTAC Troyes",
+        "date": "2026-12-12",
+        "home": "Stade Brest 29",
+        "time_et": "14:45",
+        "venue": "Stade Francis-Le Blé"
+      },
+      {
+        "away": "RC Strasbourg",
+        "date": "2026-12-12",
+        "home": "Angers SCO",
+        "time_et": "14:45",
+        "venue": "Stade Raymond Kopa"
+      },
+      {
+        "away": "Lille OSC",
+        "date": "2026-12-13",
+        "home": "FC Lorient",
+        "time_et": "09:00",
+        "venue": "Stade du Moustoir"
+      },
+      {
+        "away": "AS Monaco",
+        "date": "2026-12-13",
+        "home": "Stade Rennais",
+        "time_et": "11:15",
+        "venue": "Roazhon Park"
+      },
+      {
+        "away": "Olympique Marseille",
+        "date": "2026-12-13",
+        "home": "Olympique Lyonnais",
+        "time_et": "14:45",
+        "venue": "Groupama Stadium"
+      }
+    ],
+    "fixtures_note": "Matchday 14 in full (9 fixtures, Dec 11-13) — the last round before the winter break. Kick-off times are Eastern Time as published by VAVEL and Sport News Africa (19:45/16:15/14:00 GMT = 14:45/11:15/09:00 ET). Headliners: the Paris derby PSG-Paris FC on Sat Dec 12 and Lyon-Marseille on Sun Dec 13.",
+    "highlights": [
+      {
+        "match": "ESTAC Troyes 1–2 Olympique Lyonnais",
+        "source": "beIN SPORTS USA (YouTube)",
+        "title": "Troyes vs Lyon | HIGHLIGHTS Ligue 1 | 12/06/2026 | beIN SPORTS USA",
+        "url": "https://www.youtube.com/watch?v=b42oPGiEr_o"
+      },
+      {
+        "match": "Stade Rennais 4–3 Stade Brest 29",
+        "source": "beIN SPORTS USA (YouTube)",
+        "title": "Rennes vs Brest | HIGHLIGHTS Ligue 1 | 12/06/2026 | beIN SPORTS USA",
+        "url": "https://www.youtube.com/watch?v=V1gW9galvTE"
+      },
+      {
+        "match": "Olympique Marseille 1–0 OGC Nice",
+        "source": "beIN SPORTS USA (YouTube)",
+        "title": "Marseille vs Nice | HIGHLIGHTS Ligue 1 | 12/06/2026 | beIN SPORTS USA",
+        "url": "https://www.youtube.com/watch?v=ag7YjF0Job8"
+      },
+      {
+        "match": "Olympique Marseille 1–0 OGC Nice",
+        "source": "Ligue 1 McDonald's (YouTube)",
+        "title": "OLYMPIQUE DE MARSEILLE - OGC NICE (1-0) | Week 13 - Ligue 1 McDonald's 26/27",
+        "url": "https://www.youtube.com/watch?v=68efhxlDkGY"
+      },
+      {
+        "match": "All Matchday 13 goals",
+        "source": "Ligue 1 McDonald's (YouTube)",
+        "title": "TOUS LES BUTS de la 13ème journée | Ligue 1 McDonald's 26/27",
+        "url": "https://www.youtube.com/watch?v=fxjMO_CQFa0"
+      }
+    ],
+    "league": "Ligue 1",
+    "news": [
+      {
+        "date": "2026-12-08",
+        "headline": "“Ten in a row” — PSG sweep past Toulouse as Marseille snatch second in Ligue 1 round 13",
+        "source": "Stad Elahly",
+        "url": "http://stadelahly.cc/en/story/888/"
+      },
+      {
+        "date": "2026-12-07",
+        "headline": "2026/27 Ligue 1 Roundup, Matchday 13: Marseille secure a late victory against OGC Nice at the Stade Vélodrome",
+        "source": "GWF Media",
+        "url": "https://gwf-media.com/2026-27-ligue-1-roundup-matchday-13/"
+      },
+      {
+        "date": "2026-12-07",
+        "headline": "Pierre-Emile Hojbjerg Stunner Fires Marseille to Second in Ligue 1",
+        "source": "Sports-Now",
+        "url": "https://www.sports-now.com/football/pierre-emile-hojbjerg-winner-marseille-nice-ligue-1-article-156625311"
+      },
+      {
+        "date": "2026-12-06",
+        "headline": "Late Hojbjerg strike sends Marseille up to second in Ligue 1",
+        "source": "Reuters",
+        "url": "https://www.reuters.com/sports/soccer/late-hojbjerg-strike-sends-marseille-up-second-ligue-1-2026-12-06/"
+      },
+      {
+        "date": "2026-12-06",
+        "headline": "Disney bids 280M euros annually for Ligue 1 broadcast",
+        "source": "theScore",
+        "url": "https://www.thescore.com/news/3676156"
+      }
+    ],
+    "notes": "Standings UNCHANGED from the Dec 7 edition: Matchday 13 COMPLETE (all nine fixtures played Dec 4-6, 2026) and NO Ligue 1 matches on Mon Dec 7 or Tue Dec 8 — nothing in progress at the 04:00 ET snapshot, so every row carries over verified. Marseille stay 2nd on goals scored ahead of Paris FC (both 24 pts, GD +10; Marseille GF 27 vs 21) — Wikipedia's Ligue 1-sourced table orders Marseille 2nd; xGstats sorts by points then GD only and lists Paris FC 2nd. Cross-checked: Wikipedia's Ligue 1 table (updated to matches played Dec 6), Sportradar, Sports Mole and myKhel agree on all 18 rows; every row passes points == 3*won + drawn and gd == gf - ga; sum GF == sum GA == 346. Note: several aggregators (ligassports, vivasport, myfootballfacts) are STALE — they still show Marseille on 12 played / 21 pts, missing the Dec 6 win over Nice; ignored. Scorers: xGstats and soccernews (updated Dec 8) agree on the top-10 set — Lepaul 11, the three on 9, Archer 7, and the five on 6 (Sima, Dia, Tengstedt, Torres, Mafouta); Ajorque sits 11th on 6. Tie order among the three on 9 differs by provider (xGstats: Gouiri, Wahi, Sinayoko; TACTIX: Sinayoko, Gouiri, Wahi; soccernews: Gouiri, Sinayoko, Wahi) — following xGstats order. Conflict persists on Boulaye Dia: TACTIX lists 5 goals, xGstats and soccernews list 6 — following xGstats (as yesterday). Assists: xGstats and TACTIX agree on the top 10 (Thauvin 8, Cásseres 6, Sinayoko 5, Gouiri/Tolisso/Yassine/Clauss 4, Hakimi/Thomasson/Golovin 3). CONFLICT on Thauvin: soccernews (updated Dec 8) and VAVEL now list him on 9 assists, as performanceodds did yesterday; xGstats, TACTIX and StatMuse agree on 8 — following 8 (as yesterday). Note soccernews's assists table omits Cásseres Jr. (6) entirely — a data gap on their side, not a real disagreement. Tie order among the many on 3 assists differs between providers; following xGstats order (Hakimi, Thomasson, Golovin). Matchday 14 (Dec 11-13) is the last round before the winter break.",
+    "scorers": [
+      {
+        "goals": 11,
+        "player": "Estéban Lepaul",
+        "rank": 1,
+        "team": "Stade Rennais"
+      },
+      {
+        "goals": 9,
+        "player": "Amine Gouiri",
+        "rank": 2,
+        "team": "Olympique Marseille"
+      },
+      {
+        "goals": 9,
+        "player": "Elye Wahi",
+        "rank": 3,
+        "team": "OGC Nice"
+      },
+      {
+        "goals": 9,
+        "player": "Lassine Sinayoko",
+        "rank": 4,
+        "team": "Paris FC"
+      },
+      {
+        "goals": 7,
+        "player": "Cameron Archer",
+        "rank": 5,
+        "team": "AJ Auxerre"
+      },
+      {
+        "goals": 6,
+        "player": "Abdallah Sima",
+        "rank": 6,
+        "team": "RC Lens"
+      },
+      {
+        "goals": 6,
+        "player": "Boulaye Dia",
+        "rank": 7,
+        "team": "Stade Rennais"
+      },
+      {
+        "goals": 6,
+        "player": "Casper Tengstedt",
+        "rank": 8,
+        "team": "Toulouse FC"
+      },
+      {
+        "goals": 6,
+        "player": "Ferran Torres",
+        "rank": 9,
+        "team": "Paris Saint-Germain"
+      },
+      {
+        "goals": 6,
+        "player": "Louis Mafouta",
+        "rank": 10,
+        "team": "Le Mans FC"
+      }
+    ],
+    "season": "2026-27",
+    "sections_note": "Highlights: 5 verified — beIN SPORTS USA uploads for all three Sunday games (Troyes-Lyon, Rennes-Brest, Marseille-Nice), the official Ligue 1 McDonald's video for Marseille-Nice, and the new Ligue 1 McDonald's all-goals compilation for Week 13. No matches were played Dec 7-8, so the highlights still cover Matchday 13 (Dec 4-6). News dates are the publishers' own publication dates (Dec 6-8). Fixture times are ET as published by VAVEL and Sport News Africa (19:45/16:15/14:00 GMT = 14:45/11:15/09:00 ET).",
+    "slug": "ligue-1",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Template:2026%E2%80%9327_Ligue_1_table",
+      "https://xgstats.com/leagues/ligue-1",
+      "https://tactix.football/top-scorers/ligue-1",
+      "https://www.soccernews.com/soccer-stats/ligue-1/top-scorers-assists/",
+      "https://sportnewsafrica.com/en/fixtures/ligue-1/",
+      "https://www.vavel.com/en/data/ligue-1/fixtures/",
+      "https://www.reuters.com/sports/soccer/late-hojbjerg-strike-sends-marseille-up-second-ligue-1-2026-12-06/",
+      "http://stadelahly.cc/en/story/888/"
+    ],
+    "standings": [
+      {
+        "drawn": 2,
+        "ga": 12,
+        "gd": 17,
+        "gf": 29,
+        "lost": 1,
+        "played": 13,
+        "points": 32,
+        "pos": 1,
+        "team": "Paris Saint-Germain",
+        "won": 10
+      },
+      {
+        "drawn": 0,
+        "ga": 17,
+        "gd": 10,
+        "gf": 27,
+        "lost": 5,
+        "played": 13,
+        "points": 24,
+        "pos": 2,
+        "team": "Olympique Marseille",
+        "won": 8
+      },
+      {
+        "drawn": 3,
+        "ga": 11,
+        "gd": 10,
+        "gf": 21,
+        "lost": 3,
+        "played": 13,
+        "points": 24,
+        "pos": 3,
+        "team": "Paris FC",
+        "won": 7
+      },
+      {
+        "drawn": 2,
+        "ga": 13,
+        "gd": 6,
+        "gf": 19,
+        "lost": 4,
+        "played": 13,
+        "points": 23,
+        "pos": 4,
+        "team": "Olympique Lyonnais",
+        "won": 7
+      },
+      {
+        "drawn": 5,
+        "ga": 14,
+        "gd": 5,
+        "gf": 19,
+        "lost": 2,
+        "played": 13,
+        "points": 23,
+        "pos": 5,
+        "team": "AS Monaco",
+        "won": 6
+      },
+      {
+        "drawn": 4,
+        "ga": 11,
+        "gd": 5,
+        "gf": 16,
+        "lost": 3,
+        "played": 13,
+        "points": 22,
+        "pos": 6,
+        "team": "Lille OSC",
+        "won": 6
+      },
+      {
+        "drawn": 3,
+        "ga": 16,
+        "gd": 7,
+        "gf": 23,
+        "lost": 4,
+        "played": 13,
+        "points": 21,
+        "pos": 7,
+        "team": "Stade Brest 29",
+        "won": 6
+      },
+      {
+        "drawn": 2,
+        "ga": 17,
+        "gd": 4,
+        "gf": 21,
+        "lost": 5,
+        "played": 13,
+        "points": 20,
+        "pos": 8,
+        "team": "OGC Nice",
+        "won": 6
+      },
+      {
+        "drawn": 2,
+        "ga": 28,
+        "gd": 0,
+        "gf": 28,
+        "lost": 5,
+        "played": 13,
+        "points": 20,
+        "pos": 9,
+        "team": "Stade Rennais",
+        "won": 6
+      },
+      {
+        "drawn": 4,
+        "ga": 11,
+        "gd": 1,
+        "gf": 12,
+        "lost": 4,
+        "played": 13,
+        "points": 19,
+        "pos": 10,
+        "team": "FC Lorient",
+        "won": 5
+      },
+      {
+        "drawn": 2,
+        "ga": 19,
+        "gd": 4,
+        "gf": 23,
+        "lost": 6,
+        "played": 13,
+        "points": 17,
+        "pos": 11,
+        "team": "RC Lens",
+        "won": 5
+      },
+      {
+        "drawn": 5,
+        "ga": 19,
+        "gd": 0,
+        "gf": 19,
+        "lost": 4,
+        "played": 13,
+        "points": 17,
+        "pos": 12,
+        "team": "Toulouse FC",
+        "won": 4
+      },
+      {
+        "drawn": 6,
+        "ga": 22,
+        "gd": -5,
+        "gf": 17,
+        "lost": 4,
+        "played": 13,
+        "points": 15,
+        "pos": 13,
+        "team": "Le Mans FC",
+        "won": 3
+      },
+      {
+        "drawn": 1,
+        "ga": 26,
+        "gd": -5,
+        "gf": 21,
+        "lost": 8,
+        "played": 13,
+        "points": 13,
+        "pos": 14,
+        "team": "RC Strasbourg",
+        "won": 4
+      },
+      {
+        "drawn": 3,
+        "ga": 28,
+        "gd": -13,
+        "gf": 15,
+        "lost": 7,
+        "played": 13,
+        "points": 12,
+        "pos": 15,
+        "team": "AJ Auxerre",
+        "won": 3
+      },
+      {
+        "drawn": 2,
+        "ga": 24,
+        "gd": -12,
+        "gf": 12,
+        "lost": 8,
+        "played": 13,
+        "points": 11,
+        "pos": 16,
+        "team": "ESTAC Troyes",
+        "won": 3
+      },
+      {
+        "drawn": 2,
+        "ga": 30,
+        "gd": -18,
+        "gf": 12,
+        "lost": 9,
+        "played": 13,
+        "points": 8,
+        "pos": 17,
+        "team": "Angers SCO",
+        "won": 2
+      },
+      {
+        "drawn": 2,
+        "ga": 28,
+        "gd": -16,
+        "gf": 12,
+        "lost": 10,
+        "played": 13,
+        "points": 5,
+        "pos": 18,
+        "team": "Le Havre AC",
+        "won": 1
+      }
+    ]
+  },
+  "super-lig": {
+    "as_of": "2026-12-08",
+    "assists": [
+      {
+        "assists": 6,
+        "player": "Ivan Brnić",
+        "rank": 1,
+        "team": "İstanbul Başakşehir"
+      },
+      {
+        "assists": 6,
+        "player": "Ernest Muçi",
+        "rank": 2,
+        "team": "Trabzonspor"
+      },
+      {
+        "assists": 6,
+        "player": "Gabriel Sara",
+        "rank": 3,
+        "team": "Galatasaray"
+      },
+      {
+        "assists": 6,
+        "player": "Oğuz Aydın",
+        "rank": 4,
+        "team": "Fenerbahçe"
+      },
+      {
+        "assists": 5,
+        "player": "Kerem Aktürkoğlu",
+        "rank": 5,
+        "team": "Fenerbahçe"
+      },
+      {
+        "assists": 5,
+        "player": "Leandro Trossard",
+        "rank": 6,
+        "team": "Beşiktaş"
+      },
+      {
+        "assists": 4,
+        "player": "İrfan Kahveci",
+        "rank": 7,
+        "team": "Fenerbahçe"
+      },
+      {
+        "assists": 4,
+        "player": "Mason Greenwood",
+        "rank": 8,
+        "team": "Fenerbahçe"
+      },
+      {
+        "assists": 4,
+        "player": "Gift Orban",
+        "rank": 9,
+        "team": "Amed SK"
+      },
+      {
+        "assists": 4,
+        "player": "Alexandros Kyziridis",
+        "rank": 10,
+        "team": "Çorum FK"
+      }
+    ],
+    "fixtures": [
+      {
+        "away": "Amed SK",
+        "date": "2026-12-11",
+        "home": "Çorum FK",
+        "time_et": "12:00",
+        "venue": "Çorum Şehir Stadyumu"
+      },
+      {
+        "away": "Kasımpaşa",
+        "date": "2026-12-12",
+        "home": "Erzurumspor FK",
+        "time_et": "05:30",
+        "venue": "Kazım Karabekir Stadium"
+      },
+      {
+        "away": "Samsunspor",
+        "date": "2026-12-12",
+        "home": "Alanyaspor",
+        "time_et": "08:00",
+        "venue": "Alanya Oba Stadium"
+      },
+      {
+        "away": "Galatasaray",
+        "date": "2026-12-12",
+        "home": "Eyüpspor",
+        "time_et": "11:00",
+        "venue": "Esenyurt Necmi Kadıoğlu Stadı"
+      },
+      {
+        "away": "Gençlerbirliği",
+        "date": "2026-12-13",
+        "home": "Kocaelispor",
+        "time_et": "05:30",
+        "venue": "Turka Araç Muayene Kocaeli Stadyumu"
+      },
+      {
+        "away": "Konyaspor",
+        "date": "2026-12-13",
+        "home": "Göztepe",
+        "time_et": "08:00",
+        "venue": "Gürsel Aksel Stadium"
+      },
+      {
+        "away": "İstanbul Başakşehir",
+        "date": "2026-12-13",
+        "home": "Çaykur Rizespor",
+        "time_et": "08:00",
+        "venue": "Çaykur Didi Stadium"
+      },
+      {
+        "away": "Trabzonspor",
+        "date": "2026-12-13",
+        "home": "Fenerbahçe",
+        "time_et": "11:00",
+        "venue": "Şükrü Saracoğlu Stadium"
+      },
+      {
+        "away": "Beşiktaş",
+        "date": "2026-12-14",
+        "home": "Gaziantep FK",
+        "time_et": "12:00",
+        "venue": "Gaziantep Stadium"
+      }
+    ],
+    "fixtures_note": "Full Matchweek 15 set (Dec 11-14, nine matches); no Süper Lig matches Dec 8-10.",
+    "highlights": [
+      {
+        "match": "Kasımpaşa 1–1 Göztepe",
+        "source": "beIN SPORTS Türkiye (YouTube)",
+        "title": "Kasımpaşa - Göztepe - Highlights/Özet | Trendyol Süper Lig - 2026/27",
+        "url": "https://www.youtube.com/watch?v=nNI6V7pZblY"
+      },
+      {
+        "match": "Trabzonspor 3–0 Çorum FK",
+        "source": "beIN SPORTS Türkiye (YouTube)",
+        "title": "Trabzonspor - Çorum FK - Highlights/Özet | Trendyol Süper Lig - 2026/27",
+        "url": "https://www.youtube.com/watch?v=C0N1om-V5pI"
+      },
+      {
+        "match": "Beşiktaş 6–2 Samsunspor",
+        "source": "beIN SPORTS Türkiye (YouTube)",
+        "title": "Beşiktaş - Samsunspor - Highlights/Özet | Trendyol Süper Lig - 2026/27",
+        "url": "https://www.youtube.com/watch?v=njXjJp68iqY"
+      },
+      {
+        "match": "Erzurumspor FK 2–2 Kocaelispor",
+        "source": "beIN SPORTS Türkiye (YouTube)",
+        "title": "Erzurumspor - Kocaelispor - Highlights/Özet | Trendyol Süper Lig - 2026/27",
+        "url": "https://www.youtube.com/watch?v=Pvf6pOPplDQ"
+      },
+      {
+        "match": "İstanbul Başakşehir 2–2 Fenerbahçe",
+        "source": "beIN SPORTS Türkiye (YouTube)",
+        "title": "Başakşehir - Fenerbahçe - Highlights/Özet | Trendyol Süper Lig - 2026/27",
+        "url": "https://www.youtube.com/watch?v=nlL_O7eHbew"
+      }
+    ],
+    "league": "Süper Lig",
+    "news": [
+      {
+        "date": "2026-12-08",
+        "headline": "Super League: Final match of the round ends in a draw",
+        "source": "Fanat.az",
+        "url": "https://www.fanat.az/en/super-league-galatasaray-score-three-to-take-all-three-points"
+      },
+      {
+        "date": "2026-12-07",
+        "headline": "Trabzonspor keeps title pressure on Galatasaray with Onuachu goal",
+        "source": "MediaTalkAfrica",
+        "url": "https://mediatalkafrica.com/310847/trabzonspor-keeps-title-pressure-on-galatasaray-with-onuachu-goal/"
+      },
+      {
+        "date": "2026-12-07",
+        "headline": "Mohamed Salah Scores as Trabzonspor Beat Çorum FK 3-0",
+        "source": "KingFut",
+        "url": "https://footballfeverpodcast.com/mohamed-salah-scores-as-trabzonspor-beat-corum-fk-3-0-kingfut/"
+      },
+      {
+        "date": "2026-12-06",
+        "headline": "Italy international Miretti scores surprising Besiktas hat-trick",
+        "source": "Football Italia",
+        "url": "https://football-italia.net/italy-international-miretti-besiktas-hat-trick/"
+      },
+      {
+        "date": "2026-12-06",
+        "headline": "Samsunspor board explains walkout at Beşiktaş match",
+        "source": "ForzaGolazo",
+        "url": "https://forzagolazo.com/haber/samsunspor-yonetimi-besiktas-macinda-stadi-terk-etme-gerekcesini-acikladi-440?lang=en"
+      }
+    ],
+    "notes": "Snapshot as of 04:00 ET Tue Dec 8, 2026. Matchweek 14 is now complete (126 matches, 383 goals): the final fixture Kasımpaşa 1-1 Göztepe (Mon Dec 7; Diarra 55', assist Cláudio Winck; André Henrique 88') is in the table — Kasımpaşa 23→24 pts, rising 8th→7th; Göztepe 18→19 pts, stays 10th. No other rows changed. Standings values are from Global Sports Archive (crawled Dec 8, 08:59 UTC), cross-checked row-for-row against All90 (crawled Dec 8, 09:00 UTC) — all 18 rows agree exactly. The four 24-point clubs follow goal-difference order (Fenerbahçe +22, İstanbul Başakşehir +8, Kasımpaşa +6, Kocaelispor +5) per the All90 / EZCO / Sportradar / TuringStats consensus; GSA alone lists Başakşehir 5th ahead of Fenerbahçe 6th. No points deductions were mentioned by any source consulted. Scorers/assists are GSA's tournament-leader lists, corroborated on goals by FutbolRadar and SoccerNews (Vlahović 13, Orban 12, Salah 10, Benedyczak/Shomurodov/Osimhen/Greenwood 9). Assists: five players are tied on 4 assists; GSA's tiebreak now puts Alexandros Kyziridis (Çorum FK) 10th, so Mohamed Salah (Trabzonspor, 4) drops out of the top 10 — no assist was recorded by either player on Dec 7, this is a provider ordering change, not a form change. SoccerNews disagrees with GSA on Mason Greenwood (5 assists vs GSA's 4) and does not list Ivan Brnić in its top 5; assists are provider-defined and follow the primary source (GSA). The Dec 6 Sportradar discrepancy on Oğuz Aydın and Ivan Brnić (5 assists each vs GSA's 6) remains unresolved and was not re-checked today.",
+    "scorers": [
+      {
+        "goals": 13,
+        "player": "Dušan Vlahović",
+        "rank": 1,
+        "team": "Beşiktaş"
+      },
+      {
+        "goals": 12,
+        "player": "Gift Orban",
+        "rank": 2,
+        "team": "Amed SK"
+      },
+      {
+        "goals": 10,
+        "player": "Mohamed Salah",
+        "rank": 3,
+        "team": "Trabzonspor"
+      },
+      {
+        "goals": 9,
+        "player": "Adrian Benedyczak",
+        "rank": 4,
+        "team": "Kasımpaşa"
+      },
+      {
+        "goals": 9,
+        "player": "Eldor Shomurodov",
+        "rank": 5,
+        "team": "İstanbul Başakşehir"
+      },
+      {
+        "goals": 9,
+        "player": "Victor Osimhen",
+        "rank": 6,
+        "team": "Galatasaray"
+      },
+      {
+        "goals": 9,
+        "player": "Mason Greenwood",
+        "rank": 7,
+        "team": "Fenerbahçe"
+      },
+      {
+        "goals": 7,
+        "player": "Vedat Muriqi",
+        "rank": 8,
+        "team": "Fenerbahçe"
+      },
+      {
+        "goals": 7,
+        "player": "Jesús Ramírez",
+        "rank": 9,
+        "team": "Çorum FK"
+      },
+      {
+        "goals": 7,
+        "player": "Juan Santos",
+        "rank": 10,
+        "team": "Göztepe"
+      }
+    ],
+    "season": "2026-27",
+    "sections_note": "Kickoff times converted to America/New_York (ET) from published TRT listings (ET = TRT − 8h in winter). News headlines are kept in the language the source published them. Highlights are beIN SPORTS Türkiye's official YouTube uploads for the five most recent Matchweek 14 matches; the goalless Gençlerbirliği–Eyüpspor draw (Dec 6) drops out of the five this edition. All five highlight links verified from search results; no unverified links included.",
+    "slug": "super-lig",
+    "sources": [
+      "https://globalsportsarchive.com/en/soccer/competition/trendyol-super-lig-2026-2027/80283",
+      "https://www.all90.net/en/league/",
+      "https://www.futbolradar.com/en/top-scorers.html",
+      "https://www.soccernews.com/soccer-stats/turkey-super-lig/",
+      "https://www.thestatsapi.com/football/league/super-lig/fixtures",
+      "https://mediatalkafrica.com/310847/trabzonspor-keeps-title-pressure-on-galatasaray-with-onuachu-goal/",
+      "https://football-italia.net/italy-international-miretti-besiktas-hat-trick/"
+    ],
+    "standings": [
+      {
+        "drawn": 2,
+        "ga": 19,
+        "gd": 14,
+        "gf": 33,
+        "lost": 1,
+        "played": 14,
+        "points": 35,
+        "pos": 1,
+        "team": "Galatasaray",
+        "won": 11
+      },
+      {
+        "drawn": 1,
+        "ga": 8,
+        "gd": 23,
+        "gf": 31,
+        "lost": 2,
+        "played": 14,
+        "points": 34,
+        "pos": 2,
+        "team": "Trabzonspor",
+        "won": 11
+      },
+      {
+        "drawn": 2,
+        "ga": 17,
+        "gd": 17,
+        "gf": 34,
+        "lost": 3,
+        "played": 14,
+        "points": 29,
+        "pos": 3,
+        "team": "Beşiktaş",
+        "won": 9
+      },
+      {
+        "drawn": 3,
+        "ga": 19,
+        "gd": 12,
+        "gf": 31,
+        "lost": 3,
+        "played": 14,
+        "points": 27,
+        "pos": 4,
+        "team": "Amed SK",
+        "won": 8
+      },
+      {
+        "drawn": 3,
+        "ga": 14,
+        "gd": 22,
+        "gf": 36,
+        "lost": 4,
+        "played": 14,
+        "points": 24,
+        "pos": 5,
+        "team": "Fenerbahçe",
+        "won": 7
+      },
+      {
+        "drawn": 3,
+        "ga": 22,
+        "gd": 8,
+        "gf": 30,
+        "lost": 4,
+        "played": 14,
+        "points": 24,
+        "pos": 6,
+        "team": "İstanbul Başakşehir",
+        "won": 7
+      },
+      {
+        "drawn": 6,
+        "ga": 16,
+        "gd": 6,
+        "gf": 22,
+        "lost": 2,
+        "played": 14,
+        "points": 24,
+        "pos": 7,
+        "team": "Kasımpaşa",
+        "won": 6
+      },
+      {
+        "drawn": 3,
+        "ga": 13,
+        "gd": 5,
+        "gf": 18,
+        "lost": 4,
+        "played": 14,
+        "points": 24,
+        "pos": 8,
+        "team": "Kocaelispor",
+        "won": 7
+      },
+      {
+        "drawn": 2,
+        "ga": 21,
+        "gd": -1,
+        "gf": 20,
+        "lost": 6,
+        "played": 14,
+        "points": 20,
+        "pos": 9,
+        "team": "Çaykur Rizespor",
+        "won": 6
+      },
+      {
+        "drawn": 4,
+        "ga": 21,
+        "gd": 3,
+        "gf": 24,
+        "lost": 5,
+        "played": 14,
+        "points": 19,
+        "pos": 10,
+        "team": "Göztepe",
+        "won": 5
+      },
+      {
+        "drawn": 1,
+        "ga": 29,
+        "gd": -6,
+        "gf": 23,
+        "lost": 8,
+        "played": 14,
+        "points": 16,
+        "pos": 11,
+        "team": "Çorum FK",
+        "won": 5
+      },
+      {
+        "drawn": 3,
+        "ga": 24,
+        "gd": -10,
+        "gf": 14,
+        "lost": 7,
+        "played": 14,
+        "points": 15,
+        "pos": 12,
+        "team": "Gençlerbirliği",
+        "won": 4
+      },
+      {
+        "drawn": 3,
+        "ga": 23,
+        "gd": -11,
+        "gf": 12,
+        "lost": 7,
+        "played": 14,
+        "points": 15,
+        "pos": 13,
+        "team": "Erzurumspor FK",
+        "won": 4
+      },
+      {
+        "drawn": 2,
+        "ga": 19,
+        "gd": -7,
+        "gf": 12,
+        "lost": 8,
+        "played": 14,
+        "points": 14,
+        "pos": 14,
+        "team": "Konyaspor",
+        "won": 4
+      },
+      {
+        "drawn": 4,
+        "ga": 23,
+        "gd": -11,
+        "gf": 12,
+        "lost": 7,
+        "played": 14,
+        "points": 13,
+        "pos": 15,
+        "team": "Alanyaspor",
+        "won": 3
+      },
+      {
+        "drawn": 1,
+        "ga": 35,
+        "gd": -18,
+        "gf": 17,
+        "lost": 10,
+        "played": 14,
+        "points": 10,
+        "pos": 16,
+        "team": "Samsunspor",
+        "won": 3
+      },
+      {
+        "drawn": 2,
+        "ga": 24,
+        "gd": -14,
+        "gf": 10,
+        "lost": 10,
+        "played": 14,
+        "points": 8,
+        "pos": 17,
+        "team": "Gaziantep FK",
+        "won": 2
+      },
+      {
+        "drawn": 1,
+        "ga": 36,
+        "gd": -32,
+        "gf": 4,
+        "lost": 12,
+        "played": 14,
+        "points": 4,
+        "pos": 18,
+        "team": "Eyüpspor",
+        "won": 1
+      }
+    ]
+  }
+}

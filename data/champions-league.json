@@ -2,18 +2,17 @@
   "league": "UEFA Champions League",
   "slug": "champions-league",
   "season": "2026-27",
-  "as_of": "2026-12-07",
+  "as_of": "2026-12-08",
   "sources": [
     "https://fbref.com/en/comps/8/Champions-League-Stats.html",
-    "https://www.uefa.com/uefachampionsleague/statistics/",
-    "https://www.nbcsports.com/soccer/news/uefa-champions-league-2026-27-league-phase-schedule-scores-how-to-watch-live",
-    "https://www.paramountplus.com/sneak-peak/uefa-champions-league-schedule/",
-    "https://www.uefa.com/uefachampionsleague/news/02ac-2239f7c406c6-21d2b427ccbd-1000--champions-league-matchday-6-key-stats-and-what-to-look-o/",
+    "https://www.uefa.com/uefachampionsleague/news/02a9-218f8e669a0a-debba167a199-1000--champions-league-top-scorer-nicolo-tresoldi/",
+    "https://www.uefa.com/uefachampionsleague/news/02ac-22406cc8be03-28f221c9daf2-1000--champions-league-fantasy-football-scout-notes-8-december/",
+    "https://www.fcbarcelona.com/en/football/first-team/news/4620063/rodri-faces-former-club-manchester-city",
+    "https://www.sportsmole.co.uk/football/arsenal/champions-league/preview/arsenal-vs-real-madrid-prediction-team-news-lineups_610692.html",
     "https://www.sportsmole.co.uk/football/barcelona/champions-league/preview/barcelona-vs-man-city-prediction-team-news-lineups_610623.html",
     "https://www.sportsmole.co.uk/football/aston-villa/champions-league/preview/aston-villa-vs-psg-prediction-team-news-lineups_610665.html",
-    "https://www.soccernews.com/prediction-arsenal-vs-real-madrid/409581/",
-    "https://www.uefa.com/uefachampionsleague/news/02ac-2234024daa55-3da96733aad3-1000--who-should-be-my-champions-league-fantasy-football-captain/",
-    "https://www.cim-bom.com/news/top-scorer-mbappe-level-with-douvikas"
+    "https://www.sportbusy.com/standings/uefa-champions-league",
+    "https://www.vegasodds.com/soccer/picks/champions-league-matchday-6-predictions-odds-best-bets/"
   ],
   "standings": [
     {
@@ -573,8 +572,26 @@
       "assists": 3
     }
   ],
-  "notes": "After Matchday 5 (played 24-25 Nov 2026); all 36 teams have played 5. No UCL match was played 26 Nov-6 Dec, so the table, scorers and assists are unchanged from the Dec 6 edition and were re-verified live for this snapshot (FBref full 36-team table crawled 03:59 ET Dec 7; cross-checked against Sportradar, OneFootball, Inter.it, Vavel, pinlivescore and SportNewsAfrica - all agree). Snapshot as of 04:00 ET Mon 7 Dec 2026; Dec 6-7 fixtures are domestic league games, not UCL. Matchday 6 is 8-9 Dec 2026. Scorers: UEFA.com official ranking has Douvikas, Luis Suarez and Mbappe tied at 6 (UEFA shared rank 1) and Tresoldi, Haaland, Malen tied at 5 (shared rank 4); sequential ranks used here. Eight players have 4 goals, so ranks 7-10 are a subset of that tie group (also on 4: Raphinha, Ermedin Demirovic, Serhou Guirassy, Aleksey Batrakov - all confirmed via FBref top-team-scorer lines). Assists: per UEFA.com official stats, Arda Guler and Nico Paz are tied at 5 (UEFA shared rank 1), Yamal and Brahim Diaz tied at 4; UEFA's top-6 widget shows Dibango and Ngumoha at 3 (shared rank 5) and truncates there, so ranks 5-10 are a subset of the large 3-assist tie group (at least 14 players on 3, incl. Ayoze Perez, Nkunku, Soule, Kane, Dembele, Tripic, Forbs, Malen, Joao Neves). CONFLICT FLAG: FotMob-derived sources (StatMuse, TheFootballTube) credit Guler with 4 assists, not 5, and Malen, Forbs and Joao Neves with 2, not 3; PerformanceOdds and GolVolt credit Malen with 3. TheFootballTube's list also mixes in qualifying-round players (e.g. Sabah, KI Klaksvik), so it is not league-phase-only and was not used. UEFA's figures are used, as primary source. Some secondary lists (e.g. Vavel) mix in qualifying-round stats; those were excluded - all figures here are league phase only.",
+  "notes": "After Matchday 5 (played 24-25 Nov 2026); all 36 teams have played 5. No UCL match was played 26 Nov-7 Dec, so the table, scorers and assists are unchanged from the Dec 7 edition and were re-verified live for this snapshot (FBref full 36-team table crawled 08:59 UTC Dec 8, i.e. 03:59 ET; cross-checked against Sportradar, Squawka, Flashscore, myKhel and football-uefa.com - all agree). Snapshot as of 04:00 ET Tue 8 Dec 2026; Matchday 6 starts later today (first kick-offs 12:45 ET) so no MD6 result is included. Scorers: UEFA.com official ranking (updated 25 Nov) has Douvikas, Luis Suarez and Mbappe tied at 6 (UEFA shared rank 1) and Tresoldi, Haaland, Malen tied at 5 (shared rank 4); sequential ranks used here. Eight players have 4 goals, so ranks 7-10 are a subset of that tie group (also on 4: Raphinha, Ermedin Demirovic, Serhou Guirassy, Aleksey Batrakov - all confirmed via FBref top-team-scorer lines). Assists: per UEFA.com official stats, Arda Guler and Nico Paz are tied at 5 (UEFA shared rank 1), Yamal and Brahim Diaz tied at 4; UEFA's top-6 widget shows Dibango and Ngumoha at 3 (shared rank 5) and truncates there, so ranks 5-10 are a subset of the large 3-assist tie group (at least 14 players on 3, incl. Ayoze Perez, Nkunku, Soule, Kane, Dembele, Tripic, Forbs, Malen, Joao Neves). CONFLICT FLAG: FotMob-derived sources (StatMuse, TheFootballTube) credit Guler with 4 assists, not 5, and Malen, Forbs and Joao Neves with 2, not 3; PerformanceOdds and GolVolt credit Malen with 3. TheFootballTube's list also mixes in qualifying-round players (e.g. Sabah, KI Klaksvik), so it is not league-phase-only and was not used. UEFA's figures are used, as primary source. Some secondary lists (e.g. Vavel) mix in qualifying-round stats; those were excluded - all figures here are league phase only.",
   "news": [
+    {
+      "date": "2026-12-07",
+      "headline": "Rodri faces former club Manchester City",
+      "source": "FC Barcelona",
+      "url": "https://www.fcbarcelona.com/en/football/first-team/news/4620063/rodri-faces-former-club-manchester-city"
+    },
+    {
+      "date": "2026-12-07",
+      "headline": "Champions League Fantasy Football: Scout notes 8 December",
+      "source": "UEFA.com",
+      "url": "https://www.uefa.com/uefachampionsleague/news/02ac-22406cc8be03-28f221c9daf2-1000--champions-league-fantasy-football-scout-notes-8-december/"
+    },
+    {
+      "date": "2026-12-07",
+      "headline": "Preview: Arsenal vs Real Madrid - prediction, team news, lineups",
+      "source": "Sports Mole",
+      "url": "https://www.sportsmole.co.uk/football/arsenal/champions-league/preview/arsenal-vs-real-madrid-prediction-team-news-lineups_610692.html"
+    },
     {
       "date": "2026-12-06",
       "headline": "Preview: Barcelona vs Manchester City - prediction, team news, lineups",
@@ -586,24 +603,6 @@
       "headline": "Preview: Aston Villa vs Paris Saint-Germain - prediction, team news, lineups",
       "source": "Sports Mole",
       "url": "https://www.sportsmole.co.uk/football/aston-villa/champions-league/preview/aston-villa-vs-psg-prediction-team-news-lineups_610665.html"
-    },
-    {
-      "date": "2026-12-06",
-      "headline": "Prediction: Arsenal vs Real Madrid",
-      "source": "SoccerNews",
-      "url": "https://www.soccernews.com/prediction-arsenal-vs-real-madrid/409581/"
-    },
-    {
-      "date": "2026-12-04",
-      "headline": "Champions League Matchday 6: Key stats and what to look out for in every game",
-      "source": "UEFA.com",
-      "url": "https://www.uefa.com/uefachampionsleague/news/02ac-2239f7c406c6-21d2b427ccbd-1000--champions-league-matchday-6-key-stats-and-what-to-look-o/"
-    },
-    {
-      "date": "2026-12-01",
-      "headline": "Who should be my Champions League Fantasy Football captain for Matchday 6?",
-      "source": "UEFA.com",
-      "url": "https://www.uefa.com/uefachampionsleague/news/02ac-2234024daa55-3da96733aad3-1000--who-should-be-my-champions-league-fantasy-football-captain/"
     }
   ],
   "fixtures": [
@@ -678,7 +677,7 @@
       "venue": "Estadio de La Cartuja"
     }
   ],
-  "fixtures_note": "Matchday 6 (league phase), Tue 8 - Wed 9 Dec 2026: 18 matches in total, the 10 soonest in date order are listed. Kick-off times are ET as published by Paramount+ and NBC Sports (12:45 and 15:00 ET slots); the full 18-match list was cross-checked against both, plus Bundesliga.com and Sportradar.",
+  "fixtures_note": "Matchday 6 (league phase), Tue 8 - Wed 9 Dec 2026: 18 matches in total, the 10 soonest in date order are listed. Kick-off times are ET as published (12:45 and 15:00 ET slots); the full 18-match list was cross-checked against UEFA.com scout notes (18:45/21:00 CET), Sportradar, SportBusy and VegasOdds - all agree. Note: the Dec 7 edition listed the same 10 fixtures; MD6 had not started at snapshot time (first kick-off 12:45 ET today).",
   "highlights": [
     {
       "match": "Matchday 5 - all 18 matches (goals compilation)",
@@ -711,5 +710,5 @@
       "url": "https://www.youtube.com/watch?v=8O_SxKlsbbE"
     }
   ],
-  "sections_note": "News refreshed 2026-12-07 (5 items, Dec 1-6; three Matchday 6 previews dated Dec 6). Fixtures: Matchday 6 has 18 matches, so only the 10 soonest are listed; kick-off times are ET as published (not converted ad hoc). Venue naming varies slightly by source (e.g. Viking's ground listed as both Viking Stadion and Lyse Arena; AEK's as OPAP Arena / AEK Arena) - the most commonly listed name is used. Highlights: 5 verified links, all Matchday 5 (24-25 Nov). No UCL match has been played since, so these remain the most recent highlights. UEFA's per-match highlight videos are embedded inside UEFA.com round-up/match pages and did not expose standalone per-match URLs in the fetched text, so the highlights are the official UEFA goals compilation, the UEFA.com round-up article, the UEFA.tv Matchday 5 playlist, UEFA.com's Priceless Moments video and TNT Sports' Tuesday round-up rather than per-match videos; unofficial YouTube uploads were excluded."
+  "sections_note": "News refreshed 2026-12-08 (5 items, Dec 6-7; three Matchday 6 previews, FC Barcelona on Rodri facing his former club, and UEFA's Fantasy scout notes). Fixtures: Matchday 6 has 18 matches, so only the 10 soonest are listed; kick-off times are ET as published (not converted ad hoc). Venue naming varies slightly by source (e.g. Viking's ground listed as both Viking Stadion and Lyse Arena; AEK's as OPAP Arena / AEK Arena / Allywn Arena) - the most commonly listed name is used. Highlights: 5 verified links, all Matchday 5 (24-25 Nov). No UCL match has been played since, so these remain the most recent highlights. UEFA's per-match highlight videos are embedded inside UEFA.com round-up/match pages and did not expose standalone per-match URLs in the fetched text, so the highlights are the official UEFA goals compilation, the UEFA.com round-up article, the UEFA.tv Matchday 5 playlist, UEFA.com's Priceless Moments video and TNT Sports' Tuesday round-up rather than per-match videos; unofficial YouTube uploads were excluded."
 }
