@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-08T04:02:24-05:00",
+ "generatedAt": "2026-12-09T04:03:55-05:00",
  "season": "2026-27",
  "source": "ESPN public scoreboard endpoints (site.api.espn.com)",
  "competitions": {
@@ -14026,7 +14026,7 @@
    "kickoffUtc": "2026-12-08T17:45Z",
    "date": "2026-12-08",
    "tbd": false,
-   "status": "scheduled",
+   "status": "played",
    "round": "League Phase",
    "venue": "Viking Stadion"
   },
@@ -14042,7 +14042,7 @@
    "kickoffUtc": "2026-12-08T17:45Z",
    "date": "2026-12-08",
    "tbd": false,
-   "status": "scheduled",
+   "status": "played",
    "round": "League Phase",
    "venue": "Estadio de la Cerámica"
   },
@@ -14058,7 +14058,7 @@
    "kickoffUtc": "2026-12-08T20:00Z",
    "date": "2026-12-08",
    "tbd": false,
-   "status": "scheduled",
+   "status": "played",
    "round": "League Phase",
    "venue": "OPAP Arena"
   },
@@ -14074,7 +14074,7 @@
    "kickoffUtc": "2026-12-08T20:00Z",
    "date": "2026-12-08",
    "tbd": false,
-   "status": "scheduled",
+   "status": "played",
    "round": "League Phase",
    "venue": "Villa Park"
   },
@@ -14090,7 +14090,7 @@
    "kickoffUtc": "2026-12-08T20:00Z",
    "date": "2026-12-08",
    "tbd": false,
-   "status": "scheduled",
+   "status": "played",
    "round": "League Phase",
    "venue": "Spotify Camp Nou"
   },
@@ -14106,7 +14106,7 @@
    "kickoffUtc": "2026-12-08T20:00Z",
    "date": "2026-12-08",
    "tbd": false,
-   "status": "scheduled",
+   "status": "played",
    "round": "League Phase",
    "venue": "Allianz Arena"
   },
@@ -14122,7 +14122,7 @@
    "kickoffUtc": "2026-12-08T20:00Z",
    "date": "2026-12-08",
    "tbd": false,
-   "status": "scheduled",
+   "status": "played",
    "round": "League Phase",
    "venue": "Old Trafford"
   },
@@ -14138,7 +14138,7 @@
    "kickoffUtc": "2026-12-08T20:00Z",
    "date": "2026-12-08",
    "tbd": false,
-   "status": "scheduled",
+   "status": "played",
    "round": "League Phase",
    "venue": "Stadio Diego Armando Maradona"
   },
@@ -14154,7 +14154,7 @@
    "kickoffUtc": "2026-12-08T20:00Z",
    "date": "2026-12-08",
    "tbd": false,
-   "status": "scheduled",
+   "status": "played",
    "round": "League Phase",
    "venue": "Olimpico"
   },
