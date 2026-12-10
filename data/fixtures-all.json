@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-09T04:03:55-05:00",
+ "generatedAt": "2026-12-10T04:06:20-05:00",
  "season": "2026-27",
  "source": "ESPN public scoreboard endpoints (site.api.espn.com)",
  "competitions": {
@@ -14170,7 +14170,7 @@
    "kickoffUtc": "2026-12-09T17:45Z",
    "date": "2026-12-09",
    "tbd": false,
-   "status": "scheduled",
+   "status": "played",
    "round": "League Phase",
    "venue": "Estadio La Cartuja"
   },
@@ -14186,7 +14186,7 @@
    "kickoffUtc": "2026-12-09T17:45Z",
    "date": "2026-12-09",
    "tbd": false,
-   "status": "scheduled",
+   "status": "played",
    "round": "League Phase",
    "venue": "Národny Futbalovy Stadión"
   },
@@ -14202,7 +14202,7 @@
    "kickoffUtc": "2026-12-09T19:00Z",
    "date": "2026-12-09",
    "tbd": false,
-   "status": "scheduled",
+   "status": "played",
    "round": null,
    "venue": "Estadio de Vallecas"
   },
@@ -14218,7 +14218,7 @@
    "kickoffUtc": "2026-12-09T20:00Z",
    "date": "2026-12-09",
    "tbd": false,
-   "status": "scheduled",
+   "status": "played",
    "round": "League Phase",
    "venue": "Emirates Stadium"
   },
@@ -14234,7 +14234,7 @@
    "kickoffUtc": "2026-12-09T20:00Z",
    "date": "2026-12-09",
    "tbd": false,
-   "status": "scheduled",
+   "status": "played",
    "round": "League Phase",
    "venue": "Signal Iduna Park"
   },
@@ -14250,7 +14250,7 @@
    "kickoffUtc": "2026-12-09T20:00Z",
    "date": "2026-12-09",
    "tbd": false,
-   "status": "scheduled",
+   "status": "played",
    "round": "League Phase",
    "venue": "Raiffeisen Arena (Linz)"
   },
@@ -14266,7 +14266,7 @@
    "kickoffUtc": "2026-12-09T20:00Z",
    "date": "2026-12-09",
    "tbd": false,
-   "status": "scheduled",
+   "status": "played",
    "round": "League Phase",
    "venue": "Stade Bollaert-Delelis"
   },
@@ -14282,7 +14282,7 @@
    "kickoffUtc": "2026-12-09T20:00Z",
    "date": "2026-12-09",
    "tbd": false,
-   "status": "scheduled",
+   "status": "played",
    "round": "League Phase",
    "venue": "Anfield"
   },
@@ -14298,7 +14298,7 @@
    "kickoffUtc": "2026-12-09T20:00Z",
    "date": "2026-12-09",
    "tbd": false,
-   "status": "scheduled",
+   "status": "played",
    "round": "League Phase",
    "venue": "Philips Stadion"
   },
@@ -14314,7 +14314,7 @@
    "kickoffUtc": "2026-12-09T20:00Z",
    "date": "2026-12-09",
    "tbd": false,
-   "status": "scheduled",
+   "status": "played",
    "round": "League Phase",
    "venue": "MHPArena"
   },
