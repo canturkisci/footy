@@ -1,1 +1,486 @@
-{"as_of":"2026-12-10","assists":[{"assists":8,"player":"Harry Kane","rank":1,"team":"Bayern Munich"},{"assists":7,"player":"Antonio Nusa","rank":2,"team":"RB Leipzig"},{"assists":7,"player":"Marco Grüll","rank":3,"team":"Werder Bremen"},{"assists":6,"player":"Fabian Rieder","rank":4,"team":"FC Augsburg"},{"assists":5,"player":"Albert Grønbæk","rank":5,"team":"Hamburger SV"},{"assists":5,"player":"Brajan Gruda","rank":6,"team":"RB Leipzig"},{"assists":4,"player":"Derry Scherhant","rank":7,"team":"SC Freiburg"},{"assists":4,"player":"Miguel Gutiérrez","rank":8,"team":"Bayer Leverkusen"},{"assists":4,"player":"Maximilian Beier","rank":9,"team":"Borussia Dortmund"},{"assists":4,"player":"Tidiam Gomis","rank":10,"team":"RB Leipzig"}],"fixtures":[{"away":"Schalke 04","date":"2026-12-11","home":"Hamburger SV","time_et":"14:30","venue":"Volksparkstadion, Hamburg"},{"away":"SV Elversberg","date":"2026-12-12","home":"SC Paderborn 07","time_et":"09:30","venue":"Home Deluxe Arena, Paderborn"},{"away":"RB Leipzig","date":"2026-12-12","home":"1. FC Köln","time_et":"09:30","venue":"RheinEnergieStadion, Cologne"},{"away":"Union Berlin","date":"2026-12-12","home":"VfB Stuttgart","time_et":"09:30","venue":"MHP Arena, Stuttgart"},{"away":"FC Augsburg","date":"2026-12-12","home":"Borussia Dortmund","time_et":"09:30","venue":"Signal Iduna Park, Dortmund"},{"away":"Eintracht Frankfurt","date":"2026-12-12","home":"Borussia Mönchengladbach","time_et":"12:30","venue":"Borussia-Park, Mönchengladbach"},{"away":"SC Freiburg","date":"2026-12-13","home":"Mainz 05","time_et":"09:30","venue":"Mewa Arena, Mainz"},{"away":"Bayern Munich","date":"2026-12-13","home":"TSG Hoffenheim","time_et":"11:30","venue":"SNP Arena, Sinsheim"},{"away":"Bayer Leverkusen","date":"2026-12-13","home":"Werder Bremen","time_et":"13:30","venue":"Weserstadion, Bremen"}],"fixtures_note":"Matchday 13, Fri 11 - Sun 13 Dec 2026 (all 9 fixtures).","highlights":[{"match":"Borussia Dortmund 2–1 Inter Milan","source":"Borussia Dortmund (YouTube)","title":"🚀Maxi fires us into the top 8 at the last minute! | BVB - Inter 2:1 | Highlights | UEFA Champions League","url":"https://www.youtube.com/watch?v=oFDGEFYuLq0"},{"match":"Bayern Munich 3–5 Slavia Prague","source":"CBS Sports Golazo (YouTube)","title":"Bayern vs. Slavia Praha: Extended Highlights | UCL League Phase MD 6 | CBS Sports Golazo","url":"https://www.youtube.com/watch?v=MiWivjBePyE"},{"match":"Schalke 04 0–1 Borussia Dortmund","source":"Bundesliga (YouTube)","title":"Guirassy Goal Wins The REVIERDERBY! | SCHALKE 04 - BORUSSIA DORTMUND | Highlights | Bundesliga","url":"https://www.youtube.com/watch?v=_jrb7N98y_M"},{"match":"SV Elversberg 5–2 VfB Stuttgart","source":"Bundesliga (YouTube)","title":"Absolute MADNESS! | SV ELVERSBERG - VFB STUTTGART | Highlights | Matchday 12 – Bundesliga 2026/27","url":"https://www.youtube.com/watch?v=6uzznwsFAYw"},{"match":"Eintracht Frankfurt 2–1 Werder Bremen","source":"Bundesliga (YouTube)","title":"Comeback! Another WIN! | EINTRACHT FRANKFURT - WERDER BREMEN | Highlights | Matchday 12 – Bundesliga","url":"https://www.youtube.com/watch?v=YZradnSYexs"}],"league":"Bundesliga","news":[{"date":"2026-12-10","headline":"Super-sub Beier topples Inter","source":"Bundesliga","url":"https://www.bundesliga.com/en/bundesliga/news/borussia-dortmund-inter-milan-match-report-highlights-matchday-6-40356"},{"date":"2026-12-10","headline":"Stuttgart slump to Lille defeat","source":"Bundesliga","url":"https://www.bundesliga.com/en/bundesliga/news/vfb-stuttgart-losc-lille-metropole-match-report-highlights-matchday-6-40354"},{"date":"2026-12-09","headline":"Matchday 13 probable teams","source":"Bundesliga","url":"https://www.bundesliga.com/en/bundesliga/news/team-news-line-ups-2026-27-bayern-dortmund-fantasy-20707"},{"date":"2026-12-09","headline":"Talent Series latest!","source":"Bundesliga","url":"https://www.bundesliga.com/en/bundesliga/news/talent-series-results-overview-38998"},{"date":"2026-12-09","headline":"Leipzig earn draw at Old Trafford","source":"Bundesliga","url":"https://www.bundesliga.com/en/bundesliga/news/manchester-united-fc-rb-leipzig-match-report-highlights-matchday-6-40340"}],"notes":"Snapshot as of 2026-12-10 04:00 ET: Matchday 12 is complete (all 9 fixtures, last played Sun 6 Dec); no Bundesliga matches were played on Mon 8, Tue 9 or Wed 9 Dec, so standings, scorers and assists are unchanged from the 2026-12-09 snapshot. Dortmund lead on 27 points, one ahead of Bayern; only five points separate 1st from 5th. 1. FC Köln and SC Paderborn are tied on every tiebreaker (13 pts, 3-4-5, 16:17, -1); bundesliga.com lists both at 13th, so there is no 14th place — GSA orders them 13th/14th sequentially. Standings are identical across bundesliga.com, Global Sports Archive and xGstats. Scorers unchanged (Schick 13, Füllkrug 11, Tietz 8); the 6-goal tie still extends beyond the top 10 (Rômulo of RB Leipzig also has 6), so the top-10 cut is by source ordering — GSA and bundesliga.com list the same ten players but order the 6-goal group differently. Assist counts differ by provider and GSA's figures are used, as before: Kane GSA/xGstats 8 vs bundesliga.com 7; Grüll GSA 7 vs bundesliga.com 6; Scherhant GSA 4 vs bundesliga.com 5; Maximilian Beier is in GSA's top 10 at 4 assists, while xGstats does not list him in its top 20 and Sheraldo Becker (4 per xGstats) drops out of GSA's top 10 on source ordering. Harry Kane is still out injured (ankle), per bundesliga.com's Matchday 13 probable teams. UCL Matchday 6 on Tue 8 Dec (Bayern 3-5 Slavia Prague, Man Utd 1-1 RB Leipzig) and Wed 9 Dec (Dortmund 2-1 Inter, Stuttgart 0-1 Lille) does not affect the Bundesliga table.","scorers":[{"goals":13,"player":"Patrik Schick","rank":1,"team":"Bayer Leverkusen"},{"goals":11,"player":"Niclas Füllkrug","rank":2,"team":"Werder Bremen"},{"goals":8,"player":"Phillip Tietz","rank":3,"team":"Mainz 05"},{"goals":7,"player":"Michael Gregoritsch","rank":4,"team":"FC Augsburg"},{"goals":7,"player":"Michael Olise","rank":5,"team":"Bayern Munich"},{"goals":7,"player":"Younes Ebnoutalib","rank":6,"team":"Eintracht Frankfurt"},{"goals":6,"player":"Jonathan Burkardt","rank":7,"team":"Eintracht Frankfurt"},{"goals":6,"player":"Felix Nmecha","rank":8,"team":"Borussia Dortmund"},{"goals":6,"player":"Christopher Nkunku","rank":9,"team":"RB Leipzig"},{"goals":6,"player":"Igor Matanović","rank":10,"team":"SC Freiburg"}],"season":"2026-27","sections_note":"Fixture kick-offs are CET listings from bundesliga.com's Matchday 13 probable teams converted to ET (CET = ET + 6h in December) and cross-checked against the 2026-12-09 edition; venues as listed by bundesliga.com. Highlights: the two newest are UCL Matchday 6 videos from Tue 8 / Wed 9 Dec (Dortmund–Inter from Borussia Dortmund's official YouTube channel; Bayern–Slavia extended highlights from CBS Sports Golazo, per Kora Live's verified link), since no Bundesliga match has been played since Sun 6 Dec; the other three are verified official Bundesliga YouTube videos from Matchday 12. The Bayern–Paderborn and Leverkusen–Gladbach Matchday 12 videos rotate out to make room for the fresher UCL highlights.","slug":"bundesliga","sources":["https://www.bundesliga.com/en/bundesliga/table","https://globalsportsarchive.com/en/soccer/competition/bundesliga-2026-2027/80261","https://www.bundesliga.com/en/bundesliga/stats/players","https://xgstats.com/leagues/bundesliga"],"standings":[{"drawn":3,"ga":9,"gd":10,"gf":19,"lost":1,"played":12,"points":27,"pos":1,"team":"Borussia Dortmund","won":8},{"drawn":5,"ga":10,"gd":21,"gf":31,"lost":0,"played":12,"points":26,"pos":2,"team":"Bayern Munich","won":7},{"drawn":1,"ga":19,"gd":10,"gf":29,"lost":3,"played":12,"points":25,"pos":3,"team":"Bayer Leverkusen","won":8},{"drawn":3,"ga":13,"gd":11,"gf":24,"lost":2,"played":12,"points":24,"pos":4,"team":"SC Freiburg","won":7},{"drawn":1,"ga":19,"gd":16,"gf":35,"lost":4,"played":12,"points":22,"pos":5,"team":"RB Leipzig","won":7},{"drawn":4,"ga":20,"gd":5,"gf":25,"lost":3,"played":12,"points":19,"pos":6,"team":"Werder Bremen","won":5},{"drawn":4,"ga":23,"gd":-3,"gf":20,"lost":3,"played":12,"points":19,"pos":7,"team":"Eintracht Frankfurt","won":5},{"drawn":3,"ga":21,"gd":8,"gf":29,"lost":4,"played":12,"points":18,"pos":8,"team":"FC Augsburg","won":5},{"drawn":1,"ga":24,"gd":0,"gf":24,"lost":6,"played":12,"points":16,"pos":9,"team":"Mainz 05","won":5},{"drawn":1,"ga":26,"gd":-4,"gf":22,"lost":6,"played":12,"points":16,"pos":10,"team":"SV Elversberg","won":5},{"drawn":1,"ga":25,"gd":-13,"gf":12,"lost":6,"played":12,"points":16,"pos":11,"team":"Hamburger SV","won":5},{"drawn":2,"ga":22,"gd":-3,"gf":19,"lost":6,"played":12,"points":14,"pos":12,"team":"VfB Stuttgart","won":4},{"drawn":4,"ga":17,"gd":-1,"gf":16,"lost":5,"played":12,"points":13,"pos":13,"team":"1. FC Köln","won":3},{"drawn":4,"ga":17,"gd":-1,"gf":16,"lost":5,"played":12,"points":13,"pos":13,"team":"SC Paderborn 07","won":3},{"drawn":1,"ga":23,"gd":-6,"gf":17,"lost":7,"played":12,"points":13,"pos":15,"team":"TSG Hoffenheim","won":4},{"drawn":4,"ga":20,"gd":-14,"gf":6,"lost":7,"played":12,"points":7,"pos":16,"team":"Schalke 04","won":1},{"drawn":4,"ga":30,"gd":-20,"gf":10,"lost":7,"played":12,"points":7,"pos":17,"team":"Union Berlin","won":1},{"drawn":2,"ga":32,"gd":-16,"gf":16,"lost":9,"played":12,"points":5,"pos":18,"team":"Borussia Mönchengladbach","won":1}]}
+{
+  "as_of": "2026-12-11",
+  "assists": [
+    {
+      "assists": 8,
+      "player": "Harry Kane",
+      "rank": 1,
+      "team": "Bayern Munich"
+    },
+    {
+      "assists": 7,
+      "player": "Antonio Nusa",
+      "rank": 2,
+      "team": "RB Leipzig"
+    },
+    {
+      "assists": 7,
+      "player": "Marco Grüll",
+      "rank": 3,
+      "team": "Werder Bremen"
+    },
+    {
+      "assists": 6,
+      "player": "Fabian Rieder",
+      "rank": 4,
+      "team": "FC Augsburg"
+    },
+    {
+      "assists": 5,
+      "player": "Albert Grønbæk",
+      "rank": 5,
+      "team": "Hamburger SV"
+    },
+    {
+      "assists": 5,
+      "player": "Brajan Gruda",
+      "rank": 6,
+      "team": "RB Leipzig"
+    },
+    {
+      "assists": 4,
+      "player": "Derry Scherhant",
+      "rank": 7,
+      "team": "SC Freiburg"
+    },
+    {
+      "assists": 4,
+      "player": "Miguel Gutiérrez",
+      "rank": 8,
+      "team": "Bayer Leverkusen"
+    },
+    {
+      "assists": 4,
+      "player": "Maximilian Beier",
+      "rank": 9,
+      "team": "Borussia Dortmund"
+    },
+    {
+      "assists": 4,
+      "player": "Tidiam Gomis",
+      "rank": 10,
+      "team": "RB Leipzig"
+    }
+  ],
+  "fixtures": [
+    {
+      "away": "Schalke 04",
+      "date": "2026-12-11",
+      "home": "Hamburger SV",
+      "time_et": "14:30",
+      "venue": "Volksparkstadion, Hamburg"
+    },
+    {
+      "away": "SV Elversberg",
+      "date": "2026-12-12",
+      "home": "SC Paderborn 07",
+      "time_et": "09:30",
+      "venue": "Home Deluxe Arena, Paderborn"
+    },
+    {
+      "away": "RB Leipzig",
+      "date": "2026-12-12",
+      "home": "1. FC Köln",
+      "time_et": "09:30",
+      "venue": "RheinEnergieStadion, Cologne"
+    },
+    {
+      "away": "Union Berlin",
+      "date": "2026-12-12",
+      "home": "VfB Stuttgart",
+      "time_et": "09:30",
+      "venue": "MHP Arena, Stuttgart"
+    },
+    {
+      "away": "FC Augsburg",
+      "date": "2026-12-12",
+      "home": "Borussia Dortmund",
+      "time_et": "09:30",
+      "venue": "Signal Iduna Park, Dortmund"
+    },
+    {
+      "away": "Eintracht Frankfurt",
+      "date": "2026-12-12",
+      "home": "Borussia Mönchengladbach",
+      "time_et": "12:30",
+      "venue": "Borussia-Park, Mönchengladbach"
+    },
+    {
+      "away": "SC Freiburg",
+      "date": "2026-12-13",
+      "home": "Mainz 05",
+      "time_et": "09:30",
+      "venue": "Mewa Arena, Mainz"
+    },
+    {
+      "away": "Bayern Munich",
+      "date": "2026-12-13",
+      "home": "TSG Hoffenheim",
+      "time_et": "11:30",
+      "venue": "SNP Arena, Sinsheim"
+    },
+    {
+      "away": "Bayer Leverkusen",
+      "date": "2026-12-13",
+      "home": "Werder Bremen",
+      "time_et": "13:30",
+      "venue": "Weserstadion, Bremen"
+    }
+  ],
+  "fixtures_note": "Matchday 13, Fri 11 - Sun 13 Dec 2026 (all 9 fixtures).",
+  "highlights": [
+    {
+      "match": "Bayer Leverkusen 4–0 Beşiktaş",
+      "source": "Hoofoot",
+      "title": "Bayer Leverkusen vs Besiktas Highlights - December 10, 2026",
+      "url": "https://hoofoot.net/full-matches/europa-league/bayer-leverkusen-vs-besiktas-highlights-december-10-2026/"
+    },
+    {
+      "match": "Anderlecht 1–4 TSG Hoffenheim",
+      "source": "TUDN USA (YouTube)",
+      "title": "HIGHLIGHTS - Anderlecht vs Hoffenheim | UEFA Europa League - Jornada 6 Fase de Liga 2026-27 | TUDN",
+      "url": "https://www.youtube.com/watch?v=sjGYOoQiWqE"
+    },
+    {
+      "match": "SC Freiburg 2–1 Panathinaikos",
+      "source": "Hoofoot",
+      "title": "SC Freiburg vs Panathinaikos Highlights - December 10, 2026",
+      "url": "https://hoofoot.net/full-matches/uefa-conference-league/sc-freiburg-vs-panathinaikos-highlights-december-10-2026/"
+    },
+    {
+      "match": "Borussia Dortmund 2–1 Inter Milan",
+      "source": "Borussia Dortmund (YouTube)",
+      "title": "🚀Maxi fires us into the top 8 at the last minute! | BVB - Inter 2:1 | Highlights | UEFA Champions League",
+      "url": "https://www.youtube.com/watch?v=oFDGEFYuLq0"
+    },
+    {
+      "match": "Schalke 04 0–1 Borussia Dortmund",
+      "source": "Bundesliga (YouTube)",
+      "title": "Guirassy Goal Wins The REVIERDERBY! | SCHALKE 04 - BORUSSIA DORTMUND | Highlights | Bundesliga",
+      "url": "https://www.youtube.com/watch?v=_jrb7N98y_M"
+    }
+  ],
+  "league": "Bundesliga",
+  "news": [
+    {
+      "date": "2026-12-11",
+      "headline": "Matchday 13 probable teams",
+      "source": "Bundesliga",
+      "url": "https://www.bundesliga.com/en/bundesliga/news/team-news-line-ups-2026-27-bayern-dortmund-fantasy-20707"
+    },
+    {
+      "date": "2026-12-11",
+      "headline": "Tighter than ever at the top",
+      "source": "Bundesliga",
+      "url": "https://www.bundesliga.com/en/bundesliga/news/most-exciting-bundesliga-title-race-in-years-dortmund-bayern-leipzig-freiburg-40096"
+    },
+    {
+      "date": "2026-12-11",
+      "headline": "Schick leading race to oust Kane",
+      "source": "Bundesliga",
+      "url": "https://www.bundesliga.com/en/bundesliga/news/top-scorer-race-without-harry-kane-olise-fullkrug-schick-40120"
+    },
+    {
+      "date": "2026-12-11",
+      "headline": "Quansah scores double in Leverkusen win",
+      "source": "Bundesliga",
+      "url": "https://www.bundesliga.com/en/bundesliga/news/bayer-leverkusen-besiktas-live-europa-league-blog-preview-report-schick-maza-quansah-40276"
+    },
+    {
+      "date": "2026-12-11",
+      "headline": "Hat-trick hero Asllani crushes Anderlecht",
+      "source": "Bundesliga",
+      "url": "https://www.bundesliga.com/en/bundesliga/news/anderlecht-hoffenheim-live-europa-league-blog-preview-report-asllani-kramaric-40274"
+    }
+  ],
+  "notes": "Snapshot as of 2026-12-11 04:00 ET: Matchday 12 is complete (all 9 fixtures, last played Sun 6 Dec); no Bundesliga matches were played Mon 7–Thu 10 Dec, and Fri 11 Dec's Hamburg–Schalke Matchday 13 opener (14:30 ET) is NOT included, so standings, scorers and assists are unchanged from the 2026-12-10 snapshot. Dortmund lead on 27 points, one ahead of Bayern; only five points separate 1st from 5th. 1. FC Köln and SC Paderborn are tied on every tiebreaker (13 pts, 3-4-5, 16:17, -1); bundesliga.com lists both at 13th, so there is no 14th place — GSA orders them 13th/14th sequentially (Paderborn ahead of Köln). Standings otherwise identical across bundesliga.com and Global Sports Archive. Scorers unchanged (Schick 13, Füllkrug 11, Tietz 8); the 6-goal tie extends beyond the top 10 (Rômulo of RB Leipzig also has 6), so the top-10 cut is by source ordering — GSA and bundesliga.com list the same ten players but order the 6-goal group differently. Assist counts differ by provider and GSA's figures are used, as before: Kane GSA 8 vs bundesliga.com 7; Grüll GSA 7 vs bundesliga.com 6; Scherhant GSA 4 vs bundesliga.com 5; Maximilian Beier is in GSA's top 10 at 4 assists, while bundesliga.com's 4-assist group also includes Sheraldo Becker. Harry Kane is still out injured (ankle), per bundesliga.com's Matchday 13 probable teams. European results Thu 10 Dec (Leverkusen 4-0 Beşiktaş and Anderlecht 1-4 Hoffenheim in the Europa League, Freiburg 2-1 Panathinaikos in the Conference League) do not affect the Bundesliga table.",
+  "scorers": [
+    {
+      "goals": 13,
+      "player": "Patrik Schick",
+      "rank": 1,
+      "team": "Bayer Leverkusen"
+    },
+    {
+      "goals": 11,
+      "player": "Niclas Füllkrug",
+      "rank": 2,
+      "team": "Werder Bremen"
+    },
+    {
+      "goals": 8,
+      "player": "Phillip Tietz",
+      "rank": 3,
+      "team": "Mainz 05"
+    },
+    {
+      "goals": 7,
+      "player": "Michael Gregoritsch",
+      "rank": 4,
+      "team": "FC Augsburg"
+    },
+    {
+      "goals": 7,
+      "player": "Michael Olise",
+      "rank": 5,
+      "team": "Bayern Munich"
+    },
+    {
+      "goals": 7,
+      "player": "Younes Ebnoutalib",
+      "rank": 6,
+      "team": "Eintracht Frankfurt"
+    },
+    {
+      "goals": 6,
+      "player": "Jonathan Burkardt",
+      "rank": 7,
+      "team": "Eintracht Frankfurt"
+    },
+    {
+      "goals": 6,
+      "player": "Felix Nmecha",
+      "rank": 8,
+      "team": "Borussia Dortmund"
+    },
+    {
+      "goals": 6,
+      "player": "Christopher Nkunku",
+      "rank": 9,
+      "team": "RB Leipzig"
+    },
+    {
+      "goals": 6,
+      "player": "Igor Matanović",
+      "rank": 10,
+      "team": "SC Freiburg"
+    }
+  ],
+  "season": "2026-27",
+  "sections_note": "Fixture kick-offs are CET listings from bundesliga.com's Matchday 13 probable teams converted to ET (CET = ET + 6h in December: Fri 20:30 CET = 14:30 ET, Sat 15:30/18:30 CET = 09:30/12:30 ET, Sun 15:30/17:30/19:30 CET = 09:30/11:30/13:30 ET), cross-checked against GSA; venues as listed by bundesliga.com. Highlights: the three newest are Thu 10 Dec European wins for Bundesliga clubs (Leverkusen and Freiburg via Hoofoot, per the registry; Hoffenheim via TUDN USA's official YouTube highlights, as no Hoofoot page for that match verified), followed by Dortmund's Wed 9 Dec UCL win over Inter and the Matchday 12 Revierderby, since no Bundesliga match has been played since Sun 6 Dec.",
+  "slug": "bundesliga",
+  "sources": [
+    "https://www.bundesliga.com/en/bundesliga/table",
+    "https://globalsportsarchive.com/en/soccer/competition/bundesliga-2026-2027/80261",
+    "https://www.bundesliga.com/en/bundesliga/stats/players",
+    "https://xgstats.com/leagues/bundesliga"
+  ],
+  "standings": [
+    {
+      "drawn": 3,
+      "ga": 9,
+      "gd": 10,
+      "gf": 19,
+      "lost": 1,
+      "played": 12,
+      "points": 27,
+      "pos": 1,
+      "team": "Borussia Dortmund",
+      "won": 8
+    },
+    {
+      "drawn": 5,
+      "ga": 10,
+      "gd": 21,
+      "gf": 31,
+      "lost": 0,
+      "played": 12,
+      "points": 26,
+      "pos": 2,
+      "team": "Bayern Munich",
+      "won": 7
+    },
+    {
+      "drawn": 1,
+      "ga": 19,
+      "gd": 10,
+      "gf": 29,
+      "lost": 3,
+      "played": 12,
+      "points": 25,
+      "pos": 3,
+      "team": "Bayer Leverkusen",
+      "won": 8
+    },
+    {
+      "drawn": 3,
+      "ga": 13,
+      "gd": 11,
+      "gf": 24,
+      "lost": 2,
+      "played": 12,
+      "points": 24,
+      "pos": 4,
+      "team": "SC Freiburg",
+      "won": 7
+    },
+    {
+      "drawn": 1,
+      "ga": 19,
+      "gd": 16,
+      "gf": 35,
+      "lost": 4,
+      "played": 12,
+      "points": 22,
+      "pos": 5,
+      "team": "RB Leipzig",
+      "won": 7
+    },
+    {
+      "drawn": 4,
+      "ga": 20,
+      "gd": 5,
+      "gf": 25,
+      "lost": 3,
+      "played": 12,
+      "points": 19,
+      "pos": 6,
+      "team": "Werder Bremen",
+      "won": 5
+    },
+    {
+      "drawn": 4,
+      "ga": 23,
+      "gd": -3,
+      "gf": 20,
+      "lost": 3,
+      "played": 12,
+      "points": 19,
+      "pos": 7,
+      "team": "Eintracht Frankfurt",
+      "won": 5
+    },
+    {
+      "drawn": 3,
+      "ga": 21,
+      "gd": 8,
+      "gf": 29,
+      "lost": 4,
+      "played": 12,
+      "points": 18,
+      "pos": 8,
+      "team": "FC Augsburg",
+      "won": 5
+    },
+    {
+      "drawn": 1,
+      "ga": 24,
+      "gd": 0,
+      "gf": 24,
+      "lost": 6,
+      "played": 12,
+      "points": 16,
+      "pos": 9,
+      "team": "Mainz 05",
+      "won": 5
+    },
+    {
+      "drawn": 1,
+      "ga": 26,
+      "gd": -4,
+      "gf": 22,
+      "lost": 6,
+      "played": 12,
+      "points": 16,
+      "pos": 10,
+      "team": "SV Elversberg",
+      "won": 5
+    },
+    {
+      "drawn": 1,
+      "ga": 25,
+      "gd": -13,
+      "gf": 12,
+      "lost": 6,
+      "played": 12,
+      "points": 16,
+      "pos": 11,
+      "team": "Hamburger SV",
+      "won": 5
+    },
+    {
+      "drawn": 2,
+      "ga": 22,
+      "gd": -3,
+      "gf": 19,
+      "lost": 6,
+      "played": 12,
+      "points": 14,
+      "pos": 12,
+      "team": "VfB Stuttgart",
+      "won": 4
+    },
+    {
+      "drawn": 4,
+      "ga": 17,
+      "gd": -1,
+      "gf": 16,
+      "lost": 5,
+      "played": 12,
+      "points": 13,
+      "pos": 13,
+      "team": "1. FC Köln",
+      "won": 3
+    },
+    {
+      "drawn": 4,
+      "ga": 17,
+      "gd": -1,
+      "gf": 16,
+      "lost": 5,
+      "played": 12,
+      "points": 13,
+      "pos": 13,
+      "team": "SC Paderborn 07",
+      "won": 3
+    },
+    {
+      "drawn": 1,
+      "ga": 23,
+      "gd": -6,
+      "gf": 17,
+      "lost": 7,
+      "played": 12,
+      "points": 13,
+      "pos": 15,
+      "team": "TSG Hoffenheim",
+      "won": 4
+    },
+    {
+      "drawn": 4,
+      "ga": 20,
+      "gd": -14,
+      "gf": 6,
+      "lost": 7,
+      "played": 12,
+      "points": 7,
+      "pos": 16,
+      "team": "Schalke 04",
+      "won": 1
+    },
+    {
+      "drawn": 4,
+      "ga": 30,
+      "gd": -20,
+      "gf": 10,
+      "lost": 7,
+      "played": 12,
+      "points": 7,
+      "pos": 17,
+      "team": "Union Berlin",
+      "won": 1
+    },
+    {
+      "drawn": 2,
+      "ga": 32,
+      "gd": -16,
+      "gf": 16,
+      "lost": 9,
+      "played": 12,
+      "points": 5,
+      "pos": 18,
+      "team": "Borussia Mönchengladbach",
+      "won": 1
+    }
+  ]
+}

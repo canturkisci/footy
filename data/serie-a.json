@@ -1,1 +1,520 @@
-{"as_of":"2026-12-10","assists":[{"assists":7,"player":"Nicola Zalewski","rank":1,"team":"Atalanta"},{"assists":7,"player":"Mattia Zaccagni","rank":2,"team":"Lazio"},{"assists":6,"player":"Adrien Rabiot","rank":3,"team":"Milan"},{"assists":5,"player":"Wesley","rank":4,"team":"Roma"},{"assists":5,"player":"Tijjani Noslin","rank":5,"team":"Lazio"},{"assists":5,"player":"Andy Diouf","rank":6,"team":"Inter"},{"assists":5,"player":"Juan Miranda","rank":7,"team":"Bologna"},{"assists":4,"player":"Giorgi Kvernadze","rank":8,"team":"Frosinone"},{"assists":4,"player":"Yan Couto","rank":9,"team":"Como 1907"},{"assists":4,"player":"Paulo Dybala","rank":10,"team":"Roma"}],"fixtures":[{"away":"Frosinone","date":"2026-12-11","home":"Udinese","time_et":"14:45","venue":"Bluenergy Stadium"},{"away":"Venezia FC","date":"2026-12-12","home":"Cagliari","time_et":"09:00","venue":"Unipol Domus"},{"away":"Sassuolo","date":"2026-12-12","home":"Lecce","time_et":"12:00","venue":"Stadio Via del Mare"},{"away":"Bologna","date":"2026-12-12","home":"Como 1907","time_et":"14:45","venue":"Stadio Giuseppe Sinigaglia"},{"away":"Roma","date":"2026-12-13","home":"Lazio","time_et":"06:30","venue":"Stadio Olimpico"},{"away":"Torino","date":"2026-12-13","home":"Inter","time_et":"09:00","venue":"Stadio Giuseppe Meazza"},{"away":"Fiorentina","date":"2026-12-13","home":"Parma","time_et":"12:00","venue":"Stadio Ennio Tardini"},{"away":"Milan","date":"2026-12-13","home":"Napoli","time_et":"14:45","venue":"Stadio Diego Armando Maradona"},{"away":"Genoa","date":"2026-12-14","home":"Atalanta","time_et":"12:30","venue":"New Balance Arena"},{"away":"Monza","date":"2026-12-14","home":"Juventus","time_et":"14:45","venue":"Allianz Stadium"}],"fixtures_note":"Full Matchday 15 set (10 fixtures, Fri Dec 11 - Mon Dec 14). Kick-off times ET, converted from CET (CET = ET + 6h in December); re-verified today across VAVEL (ET), vivasport (GMT), WhoScored, SoccerNews (UTC) and worldvibes (CET) — all agree on all 10 fixtures and times. Headline fixture: the Derby della Capitale, Lazio vs Roma, Sun Dec 13, 06:30 ET. Note: SoccerNews lists Atalanta's ground as Gewiss Stadium; New Balance Arena (current name) kept.","highlights":[{"match":"Bologna 1-0 Roma","source":"Serie A (YouTube)","title":"Pobega Shocks Roma | BOLOGNA-ROMA | HIGHLIGHTS | Serie A 2026/27","url":"https://www.youtube.com/watch?v=6VWihE-oauc"},{"match":"Frosinone 4-4 Inter","source":"Serie A (YouTube)","title":"Another Crazy Inter Comeback! | FROSINONE-INTER | HIGHLIGHTS | Serie A 2026/27","url":"https://www.youtube.com/watch?v=GaV9B0TDtwc"},{"match":"Lazio 2-2 Atalanta","source":"Serie A (YouTube)","title":"Four-Goal Thriller At The Olimpico! | LAZIO-ATALANTA | HIGHLIGHTS | Serie A 2026/27","url":"https://www.youtube.com/watch?v=2FHvtfojbZw"},{"match":"Venezia 2-1 Sassuolo","source":"Serie A (YouTube)","title":"Adorante Turns It Around! | VENEZIA-SASSUOLO | HIGHLIGHTS | Serie A 2026/27","url":"https://www.youtube.com/watch?v=MpTPWGuoWnk"},{"match":"Fiorentina 3-1 Cagliari","source":"Serie A (YouTube)","title":"La Viola End Winless Run | FIORENTINA-CAGLIARI | HIGHLIGHTS | Serie A 2026/27","url":"https://www.youtube.com/watch?v=v40Llh_RziQ"}],"league":"Serie A","news":[{"date":"2026-12-09","headline":"UCL | Borussia Dortmund 2-1 Inter: Another controversial Nerazzurri collapse","source":"Football Italia","url":"https://football-italia.net/ucl-borussia-dortmund-2-1-inter-new-collapse/"},{"date":"2026-12-09","headline":"Inter problems adding up with new Zielinski and Thuram injuries","source":"Football Italia","url":"https://football-italia.net/inter-problems-new-zielinski-thuram-injuries/"},{"date":"2026-12-09","headline":"UCL | Real Betis 0-0 Como: Fabregas rides his luck in Seville","source":"Football Italia","url":"https://football-italia.net/ucl-real-betis-0-0-como-fabregas-rides-luck/"},{"date":"2026-12-10","headline":"Today's Papers – Painful Inter defeat, valuable Como draw, now AC Milan, Juve and Atalanta","source":"Football Italia","url":"https://football-italia.net/today-papers-painful-inter-como-juve-milan/"},{"date":"2026-12-09","headline":"Spalletti: 'Juventus must be ready and McKennie is a total footballer'","source":"Football Italia","url":"https://football-italia.net/spalletti-juventus-must-be-ready-mckennie/"}],"notes":"Snapshot as of Thu Dec 10, 2026 (America/New_York). Matchday 14 COMPLETE (ended Mon Dec 7); NO Serie A league match was played Tue Dec 8 or Wed Dec 9, so the table, scorers and assists are UNCHANGED from Dec 9. Matchday 15 starts Fri Dec 11. UCL on Wed Dec 9 (Borussia Dortmund 2-1 Inter, Real Betis 0-0 Como) does not affect the league table; Inter's Marcus Thuram (suspected thigh strain) and Piotr Zielinski (foot) picked up injuries in Dortmund — relevant ahead of Sun Dec 13 Inter vs Torino. Standings from Global Sports Archive, crawled 2026-12-10 08:59 UTC (03:59 ET), cross-checked row-for-row against myKhel (updated Dec 10, 2:30 PM IST) — identical on all 20 rows. Scorers cross-checked against SoccerNews (updated Dec 10): same 10 players, same goal counts; only the order of tied pairs differs (SoccerNews lists Thuram 3rd / Krstovic 4th; GSA order followed). PROVIDER DISAGREEMENTS (carried from Dec 7, plus one stale-source note): Italian Soccer Serie A still claims Varela has 13 league goals (joint-top with Malen) — rejected, GSA's 12 followed; Football Italia's Dec 8 Varela piece supports GSA, saying he has 14 goals in 14 appearances across Serie A AND the Coppa Italia (i.e. 12 league + 2 cup). NEW — stale source: NBC Sports' Serie A table in search results showed Milan on 30 points (9-3-1, +15) — pre-Dec 7, rejected; GSA/myKhel/Sportsmole agree on 33. Assists: SoccerNews's assist table (different data provider) does not credit Nicola Zalewski at all and lists Zaccagni as sole leader (7); it also omits Wesley, Diouf, Miranda, Couto and Dybala from its top 10, listing Diego Moreira, Fares Ghedjemis, Nico Paz and Romano Schmid on 4 instead. GSA's assist list is followed for consistency with prior days. Caveats: several players are tied at the top-10 cutoffs (6 goals, incl. Osmajic and Adorante; 4 assists, incl. Nico Paz, Diego Moreira, Fares Ghedjemis, Romano Schmid), so ranks 8-10 among tied players follow GSA's published ordering. Official Lega Serie A site (legaseriea.it) was not successfully read, so no official-source confirmation.","scorers":[{"goals":13,"player":"Donyell Malen","rank":1,"team":"Roma"},{"goals":12,"player":"Gustavo Varela","rank":2,"team":"Monza"},{"goals":9,"player":"Nikola Krstović","rank":3,"team":"Atalanta"},{"goals":9,"player":"Marcus Thuram","rank":4,"team":"Inter"},{"goals":8,"player":"Antonio Raimondo","rank":5,"team":"Frosinone"},{"goals":8,"player":"Francesco Esposito","rank":6,"team":"Inter"},{"goals":7,"player":"Anastasios Douvikas","rank":7,"team":"Como 1907"},{"goals":6,"player":"Alphadjo Cissè","rank":8,"team":"Milan"},{"goals":6,"player":"Mateo Pellegrino","rank":9,"team":"Fiorentina"},{"goals":6,"player":"Adrien Rabiot","rank":10,"team":"Milan"}],"season":"2026-27","sections_note":"News, fixtures and highlights as of Thu Dec 10, 2026 (America/New_York). All 5 news items are Football Italia, dated Dec 9 (4) and Dec 10 (1 — Today's Papers, published 08:49 UTC = 03:49 ET, before the 04:00 ET snapshot). No Serie A league match was played Dec 8-9, so the top stories are the Wed evening UCL results (Dortmund 2-1 Inter, Betis 0-0 Como) plus the Inter injury fallout and Spalletti's Juventus preview. Highlights: 5 official Serie A YouTube videos from Matchday 14 (Dec 4-7), URLs copied verbatim from opened pages / search results; Bologna-Roma (Roma's first league defeat) swapped in for Juventus-Udinese vs yesterday's set. The full Matchday 14 set is 10 videos; Monza-Como, Napoli-Lecce, Milan-Parma and Genoa-Torino official videos also exist but were not included in the 5.","slug":"serie-a","sources":["https://globalsportsarchive.com/en/soccer/competition/serie-a-enilive-2026-2027/80361","https://www.mykhel.com/football/serie-a-table-lg21/","https://www.soccernews.com/soccer-stats/serie-a/top-scorers-assists/","https://www.soccernews.com/soccer-stats/serie-a/fixtures-and-results/","https://vivasport.com/football/serie-a/fixtures?round=406985","https://football-italia.net/","https://www.youtube.com/watch?v=6VWihE-oauc"],"standings":[{"drawn":3,"ga":12,"gd":20,"gf":32,"lost":0,"played":14,"points":36,"pos":1,"team":"Lazio","won":11},{"drawn":3,"ga":12,"gd":28,"gf":40,"lost":1,"played":14,"points":33,"pos":2,"team":"Roma","won":10},{"drawn":3,"ga":21,"gd":19,"gf":40,"lost":1,"played":14,"points":33,"pos":3,"team":"Inter","won":10},{"drawn":3,"ga":14,"gd":16,"gf":30,"lost":1,"played":14,"points":33,"pos":4,"team":"Milan","won":10},{"drawn":2,"ga":12,"gd":11,"gf":23,"lost":3,"played":14,"points":29,"pos":5,"team":"Como 1907","won":9},{"drawn":3,"ga":24,"gd":8,"gf":32,"lost":4,"played":14,"points":24,"pos":6,"team":"Frosinone","won":7},{"drawn":3,"ga":15,"gd":8,"gf":23,"lost":4,"played":14,"points":24,"pos":7,"team":"Juventus","won":7},{"drawn":4,"ga":15,"gd":3,"gf":18,"lost":4,"played":14,"points":22,"pos":8,"team":"Bologna","won":6},{"drawn":4,"ga":15,"gd":4,"gf":19,"lost":5,"played":14,"points":19,"pos":9,"team":"Napoli","won":5},{"drawn":4,"ga":27,"gd":-2,"gf":25,"lost":5,"played":14,"points":19,"pos":10,"team":"Atalanta","won":5},{"drawn":2,"ga":22,"gd":-7,"gf":15,"lost":7,"played":14,"points":17,"pos":11,"team":"Genoa","won":5},{"drawn":1,"ga":21,"gd":-10,"gf":11,"lost":8,"played":14,"points":16,"pos":12,"team":"Cagliari","won":5},{"drawn":3,"ga":22,"gd":-4,"gf":18,"lost":7,"played":14,"points":15,"pos":13,"team":"Torino","won":4},{"drawn":1,"ga":29,"gd":-7,"gf":22,"lost":9,"played":14,"points":13,"pos":14,"team":"Monza","won":4},{"drawn":1,"ga":27,"gd":-13,"gf":14,"lost":9,"played":14,"points":13,"pos":15,"team":"Lecce","won":4},{"drawn":3,"ga":30,"gd":-10,"gf":20,"lost":8,"played":14,"points":12,"pos":16,"team":"Fiorentina","won":3},{"drawn":1,"ga":26,"gd":-16,"gf":10,"lost":10,"played":14,"points":10,"pos":17,"team":"Venezia FC","won":3},{"drawn":3,"ga":33,"gd":-16,"gf":17,"lost":9,"played":14,"points":9,"pos":18,"team":"Sassuolo","won":2},{"drawn":3,"ga":30,"gd":-16,"gf":14,"lost":9,"played":14,"points":9,"pos":19,"team":"Udinese","won":2},{"drawn":2,"ga":26,"gd":-16,"gf":10,"lost":10,"played":14,"points":8,"pos":20,"team":"Parma","won":2}]}
+{
+  "league": "Serie A",
+  "slug": "serie-a",
+  "season": "2026-27",
+  "as_of": "2026-12-11",
+  "sources": [
+    "https://www.mykhel.com/football/serie-a-table-lg21/",
+    "https://vivasport.com/football/serie-a/table",
+    "https://www.topscorersfootball.com/serie-a",
+    "https://www.soccernews.com/soccer-stats/serie-a/top-scorers-assists/",
+    "https://vivasport.com/football/serie-a/fixtures?round=406985",
+    "https://football-italia.net/category/news/",
+    "https://www.youtube.com/watch?v=6VWihE-oauc"
+  ],
+  "standings": [
+    {
+      "drawn": 3,
+      "ga": 12,
+      "gd": 20,
+      "gf": 32,
+      "lost": 0,
+      "played": 14,
+      "points": 36,
+      "pos": 1,
+      "team": "Lazio",
+      "won": 11
+    },
+    {
+      "drawn": 3,
+      "ga": 12,
+      "gd": 28,
+      "gf": 40,
+      "lost": 1,
+      "played": 14,
+      "points": 33,
+      "pos": 2,
+      "team": "Roma",
+      "won": 10
+    },
+    {
+      "drawn": 3,
+      "ga": 21,
+      "gd": 19,
+      "gf": 40,
+      "lost": 1,
+      "played": 14,
+      "points": 33,
+      "pos": 3,
+      "team": "Inter",
+      "won": 10
+    },
+    {
+      "drawn": 3,
+      "ga": 14,
+      "gd": 16,
+      "gf": 30,
+      "lost": 1,
+      "played": 14,
+      "points": 33,
+      "pos": 4,
+      "team": "Milan",
+      "won": 10
+    },
+    {
+      "drawn": 2,
+      "ga": 12,
+      "gd": 11,
+      "gf": 23,
+      "lost": 3,
+      "played": 14,
+      "points": 29,
+      "pos": 5,
+      "team": "Como 1907",
+      "won": 9
+    },
+    {
+      "drawn": 3,
+      "ga": 24,
+      "gd": 8,
+      "gf": 32,
+      "lost": 4,
+      "played": 14,
+      "points": 24,
+      "pos": 6,
+      "team": "Frosinone",
+      "won": 7
+    },
+    {
+      "drawn": 3,
+      "ga": 15,
+      "gd": 8,
+      "gf": 23,
+      "lost": 4,
+      "played": 14,
+      "points": 24,
+      "pos": 7,
+      "team": "Juventus",
+      "won": 7
+    },
+    {
+      "drawn": 4,
+      "ga": 15,
+      "gd": 3,
+      "gf": 18,
+      "lost": 4,
+      "played": 14,
+      "points": 22,
+      "pos": 8,
+      "team": "Bologna",
+      "won": 6
+    },
+    {
+      "drawn": 4,
+      "ga": 15,
+      "gd": 4,
+      "gf": 19,
+      "lost": 5,
+      "played": 14,
+      "points": 19,
+      "pos": 9,
+      "team": "Napoli",
+      "won": 5
+    },
+    {
+      "drawn": 4,
+      "ga": 27,
+      "gd": -2,
+      "gf": 25,
+      "lost": 5,
+      "played": 14,
+      "points": 19,
+      "pos": 10,
+      "team": "Atalanta",
+      "won": 5
+    },
+    {
+      "drawn": 2,
+      "ga": 22,
+      "gd": -7,
+      "gf": 15,
+      "lost": 7,
+      "played": 14,
+      "points": 17,
+      "pos": 11,
+      "team": "Genoa",
+      "won": 5
+    },
+    {
+      "drawn": 1,
+      "ga": 21,
+      "gd": -10,
+      "gf": 11,
+      "lost": 8,
+      "played": 14,
+      "points": 16,
+      "pos": 12,
+      "team": "Cagliari",
+      "won": 5
+    },
+    {
+      "drawn": 3,
+      "ga": 22,
+      "gd": -4,
+      "gf": 18,
+      "lost": 7,
+      "played": 14,
+      "points": 15,
+      "pos": 13,
+      "team": "Torino",
+      "won": 4
+    },
+    {
+      "drawn": 1,
+      "ga": 29,
+      "gd": -7,
+      "gf": 22,
+      "lost": 9,
+      "played": 14,
+      "points": 13,
+      "pos": 14,
+      "team": "Monza",
+      "won": 4
+    },
+    {
+      "drawn": 1,
+      "ga": 27,
+      "gd": -13,
+      "gf": 14,
+      "lost": 9,
+      "played": 14,
+      "points": 13,
+      "pos": 15,
+      "team": "Lecce",
+      "won": 4
+    },
+    {
+      "drawn": 3,
+      "ga": 30,
+      "gd": -10,
+      "gf": 20,
+      "lost": 8,
+      "played": 14,
+      "points": 12,
+      "pos": 16,
+      "team": "Fiorentina",
+      "won": 3
+    },
+    {
+      "drawn": 1,
+      "ga": 26,
+      "gd": -16,
+      "gf": 10,
+      "lost": 10,
+      "played": 14,
+      "points": 10,
+      "pos": 17,
+      "team": "Venezia FC",
+      "won": 3
+    },
+    {
+      "drawn": 3,
+      "ga": 33,
+      "gd": -16,
+      "gf": 17,
+      "lost": 9,
+      "played": 14,
+      "points": 9,
+      "pos": 18,
+      "team": "Sassuolo",
+      "won": 2
+    },
+    {
+      "drawn": 3,
+      "ga": 30,
+      "gd": -16,
+      "gf": 14,
+      "lost": 9,
+      "played": 14,
+      "points": 9,
+      "pos": 19,
+      "team": "Udinese",
+      "won": 2
+    },
+    {
+      "drawn": 2,
+      "ga": 26,
+      "gd": -16,
+      "gf": 10,
+      "lost": 10,
+      "played": 14,
+      "points": 8,
+      "pos": 20,
+      "team": "Parma",
+      "won": 2
+    }
+  ],
+  "scorers": [
+    {
+      "goals": 13,
+      "player": "Donyell Malen",
+      "rank": 1,
+      "team": "Roma"
+    },
+    {
+      "goals": 12,
+      "player": "Gustavo Varela",
+      "rank": 2,
+      "team": "Monza"
+    },
+    {
+      "goals": 9,
+      "player": "Nikola Krstović",
+      "rank": 3,
+      "team": "Atalanta"
+    },
+    {
+      "goals": 9,
+      "player": "Marcus Thuram",
+      "rank": 4,
+      "team": "Inter"
+    },
+    {
+      "goals": 8,
+      "player": "Antonio Raimondo",
+      "rank": 5,
+      "team": "Frosinone"
+    },
+    {
+      "goals": 8,
+      "player": "Francesco Esposito",
+      "rank": 6,
+      "team": "Inter"
+    },
+    {
+      "goals": 7,
+      "player": "Anastasios Douvikas",
+      "rank": 7,
+      "team": "Como 1907"
+    },
+    {
+      "goals": 6,
+      "player": "Alphadjo Cissè",
+      "rank": 8,
+      "team": "Milan"
+    },
+    {
+      "goals": 6,
+      "player": "Mateo Pellegrino",
+      "rank": 9,
+      "team": "Fiorentina"
+    },
+    {
+      "goals": 6,
+      "player": "Adrien Rabiot",
+      "rank": 10,
+      "team": "Milan"
+    }
+  ],
+  "assists": [
+    {
+      "assists": 7,
+      "player": "Nicola Zalewski",
+      "rank": 1,
+      "team": "Atalanta"
+    },
+    {
+      "assists": 7,
+      "player": "Mattia Zaccagni",
+      "rank": 2,
+      "team": "Lazio"
+    },
+    {
+      "assists": 6,
+      "player": "Adrien Rabiot",
+      "rank": 3,
+      "team": "Milan"
+    },
+    {
+      "assists": 5,
+      "player": "Wesley",
+      "rank": 4,
+      "team": "Roma"
+    },
+    {
+      "assists": 5,
+      "player": "Tijjani Noslin",
+      "rank": 5,
+      "team": "Lazio"
+    },
+    {
+      "assists": 5,
+      "player": "Andy Diouf",
+      "rank": 6,
+      "team": "Inter"
+    },
+    {
+      "assists": 5,
+      "player": "Juan Miranda",
+      "rank": 7,
+      "team": "Bologna"
+    },
+    {
+      "assists": 4,
+      "player": "Giorgi Kvernadze",
+      "rank": 8,
+      "team": "Frosinone"
+    },
+    {
+      "assists": 4,
+      "player": "Yan Couto",
+      "rank": 9,
+      "team": "Como 1907"
+    },
+    {
+      "assists": 4,
+      "player": "Paulo Dybala",
+      "rank": 10,
+      "team": "Roma"
+    }
+  ],
+  "notes": "Snapshot as of Fri Dec 11, 2026 04:00 America/New_York. Matchday 14 COMPLETE (ended Mon Dec 7); NO Serie A league match was played Tue Dec 8, Wed Dec 9 or Thu Dec 10, so the table, scorers and assists are UNCHANGED from Dec 10. Matchday 15 starts Fri Dec 11 14:45 ET (Udinese-Frosinone), after the snapshot — not included. European results Thu Dec 10 do not affect the league table: Juventus won 5-1 at Hapoel Be'er Sheva (neutral turf, Bucharest), Milan beat Sunderland 3-0, Atalanta won 6-1 at Riga. Standings cross-checked row-for-row today: myKhel (updated Dec 11, 2:15 PM IST) vs vivasport (last updated Dec 11, 08:59 GMT) — identical on all 20 rows; official Lega Serie A search snippet (Lecce-Lazio match page) also shows Lazio 36/14/+20, Roma 33, Inter 33, Milan 33, Como 29, Frosinone 24. Full official table page was not successfully read. Scorers/assists followed from the prior GSA-based list, re-verified against topscorersfootball (last updated Mon Dec 7, 22:42 CET, after MD14): same top-10 goal counts (Malen 13, Varela 12, Krstovic/Thuram 9, Raimondo/Esposito 8, Douvikas 7, then five players on 6) and same assist leaders (Zalewski and Zaccagni 7, Rabiot 6, four players on 5); only tied-player ordering/cutoff selection differs. PROVIDER DISAGREEMENTS: (1) SoccerNews's assist table (different provider) does not credit Nicola Zalewski at all and lists Zaccagni as sole leader (7), omitting Wesley, Diouf, Miranda, Couto and Dybala from its top 10. (2) Sportradar credits Andy Diouf and Wesley with 6 assists (tied 3rd with Rabiot), vs 5 followed here per GSA/topscorersfootball/matchdaay. (3) Carried: Italian Soccer Serie A previously claimed Varela 13 league goals — rejected, 12 followed. Caveats: several players tied at the top-10 cutoffs (6 goals, incl. Osmajic, Noslin and Adorante; 4 assists, incl. Nico Paz, Diego Moreira, Fares Ghedjemis, Romano Schmid), so ranks 8-10 among tied players follow the prior published ordering.",
+  "news": [
+    {
+      "date": "2026-12-10",
+      "headline": "UEL | AC Milan 3-0 Sunderland: Historic Camarda crushes Mackems with first goal",
+      "source": "Football Italia",
+      "url": "https://football-italia.net/uel-milan-3-0-sunderland-historic-camarda/"
+    },
+    {
+      "date": "2026-12-10",
+      "headline": "UEL | Hapoel Be'er Sheva 1-5 Juventus: Europa League progress guaranteed",
+      "source": "Football Italia",
+      "url": "https://football-italia.net/uel-hapoel-beer-sheva-1-5-juventus-europaleagu/"
+    },
+    {
+      "date": "2026-12-10",
+      "headline": "UECL | Riga 1-6 Atalanta: Rowe's first goals contribute to wild tennis score",
+      "source": "Football Italia",
+      "url": "https://football-italia.net/uecl-riga-1-6-atalanta-rowes-first-goals/"
+    },
+    {
+      "date": "2026-12-10",
+      "headline": "Europa League: Juventus new leaders, Milan closing on top 8",
+      "source": "Football Italia",
+      "url": "https://football-italia.net/europa-league-juventus-new-leaders-milan-top/"
+    },
+    {
+      "date": "2026-12-10",
+      "headline": "Conference League table: Atalanta secure at least play-off spot, need victory for top 8",
+      "source": "Football Italia",
+      "url": "https://football-italia.net/conference-league-table-atalanta-play-off-spot/"
+    }
+  ],
+  "fixtures_note": "Full Matchday 15 set (10 fixtures, Fri Dec 11 - Mon Dec 14). Kick-off times ET, converted from CET (CET = ET + 6h in December); re-verified today across VAVEL (ET), vivasport (GMT), WhoScored and SoccerNews (UTC) — all agree on all 10 fixtures and times. Headline fixture: the Derby della Capitale, Lazio vs Roma, Sun Dec 13, 06:30 ET. Fri Dec 11 Udinese-Frosinone (14:45 ET) is after the 04:00 ET snapshot and is NOT included in the table.",
+  "fixtures": [
+    {
+      "away": "Frosinone",
+      "date": "2026-12-11",
+      "home": "Udinese",
+      "time_et": "14:45",
+      "venue": "Bluenergy Stadium"
+    },
+    {
+      "away": "Venezia FC",
+      "date": "2026-12-12",
+      "home": "Cagliari",
+      "time_et": "09:00",
+      "venue": "Unipol Domus"
+    },
+    {
+      "away": "Sassuolo",
+      "date": "2026-12-12",
+      "home": "Lecce",
+      "time_et": "12:00",
+      "venue": "Stadio Via del Mare"
+    },
+    {
+      "away": "Bologna",
+      "date": "2026-12-12",
+      "home": "Como 1907",
+      "time_et": "14:45",
+      "venue": "Stadio Giuseppe Sinigaglia"
+    },
+    {
+      "away": "Roma",
+      "date": "2026-12-13",
+      "home": "Lazio",
+      "time_et": "06:30",
+      "venue": "Stadio Olimpico"
+    },
+    {
+      "away": "Torino",
+      "date": "2026-12-13",
+      "home": "Inter",
+      "time_et": "09:00",
+      "venue": "Stadio Giuseppe Meazza"
+    },
+    {
+      "away": "Fiorentina",
+      "date": "2026-12-13",
+      "home": "Parma",
+      "time_et": "12:00",
+      "venue": "Stadio Ennio Tardini"
+    },
+    {
+      "away": "Milan",
+      "date": "2026-12-13",
+      "home": "Napoli",
+      "time_et": "14:45",
+      "venue": "Stadio Diego Armando Maradona"
+    },
+    {
+      "away": "Genoa",
+      "date": "2026-12-14",
+      "home": "Atalanta",
+      "time_et": "12:30",
+      "venue": "New Balance Arena"
+    },
+    {
+      "away": "Monza",
+      "date": "2026-12-14",
+      "home": "Juventus",
+      "time_et": "14:45",
+      "venue": "Allianz Stadium"
+    }
+  ],
+  "highlights": [
+    {
+      "match": "Bologna 1-0 Roma",
+      "source": "Serie A (YouTube)",
+      "title": "Pobega Shocks Roma | BOLOGNA-ROMA | HIGHLIGHTS | Serie A 2026/27",
+      "url": "https://www.youtube.com/watch?v=6VWihE-oauc"
+    },
+    {
+      "match": "Frosinone 4-4 Inter",
+      "source": "Serie A (YouTube)",
+      "title": "Another Crazy Inter Comeback! | FROSINONE-INTER | HIGHLIGHTS | Serie A 2026/27",
+      "url": "https://www.youtube.com/watch?v=GaV9B0TDtwc"
+    },
+    {
+      "match": "Lazio 2-2 Atalanta",
+      "source": "Serie A (YouTube)",
+      "title": "Four-Goal Thriller At The Olimpico! | LAZIO-ATALANTA | HIGHLIGHTS | Serie A 2026/27",
+      "url": "https://www.youtube.com/watch?v=2FHvtfojbZw"
+    },
+    {
+      "match": "Venezia 2-1 Sassuolo",
+      "source": "Serie A (YouTube)",
+      "title": "Adorante Turns It Around! | VENEZIA-SASSUOLO | HIGHLIGHTS | Serie A 2026/27",
+      "url": "https://www.youtube.com/watch?v=MpTPWGuoWnk"
+    },
+    {
+      "match": "Fiorentina 3-1 Cagliari",
+      "source": "Serie A (YouTube)",
+      "title": "La Viola End Winless Run | FIORENTINA-CAGLIARI | HIGHLIGHTS | Serie A 2026/27",
+      "url": "https://www.youtube.com/watch?v=v40Llh_RziQ"
+    }
+  ],
+  "sections_note": "News, fixtures and highlights as of Fri Dec 11, 2026 04:00 ET. All 5 news items are Football Italia, dated Dec 10, covering the Thu evening European clean sweep (Juventus 5-1, Milan 3-0, Atalanta 6-1) and its table implications; no Serie A league match was played Dec 8-10. Highlights: 5 official Serie A YouTube videos from Matchday 14 (Dec 4-7), URLs copied verbatim from prior verified set and re-confirmed for Bologna-Roma in today's search; no newer league highlights exist before MD15. The full Matchday 14 set is 10 videos; Monza-Como, Napoli-Lecce, Milan-Parma and Genoa-Torino official videos also exist but were not included in the 5."
+}
