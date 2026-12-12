@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-11",
+  "as_of": "2026-12-12",
   "assists": [
     {
       "assists": 11,
@@ -64,13 +64,6 @@
   ],
   "fixtures": [
     {
-      "away": "Sevilla",
-      "date": "2026-12-11",
-      "home": "Elche",
-      "time_et": "15:00",
-      "venue": "Estadio Martínez Valero"
-    },
-    {
       "away": "Alavés",
       "date": "2026-12-12",
       "home": "Levante",
@@ -96,7 +89,7 @@
       "date": "2026-12-12",
       "home": "Real Betis",
       "time_et": "15:00",
-      "venue": "Estadio Benito Villamarín"
+      "venue": "Estadio La Cartuja"
     },
     {
       "away": "Valencia",
@@ -134,8 +127,14 @@
       "venue": "RCDE Stadium"
     }
   ],
-  "fixtures_note": "Full Matchday 16 set (10 fixtures, Dec 11-14) in date order. Friday Dec 11 Elche v Sevilla (15:00 ET, 21:00 CET) is upcoming at the 04:00 ET snapshot and is NOT included in the table. Kickoff times are Vavel's America/New_York times, cross-checked against GSA's CET times (CET = ET + 6h).",
+  "fixtures_note": "Remaining Matchday 16 fixtures (9, Dec 12-14) in date order; Friday Dec 11 Elche 0-0 Sevilla is completed and included in the table. Kickoff times are Vavel's America/New_York times, cross-checked against GSA's CET times (CET = ET + 6h). Real Betis venue listed as Estadio La Cartuja by current fixture sources.",
   "highlights": [
+    {
+      "match": "Elche 0–0 Sevilla",
+      "source": "LALIGA EA SPORTS (YouTube)",
+      "title": "ELCHE CF 0 - 0 SEVILLA FC | RESUMEN LALIGA EA SPORTS",
+      "url": "https://www.youtube.com/watch?v=YPHi_6Afj34"
+    },
     {
       "match": "Rayo Vallecano 0–5 Athletic Club",
       "source": "LALIGA EA SPORTS (YouTube)",
@@ -159,48 +158,42 @@
       "source": "LALIGA EA SPORTS (YouTube)",
       "title": "ATHLETIC CLUB 1 - 1 REAL MADRID | RESUMEN LALIGA EA SPORTS",
       "url": "https://www.youtube.com/watch?v=4g9wAIiR9yk"
-    },
-    {
-      "match": "Osasuna 2–0 Elche",
-      "source": "LALIGA EA SPORTS (YouTube)",
-      "title": "CA OSASUNA 2 - 0 ELCHE CF | RESUMEN LALIGA EA SPORTS",
-      "url": "https://www.youtube.com/watch?v=tcI4UI7dmR8"
     }
   ],
   "league": "La Liga",
   "news": [
     {
-      "date": "2026-12-10",
-      "headline": "MATCH PREVIEW: ELCHE CF VS SEVILLA FC LALIGA 2026-2027",
-      "source": "Sevilla FC",
-      "url": "https://sevillafc.es/en/actualidad/noticias/preview-elche-a-2627"
+      "date": "2026-12-11",
+      "headline": "LaLiga strugglers Elche hold Sevilla to bore draw",
+      "source": "Flashscore",
+      "url": "https://www.flashscore.com/match/football/elche-4jl02tPF/sevilla-h8oAv4Ts/report/?mid=db53RZE8"
     },
     {
-      "date": "2026-12-10",
-      "headline": "La Liga: Barcelona eye bigger lead as Real Madrid, Atletico face tough tests",
-      "source": "hi INDiA (IANS)",
-      "url": "https://hiindia.com/la-liga-barcelona-eye-bigger-lead-as-real-madrid-atletico-face-tough-tests/"
+      "date": "2026-12-11",
+      "headline": "22 man squad for trip to Málaga",
+      "source": "FC Barcelona",
+      "url": "https://www.fcbarcelona.com/en/news/4622184/22-man-squad-for-trip-to-malaga"
     },
     {
-      "date": "2026-12-10",
-      "headline": "Laporta mocks Mourinho and Real Madrid accusations: \"They're looking for cats everywhere\"",
+      "date": "2026-12-11",
+      "headline": "Joan Laporta hits back at Real Madrid and Jose Mourinho as Barcelona president targets Champions League glory",
       "source": "LiveScore",
-      "url": "https://www.livescore.com/en/news/football/laliga/laporta-mocks-mourinho-and-real-madrid-accusations-theyre-looking-for-cats-everywhere-goal/"
+      "url": "https://www.livescore.com/en/news/football/laliga/joan-laporta-hits-back-at-real-madrid-and-jose-mourinho-as-barcelona-president-targets-champions-league-glory-goal/"
     },
     {
-      "date": "2026-12-10",
-      "headline": "Mourinho's Real Madrid must 'speak on the pitch' in La Liga battle",
-      "source": "theScore (AFP)",
-      "url": "https://cms.thescore.com/esp_fed/news/3680346"
+      "date": "2026-12-11",
+      "headline": "Preview: Real Madrid vs Osasuna - prediction, team news, lineups",
+      "source": "Sports Mole",
+      "url": "https://www.sportsmole.co.uk/football/real-madrid/race-for-the-la-liga-title/preview/real-madrid-vs-osasuna-prediction-team-news-lineups_610955.html"
     },
     {
-      "date": "2026-12-10",
-      "headline": "Huijsen calls on Barcelona to slip up as Real Madrid chase La Liga leaders",
-      "source": "Nigeria Soccernet",
-      "url": "https://tv.nigeriasoccernet.com/huijsen-calls-on-barcelona-to-slip-up-as-real-madrid-chase-la-liga-leaders?amp=1"
+      "date": "2026-12-11",
+      "headline": "La Liga table after Friday 11 December's matchday 16 games: Barcelona on top",
+      "source": "Jadwal Live",
+      "url": "http://jadwallive.com/en/news/17307"
     }
   ],
-  "notes": "Snapshot as of Fri Dec 11, 2026 04:00 ET. No La Liga matches were played on Dec 10, so the table, scorers and assists are unchanged from Dec 10: Matchday 15 complete plus the rescheduled Matchday 8 fixture Rayo Vallecano 0-5 Athletic Club (Dec 9). Matchday 16 starts Fri Dec 11 with Elche v Sevilla at 15:00 ET — upcoming, not played, and not included. Official laliga.com standings page confirms Barcelona top, followed by Real Madrid, Atlético Madrid and Real Betis, with Sevilla and Athletic Club in the European spots and Levante, Elche and Málaga in the drop zone (its full table is script-rendered and not readable in the fetch). Global Sports Archive and Rotascore agree exactly on all 20 rows; every row passes points=3W+D, GD=GF-GA and played=W+D+L validation; sum(GF)=sum(GA)=464 (152 matches played). Scorers/assists follow GSA, cross-checked against Vavel: same top-10 scorers and same goal totals (Vavel orders Lamine Yamal 3rd ahead of Yassir Zabiri, both 12; GSA order kept). Provider disagreements (assists are provider-defined): Vavel credits Álex Berenguer with 6 assists (GSA 5, after his Dec 9 assist for Laporte) and puts Jude Bellingham (5), Mariano Díaz (5) and Anthony Gordon (5) in its top 10, with Mikel Oyarzabal, Iñaki Williams and Javi Guerra (all 5) just outside; SoccerNews again omits Javi Hernández (7 per GSA) and Javi Guerra (5 per GSA) from its assists leaders. GSA is followed for consistency with yesterday; assist rankings below the top 2 should be treated as provider-dependent.",
+  "notes": "Snapshot as of Sat Dec 12, 2026 04:00 ET. Matchday 16 opener Fri Dec 11 Elche 0-0 Sevilla IS completed and included: Sevilla move to 16 played, 26 points (5th); Elche to 16 played, 12 points (19th, below Levante on goal difference). No goals, so scorers/assists unchanged. Dec 12-14 fixtures not included. Official laliga.com standings page confirms Barcelona top, followed by Real Madrid, Atlético Madrid and Real Betis, with Sevilla and Athletic Club in the European spots and Levante, Elche and Málaga in the drop zone (full table script-rendered). Global Sports Archive and Rotascore agree exactly on all 20 rows; every row passes points=3W+D, GD=GF-GA and played=W+D+L; sum(GF)=sum(GA)=464 (153 matches played). Scorers/assists follow GSA, cross-checked against SoccerNews/Sportradar (Raphinha 21, Mbappé 14, Yamal/Zabiri 12; Yamal 11 assists, Javi Hernández 7). Provider disagreements carried from yesterday (assists provider-defined): Vavel credits Álex Berenguer 6 (GSA 5) and orders some 5-assist players differently; SoccerNews omits Javi Hernández/Javi Guerra from its leaders. GSA followed for consistency.",
   "scorers": [
     {
       "goals": 21,
@@ -264,15 +257,15 @@
     }
   ],
   "season": "2026-27",
-  "sections_note": "Highlights: no La Liga match was played on Dec 10, so the five verified official LALIGA EA SPORTS YouTube uploads are carried from the Dec 10 edition, newest Rayo Vallecano 0-5 Athletic Club (Dec 9). News: five Dec 10 items (Sevilla's Elche preview, Matchday 16 weekend preview, Laporta on Mourinho/Real Madrid, Mourinho 'speak on the pitch', Huijsen on the title chase), all within the last 7 days. Fixture kickoff times are Vavel's America/New_York times.",
+  "sections_note": "Highlights: newest verified official LALIGA EA SPORTS YouTube upload Elche 0-0 Sevilla (Dec 11), plus four carried from Dec 11 edition. News: five Dec 11 items (Elche-Sevilla report, Barça Málaga squad, Laporta on Mourinho/Real Madrid, Real Madrid-Osasuna preview, table after Friday). Fixture kickoff times are Vavel's America/New_York times.",
   "slug": "la-liga",
   "sources": [
     "https://www.laliga.com/en-ES/laliga-easports/standing",
     "https://globalsportsarchive.com/en/soccer/competition/la-liga-ea-sports-2026-2027/80342",
     "https://www.rotascore.com/en/league/la-liga/vl7oqdehlyr510j/standings",
-    "https://www.vavel.com/en/data/laliga/stats/",
     "https://www.vavel.com/en-us/data/laliga/fixtures/",
-    "https://www.soccernews.com/soccer-stats/la-liga/top-scorers-assists/"
+    "https://www.soccernews.com/soccer-stats/la-liga/top-scorers-assists/",
+    "https://www.flashscore.com/match/football/elche-4jl02tPF/sevilla-h8oAv4Ts/report/?mid=db53RZE8"
   ],
   "standings": [
     {
@@ -324,13 +317,13 @@
       "won": 9
     },
     {
-      "drawn": 4,
+      "drawn": 5,
       "ga": 23,
       "gd": 5,
       "gf": 28,
       "lost": 4,
-      "played": 15,
-      "points": 25,
+      "played": 16,
+      "points": 26,
       "pos": 5,
       "team": "Sevilla",
       "won": 7
@@ -492,13 +485,13 @@
       "won": 2
     },
     {
-      "drawn": 5,
+      "drawn": 6,
       "ga": 26,
       "gd": -9,
       "gf": 17,
       "lost": 8,
-      "played": 15,
-      "points": 11,
+      "played": 16,
+      "points": 12,
       "pos": 19,
       "team": "Elche",
       "won": 2

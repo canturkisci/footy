@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-11",
+  "as_of": "2026-12-12",
   "assists": [
     {
       "assists": 6,
@@ -64,13 +64,6 @@
   ],
   "fixtures": [
     {
-      "away": "Amed SK",
-      "date": "2026-12-11",
-      "home": "Çorum FK",
-      "time_et": "12:00",
-      "venue": "Çorum Şehir Stadyumu"
-    },
-    {
       "away": "Kasımpaşa",
       "date": "2026-12-12",
       "home": "Erzurumspor FK",
@@ -127,8 +120,14 @@
       "venue": "Gaziantep Stadium"
     }
   ],
-  "fixtures_note": "Full Matchweek 15 set (Dec 11-14, nine matches), kickoffs converted from TRT (ET = TRT - 8h in winter) and re-verified against the TFF programme reported by Nefes/Fanatik and Global Sports Archive. The opener, Çorum FK v Amed SK on Fri Dec 11 at 20:00 TRT / 12:00 ET, is after the 04:00 ET snapshot and is NOT included in the standings. Eyüpspor–Galatasaray (Sat Dec 12) is at Recep Tayyip Erdoğan Stadium in Kasımpaşa, 19:00 TRT / 11:00 ET.",
+  "fixtures_note": "Remaining Matchweek 15 fixtures (Dec 12-14, eight matches) after the Fri Dec 11 opener Çorum FK 0-4 Amed SK, which is included in the standings. Kickoffs converted from TRT (ET = TRT - 8h in winter), re-verified against Global Sports Archive and the TFF programme reporting. Eyüpspor–Galatasaray (Sat Dec 12) is at Recep Tayyip Erdoğan Stadium, 19:00 TRT / 11:00 ET; Fenerbahçe–Trabzonspor Sun Dec 13 19:00 TRT / 11:00 ET.",
   "highlights": [
+    {
+      "match": "Çorum FK 0–4 Amed SK",
+      "source": "beIN SPORTS USA (YouTube)",
+      "title": "Çorum vs Amedspor | HIGHLIGHTS | Turkish Süper Lig | 12/11/2026 | beIN SPORTS USA",
+      "url": "https://www.youtube.com/watch?v=JodSRhr2QMo"
+    },
     {
       "match": "Matchweek 14 — Best Goals",
       "source": "beIN SPORTS USA (YouTube)",
@@ -152,60 +151,54 @@
       "source": "beIN SPORTS Türkiye (YouTube)",
       "title": "Beşiktaş - Samsunspor - Highlights/Özet | Trendyol Süper Lig - 2026/27",
       "url": "https://www.youtube.com/watch?v=njXjJp68iqY"
-    },
-    {
-      "match": "Erzurumspor FK 2–2 Kocaelispor",
-      "source": "beIN SPORTS Türkiye (YouTube)",
-      "title": "Erzurumspor - Kocaelispor - Highlights/Özet | Trendyol Süper Lig - 2026/27",
-      "url": "https://www.youtube.com/watch?v=Pvf6pOPplDQ"
     }
   ],
   "league": "Süper Lig",
   "news": [
     {
-      "date": "2026-12-10",
-      "headline": "Italiano on Trossard and transfer: 'He has closed out 2026'",
-      "source": "Turkish League (Hürriyet Spor)",
-      "url": "https://turkishleague.net/news/italiano-on-trossard-and-transfer-he-has-closed-out-2026"
+      "date": "2026-12-11",
+      "headline": "Amedspor deplasmanda farklı kazandı. Süper Lig'de gol kralı değişti",
+      "source": "Nefes",
+      "url": "https://www.nefes.com.tr/amedspor-deplasmanda-farkli-kazandi-super-ligde-gol-krali-degisti-170452"
     },
     {
-      "date": "2026-12-10",
-      "headline": "Salah and Onuachu lead Trabzonspor to Conference League victory",
-      "source": "Foot Africa",
-      "url": "https://foot-africa.com/en/news/salah-and-onuachu-lead-trabzonspor-to-conference-league-victory-1446005/"
+      "date": "2026-12-11",
+      "headline": "Turkey: Gift Orban overtakes Dusan Vlahovic at the top of the scoring charts",
+      "source": "Yardbarker",
+      "url": "https://www.yardbarker.com/soccer/articles/turkey_gift_orban_overtakes_dusan_vlahovic_at_the_top_of_the_scoring_charts/s1_17790_44699019"
     },
     {
-      "date": "2026-12-10",
-      "headline": "Abdullah Buğra Taşkınsoy to referee Fenerbahçe v Trabzonspor",
-      "source": "ForzaGolazo (TFF / Anadolu Ajansı)",
-      "url": "https://forzagolazo.com/haber/fenerbahce-trabzonspor-macinin-hakemi-abdullah-bugra-taskinsoy-493?lang=en"
-    },
-    {
-      "date": "2026-12-10",
-      "headline": "Çorum FK aims to end losing run against Amed Sportif Faaliyetler",
-      "source": "Bora Haber",
-      "url": "https://borahaber.com/en/news/corum-fk-aims-to-end-losing-run-against-amed-sportif-faaliyetler"
-    },
-    {
-      "date": "2026-12-10",
-      "headline": "Süper Lig'de 15. hafta başlıyor",
+      "date": "2026-12-11",
+      "headline": "Süper Lig'de Gift Orban fırtınası! Durdurulamıyor....",
       "source": "Fanatik",
-      "url": "https://www.fanatik.com.tr/futbol/super-ligde-15-hafta-basliyor-2647632"
+      "url": "https://www.fanatik.com.tr/amed-sportif/galeri-super-ligde-gift-orban-firtinasi-durdurulamiyor-2647847"
+    },
+    {
+      "date": "2026-12-11",
+      "headline": "Reis takes a perfect Süper Lig record into Trabzonspor's trip to Fenerbahçe",
+      "source": "Goalystats",
+      "url": "https://goalystats.com/news/story/442662"
+    },
+    {
+      "date": "2026-12-11",
+      "headline": "Süper Lig Matchday 15 Previews: Fenerbahçe Host Trabzonspor in Blockbuster Showdown as Galatasaray Face Eyüpspor",
+      "source": "Turkish Football",
+      "url": "https://turkish-football.com/super-lig-matchday-15-previews-fenerbahce-host-trabzonspor-in-blockbuster-showdown-as-galatasaray-face-eyupspor/"
     }
   ],
-  "notes": "Snapshot as of 04:00 ET Fri Dec 11, 2026. No Süper Lig matches were played Dec 8-10, so Matchweek 14 (126 matches, 383 goals) remains the completed round and standings/scorers/assists are unchanged from the Dec 10 edition; the Fri Dec 11 Çorum FK v Amed SK match (12:00 ET) is after the snapshot and excluded. Standings re-verified Dec 11 against Global Sports Archive and TheStatsAPI (updated Dec 11, 08:56 UTC) — all 18 rows agree on played/W/D/L/GF/GA/GD/points. Ordering disagreement: GSA lists İstanbul Başakşehir 5th ahead of Fenerbahçe 6th despite Fenerbahçe's superior goal difference (+22 vs +8) among the four 24-point clubs; this file follows the goal-difference order (Fenerbahçe, İstanbul Başakşehir, Kasımpaşa, Kocaelispor) used by TheStatsAPI and the TFF-table reporting. No points deductions were mentioned by any source consulted. Scorers and assists follow GSA's tournament-leader lists, corroborated at the top by Sportradar/OddAlerts (Vlahović 13, Orban 12, Salah 10; four players on 6 assists). Provider disagreements (assists are provider-defined; primary source GSA followed): SoccerNews omits Ivan Brnić and Kerem Aktürkoğlu from its assist top 10 and credits Mason Greenwood with 5 assists vs GSA's 4, and its scorer top 10 omits Jesús Ramírez (7, confirmed by GSA/FutbolRadar sourced from TFF) in favour of Ali Sowe (6). European results on Thu Dec 10 (Trabzonspor 2-0 Jablonec, Bayer Leverkusen 4-0 Beşiktaş) do not affect the league table; Beşiktaş's Leandro Trossard was injured at Leverkusen and coach Vincenzo Italiano said his 2026 is likely over.",
+  "notes": "Snapshot as of 04:00 ET Sat Dec 12, 2026, including the completed Matchweek 15 opener Fri Dec 11: Çorum FK 0-4 Amed SK (Çağlar Söyüncü own goal 18', Gift Orban 39' and 51', both assisted by Yira Sor, Samuel Ballet 63'; Jesús Ramírez sent off 45+3'). Amed SK move to 3rd on 30 points from 15 played, ahead of Beşiktaş (29 from 14); Çorum FK stay 11th on 16 from 15. All other clubs have played 14; Dec 12-14 fixtures are upcoming and excluded. Totals: 127 matches, 387 goals. Standings/scorers/assists verified against Global Sports Archive (crawled Dec 12) and cross-checked with OddsCalendar/Sahametrix (updated Dec 11 evening) — all rows agree. Ordering disagreement persists: GSA lists İstanbul Başakşehir 5th ahead of Fenerbahçe 6th despite Fenerbahçe's superior goal difference (+22 vs +8) among the four 24-point clubs; this file follows the goal-difference order (Fenerbahçe, İstanbul Başakşehir, Kasımpaşa, Kocaelispor) also used by OddsCalendar. Orban's brace takes him to 14 goals, overtaking Dušan Vlahović (13) as top scorer. Assists unchanged (four players on 6; Yira Sor's two assists do not enter the top 10). Provider disagreements carried from Dec 11 (assists provider-defined; GSA followed): SoccerNews omits Ivan Brnić and Kerem Aktürkoğlu from its assist top 10 and credits Mason Greenwood with 5 assists vs GSA's 4. No points deductions mentioned by sources consulted. TFF site search returned no directly readable table page; GSA plus cross-checks used.",
   "scorers": [
+    {
+      "goals": 14,
+      "player": "Gift Orban",
+      "rank": 1,
+      "team": "Amed SK"
+    },
     {
       "goals": 13,
       "player": "Dušan Vlahović",
-      "rank": 1,
-      "team": "Beşiktaş"
-    },
-    {
-      "goals": 12,
-      "player": "Gift Orban",
       "rank": 2,
-      "team": "Amed SK"
+      "team": "Beşiktaş"
     },
     {
       "goals": 10,
@@ -257,20 +250,18 @@
     }
   ],
   "season": "2026-27",
-  "sections_note": "News: five items dated Dec 10 (Trossard injury/Italiano, Trabzonspor's European win, Fenerbahçe–Trabzonspor referee appointment, Çorum FK team news, Matchweek 15 programme). Fixtures: full Matchweek 15 nine-match set, TRT kickoffs converted to ET (TRT = ET + 8h). Highlights: no new beIN SPORTS Süper Lig uploads since Matchweek 14 — the five most recent verified highlights are unchanged (Best Goals Week 14 plus the four latest per-match uploads); no unverified links included.",
+  "sections_note": "News: five items dated Dec 11 (Amed's 4-0 win / Orban top scorer x3, Reis/Trabzonspor preview, Matchweek 15 previews). Fixtures: remaining eight Matchweek 15 matches Dec 12-14, TRT kickoffs converted to ET (TRT = ET + 8h). Highlights: new verified beIN SPORTS USA Çorum–Amed highlights prepended, followed by Best Goals Week 14 and the three latest verified beIN SPORTS Türkiye per-match uploads; no unverified links.",
   "slug": "super-lig",
   "sources": [
     "https://globalsportsarchive.com/en/soccer/competition/trendyol-super-lig-2026-2027/80283",
-    "https://www.thestatsapi.com/football/league/super-lig/standings",
-    "https://www.soccernews.com/soccer-stats/turkey-super-lig/",
-    "https://www.futbolradar.com/en/top-scorers.html",
-    "https://www.nefes.com.tr/super-ligde-15-hafta-heyecani-yarin-basliyor-derbi-zamani-170082",
-    "https://turkishleague.net/news/italiano-on-trossard-and-transfer-he-has-closed-out-2026",
-    "https://foot-africa.com/en/news/salah-and-onuachu-lead-trabzonspor-to-conference-league-victory-1446005/",
-    "https://forzagolazo.com/haber/fenerbahce-trabzonspor-macinin-hakemi-abdullah-bugra-taskinsoy-493?lang=en",
-    "https://borahaber.com/en/news/corum-fk-aims-to-end-losing-run-against-amed-sportif-faaliyetler",
-    "https://www.fanatik.com.tr/futbol/super-ligde-15-hafta-basliyor-2647632",
-    "https://www.youtube.com/watch?v=2i51LtWQT3o"
+    "https://www.oddscalendar.com/football/turkiye/super-lig/standings",
+    "https://www.sahametrix.com/rehber/super-lig",
+    "https://www.nefes.com.tr/amedspor-deplasmanda-farkli-kazandi-super-ligde-gol-krali-degisti-170452",
+    "https://www.yardbarker.com/soccer/articles/turkey_gift_orban_overtakes_dusan_vlahovic_at_the_top_of_the_scoring_charts/s1_17790_44699019",
+    "https://www.fanatik.com.tr/amed-sportif/galeri-super-ligde-gift-orban-firtinasi-durdurulamiyor-2647847",
+    "https://goalystats.com/news/story/442662",
+    "https://turkish-football.com/super-lig-matchday-15-previews-fenerbahce-host-trabzonspor-in-blockbuster-showdown-as-galatasaray-face-eyupspor/",
+    "https://www.youtube.com/watch?v=JodSRhr2QMo"
   ],
   "standings": [
     {
@@ -298,6 +289,18 @@
       "won": 11
     },
     {
+      "drawn": 3,
+      "ga": 19,
+      "gd": 16,
+      "gf": 35,
+      "lost": 3,
+      "played": 15,
+      "points": 30,
+      "pos": 3,
+      "team": "Amed SK",
+      "won": 9
+    },
+    {
       "drawn": 2,
       "ga": 17,
       "gd": 17,
@@ -305,21 +308,9 @@
       "lost": 3,
       "played": 14,
       "points": 29,
-      "pos": 3,
+      "pos": 4,
       "team": "Beşiktaş",
       "won": 9
-    },
-    {
-      "drawn": 3,
-      "ga": 19,
-      "gd": 12,
-      "gf": 31,
-      "lost": 3,
-      "played": 14,
-      "points": 27,
-      "pos": 4,
-      "team": "Amed SK",
-      "won": 8
     },
     {
       "drawn": 3,
@@ -395,11 +386,11 @@
     },
     {
       "drawn": 1,
-      "ga": 29,
-      "gd": -6,
+      "ga": 33,
+      "gd": -10,
       "gf": 23,
-      "lost": 8,
-      "played": 14,
+      "lost": 9,
+      "played": 15,
       "points": 16,
       "pos": 11,
       "team": "Çorum FK",

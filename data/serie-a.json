@@ -2,15 +2,14 @@
   "league": "Serie A",
   "slug": "serie-a",
   "season": "2026-27",
-  "as_of": "2026-12-11",
+  "as_of": "2026-12-12",
   "sources": [
-    "https://www.mykhel.com/football/serie-a-table-lg21/",
-    "https://vivasport.com/football/serie-a/table",
+    "https://en.legaseriea.it/videos/serie-a-enilive-2026-2027-udinese-frosinone",
+    "https://xgstats.com/leagues/serie-a",
     "https://www.topscorersfootball.com/serie-a",
+    "https://football-italia.net/udinese-2-3-frosinone-monterisi/",
     "https://www.soccernews.com/soccer-stats/serie-a/top-scorers-assists/",
-    "https://vivasport.com/football/serie-a/fixtures?round=406985",
-    "https://football-italia.net/category/news/",
-    "https://www.youtube.com/watch?v=6VWihE-oauc"
+    "https://www.youtube.com/watch?v=U6TPJ3bGJgE"
   ],
   "standings": [
     {
@@ -75,15 +74,15 @@
     },
     {
       "drawn": 3,
-      "ga": 24,
-      "gd": 8,
-      "gf": 32,
+      "ga": 26,
+      "gd": 9,
+      "gf": 35,
       "lost": 4,
-      "played": 14,
-      "points": 24,
+      "played": 15,
+      "points": 27,
       "pos": 6,
       "team": "Frosinone",
-      "won": 7
+      "won": 8
     },
     {
       "drawn": 3,
@@ -231,11 +230,11 @@
     },
     {
       "drawn": 3,
-      "ga": 30,
-      "gd": -16,
-      "gf": 14,
-      "lost": 9,
-      "played": 14,
+      "ga": 33,
+      "gd": -17,
+      "gf": 16,
+      "lost": 10,
+      "played": 15,
       "points": 9,
       "pos": 19,
       "team": "Udinese",
@@ -256,170 +255,163 @@
   ],
   "scorers": [
     {
-      "goals": 13,
-      "player": "Donyell Malen",
       "rank": 1,
-      "team": "Roma"
+      "player": "Donyell Malen",
+      "team": "Roma",
+      "goals": 13
     },
     {
-      "goals": 12,
-      "player": "Gustavo Varela",
       "rank": 2,
-      "team": "Monza"
+      "player": "Gustavo Varela",
+      "team": "Monza",
+      "goals": 12
     },
     {
-      "goals": 9,
-      "player": "Nikola Krstović",
       "rank": 3,
-      "team": "Atalanta"
-    },
-    {
-      "goals": 9,
       "player": "Marcus Thuram",
+      "team": "Inter",
+      "goals": 9
+    },
+    {
       "rank": 4,
-      "team": "Inter"
+      "player": "Nikola Krstović",
+      "team": "Atalanta",
+      "goals": 9
     },
     {
-      "goals": 8,
-      "player": "Antonio Raimondo",
       "rank": 5,
-      "team": "Frosinone"
+      "player": "Antonio Raimondo",
+      "team": "Frosinone",
+      "goals": 8
     },
     {
-      "goals": 8,
-      "player": "Francesco Esposito",
       "rank": 6,
-      "team": "Inter"
+      "player": "Francesco Esposito",
+      "team": "Inter",
+      "goals": 8
     },
     {
-      "goals": 7,
-      "player": "Anastasios Douvikas",
       "rank": 7,
-      "team": "Como 1907"
+      "player": "Anastasios Douvikas",
+      "team": "Como 1907",
+      "goals": 7
     },
     {
-      "goals": 6,
-      "player": "Alphadjo Cissè",
       "rank": 8,
-      "team": "Milan"
-    },
-    {
-      "goals": 6,
-      "player": "Mateo Pellegrino",
-      "rank": 9,
-      "team": "Fiorentina"
-    },
-    {
-      "goals": 6,
       "player": "Adrien Rabiot",
+      "team": "Milan",
+      "goals": 6
+    },
+    {
+      "rank": 9,
+      "player": "Alphadjo Cissè",
+      "team": "Milan",
+      "goals": 6
+    },
+    {
       "rank": 10,
-      "team": "Milan"
+      "player": "Mateo Pellegrino",
+      "team": "Fiorentina",
+      "goals": 6
     }
   ],
   "assists": [
     {
-      "assists": 7,
-      "player": "Nicola Zalewski",
       "rank": 1,
-      "team": "Atalanta"
+      "player": "Nicola Zalewski",
+      "team": "Atalanta",
+      "assists": 7
     },
     {
-      "assists": 7,
-      "player": "Mattia Zaccagni",
       "rank": 2,
-      "team": "Lazio"
+      "player": "Mattia Zaccagni",
+      "team": "Lazio",
+      "assists": 7
     },
     {
-      "assists": 6,
-      "player": "Adrien Rabiot",
       "rank": 3,
-      "team": "Milan"
+      "player": "Adrien Rabiot",
+      "team": "Milan",
+      "assists": 6
     },
     {
-      "assists": 5,
-      "player": "Wesley",
       "rank": 4,
-      "team": "Roma"
+      "player": "Farès Ghedjemis",
+      "team": "Frosinone",
+      "assists": 5
     },
     {
-      "assists": 5,
-      "player": "Tijjani Noslin",
       "rank": 5,
-      "team": "Lazio"
+      "player": "Wesley",
+      "team": "Roma",
+      "assists": 5
     },
     {
-      "assists": 5,
-      "player": "Andy Diouf",
       "rank": 6,
-      "team": "Inter"
+      "player": "Tijjani Noslin",
+      "team": "Lazio",
+      "assists": 5
     },
     {
-      "assists": 5,
-      "player": "Juan Miranda",
       "rank": 7,
-      "team": "Bologna"
+      "player": "Juan Miranda",
+      "team": "Bologna",
+      "assists": 5
     },
     {
-      "assists": 4,
-      "player": "Giorgi Kvernadze",
       "rank": 8,
-      "team": "Frosinone"
+      "player": "Andy Diouf",
+      "team": "Inter",
+      "assists": 5
     },
     {
-      "assists": 4,
-      "player": "Yan Couto",
       "rank": 9,
-      "team": "Como 1907"
+      "player": "Yan Couto",
+      "team": "Como 1907",
+      "assists": 4
     },
     {
-      "assists": 4,
-      "player": "Paulo Dybala",
       "rank": 10,
-      "team": "Roma"
+      "player": "Nico Paz",
+      "team": "Como 1907",
+      "assists": 4
     }
   ],
-  "notes": "Snapshot as of Fri Dec 11, 2026 04:00 America/New_York. Matchday 14 COMPLETE (ended Mon Dec 7); NO Serie A league match was played Tue Dec 8, Wed Dec 9 or Thu Dec 10, so the table, scorers and assists are UNCHANGED from Dec 10. Matchday 15 starts Fri Dec 11 14:45 ET (Udinese-Frosinone), after the snapshot — not included. European results Thu Dec 10 do not affect the league table: Juventus won 5-1 at Hapoel Be'er Sheva (neutral turf, Bucharest), Milan beat Sunderland 3-0, Atalanta won 6-1 at Riga. Standings cross-checked row-for-row today: myKhel (updated Dec 11, 2:15 PM IST) vs vivasport (last updated Dec 11, 08:59 GMT) — identical on all 20 rows; official Lega Serie A search snippet (Lecce-Lazio match page) also shows Lazio 36/14/+20, Roma 33, Inter 33, Milan 33, Como 29, Frosinone 24. Full official table page was not successfully read. Scorers/assists followed from the prior GSA-based list, re-verified against topscorersfootball (last updated Mon Dec 7, 22:42 CET, after MD14): same top-10 goal counts (Malen 13, Varela 12, Krstovic/Thuram 9, Raimondo/Esposito 8, Douvikas 7, then five players on 6) and same assist leaders (Zalewski and Zaccagni 7, Rabiot 6, four players on 5); only tied-player ordering/cutoff selection differs. PROVIDER DISAGREEMENTS: (1) SoccerNews's assist table (different provider) does not credit Nicola Zalewski at all and lists Zaccagni as sole leader (7), omitting Wesley, Diouf, Miranda, Couto and Dybala from its top 10. (2) Sportradar credits Andy Diouf and Wesley with 6 assists (tied 3rd with Rabiot), vs 5 followed here per GSA/topscorersfootball/matchdaay. (3) Carried: Italian Soccer Serie A previously claimed Varela 13 league goals — rejected, 12 followed. Caveats: several players tied at the top-10 cutoffs (6 goals, incl. Osmajic, Noslin and Adorante; 4 assists, incl. Nico Paz, Diego Moreira, Fares Ghedjemis, Romano Schmid), so ranks 8-10 among tied players follow the prior published ordering.",
+  "notes": "Snapshot as of Sat Dec 12, 2026 04:00 America/New_York. Matchday 15 opener Fri Dec 11 IS included: Udinese 2-3 Frosinone (Ghedjemis 3', Schmid 10', Monterisi 90+3'; Abankwah 32', Zaniolo 75'). Frosinone move to 27 pts from 15 (6th, two behind Como who have a game in hand); Udinese stay 19th on 9 pts from 15. All other 18 teams have played 14; remaining MD15 fixtures Dec 12-14 are NOT included. Standings verified row-for-row against xGstats (data updated Dec 11 23:30 UTC, after the match) and cross-checked vs Football Italia/Yardbarker league table (Lazio 36, Roma/Inter/Milan 33, Como 29, Frosinone 27) and jadwallive table after Friday's game (Frosinone 15 played, 35:26, 27 pts). Official Lega Serie A videos page confirms Udinese 2-3 Frosinone on 11/12/2026; full official table page not successfully read. Scorers/assists from topscorersfootball (last updated Fri Dec 11 22:38 CET, after MD15 opener), cross-checked vs xGstats top lists (same leaders/counts): Malen 13, Varela 12; Zalewski and Zaccagni 7 assists. Ghedjemis's assist for Schmid lifts him to 5 assists, joining the five-player group on 5; Zerbin's assist lifts him to 4 (tied at cutoff, not in top 10 shown). No top-10 scorer scored on Dec 11 (Raimondo was a substitute, no goal). PROVIDER DISAGREEMENTS: (1) SoccerNews's assist provider still does not credit Zalewski and lists Zaccagni sole leader on 7, and had not yet incorporated Dec 11 (Ghedjemis shown on 4 from 12 apps) — not followed. (2) Carried: Sportradar previously credited Diouf/Wesley with 6 assists vs 5 followed here; Italian Soccer Serie A previously claimed Varela 13 goals — rejected, 12 followed. Caveats: tied cutoffs — five players on 6 goals (Osmajic and Noslin also 6, outside top 10 shown) and seven players on 4 assists (Dybala, Schmid, Moreira, Kvernadze, Zerbin also 4); ordering among tied players follows topscorersfootball.",
   "news": [
+    {
+      "date": "2026-12-11",
+      "headline": "Udinese 2-3 Frosinone: Monterisi denies two-goal comeback",
+      "source": "Football Italia",
+      "url": "https://football-italia.net/udinese-2-3-frosinone-monterisi/"
+    },
+    {
+      "date": "2026-12-11",
+      "headline": "Roma hit by long-term Mancini injury blow before Lazio derby",
+      "source": "Football Italia",
+      "url": "https://football-italia.net/roma-hit-long-term-mancini-injury-lazio-derby/"
+    },
+    {
+      "date": "2026-12-11",
+      "headline": "The Biggest Rome Derby in Years: Lazio and Roma Face Off as the Top Two in Serie A",
+      "source": "Opta Analyst",
+      "url": "https://theanalyst.com/articles/lazio-vs-roma-rome-derby-serie-a-title-race-biggest"
+    },
+    {
+      "date": "2026-12-11",
+      "headline": "Unprecedented Derby della Capitale stakes on offer as Lazio meet Roma",
+      "source": "FotMob",
+      "url": "https://www.fotmob.com/news/7854ml8hq6nn1w5ym0ny9eeqo-unprecedented-derby-della-capitale-stakes-offer-lazio-meet-roma"
+    },
     {
       "date": "2026-12-10",
       "headline": "UEL | AC Milan 3-0 Sunderland: Historic Camarda crushes Mackems with first goal",
       "source": "Football Italia",
       "url": "https://football-italia.net/uel-milan-3-0-sunderland-historic-camarda/"
-    },
-    {
-      "date": "2026-12-10",
-      "headline": "UEL | Hapoel Be'er Sheva 1-5 Juventus: Europa League progress guaranteed",
-      "source": "Football Italia",
-      "url": "https://football-italia.net/uel-hapoel-beer-sheva-1-5-juventus-europaleagu/"
-    },
-    {
-      "date": "2026-12-10",
-      "headline": "UECL | Riga 1-6 Atalanta: Rowe's first goals contribute to wild tennis score",
-      "source": "Football Italia",
-      "url": "https://football-italia.net/uecl-riga-1-6-atalanta-rowes-first-goals/"
-    },
-    {
-      "date": "2026-12-10",
-      "headline": "Europa League: Juventus new leaders, Milan closing on top 8",
-      "source": "Football Italia",
-      "url": "https://football-italia.net/europa-league-juventus-new-leaders-milan-top/"
-    },
-    {
-      "date": "2026-12-10",
-      "headline": "Conference League table: Atalanta secure at least play-off spot, need victory for top 8",
-      "source": "Football Italia",
-      "url": "https://football-italia.net/conference-league-table-atalanta-play-off-spot/"
     }
   ],
-  "fixtures_note": "Full Matchday 15 set (10 fixtures, Fri Dec 11 - Mon Dec 14). Kick-off times ET, converted from CET (CET = ET + 6h in December); re-verified today across VAVEL (ET), vivasport (GMT), WhoScored and SoccerNews (UTC) — all agree on all 10 fixtures and times. Headline fixture: the Derby della Capitale, Lazio vs Roma, Sun Dec 13, 06:30 ET. Fri Dec 11 Udinese-Frosinone (14:45 ET) is after the 04:00 ET snapshot and is NOT included in the table.",
+  "fixtures_note": "Remaining Matchday 15 fixtures (9, Sat Dec 12 - Mon Dec 14) after Fri Dec 11 Udinese 2-3 Frosinone, which is included in the table. Kick-off times ET, converted from CET (CET = ET + 6h in December); re-verified against Football Italia Week 15 list (UK times) and Sportradar (EST). Headline fixture: the Derby della Capitale, Lazio vs Roma (1st vs 2nd), Sun Dec 13, 06:30 ET.",
   "fixtures": [
-    {
-      "away": "Frosinone",
-      "date": "2026-12-11",
-      "home": "Udinese",
-      "time_et": "14:45",
-      "venue": "Bluenergy Stadium"
-    },
     {
       "away": "Venezia FC",
       "date": "2026-12-12",
@@ -486,6 +478,12 @@
   ],
   "highlights": [
     {
+      "match": "Udinese 2-3 Frosinone",
+      "source": "Serie A (YouTube)",
+      "title": "Monterisi Nets Stoppage Time Winner | UDINESE-FROSINONE | HIGHLIGHTS | Serie A 2026/27",
+      "url": "https://www.youtube.com/watch?v=U6TPJ3bGJgE"
+    },
+    {
       "match": "Bologna 1-0 Roma",
       "source": "Serie A (YouTube)",
       "title": "Pobega Shocks Roma | BOLOGNA-ROMA | HIGHLIGHTS | Serie A 2026/27",
@@ -508,13 +506,7 @@
       "source": "Serie A (YouTube)",
       "title": "Adorante Turns It Around! | VENEZIA-SASSUOLO | HIGHLIGHTS | Serie A 2026/27",
       "url": "https://www.youtube.com/watch?v=MpTPWGuoWnk"
-    },
-    {
-      "match": "Fiorentina 3-1 Cagliari",
-      "source": "Serie A (YouTube)",
-      "title": "La Viola End Winless Run | FIORENTINA-CAGLIARI | HIGHLIGHTS | Serie A 2026/27",
-      "url": "https://www.youtube.com/watch?v=v40Llh_RziQ"
     }
   ],
-  "sections_note": "News, fixtures and highlights as of Fri Dec 11, 2026 04:00 ET. All 5 news items are Football Italia, dated Dec 10, covering the Thu evening European clean sweep (Juventus 5-1, Milan 3-0, Atalanta 6-1) and its table implications; no Serie A league match was played Dec 8-10. Highlights: 5 official Serie A YouTube videos from Matchday 14 (Dec 4-7), URLs copied verbatim from prior verified set and re-confirmed for Bologna-Roma in today's search; no newer league highlights exist before MD15. The full Matchday 14 set is 10 videos; Monza-Como, Napoli-Lecce, Milan-Parma and Genoa-Torino official videos also exist but were not included in the 5."
+  "sections_note": "News, fixtures and highlights as of Sat Dec 12, 2026 04:00 ET. News: Dec 11 Udinese-Frosinone report, Mancini derby injury blow, and two Derby della Capitale previews (Opta Analyst, FotMob), plus Dec 10 Milan European win. Highlights: official Serie A YouTube Udinese-Frosinone (MD15, Dec 11) verified in today's search, followed by four MD14 official videos carried from yesterday's verified set. Fixtures: remaining 9 of MD15."
 }

@@ -2,17 +2,16 @@
   "league": "Ligue 1",
   "slug": "ligue-1",
   "season": "2026-27",
-  "as_of": "2026-12-11",
+  "as_of": "2026-12-12",
   "sources": [
+    "https://globalsportsarchive.com/en/soccer/competition/ligue-1-mcdonalds-2026-2027/80398",
     "https://xgstats.com/leagues/ligue-1",
-    "https://www.thestatsapi.com/football/league/ligue-1/standings",
+    "https://lodiscore.com/football/france/ligue-1/table/",
+    "https://www.flashscore.com/match/football/auxerre-MTLr36WA/toulouse-MLmY2yB1/report/?mid=Uk44Jhpn",
     "https://www.soccernews.com/soccer-stats/ligue-1/top-scorers-assists/",
-    "https://worldvibes.today/blog/ligue-1-round-14-2026-2027-fixtures",
+    "https://www.youtube.com/watch?v=epzuxXjuND4",
     "https://www.scoretable.live/blog/ligue-1-matchday-14-preview",
-    "https://onefootball.com.br/en/news/derby-day-at-parc-des-princes-psg-host-paris-fc-for-city-bragging-rights-43937166",
-    "https://www.psg.fr/en/content/thiago-silva-to-return-to-the-parc-des-princes-this-saturday-psg-ligue-1-derby-pfc-2026-2027",
-    "https://www.sportsmole.co.uk/football/psg/ligue-1-title-race/preview/psg-vs-paris-fc-prediction-team-news-lineups_610883.html",
-    "https://onefootball.com.br/en/news/press-review-stars-struggling-transfers-and-psgparis-fc-43932875"
+    "https://onefootball.com.br/en/news/derby-day-at-parc-des-princes-psg-host-paris-fc-for-city-bragging-rights-43937166"
   ],
   "standings": [
     {
@@ -136,6 +135,18 @@
       "won": 5
     },
     {
+      "drawn": 6,
+      "ga": 20,
+      "gd": 0,
+      "gf": 20,
+      "lost": 4,
+      "played": 14,
+      "points": 18,
+      "pos": 11,
+      "team": "Toulouse FC",
+      "won": 4
+    },
+    {
       "drawn": 2,
       "ga": 19,
       "gd": 4,
@@ -143,21 +154,9 @@
       "lost": 6,
       "played": 13,
       "points": 17,
-      "pos": 11,
+      "pos": 12,
       "team": "RC Lens",
       "won": 5
-    },
-    {
-      "drawn": 5,
-      "ga": 19,
-      "gd": 0,
-      "gf": 19,
-      "lost": 4,
-      "played": 13,
-      "points": 17,
-      "pos": 12,
-      "team": "Toulouse FC",
-      "won": 4
     },
     {
       "drawn": 6,
@@ -184,13 +183,13 @@
       "won": 4
     },
     {
-      "drawn": 3,
-      "ga": 28,
+      "drawn": 4,
+      "ga": 29,
       "gd": -13,
-      "gf": 15,
+      "gf": 16,
       "lost": 7,
-      "played": 13,
-      "points": 12,
+      "played": 14,
+      "points": 13,
       "pos": 15,
       "team": "AJ Auxerre",
       "won": 3
@@ -356,8 +355,26 @@
       "team": "AS Monaco"
     }
   ],
-  "notes": "Snapshot Fri 2026-12-11 04:00 ET: Matchday 13 COMPLETE (Dec 4-6) and NO Ligue 1 matches Dec 7-10; Matchday 14 opener AJ Auxerre v Toulouse FC Fri Dec 11 14:45 ET is AFTER the snapshot and NOT included — nothing in progress, standings/scorers/assists unchanged from Dec 10 edition and re-verified. Cross-checked xGstats (data updated Dec 6 23:30 UTC) and TheStatsAPI (updated Dec 11 08:38 UTC in crawl) agree on all 18 rows' P/W/D/L/GF/GA/GD/Pts; OneFootball/ScoreTable agree on points/order. Marseille 2nd ahead of Paris FC on goals scored (both 24 pts, GD +10; GF 27 vs 21) per Ligue 1 tie-break — xGstats/TheStatsAPI sort points-then-GD only and list Paris FC 2nd (flagged disagreement in ordering only). Scorers: Lepaul 11; Gouiri/Wahi/Sinayoko 9 (tie order xGstats); Archer 7; Sima/Dia/Tengstedt/Torres/Mafouta 6, Ajorque 11th also 6. Assists: Thauvin 8, Cásseres 6, Sinayoko 5, Gouiri/Tolisso/Yassine/Clauss 4, Hakimi/Thomasson/Golovin 3 per xGstats/TACTIX. CONFLICT persists: soccernews/Vavel/OddAlerts list Thauvin on 9 assists (and Golovin 4 in Vavel) — following xGstats 8/3 as in prior editions. European midweek (PSG 1-1 at Aston Villa Dec 8; Lyon 2-2 Union SG, Marseille 1-1 Celta Vigo, Rennes 2-1 Dinamo Zagreb Dec 10) does not affect Ligue 1 table. Matchday 14 Dec 11-13 is last round before winter break.",
+  "notes": "Snapshot Sat 2026-12-12 04:00 ET: Matchday 14 opener Fri Dec 11 AJ Auxerre 1-1 Toulouse FC COMPLETED and included (Ismail Diallo 49' for Toulouse, assist Dönnum; Christ Tapé own goal 79' for Auxerre) — Toulouse move to 11th (14 played, 18 pts), Auxerre stay 15th (14, 13 pts); all other 16 teams still on 13 played. Remaining Matchday 14 fixtures Dec 12-13 (incl. PSG v Paris FC Sat Dec 12) are AFTER snapshot, upcoming only, nothing in progress. Cross-checked Global Sports Archive and lodiscore agree on all 18 rows P/W/D/L/GF/GA/GD/Pts after Dec 11; xGstats data updated Dec 11 23:30 UTC. Marseille 2nd ahead of Paris FC on goals scored (both 24 pts, GD +10; GF 27 vs 21) — GSA sorts points-then-GD only and lists Paris FC 2nd (ordering disagreement flagged, as prior editions). Scorers unchanged (Diallo first Ligue 1 goal, OG): Lepaul 11; Gouiri/Wahi/Sinayoko 9; Archer 7; Sima/Dia/Tengstedt/Torres/Mafouta 6. Assists unchanged in top 10: Thauvin 8 per xGstats, Cásseres 6, Sinayoko 5. CONFLICT persists: soccernews/Sportradar/Vavel list Thauvin on 9 assists — following xGstats 8 as in prior editions. Matchday 14 Dec 11-13 is last round before winter break.",
   "news": [
+    {
+      "date": "2026-12-12",
+      "headline": "Ligue 1 : AJ Auxerre et Toulouse FC se quittent sur un nul (1-1)",
+      "source": "Football Club de Marseille",
+      "url": "https://www.footballclubdemarseille.fr/om-actualites/ligue-1-aj-auxerre-et-toulouse-fc-se-quittent-sur-un-nul-1-1.html"
+    },
+    {
+      "date": "2026-12-11",
+      "headline": "Toulouse domine mais ne gagne pas face à un Auxerre miraculé",
+      "source": "Soccerway",
+      "url": "https://fr.soccerway.com/actualites/toulouse-domine-mais-ne-gagne-pas-face-a-un-auxerre-miracule/xQafEzHk/"
+    },
+    {
+      "date": "2026-12-11",
+      "headline": "Lyon host Marseille with eight players out and no away fans at the Olympico",
+      "source": "Football Live Score",
+      "url": "https://football-live-score.com/en/article/lyon-host-marseille-with-eight-players-out-and-no-away-fans-at-the-olympico"
+    },
     {
       "date": "2026-12-11",
       "headline": "Ligue 1 matchday 14 preview: PSG v Paris FC, Lyon v Marseille, Rennes v Monaco",
@@ -369,35 +386,10 @@
       "headline": "Derby day at Parc des Princes: PSG host Paris FC for city bragging rights",
       "source": "OneFootball",
       "url": "https://onefootball.com.br/en/news/derby-day-at-parc-des-princes-psg-host-paris-fc-for-city-bragging-rights-43937166"
-    },
-    {
-      "date": "2026-12-10",
-      "headline": "Thiago Silva to return to the Parc des Princes this Saturday",
-      "source": "Paris Saint-Germain",
-      "url": "https://www.psg.fr/en/content/thiago-silva-to-return-to-the-parc-des-princes-this-saturday-psg-ligue-1-derby-pfc-2026-2027"
-    },
-    {
-      "date": "2026-12-10",
-      "headline": "Preview: Paris Saint-Germain vs Paris FC - prediction, team news, lineups",
-      "source": "Sports Mole",
-      "url": "https://www.sportsmole.co.uk/football/psg/ligue-1-title-race/preview/psg-vs-paris-fc-prediction-team-news-lineups_610883.html"
-    },
-    {
-      "date": "2026-12-10",
-      "headline": "Press review: «Stars» struggling, transfers and PSG/Paris FC",
-      "source": "OneFootball",
-      "url": "https://onefootball.com.br/en/news/press-review-stars-struggling-transfers-and-psgparis-fc-43932875"
     }
   ],
-  "fixtures_note": "Matchday 14 in full (9 fixtures, Dec 11-13) — last round before winter break; Fri Dec 11 Auxerre-Toulouse (14:45 ET) is after the 04:00 ET snapshot, listed as upcoming not played. Kick-offs ET converted from CET (20:45/17:15/15:00 CET = 14:45/11:15/09:00 ET), confirmed by worldvibes.today Round 14 listing, VAVEL ET listing and RotoWire. Headliners: Paris derby PSG-Paris FC Sat Dec 12, Lyon-Marseille Sun Dec 13 at Groupama Stadium.",
+  "fixtures_note": "Remaining Matchday 14 fixtures (8, Dec 12-13) — last round before winter break; Fri Dec 11 Auxerre 1-1 Toulouse already played and reflected in standings, not listed. Kick-offs ET converted from CET (17:15/20:45/15:00 CET = 11:15/14:45/09:00 ET), confirmed by Global Sports Archive listing. Headliners: Paris derby PSG-Paris FC Sat Dec 12, Lyon-Marseille Sun Dec 13 at Groupama Stadium.",
   "fixtures": [
-    {
-      "away": "Toulouse FC",
-      "date": "2026-12-11",
-      "home": "AJ Auxerre",
-      "time_et": "14:45",
-      "venue": "Stade de l'Abbé-Deschamps"
-    },
     {
       "away": "Paris FC",
       "date": "2026-12-12",
@@ -457,6 +449,12 @@
   ],
   "highlights": [
     {
+      "match": "AJ Auxerre 1–1 Toulouse FC",
+      "source": "beIN SPORTS USA (YouTube)",
+      "title": "Auxerre vs Toulouse | HIGHLIGHTS | Ligue 1 | 12/11/2026 | beIN SPORTS USA",
+      "url": "https://www.youtube.com/watch?v=epzuxXjuND4"
+    },
+    {
       "match": "All Matchday 13 goals",
       "source": "beIN SPORTS USA (YouTube)",
       "title": "Marseille's Miracle, Braces & More! | Best Goals – Matchday 13 | Ligue 1 2026/27 | beIN SPORTS USA",
@@ -479,13 +477,7 @@
       "source": "beIN SPORTS USA (YouTube)",
       "title": "Marseille’s Last-Gasp, Disputed Derby Winner Sparks Nice’s Fury in Ligue 1 | beIN SPORTS USA",
       "url": "https://www.youtube.com/watch?v=Pf9FwFoDAyg"
-    },
-    {
-      "match": "Matchday 13 recap",
-      "source": "Ligue 1 McDonald's (YouTube)",
-      "title": "Résumé 13ème journée | Ligue 1 McDonald's 26/27",
-      "url": "https://www.youtube.com/watch?v=xS0qdq9wFRk"
     }
   ],
-  "sections_note": "Highlights: 5 verified from registry channels (beIN SPORTS USA, Ligue 1 McDonald's YouTube), all Matchday 13 (Dec 4-6) since no Ligue 1 matches Dec 7-10. News: 5 dated Dec 10-11. Fixture times ET from CET as in fixtures_note."
+  "sections_note": "Highlights: 5 verified from registry channels (beIN SPORTS USA, Ligue 1 McDonald's YouTube) — Dec 11 Matchday 14 opener plus Matchday 13 compilations. News: 5 dated Dec 10-12. Fixture times ET from CET as in fixtures_note."
 }

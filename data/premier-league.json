@@ -2,18 +2,18 @@
   "league": "Premier League",
   "slug": "premier-league",
   "season": "2026-27",
-  "as_of": "2026-12-11",
+  "as_of": "2026-12-12",
   "sources": [
+    "https://www.premierleague.com/en/stats",
     "https://www.thestatsapi.com/football/league/premier-league/standings",
-    "https://plstats.uk/stats/top-scorers/",
-    "https://plstats.uk/stats/assists/",
-    "https://www.premierleague.com/en/news/4790209",
-    "https://www.nbcsportsphiladelphia.com/soccer/premier-league-matchweek-15-schedule-how-to-watch-2026/773179/",
-    "https://www.premierleague.com/en/news/4790196/roefs-facing-ac-milan-is-special-moment-in-sunderlands-history",
+    "https://talksport.com/football/4757799/premier-league-matchweek-15-fixtures-no-early-kick-off-saturday/",
+    "https://footipedia.com/Footipedia/premier-league-games-today-fixtures-post5/",
+    "https://www.avfc.co.uk/news/2026/december/11/news-unai-emery-on-new-contract/",
+    "https://eplnews.com/man-united-director-of-football-paul-mitchell-dougie-freedman/",
+    "https://www.livescore.com/en/news/football/premier-league/man-city-auditors-under-investigation-by-watchdog-over-financial-breaches-the-independent/",
     "https://onefootball.com.br/en/news/damning-premier-league-verdict-arrives-on-referee-officiating-in-manchester-citys-arsenal-draw-43936077",
-    "https://eplindex.com/153331/no-club-is-close-former-star-backs-arsenal-to-retain-their-premier-league-title.html",
-    "https://www.givemesport.com/tottenham-sign-striker-vangelis-pavlidis-man-utd-transfer/",
-    "https://www.tntsports.co.uk/football/christian-eriksen-retire-tottenham-manchester-united-denmark_sto23363008/story.shtml"
+    "https://www.tntsports.co.uk/football/christian-eriksen-retire-tottenham-manchester-united-denmark_sto23363008/story.shtml",
+    "https://www.nbcsports.com/watch/watch/premier-league/extended-highlights-tottenham-hotspur-1-arsenal-1-matchweek-14"
   ],
   "standings": [
     {
@@ -259,135 +259,147 @@
   ],
   "scorers": [
     {
-      "goals": 12,
-      "player": "Erling Haaland",
       "rank": 1,
-      "team": "Manchester City"
+      "player": "Erling Haaland",
+      "team": "Manchester City",
+      "goals": 12
     },
     {
-      "goals": 8,
-      "player": "Dominic Calvert-Lewin",
       "rank": 2,
-      "team": "Leeds United"
+      "player": "Dominic Calvert-Lewin",
+      "team": "Leeds United",
+      "goals": 8
     },
     {
-      "goals": 7,
-      "player": "Alexander Isak",
       "rank": 3,
-      "team": "Liverpool"
-    },
-    {
-      "goals": 7,
       "player": "Thierno Barry",
+      "team": "Everton",
+      "goals": 7
+    },
+    {
       "rank": 4,
-      "team": "Everton"
+      "player": "Alexander Isak",
+      "team": "Liverpool",
+      "goals": 7
     },
     {
-      "goals": 6,
-      "player": "Nicolas Jackson",
       "rank": 5,
-      "team": "Aston Villa"
-    },
-    {
-      "goals": 6,
-      "player": "Marcus Tavernier",
-      "rank": 6,
-      "team": "AFC Bournemouth"
-    },
-    {
-      "goals": 6,
-      "player": "Oliver McBurnie",
-      "rank": 7,
-      "team": "Hull City"
-    },
-    {
-      "goals": 6,
-      "player": "Evanilson",
-      "rank": 8,
-      "team": "AFC Bournemouth"
-    },
-    {
-      "goals": 6,
       "player": "Harvey Barnes",
-      "rank": 9,
-      "team": "Newcastle United"
+      "team": "Newcastle United",
+      "goals": 6
     },
     {
-      "goals": 5,
-      "player": "Joao Pedro",
+      "rank": 6,
+      "player": "Nicolas Jackson",
+      "team": "Aston Villa",
+      "goals": 6
+    },
+    {
+      "rank": 7,
+      "player": "Oliver McBurnie",
+      "team": "Hull City",
+      "goals": 6
+    },
+    {
+      "rank": 8,
+      "player": "Marcus Tavernier",
+      "team": "AFC Bournemouth",
+      "goals": 6
+    },
+    {
+      "rank": 9,
+      "player": "Evanilson",
+      "team": "AFC Bournemouth",
+      "goals": 6
+    },
+    {
       "rank": 10,
-      "team": "Chelsea"
+      "player": "Bruno Fernandes",
+      "team": "Manchester United",
+      "goals": 5
     }
   ],
   "assists": [
     {
-      "assists": 6,
-      "player": "Declan Rice",
       "rank": 1,
-      "team": "Arsenal"
+      "player": "Declan Rice",
+      "team": "Arsenal",
+      "assists": 6
     },
     {
-      "assists": 5,
-      "player": "Florian Wirtz",
       "rank": 2,
-      "team": "Liverpool"
+      "player": "Florian Wirtz",
+      "team": "Liverpool",
+      "assists": 5
     },
     {
-      "assists": 5,
-      "player": "Evanilson",
       "rank": 3,
-      "team": "AFC Bournemouth"
+      "player": "Evanilson",
+      "team": "AFC Bournemouth",
+      "assists": 5
     },
     {
-      "assists": 4,
-      "player": "Johan Manzambi",
       "rank": 4,
-      "team": "Aston Villa"
-    },
-    {
-      "assists": 4,
       "player": "Jaidon Anthony",
+      "team": "Brentford",
+      "assists": 4
+    },
+    {
       "rank": 5,
-      "team": "Brentford"
-    },
-    {
-      "assists": 4,
       "player": "Bradley Barcola",
+      "team": "Liverpool",
+      "assists": 4
+    },
+    {
       "rank": 6,
-      "team": "Liverpool"
+      "player": "Bruno Fernandes",
+      "team": "Manchester United",
+      "assists": 4
     },
     {
-      "assists": 4,
-      "player": "Andrew Robertson",
       "rank": 7,
-      "team": "Tottenham Hotspur"
+      "player": "Morgan Gibbs-White",
+      "team": "Nottingham Forest",
+      "assists": 4
     },
     {
-      "assists": 4,
-      "player": "Josko Gvardiol",
       "rank": 8,
-      "team": "Manchester City"
+      "player": "Pascal Groß",
+      "team": "Brighton & Hove Albion",
+      "assists": 4
     },
     {
-      "assists": 4,
-      "player": "Iliman Ndiaye",
       "rank": 9,
-      "team": "Manchester City"
+      "player": "Josko Gvardiol",
+      "team": "Manchester City",
+      "assists": 4
     },
     {
-      "assists": 4,
-      "player": "John McGinn",
       "rank": 10,
-      "team": "Aston Villa"
+      "player": "Johan Manzambi",
+      "team": "Aston Villa",
+      "assists": 4
     }
   ],
-  "notes": "Matchweek 14 snapshot as of Dec 11, 2026 (04:00 ET): 140 matches played; all 10 MW14 fixtures complete (last played Dec 6); no Premier League matches were played Dec 7-10, so the table, scorers and assists are unchanged from the Dec 10 edition. Arsenal lead on 31 points, four clear of Manchester City; Arsenal have drawn four straight league games and are winless in six in all competitions after the 4-2 Champions League home defeat to Real Madrid on Dec 9 (not league, no Premier League impact). Standings from TheStatsAPI (updated Dec 11, 2026 08:46 UTC), cross-checked against Sportradar/Sahametrix and premierleague.com preview coverage. Scorers/assists from plstats (fresh Dec 11 crawl), cross-checked against Radio Times/Spreadex/EPLNews. PROVIDER DISAGREEMENT — scorers (carried): NBC's scoring-leaders page credits Evanilson with 5 goals, but premierleague.com's official Golden Boot page, FotMob, Opta Analyst and StatMuse all credit 6; followed plstats/official (6). PROVIDER DISAGREEMENT — standings (carried): NBC's table page shows Brighton with 2 draws and 23 points, but premierleague.com, TheStatsAPI, Sports Mole and Brentford FC all show 3 draws and 24 points; followed the majority (24). Assists: ten players sit on 4 assists; plstats' minutes ordering fills ranks 4-10 with Manzambi, Anthony, Barcola, Robertson, Gvardiol, Ndiaye and McGinn, while other orderings swap in Bruno Fernandes, Morgan Gibbs-White and Pascal Gross. Followed plstats. No matches in progress at snapshot time; Matchweek 15 starts Dec 12.",
+  "notes": "Matchweek 14 snapshot as of Dec 12, 2026 (04:00 ET): 140 matches played; all 10 MW14 fixtures complete (last played Dec 6); verified no Premier League matches Dec 11 (Footipedia: no games Fri Dec 11, MW15 starts Sat Dec 12) and Dec 12 MW15 matches are NOT included. Table/scorers/assists unchanged in totals from Dec 11 edition. Arsenal lead on 31 points, four clear of Manchester City. Standings cross-checked TheStatsAPI updated Dec 12 08:57 UTC (all 20 rows identical to yesterday) and Sportradar. Scorers/assists now ordered per official premierleague.com/en/stats (crawled Dec 12): Haaland 12, Calvert-Lewin 8, Barry/Isak 7; Rice 6 assists, Wirtz/Evanilson 5. PROVIDER DISAGREEMENT — ordering/ties: yesterday's plstats ordering put Isak before Barry, Joao Pedro 10th scorer on 5, and Robertson/Ndiaye/McGinn among the 4-assist group; official PL list puts Barry before Isak, Bruno Fernandes 10th on 5, and Anthony/Barcola/Bruno/Gibbs-White/Gross/Gvardiol/Manzambi as ranks 4-10 on 4 assists (ten players tied on 4, assists provider-defined). Followed official premierleague.com. Carried disagreements: NBC credited Evanilson 5 goals vs official/FotMob 6 (followed 6); NBC table showed Brighton 23pts/2 draws vs majority 24/3 (followed 24). No matches in progress at snapshot.",
   "news": [
     {
-      "date": "2026-12-10",
-      "headline": "Roefs: Facing AC Milan is special moment in Sunderland's history",
-      "source": "premierleague.com",
-      "url": "https://www.premierleague.com/en/news/4790196/roefs-facing-ac-milan-is-special-moment-in-sunderlands-history"
+      "date": "2026-12-11",
+      "headline": "'I'm so, so thankful' - Emery signs new Aston Villa contract until 2031",
+      "source": "Aston Villa (avfc.co.uk)",
+      "url": "https://www.avfc.co.uk/news/2026/december/11/news-unai-emery-on-new-contract/"
+    },
+    {
+      "date": "2026-12-11",
+      "headline": "Mitchell and Freedman lead Man Utd director of football search, Sky reports",
+      "source": "EPLNews",
+      "url": "https://eplnews.com/man-united-director-of-football-paul-mitchell-dougie-freedman/"
+    },
+    {
+      "date": "2026-12-11",
+      "headline": "Man City auditors under investigation by watchdog over financial breaches",
+      "source": "LiveScore",
+      "url": "https://www.livescore.com/en/news/football/premier-league/man-city-auditors-under-investigation-by-watchdog-over-financial-breaches-the-independent/"
     },
     {
       "date": "2026-12-10",
@@ -396,25 +408,13 @@
       "url": "https://onefootball.com.br/en/news/damning-premier-league-verdict-arrives-on-referee-officiating-in-manchester-citys-arsenal-draw-43936077"
     },
     {
-      "date": "2026-12-10",
-      "headline": "'No club is close' - Gallas backs Arsenal to retain their Premier League title despite six-match winless run",
-      "source": "EPL Index",
-      "url": "https://eplindex.com/153331/no-club-is-close-former-star-backs-arsenal-to-retain-their-premier-league-title.html"
-    },
-    {
-      "date": "2026-12-10",
-      "headline": "Tottenham send scouts to watch Benfica striker Vangelis Pavlidis ahead of January window",
-      "source": "GiveMeSport",
-      "url": "https://www.givemesport.com/tottenham-sign-striker-vangelis-pavlidis-man-utd-transfer/"
-    },
-    {
       "date": "2026-12-09",
       "headline": "Christian Eriksen retires from football at 34 after second on-field heart scare",
       "source": "TNT Sports",
       "url": "https://www.tntsports.co.uk/football/christian-eriksen-retire-tottenham-manchester-united-denmark_sto23363008/story.shtml"
     }
   ],
-  "fixtures_note": "Matchweek 15 in full (12-14 Dec 2026); kickoff times (ET) per NBC Sports Philadelphia's Matchweek 15 schedule, cross-checked against premierleague.com and LiveScore (GMT times converted: GMT = ET + 5h); venues per Sportradar/yesterday's listing. Hull City v Tottenham Hotspur is the Monday-night closer (20:00 GMT / 15:00 ET).",
+  "fixtures_note": "Matchweek 15 in full (12-14 Dec 2026), upcoming at snapshot; kickoffs ET verified vs talkSPORT/Sportradar GMT listings (GMT=ET+5): Sat three 15:00 GMT/10:00 ET plus Man City-Chelsea 17:30/12:30, Sun 14:00/09:00 x3, 16:30/11:30, 19:00/14:00, Mon Hull-Tottenham 20:00/15:00. Venues as yesterday/Sportradar.",
   "fixtures": [
     {
       "away": "Brentford",
@@ -519,5 +519,5 @@
       "url": "https://www.nbcsports.com/watch/watch/premier-league/every-premier-league-goal-from-matchweek-14-2026-27"
     }
   ],
-  "sections_note": "News (5), fixtures (MW15, 10) and highlights (5) as of Dec 11, 2026. News leads with Dec 10 items — Sunderland's Roefs on facing AC Milan (premierleague.com), the KMI panel verdict on Arsenal-Man City, Gallas backing Arsenal for the title, and Tottenham scouting Pavlidis — plus Christian Eriksen's retirement (Dec 9). Highlights are NBC Sports (US rightsholder) extended highlights for four MW14 games plus the all-goals Matchweek 14 reel, re-verified in today's NBC search results (Tottenham-Arsenal extended HLs and MW14 top highlights listed); no Premier League matches have been played since Dec 6, so MW14 highlights remain the most recent. Standings, scorers and assists are unchanged from the Dec 10 edition (no matches Dec 7-10)."
+  "sections_note": "News (5, Dec 9-11), fixtures (MW15, 10) and highlights (5 NBC Sports MW14 extended/all-goals, re-verified Tottenham-Arsenal in Dec 12 search; no PL matches since Dec 6 so MW14 remains most recent) as of Dec 12, 2026."
 }

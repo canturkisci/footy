@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-11",
+  "as_of": "2026-12-12",
   "assists": [
     {
       "assists": 5,
@@ -170,6 +170,24 @@
   "league": "UEFA Champions League",
   "news": [
     {
+      "date": "2026-12-11",
+      "headline": "Premier League teams winless in the Champions League for first time in more than a decade",
+      "source": "AP via Opera News",
+      "url": "https://www.operanewsapp.com/us/en/soccer/premier-league-teams-winless-in-the-champions-league-for-first-time-in-more-than-a-decade?news_id=2e9d5c728b1b2f16c78c9a77a0d83f3a&news_entry_id=7f22f224261211en_us&open_type=transcoded&request_id=SOCCER_ff371f5b-096e-4ea2-b304-bbcff647890f"
+    },
+    {
+      "date": "2026-12-11",
+      "headline": "Porto’s late double leaves Liverpool facing familiar questions",
+      "source": "The Daily Shot",
+      "url": "https://thedailyshot.co.uk/article/2026-12-11-portos-late-double-leaves-liverpool-facing-familiar-questions"
+    },
+    {
+      "date": "2026-12-10",
+      "headline": "Mbappe pips two four-goal stars to Champions League Player of the Week",
+      "source": "LiveScore",
+      "url": "https://www.livescore.com/en/news/football/champions-league/mbappe-pips-two-four-goal-stars-to-champions-league-player-of-the-week-goal/"
+    },
+    {
       "date": "2026-12-10",
       "headline": "UCL WRAP: Real Madrid Thrash Arsenal To Reach Champions League Last 16, Liverpool Beaten",
       "source": "GNB Sports",
@@ -180,27 +198,9 @@
       "headline": "Kylian Mbappe Scripts History, Surpasses Lionel Messi’s Champions League Record After Real Madrid’s Win Over Arsenal",
       "source": "The Daily Jagran",
       "url": "https://www.thedailyjagran.com/sports/news/kylian-mbappe-scripts-history-surpasses-lionel-messis-champions-league-record-after-real-madrids-win-over-arsenal-10339396"
-    },
-    {
-      "date": "2026-12-10",
-      "headline": "Mbappé Double Sinks Arsenal in North London 2026",
-      "source": "North London News",
-      "url": "https://northlondonnews.co.uk/sports/arsenal-fc/kylian-mbappe-double-powers-real-madrid-past-arsenal-in-north-london-2026/"
-    },
-    {
-      "date": "2026-12-10",
-      "headline": "Mikel Arteta blames poor execution after Arsenal's defeat to Real Madrid",
-      "source": "Geo Super",
-      "url": "https://www.geosuper.tv/latest/61950-mikel-arteta-blames-poor-execution-after-arsenals-defeat-to-real-madrid"
-    },
-    {
-      "date": "2026-12-09",
-      "headline": "Champions League top scorer: Kylian Mbappé leads Erling Haaland, Nicolò Tresoldi, Tasos Douvikas and Luis Suárez",
-      "source": "UEFA.com",
-      "url": "https://www.uefa.com/uefachampionsleague/news/02a9-218f8e669a0a-debba167a199-1000--champions-league-top-scorer-kylian-mbappe-leads-erling-haal/"
     }
   ],
-  "notes": "Snapshot as of 04:00 ET Fri 11 Dec 2026. No Champions League matches were played Thu 10 Dec (Matchday 6 completed Tue 8-Wed 9 Dec; competition now on winter break until Matchday 7, 19-20 Jan 2027), so standings, scorers and assists are unchanged from the 10 Dec edition, re-verified today: full 36-team table cross-checked against theScore/AFP table after Wednesday's matches (Real Madrid 18 pts, 6 wins, first team into round of 16; Barcelona 15; Paris Saint-Germain 14; Arsenal 9th on 11) and scorers/assists against UEFA.com's official 9 Dec top-scorer article (Mbappé 8; Douvikas, Haaland, Suárez, Tresoldi 6; Guirassy, Malen, Raphinha 5; ranks 9-10 a subset of the six-player 4-goal tie group). Assists per UEFA: Nico Paz and Arda Güler 5; Brahim Díaz, Carlos Forbs, Zlatko Tripić, Lamine Yamal 4; ranks 7-10 a subset of the large 3-assist group (Malen, Dembélé, Kane, João Neves, corroborated by Footi's current list). CONFLICT FLAGS: (1) Some providers count qualifying rounds and list Sabah's Veljko Simić on 7 goals and Tymoteusz Puchacz on 6 assists (e.g. ProdeLibre, updated 10-11 Dec); UEFA's league-phase-only list is used here, consistent with prior editions. (2) Assists are provider-defined: some FotMob-derived lists credit Güler with 4 assists, not UEFA's 5, and SoccerNews previously credited Forbs with 3, not 4; UEFA figures followed as primary. No match was in progress at snapshot time; no 11 Dec matches are included.",
+  "notes": "Snapshot as of 04:00 ET Sat 12 Dec 2026. No Champions League matches were played Thu 10 or Fri 11 Dec (Matchday 6 completed Tue 8-Wed 9 Dec; competition on winter break until Matchday 7, 19-20 Jan 2027), so standings, scorers and assists are unchanged from the 11 Dec edition, re-verified today: full 36-team order/points cross-checked against OneFootball's post-Matchday 6 table (Real Madrid 18 pts, 6 wins, first team into round of 16; Barcelona 15; Paris Saint-Germain 14; Arsenal 9th on 11; Slovan Bratislava 36th on 0) and theScore/AFP table; scorers against UEFA.com's official 9 Dec top-scorer article (Mbappé 8; Douvikas, Haaland, Suárez, Tresoldi 6; Guirassy, Malen, Raphinha 5; ranks 9-10 a subset of the six-player 4-goal tie group). Assists per UEFA: Nico Paz and Arda Güler 5; Brahim Díaz, Carlos Forbs, Zlatko Tripić, Lamine Yamal 4; ranks 7-10 a subset of the large 3-assist group (Malen, Dembélé, Kane, João Neves, corroborated by Footi's current list). CONFLICT FLAGS: (1) Some providers count qualifying rounds and list Sabah's Veljko Simić on 7 goals and Tymoteusz Puchacz on 6 assists; UEFA's league-phase-only list is used here, consistent with prior editions. (2) Assists are provider-defined: some FotMob/StatMuse-derived lists credit Güler with 4 assists, not UEFA's 5, and SoccerNews previously credited Forbs with 3, not 4; UEFA figures followed as primary. No match was in progress at snapshot time; no 12 Dec matches are included.",
   "scorers": [
     {
       "goals": 8,
@@ -264,31 +264,37 @@
     }
   ],
   "season": "2026-27",
-  "sections_note": "News refreshed 2026-12-11 (5 items: four dated 10 Dec Matchday 6 reaction pieces plus UEFA's 9 Dec top-scorer article). Fixtures unchanged: next 10 in date order, Matchday 7 Tue 19-Wed 20 Jan 2027, re-verified against NBC Sports / SportNewsAfrica / USA Game Time listings; times ET (18:45 CET=12:45 ET, 21:00 CET=15:00 ET in winter). Highlights: same 5 verified Matchday 6 Wednesday links as 10 Dec edition (no matches since; TNT Sports round-up, CBS Sports Golazo extended highlights Arsenal-Real Madrid and Liverpool-Porto, TNT Sports Liverpool-Porto, Arsenal.com) - CBS Golazo Arsenal-Real Madrid ID re-confirmed via koralive page updated 10 Dec.",
+  "sections_note": "News refreshed 2026-12-12 (5 items: two dated 11 Dec - AP on Premier League clubs' winless Matchday 6 and Porto/Liverpool reaction - plus three dated 10 Dec). Fixtures unchanged: next 10 in date order, Matchday 7 Tue 19-Wed 20 Jan 2027, re-verified against UEFA.com's official league-phase fixtures article and NBC Sports listing; times ET (18:45 CET=12:45 ET, 21:00 CET=15:00 ET in winter). Highlights: same 5 verified Matchday 6 Wednesday links as 11 Dec edition (no matches since; TNT Sports round-up, CBS Sports Golazo extended highlights Arsenal-Real Madrid and Liverpool-Porto, TNT Sports Liverpool-Porto, Arsenal.com) - CBS Golazo Arsenal-Real Madrid ID re-confirmed via koralive page updated 11 Dec 23:52 GMT.",
   "slug": "champions-league",
   "sources": [
+    "https://onefootball.com/en/news/where-real-madrid-sit-in-the-champions-league-table-after-beating-arsenal-43931676",
+    "https://www.thescore.com/news/3679931/uefa-champions-league-standings",
+    "https://www.uefa.com/uefachampionsleague/news/02a9-218f8e669a0a-debba167a199-1000--champions-league-top-scorer-kylian-mbappe-leads-erling-haal/",
+    "https://www.uefa.com/uefachampionsleague/statistics",
+    "https://www.uefa.com/uefachampionsleague/news/02a8-2174c9e9019d-f909a77bd77a-1000--2026-27-champions-league-all-the-league-phase-fixtures-a/",
+    "https://www.nbcsports.com/soccer/news/uefa-champions-league-2026-27-league-phase-schedule-scores-how-to-watch-live",
+    "https://koralive.com/en/match/4828397",
+    "https://www.operanewsapp.com/us/en/soccer/premier-league-teams-winless-in-the-champions-league-for-first-time-in-more-than-a-decade?news_id=2e9d5c728b1b2f16c78c9a77a0d83f3a&news_entry_id=7f22f224261211en_us&open_type=transcoded&request_id=SOCCER_ff371f5b-096e-4ea2-b304-bbcff647890f",
+    "https://thedailyshot.co.uk/article/2026-12-11-portos-late-double-leaves-liverpool-facing-familiar-questions",
+    "https://www.livescore.com/en/news/football/champions-league/mbappe-pips-two-four-goal-stars-to-champions-league-player-of-the-week-goal/",
+    "https://www.gnbsports.africa/ucl-wrap-real-madrid-thrash-arsenal-to-reach-champions-league-last-16-liverpool-beaten/",
+    "https://www.thedailyjagran.com/sports/news/kylian-mbappe-scripts-history-surpasses-lionel-messis-champions-league-record-after-real-madrids-win-over-arsenal-10339396",
+    "https://www.youtube.com/watch?v=M5NRnIEUveY",
+    "https://www.youtube.com/watch?v=Gf1AXEbhacc",
+    "https://www.youtube.com/watch?v=N5Lo6_1lw5A",
+    "https://www.youtube.com/watch?v=raauoWTuzy8",
+    "https://www.arsenal.com/news/highlights-arsenal-2-4-real-madrid-a3e4k1R55KwN",
     "https://standingstoday.com/champions-league/table/",
     "https://essential.football/full-review-results-champions-league-table-round-6/",
-    "https://www.uefa.com/uefachampionsleague/news/02a9-218f8e669a0a-debba167a199-1000--champions-league-top-scorer-kylian-mbappe-leads-erling-haal/",
     "https://www.reuters.com/sports/soccer/mbappe-double-helps-real-madrid-beat-arsenal-seal-last-16-place-2026-12-09/",
     "https://www.thescore.com/chlg/news/3679843",
     "https://www.thetimes.com/sport/football/article/champions-league-latest-news-live-score-arsenal-real-madrid-liverpool-porto-tjrj0mhvh",
     "https://www.mykhel.com/football/ucl-roundup-real-thrash-arsenal-dortmund-edge-past-inter-porto-stun-liverpool-lens-thrash-bodo-glimt-461319.html",
     "https://sportnewsafrica.com/en/fixtures/champions-league/",
     "https://thefalse9.com/2026/12/ucl-fantasy-wildcard-or-limitless-matchday-7.html",
-    "https://koralive.com/en/match/4828397",
     "https://koralive.com/en/match/4828399",
-    "https://www.youtube.com/watch?v=M5NRnIEUveY",
-    "https://www.youtube.com/watch?v=Gf1AXEbhacc",
-    "https://www.youtube.com/watch?v=N5Lo6_1lw5A",
-    "https://www.youtube.com/watch?v=raauoWTuzy8",
-    "https://www.arsenal.com/news/highlights-arsenal-2-4-real-madrid-a3e4k1R55KwN",
     "https://cms.thescore.com/uefa_fed/news/3679931",
-    "https://www.uefa.com/uefachampionsleague/news/02a8-2174c9e9019d-f909a77bd77a-1000--2026-27-champions-league-all-the-league-phase-fixtures-a/",
     "https://footi.team/top-assists/",
-    "https://www.nbcsports.com/soccer/news/uefa-champions-league-2026-27-league-phase-schedule-scores-how-to-watch-live",
-    "https://www.gnbsports.africa/ucl-wrap-real-madrid-thrash-arsenal-to-reach-champions-league-last-16-liverpool-beaten/",
-    "https://www.thedailyjagran.com/sports/news/kylian-mbappe-scripts-history-surpasses-lionel-messis-champions-league-record-after-real-madrids-win-over-arsenal-10339396",
     "https://northlondonnews.co.uk/sports/arsenal-fc/kylian-mbappe-double-powers-real-madrid-past-arsenal-in-north-london-2026/",
     "https://www.geosuper.tv/latest/61950-mikel-arteta-blames-poor-execution-after-arsenals-defeat-to-real-madrid"
   ],
