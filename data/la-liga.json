@@ -1,512 +1,483 @@
 {
-  "as_of": "2026-12-12",
-  "assists": [
-    {
-      "assists": 11,
-      "player": "Lamine Yamal",
-      "rank": 1,
-      "team": "Barcelona"
-    },
-    {
-      "assists": 7,
-      "player": "Javi Hernández",
-      "rank": 2,
-      "team": "Espanyol"
-    },
-    {
-      "assists": 6,
-      "player": "Arda Güler",
-      "rank": 3,
-      "team": "Real Madrid"
-    },
-    {
-      "assists": 6,
-      "player": "Julián Álvarez",
-      "rank": 4,
-      "team": "Atlético Madrid"
-    },
-    {
-      "assists": 6,
-      "player": "Fermín López",
-      "rank": 5,
-      "team": "Barcelona"
-    },
-    {
-      "assists": 6,
-      "player": "Alberto Moleiro",
-      "rank": 6,
-      "team": "Villarreal"
-    },
-    {
-      "assists": 5,
-      "player": "Javi Guerra",
-      "rank": 7,
-      "team": "Valencia"
-    },
-    {
-      "assists": 5,
-      "player": "Mikel Oyarzabal",
-      "rank": 8,
-      "team": "Real Sociedad"
-    },
-    {
-      "assists": 5,
-      "player": "Álex Berenguer",
-      "rank": 9,
-      "team": "Athletic Club"
-    },
-    {
-      "assists": 5,
-      "player": "Anthony Gordon",
-      "rank": 10,
-      "team": "Barcelona"
-    }
-  ],
-  "fixtures": [
-    {
-      "away": "Alavés",
-      "date": "2026-12-12",
-      "home": "Levante",
-      "time_et": "08:00",
-      "venue": "Ciutat de Valencia"
-    },
-    {
-      "away": "Rayo Vallecano",
-      "date": "2026-12-12",
-      "home": "Villarreal",
-      "time_et": "10:15",
-      "venue": "Estadio de la Cerámica"
-    },
-    {
-      "away": "Barcelona",
-      "date": "2026-12-12",
-      "home": "Málaga",
-      "time_et": "12:30",
-      "venue": "La Rosaleda"
-    },
-    {
-      "away": "Racing Santander",
-      "date": "2026-12-12",
-      "home": "Real Betis",
-      "time_et": "15:00",
-      "venue": "Estadio La Cartuja"
-    },
-    {
-      "away": "Valencia",
-      "date": "2026-12-13",
-      "home": "Atlético Madrid",
-      "time_et": "08:00",
-      "venue": "Riyadh Air Metropolitano"
-    },
-    {
-      "away": "Athletic Club",
-      "date": "2026-12-13",
-      "home": "Deportivo La Coruña",
-      "time_et": "10:15",
-      "venue": "Estadio Riazor"
-    },
-    {
-      "away": "Getafe",
-      "date": "2026-12-13",
-      "home": "Real Sociedad",
-      "time_et": "12:30",
-      "venue": "Reale Arena"
-    },
-    {
-      "away": "Osasuna",
-      "date": "2026-12-13",
-      "home": "Real Madrid",
-      "time_et": "15:00",
-      "venue": "Santiago Bernabéu"
-    },
-    {
-      "away": "Celta Vigo",
-      "date": "2026-12-14",
-      "home": "Espanyol",
-      "time_et": "15:00",
-      "venue": "RCDE Stadium"
-    }
-  ],
-  "fixtures_note": "Remaining Matchday 16 fixtures (9, Dec 12-14) in date order; Friday Dec 11 Elche 0-0 Sevilla is completed and included in the table. Kickoff times are Vavel's America/New_York times, cross-checked against GSA's CET times (CET = ET + 6h). Real Betis venue listed as Estadio La Cartuja by current fixture sources.",
-  "highlights": [
-    {
-      "match": "Elche 0–0 Sevilla",
-      "source": "LALIGA EA SPORTS (YouTube)",
-      "title": "ELCHE CF 0 - 0 SEVILLA FC | RESUMEN LALIGA EA SPORTS",
-      "url": "https://www.youtube.com/watch?v=YPHi_6Afj34"
-    },
-    {
-      "match": "Rayo Vallecano 0–5 Athletic Club",
-      "source": "LALIGA EA SPORTS (YouTube)",
-      "title": "RAYO VALLECANO 0 - 5 ATHLETIC CLUB | RESUMEN LALIGA EA SPORTS",
-      "url": "https://www.youtube.com/watch?v=Nr88QY81XCA"
-    },
-    {
-      "match": "Sevilla 6–1 Málaga",
-      "source": "LALIGA EA SPORTS (YouTube)",
-      "title": "SEVILLA FC 6 - 1 MÁLAGA CF | RESUMEN LALIGA EA SPORTS",
-      "url": "https://www.youtube.com/watch?v=_vy_w-CNvvg"
-    },
-    {
-      "match": "Atlético Madrid 5–6 Real Betis",
-      "source": "LALIGA EA SPORTS (YouTube)",
-      "title": "ATLÉTICO DE MADRID 5 - 6 REAL BETIS | RESUMEN LALIGA EA SPORTS",
-      "url": "https://www.youtube.com/watch?v=z1Uoo9P8qxE"
-    },
-    {
-      "match": "Athletic Club 1–1 Real Madrid",
-      "source": "LALIGA EA SPORTS (YouTube)",
-      "title": "ATHLETIC CLUB 1 - 1 REAL MADRID | RESUMEN LALIGA EA SPORTS",
-      "url": "https://www.youtube.com/watch?v=4g9wAIiR9yk"
-    }
-  ],
   "league": "La Liga",
-  "news": [
-    {
-      "date": "2026-12-11",
-      "headline": "LaLiga strugglers Elche hold Sevilla to bore draw",
-      "source": "Flashscore",
-      "url": "https://www.flashscore.com/match/football/elche-4jl02tPF/sevilla-h8oAv4Ts/report/?mid=db53RZE8"
-    },
-    {
-      "date": "2026-12-11",
-      "headline": "22 man squad for trip to Málaga",
-      "source": "FC Barcelona",
-      "url": "https://www.fcbarcelona.com/en/news/4622184/22-man-squad-for-trip-to-malaga"
-    },
-    {
-      "date": "2026-12-11",
-      "headline": "Joan Laporta hits back at Real Madrid and Jose Mourinho as Barcelona president targets Champions League glory",
-      "source": "LiveScore",
-      "url": "https://www.livescore.com/en/news/football/laliga/joan-laporta-hits-back-at-real-madrid-and-jose-mourinho-as-barcelona-president-targets-champions-league-glory-goal/"
-    },
-    {
-      "date": "2026-12-11",
-      "headline": "Preview: Real Madrid vs Osasuna - prediction, team news, lineups",
-      "source": "Sports Mole",
-      "url": "https://www.sportsmole.co.uk/football/real-madrid/race-for-the-la-liga-title/preview/real-madrid-vs-osasuna-prediction-team-news-lineups_610955.html"
-    },
-    {
-      "date": "2026-12-11",
-      "headline": "La Liga table after Friday 11 December's matchday 16 games: Barcelona on top",
-      "source": "Jadwal Live",
-      "url": "http://jadwallive.com/en/news/17307"
-    }
-  ],
-  "notes": "Snapshot as of Sat Dec 12, 2026 04:00 ET. Matchday 16 opener Fri Dec 11 Elche 0-0 Sevilla IS completed and included: Sevilla move to 16 played, 26 points (5th); Elche to 16 played, 12 points (19th, below Levante on goal difference). No goals, so scorers/assists unchanged. Dec 12-14 fixtures not included. Official laliga.com standings page confirms Barcelona top, followed by Real Madrid, Atlético Madrid and Real Betis, with Sevilla and Athletic Club in the European spots and Levante, Elche and Málaga in the drop zone (full table script-rendered). Global Sports Archive and Rotascore agree exactly on all 20 rows; every row passes points=3W+D, GD=GF-GA and played=W+D+L; sum(GF)=sum(GA)=464 (153 matches played). Scorers/assists follow GSA, cross-checked against SoccerNews/Sportradar (Raphinha 21, Mbappé 14, Yamal/Zabiri 12; Yamal 11 assists, Javi Hernández 7). Provider disagreements carried from yesterday (assists provider-defined): Vavel credits Álex Berenguer 6 (GSA 5) and orders some 5-assist players differently; SoccerNews omits Javi Hernández/Javi Guerra from its leaders. GSA followed for consistency.",
-  "scorers": [
-    {
-      "goals": 21,
-      "player": "Raphinha",
-      "rank": 1,
-      "team": "Barcelona"
-    },
-    {
-      "goals": 14,
-      "player": "Kylian Mbappé",
-      "rank": 2,
-      "team": "Real Madrid"
-    },
-    {
-      "goals": 12,
-      "player": "Yassir Zabiri",
-      "rank": 3,
-      "team": "Racing Santander"
-    },
-    {
-      "goals": 12,
-      "player": "Lamine Yamal",
-      "rank": 4,
-      "team": "Barcelona"
-    },
-    {
-      "goals": 10,
-      "player": "Ante Budimir",
-      "rank": 5,
-      "team": "Osasuna"
-    },
-    {
-      "goals": 8,
-      "player": "Fermín López",
-      "rank": 6,
-      "team": "Barcelona"
-    },
-    {
-      "goals": 8,
-      "player": "Roberto Fernández",
-      "rank": 7,
-      "team": "Espanyol"
-    },
-    {
-      "goals": 7,
-      "player": "Álex Baena",
-      "rank": 8,
-      "team": "Atlético Madrid"
-    },
-    {
-      "goals": 7,
-      "player": "Sergio Camello",
-      "rank": 9,
-      "team": "Rayo Vallecano"
-    },
-    {
-      "goals": 7,
-      "player": "Pierre-Emerick Aubameyang",
-      "rank": 10,
-      "team": "Deportivo La Coruña"
-    }
-  ],
-  "season": "2026-27",
-  "sections_note": "Highlights: newest verified official LALIGA EA SPORTS YouTube upload Elche 0-0 Sevilla (Dec 11), plus four carried from Dec 11 edition. News: five Dec 11 items (Elche-Sevilla report, Barça Málaga squad, Laporta on Mourinho/Real Madrid, Real Madrid-Osasuna preview, table after Friday). Fixture kickoff times are Vavel's America/New_York times.",
   "slug": "la-liga",
+  "season": "2026-27",
+  "as_of": "2026-12-13",
   "sources": [
     "https://www.laliga.com/en-ES/laliga-easports/standing",
     "https://globalsportsarchive.com/en/soccer/competition/la-liga-ea-sports-2026-2027/80342",
-    "https://www.rotascore.com/en/league/la-liga/vl7oqdehlyr510j/standings",
-    "https://www.vavel.com/en-us/data/laliga/fixtures/",
-    "https://www.soccernews.com/soccer-stats/la-liga/top-scorers-assists/",
-    "https://www.flashscore.com/match/football/elche-4jl02tPF/sevilla-h8oAv4Ts/report/?mid=db53RZE8"
+    "https://en.wikipedia.org/wiki/Template:2026%E2%80%9327_La_Liga_table",
+    "https://www.reuters.com/sports/soccer/barca-put-six-goals-past-winless-malaga-extend-lead-atop-laliga-2026-12-12/",
+    "https://supersport.com/football/news/db49f75f-c813-47a1-9d29-758d6bd5bee2/laliga-leaders-barcelona-hit-malaga-for-six"
   ],
   "standings": [
     {
-      "drawn": 0,
-      "ga": 18,
-      "gd": 44,
-      "gf": 62,
-      "lost": 1,
-      "played": 16,
-      "points": 45,
       "pos": 1,
       "team": "Barcelona",
-      "won": 15
+      "played": 17,
+      "won": 16,
+      "drawn": 0,
+      "lost": 1,
+      "gf": 68,
+      "ga": 18,
+      "gd": 50,
+      "points": 48
     },
     {
-      "drawn": 1,
-      "ga": 14,
-      "gd": 25,
-      "gf": 39,
-      "lost": 3,
-      "played": 16,
-      "points": 37,
       "pos": 2,
       "team": "Real Madrid",
-      "won": 12
+      "played": 16,
+      "won": 12,
+      "drawn": 1,
+      "lost": 3,
+      "gf": 39,
+      "ga": 14,
+      "gd": 25,
+      "points": 37
     },
     {
-      "drawn": 1,
-      "ga": 20,
-      "gd": 15,
-      "gf": 35,
-      "lost": 4,
-      "played": 16,
-      "points": 34,
       "pos": 3,
       "team": "Atlético Madrid",
-      "won": 11
+      "played": 16,
+      "won": 11,
+      "drawn": 1,
+      "lost": 4,
+      "gf": 35,
+      "ga": 20,
+      "gd": 15,
+      "points": 34
     },
     {
-      "drawn": 3,
-      "ga": 22,
-      "gd": 5,
-      "gf": 27,
-      "lost": 3,
-      "played": 15,
-      "points": 30,
       "pos": 4,
       "team": "Real Betis",
-      "won": 9
-    },
-    {
-      "drawn": 5,
+      "played": 16,
+      "won": 9,
+      "drawn": 4,
+      "lost": 3,
+      "gf": 28,
       "ga": 23,
       "gd": 5,
-      "gf": 28,
-      "lost": 4,
-      "played": 16,
-      "points": 26,
+      "points": 31
+    },
+    {
       "pos": 5,
       "team": "Sevilla",
-      "won": 7
+      "played": 16,
+      "won": 7,
+      "drawn": 5,
+      "lost": 4,
+      "gf": 28,
+      "ga": 23,
+      "gd": 5,
+      "points": 26
     },
     {
+      "pos": 6,
+      "team": "Villarreal",
+      "played": 16,
+      "won": 7,
+      "drawn": 3,
+      "lost": 6,
+      "gf": 26,
+      "ga": 20,
+      "gd": 6,
+      "points": 24
+    },
+    {
+      "pos": 7,
+      "team": "Athletic Club",
+      "played": 15,
+      "won": 6,
       "drawn": 5,
+      "lost": 4,
+      "gf": 25,
       "ga": 16,
       "gd": 9,
-      "gf": 25,
-      "lost": 4,
-      "played": 15,
-      "points": 23,
-      "pos": 6,
-      "team": "Athletic Club",
-      "won": 6
+      "points": 23
     },
     {
+      "pos": 8,
+      "team": "Real Sociedad",
+      "played": 16,
+      "won": 7,
       "drawn": 1,
+      "lost": 8,
+      "gf": 26,
       "ga": 34,
       "gd": -8,
-      "gf": 26,
-      "lost": 8,
-      "played": 16,
-      "points": 22,
-      "pos": 7,
-      "team": "Real Sociedad",
-      "won": 7
+      "points": 22
     },
     {
-      "drawn": 3,
-      "ga": 20,
-      "gd": 4,
-      "gf": 24,
-      "lost": 6,
-      "played": 15,
-      "points": 21,
-      "pos": 8,
-      "team": "Villarreal",
-      "won": 6
-    },
-    {
-      "drawn": 5,
-      "ga": 21,
-      "gd": 1,
-      "gf": 22,
-      "lost": 5,
-      "played": 15,
-      "points": 20,
       "pos": 9,
       "team": "Alavés",
-      "won": 5
+      "played": 16,
+      "won": 5,
+      "drawn": 6,
+      "lost": 5,
+      "gf": 25,
+      "ga": 24,
+      "gd": 1,
+      "points": 21
     },
     {
-      "drawn": 2,
-      "ga": 35,
-      "gd": -11,
-      "gf": 24,
-      "lost": 7,
-      "played": 15,
-      "points": 20,
       "pos": 10,
       "team": "Racing Santander",
-      "won": 6
+      "played": 16,
+      "won": 6,
+      "drawn": 3,
+      "lost": 7,
+      "gf": 25,
+      "ga": 36,
+      "gd": -11,
+      "points": 21
     },
     {
-      "drawn": 4,
-      "ga": 24,
-      "gd": -8,
-      "gf": 16,
-      "lost": 6,
-      "played": 15,
-      "points": 19,
       "pos": 11,
       "team": "Osasuna",
-      "won": 5
+      "played": 15,
+      "won": 5,
+      "drawn": 4,
+      "lost": 6,
+      "gf": 16,
+      "ga": 24,
+      "gd": -8,
+      "points": 19
     },
     {
-      "drawn": 6,
-      "ga": 23,
-      "gd": -4,
-      "gf": 19,
-      "lost": 5,
-      "played": 15,
-      "points": 18,
       "pos": 12,
       "team": "Deportivo La Coruña",
-      "won": 4
+      "played": 15,
+      "won": 4,
+      "drawn": 6,
+      "lost": 5,
+      "gf": 19,
+      "ga": 23,
+      "gd": -4,
+      "points": 18
     },
     {
-      "drawn": 3,
-      "ga": 28,
-      "gd": -10,
-      "gf": 18,
-      "lost": 7,
-      "played": 15,
-      "points": 18,
       "pos": 13,
       "team": "Rayo Vallecano",
-      "won": 5
+      "played": 16,
+      "won": 5,
+      "drawn": 3,
+      "lost": 8,
+      "gf": 18,
+      "ga": 30,
+      "gd": -12,
+      "points": 18
     },
     {
-      "drawn": 5,
-      "ga": 16,
-      "gd": 0,
-      "gf": 16,
-      "lost": 6,
-      "played": 15,
-      "points": 17,
       "pos": 14,
       "team": "Espanyol",
-      "won": 4
+      "played": 15,
+      "won": 4,
+      "drawn": 5,
+      "lost": 6,
+      "gf": 16,
+      "ga": 16,
+      "gd": 0,
+      "points": 17
     },
     {
-      "drawn": 4,
-      "ga": 21,
-      "gd": -8,
-      "gf": 13,
-      "lost": 7,
-      "played": 15,
-      "points": 16,
       "pos": 15,
       "team": "Valencia",
-      "won": 4
+      "played": 15,
+      "won": 4,
+      "drawn": 4,
+      "lost": 7,
+      "gf": 13,
+      "ga": 21,
+      "gd": -8,
+      "points": 16
     },
     {
-      "drawn": 7,
-      "ga": 18,
-      "gd": -5,
-      "gf": 13,
-      "lost": 6,
-      "played": 15,
-      "points": 13,
       "pos": 16,
       "team": "Celta Vigo",
-      "won": 2
+      "played": 15,
+      "won": 2,
+      "drawn": 7,
+      "lost": 6,
+      "gf": 13,
+      "ga": 18,
+      "gd": -5,
+      "points": 13
     },
     {
+      "pos": 17,
+      "team": "Levante",
+      "played": 16,
+      "won": 2,
+      "drawn": 7,
+      "lost": 7,
+      "gf": 22,
+      "ga": 30,
+      "gd": -8,
+      "points": 13
+    },
+    {
+      "pos": 18,
+      "team": "Getafe",
+      "played": 15,
+      "won": 3,
       "drawn": 4,
+      "lost": 8,
+      "gf": 8,
       "ga": 24,
       "gd": -16,
-      "gf": 8,
-      "lost": 8,
-      "played": 15,
-      "points": 13,
-      "pos": 17,
-      "team": "Getafe",
-      "won": 3
+      "points": 13
     },
     {
-      "drawn": 6,
-      "ga": 27,
-      "gd": -8,
-      "gf": 19,
-      "lost": 7,
-      "played": 15,
-      "points": 12,
-      "pos": 18,
-      "team": "Levante",
-      "won": 2
-    },
-    {
-      "drawn": 6,
-      "ga": 26,
-      "gd": -9,
-      "gf": 17,
-      "lost": 8,
-      "played": 16,
-      "points": 12,
       "pos": 19,
       "team": "Elche",
-      "won": 2
+      "played": 16,
+      "won": 2,
+      "drawn": 6,
+      "lost": 8,
+      "gf": 17,
+      "ga": 26,
+      "gd": -9,
+      "points": 12
     },
     {
-      "drawn": 5,
-      "ga": 34,
-      "gd": -21,
-      "gf": 13,
-      "lost": 10,
-      "played": 15,
-      "points": 5,
       "pos": 20,
       "team": "Málaga",
-      "won": 0
+      "played": 16,
+      "won": 0,
+      "drawn": 5,
+      "lost": 11,
+      "gf": 13,
+      "ga": 40,
+      "gd": -27,
+      "points": 5
     }
-  ]
+  ],
+  "scorers": [
+    {
+      "rank": 1,
+      "player": "Raphinha",
+      "team": "Barcelona",
+      "goals": 22
+    },
+    {
+      "rank": 2,
+      "player": "Kylian Mbappé",
+      "team": "Real Madrid",
+      "goals": 14
+    },
+    {
+      "rank": 3,
+      "player": "Yassir Zabiri",
+      "team": "Racing Santander",
+      "goals": 13
+    },
+    {
+      "rank": 4,
+      "player": "Lamine Yamal",
+      "team": "Barcelona",
+      "goals": 12
+    },
+    {
+      "rank": 5,
+      "player": "Fermín López",
+      "team": "Barcelona",
+      "goals": 10
+    },
+    {
+      "rank": 6,
+      "player": "Ante Budimir",
+      "team": "Osasuna",
+      "goals": 10
+    },
+    {
+      "rank": 7,
+      "player": "Roberto Fernández",
+      "team": "Espanyol",
+      "goals": 8
+    },
+    {
+      "rank": 8,
+      "player": "Álex Baena",
+      "team": "Atlético Madrid",
+      "goals": 7
+    },
+    {
+      "rank": 9,
+      "player": "Lucas Boyé",
+      "team": "Alavés",
+      "goals": 7
+    },
+    {
+      "rank": 10,
+      "player": "Pierre-Emerick Aubameyang",
+      "team": "Deportivo La Coruña",
+      "goals": 7
+    }
+  ],
+  "assists": [
+    {
+      "rank": 1,
+      "player": "Lamine Yamal",
+      "team": "Barcelona",
+      "assists": 11
+    },
+    {
+      "rank": 2,
+      "player": "Javi Hernández",
+      "team": "Espanyol",
+      "assists": 7
+    },
+    {
+      "rank": 3,
+      "player": "Alberto Moleiro",
+      "team": "Villarreal",
+      "assists": 7
+    },
+    {
+      "rank": 4,
+      "player": "Arda Güler",
+      "team": "Real Madrid",
+      "assists": 6
+    },
+    {
+      "rank": 5,
+      "player": "Julián Álvarez",
+      "team": "Atlético Madrid",
+      "assists": 6
+    },
+    {
+      "rank": 6,
+      "player": "Fermín López",
+      "team": "Barcelona",
+      "assists": 6
+    },
+    {
+      "rank": 7,
+      "player": "Mikel Oyarzabal",
+      "team": "Real Sociedad",
+      "assists": 5
+    },
+    {
+      "rank": 8,
+      "player": "Javi Guerra",
+      "team": "Valencia",
+      "assists": 5
+    },
+    {
+      "rank": 9,
+      "player": "Anthony Gordon",
+      "team": "Barcelona",
+      "assists": 5
+    },
+    {
+      "rank": 10,
+      "player": "Ángel Pérez",
+      "team": "Alavés",
+      "assists": 5
+    }
+  ],
+  "notes": "Snapshot as of Sun Dec 13, 2026 04:00 ET. Matchday 16 Fri Dec 11 Elche 0-0 Sevilla and Sat Dec 12 Levante 3-3 Alavés, Villarreal 2-0 Rayo Vallecano, Málaga 0-6 Barcelona, Real Betis 1-1 Racing Santander ARE completed and included; Dec 13-14 fixtures not included. Barcelona (17 played, game in hand for most) lead on 48, 11 clear of Real Madrid. Official laliga.com confirms Barcelona top, then Real Madrid, Atlético Madrid, Real Betis, European spots Sevilla/Villarreal, drop zone Getafe/Elche/Málaga (full table script-rendered). Global Sports Archive and Wikipedia table (source: LaLiga EA Sports, updated to Dec 12) agree exactly on all 20 rows; sum(GF)=sum(GA)=480 (157 matches). Scorers/assists follow GSA, cross-checked: Raphinha 22 (FC Barcelona/Reuters), Fermín 10, Zabiri 13 (SuperSport), Yamal 11 assists. Provider disagreements (assists provider-defined, 5-assist cutoff): some providers order/include Iñigo Vicente/Álex Berenguer at 5 instead of GSA's Javi Guerra/Anthony Gordon ordering, and order the 7-goal scorers differently (Sergio Camello also on 7, just outside GSA top 10); GSA followed for consistency with prior editions.",
+  "news": [
+    {
+      "date": "2026-12-12",
+      "headline": "Barca put six goals past winless Malaga to extend lead atop LaLiga",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/sports/soccer/barca-put-six-goals-past-winless-malaga-extend-lead-atop-laliga-2026-12-12/"
+    },
+    {
+      "date": "2026-12-12",
+      "headline": "LaLiga leaders Barcelona hammer Malaga, Betis held",
+      "source": "SuperSport",
+      "url": "https://supersport.com/football/news/db49f75f-c813-47a1-9d29-758d6bd5bee2/laliga-leaders-barcelona-hit-malaga-for-six"
+    },
+    {
+      "date": "2026-12-12",
+      "headline": "Málaga 0-6 FC Barcelona: Six of the best",
+      "source": "FC Barcelona",
+      "url": "https://www.fcbarcelona.com/en/news/4622784/malaga-0-6-fc-barcelona-six-of-the-best"
+    },
+    {
+      "date": "2026-12-12",
+      "headline": "Fermín joins Raphinha and Lamine Yamal in making Barça history",
+      "source": "FC Barcelona",
+      "url": "https://www.fcbarcelona.com/en/news/4622836/fermin-joins-raphinha-and-lamine-yamal-in-making-barca-history"
+    },
+    {
+      "date": "2026-12-12",
+      "headline": "European roundup: Barcelona earns another lopsided win",
+      "source": "Sportsnet",
+      "url": "https://www.sportsnet.ca/bundesliga/article/european-roundup-dortmund-builds-bundesliga-lead/"
+    }
+  ],
+  "fixtures_note": "Remaining Matchday 16 fixtures (5, Dec 13-14) in date order; Dec 11-12 results included in table. Kickoff times converted from GSA CET (CET = ET + 6h), matching prior edition.",
+  "fixtures": [
+    {
+      "date": "2026-12-13",
+      "time_et": "08:00",
+      "home": "Atlético Madrid",
+      "away": "Valencia",
+      "venue": "Riyadh Air Metropolitano"
+    },
+    {
+      "date": "2026-12-13",
+      "time_et": "10:15",
+      "home": "Deportivo La Coruña",
+      "away": "Athletic Club",
+      "venue": "Estadio Riazor"
+    },
+    {
+      "date": "2026-12-13",
+      "time_et": "12:30",
+      "home": "Real Sociedad",
+      "away": "Getafe",
+      "venue": "Reale Arena"
+    },
+    {
+      "date": "2026-12-13",
+      "time_et": "15:00",
+      "home": "Real Madrid",
+      "away": "Osasuna",
+      "venue": "Santiago Bernabéu"
+    },
+    {
+      "date": "2026-12-14",
+      "time_et": "15:00",
+      "home": "Espanyol",
+      "away": "Celta Vigo",
+      "venue": "RCDE Stadium"
+    }
+  ],
+  "highlights": [
+    {
+      "match": "Real Betis 1–1 Racing Santander",
+      "title": "REAL BETIS 1 - 1 R. RACING CLUB | RESUMEN LALIGA EA SPORTS",
+      "source": "LALIGA EA SPORTS (YouTube)",
+      "url": "https://www.youtube.com/watch?v=SoC323BTYkA"
+    },
+    {
+      "match": "Málaga 0–6 Barcelona",
+      "title": "MÁLAGA CF 0 - 6 FC BARCELONA | RESUMEN LALIGA EA SPORTS",
+      "source": "LALIGA EA SPORTS (YouTube)",
+      "url": "https://www.youtube.com/watch?v=6kxiTQhYCzk"
+    },
+    {
+      "match": "Villarreal 2–0 Rayo Vallecano",
+      "title": "VILLARREAL CF 2 - 0 RAYO VALLECANO | RESUMEN LALIGA EA SPORTS",
+      "source": "LALIGA EA SPORTS (YouTube)",
+      "url": "https://www.youtube.com/watch?v=2uSy7GLnBSg"
+    },
+    {
+      "match": "Levante 3–3 Alavés",
+      "title": "LEVANTE UD 3 - 3 DEPORTIVO ALAVÉS | RESUMEN LALIGA EA SPORTS",
+      "source": "LALIGA EA SPORTS (YouTube)",
+      "url": "https://www.youtube.com/watch?v=9KgD1qUmIrs"
+    },
+    {
+      "match": "Elche 0–0 Sevilla",
+      "title": "ELCHE CF 0 - 0 SEVILLA FC | RESUMEN LALIGA EA SPORTS",
+      "source": "LALIGA EA SPORTS (YouTube)",
+      "url": "https://www.youtube.com/watch?v=YPHi_6Afj34"
+    }
+  ],
+  "sections_note": "Highlights: four verified official LALIGA EA SPORTS YouTube uploads from Sat Dec 12 plus Elche-Sevilla (Dec 11). News: five Dec 12 items. Fixtures: remaining 5 Matchday 16 games Dec 13-14."
 }

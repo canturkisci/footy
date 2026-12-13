@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T04:00:18-05:00",
+ "generatedAt": "2026-12-13T04:03:46-05:00",
  "season": "2026-27",
  "source": "ESPN public scoreboard endpoints (site.api.espn.com)",
  "competitions": {
@@ -14410,7 +14410,7 @@
    "kickoffUtc": "2026-12-12T10:30Z",
    "date": "2026-12-12",
    "tbd": false,
-   "status": "scheduled",
+   "status": "played",
    "round": null,
    "venue": "Erzurum Kazim Karabekir"
   },
@@ -14426,7 +14426,7 @@
    "kickoffUtc": "2026-12-12T13:00Z",
    "date": "2026-12-12",
    "tbd": false,
-   "status": "scheduled",
+   "status": "played",
    "round": null,
    "venue": "Estadi Ciutat de València"
   },
@@ -14442,7 +14442,7 @@
    "kickoffUtc": "2026-12-12T13:00Z",
    "date": "2026-12-12",
    "tbd": false,
-   "status": "scheduled",
+   "status": "played",
    "round": null,
    "venue": "Kirbiyik Holding Stadyumu"
   },
@@ -14458,7 +14458,7 @@
    "kickoffUtc": "2026-12-12T14:00Z",
    "date": "2026-12-12",
    "tbd": false,
-   "status": "scheduled",
+   "status": "played",
    "round": null,
    "venue": "Unipol Domus"
   },
@@ -14474,7 +14474,7 @@
    "kickoffUtc": "2026-12-12T14:30Z",
    "date": "2026-12-12",
    "tbd": false,
-   "status": "scheduled",
+   "status": "played",
    "round": null,
    "venue": "RheinEnergieStadion"
   },
@@ -14490,7 +14490,7 @@
    "kickoffUtc": "2026-12-12T14:30Z",
    "date": "2026-12-12",
    "tbd": false,
-   "status": "scheduled",
+   "status": "played",
    "round": null,
    "venue": "Signal Iduna Park"
   },
@@ -14506,7 +14506,7 @@
    "kickoffUtc": "2026-12-12T14:30Z",
    "date": "2026-12-12",
    "tbd": false,
-   "status": "scheduled",
+   "status": "played",
    "round": null,
    "venue": "Home Deluxe Arena"
   },
@@ -14522,7 +14522,7 @@
    "kickoffUtc": "2026-12-12T14:30Z",
    "date": "2026-12-12",
    "tbd": false,
-   "status": "scheduled",
+   "status": "played",
    "round": null,
    "venue": "MHPArena"
   },
@@ -14538,7 +14538,7 @@
    "kickoffUtc": "2026-12-12T15:00Z",
    "date": "2026-12-12",
    "tbd": false,
-   "status": "scheduled",
+   "status": "played",
    "round": null,
    "venue": "Craven Cottage"
   },
@@ -14554,7 +14554,7 @@
    "kickoffUtc": "2026-12-12T15:00Z",
    "date": "2026-12-12",
    "tbd": false,
-   "status": "scheduled",
+   "status": "played",
    "round": null,
    "venue": "Portman Road"
   },
@@ -14570,7 +14570,7 @@
    "kickoffUtc": "2026-12-12T15:00Z",
    "date": "2026-12-12",
    "tbd": false,
-   "status": "scheduled",
+   "status": "played",
    "round": null,
    "venue": "Anfield"
   },
@@ -14586,7 +14586,7 @@
    "kickoffUtc": "2026-12-12T15:15Z",
    "date": "2026-12-12",
    "tbd": false,
-   "status": "scheduled",
+   "status": "played",
    "round": null,
    "venue": "Estadio de la Cerámica"
   },
@@ -14602,7 +14602,7 @@
    "kickoffUtc": "2026-12-12T16:00Z",
    "date": "2026-12-12",
    "tbd": false,
-   "status": "scheduled",
+   "status": "played",
    "round": null,
    "venue": "Recep Tayyip Erdogan Stadium"
   },
@@ -14618,7 +14618,7 @@
    "kickoffUtc": "2026-12-12T16:15Z",
    "date": "2026-12-12",
    "tbd": false,
-   "status": "scheduled",
+   "status": "played",
    "round": null,
    "venue": "Parc des Princes"
   },
@@ -14634,7 +14634,7 @@
    "kickoffUtc": "2026-12-12T17:00Z",
    "date": "2026-12-12",
    "tbd": false,
-   "status": "scheduled",
+   "status": "played",
    "round": null,
    "venue": "Via Del Mare"
   },
@@ -14650,7 +14650,7 @@
    "kickoffUtc": "2026-12-12T17:30Z",
    "date": "2026-12-12",
    "tbd": false,
-   "status": "scheduled",
+   "status": "played",
    "round": null,
    "venue": "BORUSSIA-PARK"
   },
@@ -14666,7 +14666,7 @@
    "kickoffUtc": "2026-12-12T17:30Z",
    "date": "2026-12-12",
    "tbd": false,
-   "status": "scheduled",
+   "status": "played",
    "round": null,
    "venue": "La Rosaleda"
   },
@@ -14682,7 +14682,7 @@
    "kickoffUtc": "2026-12-12T17:30Z",
    "date": "2026-12-12",
    "tbd": false,
-   "status": "scheduled",
+   "status": "played",
    "round": null,
    "venue": "Etihad Stadium"
   },
@@ -14698,7 +14698,7 @@
    "kickoffUtc": "2026-12-12T19:45Z",
    "date": "2026-12-12",
    "tbd": false,
-   "status": "scheduled",
+   "status": "played",
    "round": null,
    "venue": "Stade Raymond Kopa"
   },
@@ -14714,7 +14714,7 @@
    "kickoffUtc": "2026-12-12T19:45Z",
    "date": "2026-12-12",
    "tbd": false,
-   "status": "scheduled",
+   "status": "played",
    "round": null,
    "venue": "Stade Océane"
   },
@@ -14730,7 +14730,7 @@
    "kickoffUtc": "2026-12-12T19:45Z",
    "date": "2026-12-12",
    "tbd": false,
-   "status": "scheduled",
+   "status": "played",
    "round": null,
    "venue": "Allianz Riviera"
   },
@@ -14746,7 +14746,7 @@
    "kickoffUtc": "2026-12-12T19:45Z",
    "date": "2026-12-12",
    "tbd": false,
-   "status": "scheduled",
+   "status": "played",
    "round": null,
    "venue": "Stade Francis-Le Blé"
   },
@@ -14762,7 +14762,7 @@
    "kickoffUtc": "2026-12-12T19:45Z",
    "date": "2026-12-12",
    "tbd": false,
-   "status": "scheduled",
+   "status": "played",
    "round": null,
    "venue": "Giuseppe Sinigaglia"
   },
@@ -14778,7 +14778,7 @@
    "kickoffUtc": "2026-12-12T20:00Z",
    "date": "2026-12-12",
    "tbd": false,
-   "status": "scheduled",
+   "status": "played",
    "round": null,
    "venue": "Estadio La Cartuja"
   },

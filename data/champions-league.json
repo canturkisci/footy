@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-12",
+  "as_of": "2026-12-13",
   "assists": [
     {
       "assists": 5,
@@ -170,6 +170,18 @@
   "league": "UEFA Champions League",
   "news": [
     {
+      "date": "2026-12-12",
+      "headline": "Champions League Matchday 6 Results: 61 Goals in 18 Games",
+      "source": "InfoBuz",
+      "url": "https://www.infobuz.ro/en/sports/champions-league-matchday-6-results-2026-27/"
+    },
+    {
+      "date": "2026-12-12",
+      "headline": "Real Madrid first into Champions League last 16 after 4-2 win at Arsenal",
+      "source": "LiveScore",
+      "url": "https://www.livescore.com/en/news/football/club-world-cup/real-madrid-first-into-champions-league-last-16-after-4-2-win-at-arsenal-football-espana/"
+    },
+    {
       "date": "2026-12-11",
       "headline": "Premier League teams winless in the Champions League for first time in more than a decade",
       "source": "AP via Opera News",
@@ -186,21 +198,9 @@
       "headline": "Mbappe pips two four-goal stars to Champions League Player of the Week",
       "source": "LiveScore",
       "url": "https://www.livescore.com/en/news/football/champions-league/mbappe-pips-two-four-goal-stars-to-champions-league-player-of-the-week-goal/"
-    },
-    {
-      "date": "2026-12-10",
-      "headline": "UCL WRAP: Real Madrid Thrash Arsenal To Reach Champions League Last 16, Liverpool Beaten",
-      "source": "GNB Sports",
-      "url": "https://www.gnbsports.africa/ucl-wrap-real-madrid-thrash-arsenal-to-reach-champions-league-last-16-liverpool-beaten/"
-    },
-    {
-      "date": "2026-12-10",
-      "headline": "Kylian Mbappe Scripts History, Surpasses Lionel Messi’s Champions League Record After Real Madrid’s Win Over Arsenal",
-      "source": "The Daily Jagran",
-      "url": "https://www.thedailyjagran.com/sports/news/kylian-mbappe-scripts-history-surpasses-lionel-messis-champions-league-record-after-real-madrids-win-over-arsenal-10339396"
     }
   ],
-  "notes": "Snapshot as of 04:00 ET Sat 12 Dec 2026. No Champions League matches were played Thu 10 or Fri 11 Dec (Matchday 6 completed Tue 8-Wed 9 Dec; competition on winter break until Matchday 7, 19-20 Jan 2027), so standings, scorers and assists are unchanged from the 11 Dec edition, re-verified today: full 36-team order/points cross-checked against OneFootball's post-Matchday 6 table (Real Madrid 18 pts, 6 wins, first team into round of 16; Barcelona 15; Paris Saint-Germain 14; Arsenal 9th on 11; Slovan Bratislava 36th on 0) and theScore/AFP table; scorers against UEFA.com's official 9 Dec top-scorer article (Mbappé 8; Douvikas, Haaland, Suárez, Tresoldi 6; Guirassy, Malen, Raphinha 5; ranks 9-10 a subset of the six-player 4-goal tie group). Assists per UEFA: Nico Paz and Arda Güler 5; Brahim Díaz, Carlos Forbs, Zlatko Tripić, Lamine Yamal 4; ranks 7-10 a subset of the large 3-assist group (Malen, Dembélé, Kane, João Neves, corroborated by Footi's current list). CONFLICT FLAGS: (1) Some providers count qualifying rounds and list Sabah's Veljko Simić on 7 goals and Tymoteusz Puchacz on 6 assists; UEFA's league-phase-only list is used here, consistent with prior editions. (2) Assists are provider-defined: some FotMob/StatMuse-derived lists credit Güler with 4 assists, not UEFA's 5, and SoccerNews previously credited Forbs with 3, not 4; UEFA figures followed as primary. No match was in progress at snapshot time; no 12 Dec matches are included.",
+  "notes": "Snapshot as of 04:00 ET Sun 13 Dec 2026. No Champions League matches were played Thu 10, Fri 11 or Sat 12 Dec (Matchday 6 completed Tue 8-Wed 9 Dec; competition on winter break until Matchday 7, 19-20 Jan 2027), so standings, scorers and assists are unchanged from the 12 Dec edition, re-verified today: full 36-team order/points/GD cross-checked against SoccerGuidely's table calculated from UEFA official results (updated 12 Dec; Real Madrid 18 pts, 6 wins, first team into round of 16; Barcelona 15; Paris Saint-Germain 14; Arsenal 9th on 11; Slovan Bratislava 36th on 0) and OneFootball/theScore; scorers against UEFA.com's official 9 Dec top-scorer article (Mbappé 8; Douvikas, Haaland, Suárez, Tresoldi 6; Guirassy, Malen, Raphinha 5; ranks 9-10 a subset of the six-player 4-goal tie group). Assists per UEFA statistics: Nico Paz and Arda Güler 5; Brahim Díaz, Carlos Forbs, Zlatko Tripić, Lamine Yamal 4; ranks 7-10 a subset of the large 3-assist group (Malen, Dembélé, Kane, João Neves, corroborated by Footi's list updated 12 Dec). CONFLICT FLAGS: (1) Some providers count qualifying rounds and list Sabah's Veljko Simić on 7 goals and Tymoteusz Puchacz on 6 assists; UEFA's league-phase-only list is used here, consistent with prior editions. (2) Assists are provider-defined: some FotMob/StatMuse-derived lists credit Güler with 4 assists, not UEFA's 5, and SoccerNews previously credited Forbs with 3, not 4; UEFA figures followed as primary. No match was in progress at snapshot time; no 13 Dec matches are included.",
   "scorers": [
     {
       "goals": 8,
@@ -264,9 +264,13 @@
     }
   ],
   "season": "2026-27",
-  "sections_note": "News refreshed 2026-12-12 (5 items: two dated 11 Dec - AP on Premier League clubs' winless Matchday 6 and Porto/Liverpool reaction - plus three dated 10 Dec). Fixtures unchanged: next 10 in date order, Matchday 7 Tue 19-Wed 20 Jan 2027, re-verified against UEFA.com's official league-phase fixtures article and NBC Sports listing; times ET (18:45 CET=12:45 ET, 21:00 CET=15:00 ET in winter). Highlights: same 5 verified Matchday 6 Wednesday links as 11 Dec edition (no matches since; TNT Sports round-up, CBS Sports Golazo extended highlights Arsenal-Real Madrid and Liverpool-Porto, TNT Sports Liverpool-Porto, Arsenal.com) - CBS Golazo Arsenal-Real Madrid ID re-confirmed via koralive page updated 11 Dec 23:52 GMT.",
+  "sections_note": "News refreshed 2026-12-13 (5 items: two dated 12 Dec - InfoBuz Matchday 6 results round-up and LiveScore on Real Madrid reaching the last 16 - two dated 11 Dec, one dated 10 Dec). Fixtures unchanged: next 10 in date order, Matchday 7 Tue 19-Wed 20 Jan 2027, re-verified against NBC Sports and sportnewsafrica listings; times ET (18:45 CET=12:45 ET, 21:00 CET=15:00 ET in winter). Highlights: same 5 verified Matchday 6 Wednesday links as 12 Dec edition (no matches since; TNT Sports round-up, CBS Sports Golazo extended highlights Arsenal-Real Madrid and Liverpool-Porto, TNT Sports Liverpool-Porto, Arsenal.com) - CBS Golazo Arsenal-Real Madrid ID and Arsenal.com link re-confirmed via search 13 Dec.",
   "slug": "champions-league",
   "sources": [
+    "https://www.uefa.com/uefachampionsleague/statistics/",
+    "https://www.livescore.com/en/news/football/club-world-cup/real-madrid-first-into-champions-league-last-16-after-4-2-win-at-arsenal-football-espana/",
+    "https://www.infobuz.ro/en/sports/champions-league-matchday-6-results-2026-27/",
+    "https://soccerguidely.com/soccer-competitions/uefa-champions-league/champions-league-matchday-6-2026-fixtures-table/",
     "https://onefootball.com/en/news/where-real-madrid-sit-in-the-champions-league-table-after-beating-arsenal-43931676",
     "https://www.thescore.com/news/3679931/uefa-champions-league-standings",
     "https://www.uefa.com/uefachampionsleague/news/02a9-218f8e669a0a-debba167a199-1000--champions-league-top-scorer-kylian-mbappe-leads-erling-haal/",

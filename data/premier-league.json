@@ -2,259 +2,258 @@
   "league": "Premier League",
   "slug": "premier-league",
   "season": "2026-27",
-  "as_of": "2026-12-12",
+  "as_of": "2026-12-13",
   "sources": [
     "https://www.premierleague.com/en/stats",
     "https://www.thestatsapi.com/football/league/premier-league/standings",
-    "https://talksport.com/football/4757799/premier-league-matchweek-15-fixtures-no-early-kick-off-saturday/",
-    "https://footipedia.com/Footipedia/premier-league-games-today-fixtures-post5/",
-    "https://www.avfc.co.uk/news/2026/december/11/news-unai-emery-on-new-contract/",
-    "https://eplnews.com/man-united-director-of-football-paul-mitchell-dougie-freedman/",
-    "https://www.livescore.com/en/news/football/premier-league/man-city-auditors-under-investigation-by-watchdog-over-financial-breaches-the-independent/",
-    "https://onefootball.com.br/en/news/damning-premier-league-verdict-arrives-on-referee-officiating-in-manchester-citys-arsenal-draw-43936077",
-    "https://www.tntsports.co.uk/football/christian-eriksen-retire-tottenham-manchester-united-denmark_sto23363008/story.shtml",
-    "https://www.nbcsports.com/watch/watch/premier-league/extended-highlights-tottenham-hotspur-1-arsenal-1-matchweek-14"
+    "https://xgstats.com/leagues/premier-league",
+    "https://www.reuters.com/sports/soccer/liverpool-held-goalless-by-leeds-brentford-beat-fulham-go-fourth-2026-12-12/",
+    "https://www.skysports.com/football/man-city-vs-chelsea/report/559592",
+    "https://www.tntsports.co.uk/football/premier-league/2026-2027/liverpool-leeds-united-draw-anfield-fulham-brentford-newcastle-ipswich-town-reaction-dominik-szoboszlai-daniel-farke-jacob-ramsey_sto23364062/story.shtml",
+    "https://www.arsenal.com/news/preview-arsenal-v-bournemouth-adIcP1V5i97u",
+    "https://www.101greatgoals.com/football/premier-league/premier-league-round-up-fulham-brentford-newcastle-ipswich/",
+    "https://www.nbcsports.com/watch/watch/premier-league/extended-highlights-manchester-city-3-chelsea-3-matchweek-15"
   ],
   "standings": [
     {
-      "drawn": 4,
-      "ga": 11,
-      "gd": 10,
-      "gf": 21,
-      "lost": 1,
-      "played": 14,
-      "points": 31,
       "pos": 1,
       "team": "Arsenal",
-      "won": 9
+      "played": 14,
+      "won": 9,
+      "drawn": 4,
+      "lost": 1,
+      "gf": 21,
+      "ga": 11,
+      "gd": 10,
+      "points": 31
     },
     {
-      "drawn": 3,
-      "ga": 17,
-      "gd": 10,
-      "gf": 27,
-      "lost": 3,
-      "played": 14,
-      "points": 27,
       "pos": 2,
       "team": "Manchester City",
-      "won": 8
+      "played": 15,
+      "won": 8,
+      "drawn": 4,
+      "lost": 3,
+      "gf": 30,
+      "ga": 20,
+      "gd": 10,
+      "points": 28
     },
     {
-      "drawn": 4,
-      "ga": 15,
-      "gd": 6,
-      "gf": 21,
-      "lost": 3,
-      "played": 14,
-      "points": 25,
       "pos": 3,
       "team": "Liverpool",
-      "won": 7
+      "played": 15,
+      "won": 7,
+      "drawn": 5,
+      "lost": 3,
+      "gf": 21,
+      "ga": 15,
+      "gd": 6,
+      "points": 26
     },
     {
+      "pos": 4,
+      "team": "Brentford",
+      "played": 15,
+      "won": 6,
+      "drawn": 7,
+      "lost": 2,
+      "gf": 28,
+      "ga": 13,
+      "gd": 15,
+      "points": 25
+    },
+    {
+      "pos": 5,
+      "team": "Brighton & Hove Albion",
+      "played": 14,
+      "won": 7,
       "drawn": 3,
+      "lost": 4,
+      "gf": 26,
       "ga": 10,
       "gd": 16,
-      "gf": 26,
-      "lost": 4,
-      "played": 14,
-      "points": 24,
-      "pos": 4,
-      "team": "Brighton & Hove Albion",
-      "won": 7
+      "points": 24
     },
     {
-      "drawn": 5,
+      "pos": 6,
+      "team": "Leeds United",
+      "played": 15,
+      "won": 6,
+      "drawn": 6,
+      "lost": 3,
+      "gf": 19,
       "ga": 12,
       "gd": 7,
-      "gf": 19,
-      "lost": 3,
-      "played": 14,
-      "points": 23,
-      "pos": 5,
-      "team": "Leeds United",
-      "won": 6
+      "points": 24
     },
     {
-      "drawn": 7,
-      "ga": 13,
-      "gd": 13,
-      "gf": 26,
-      "lost": 2,
-      "played": 14,
-      "points": 22,
-      "pos": 6,
-      "team": "Brentford",
-      "won": 5
-    },
-    {
-      "drawn": 1,
-      "ga": 24,
-      "gd": 3,
-      "gf": 27,
-      "lost": 6,
-      "played": 14,
-      "points": 22,
       "pos": 7,
       "team": "Chelsea",
-      "won": 7
+      "played": 15,
+      "won": 7,
+      "drawn": 2,
+      "lost": 6,
+      "gf": 30,
+      "ga": 27,
+      "gd": 3,
+      "points": 23
     },
     {
-      "drawn": 4,
-      "ga": 17,
-      "gd": 3,
-      "gf": 20,
-      "lost": 4,
-      "played": 14,
-      "points": 22,
       "pos": 8,
       "team": "AFC Bournemouth",
-      "won": 6
+      "played": 14,
+      "won": 6,
+      "drawn": 4,
+      "lost": 4,
+      "gf": 20,
+      "ga": 17,
+      "gd": 3,
+      "points": 22
     },
     {
+      "pos": 9,
+      "team": "Newcastle United",
+      "played": 15,
+      "won": 6,
+      "drawn": 4,
+      "lost": 5,
+      "gf": 21,
+      "ga": 20,
+      "gd": 1,
+      "points": 22
+    },
+    {
+      "pos": 10,
+      "team": "Hull City",
+      "played": 14,
+      "won": 5,
       "drawn": 6,
+      "lost": 3,
+      "gf": 19,
       "ga": 14,
       "gd": 5,
-      "gf": 19,
-      "lost": 3,
-      "played": 14,
-      "points": 21,
-      "pos": 9,
-      "team": "Hull City",
-      "won": 5
+      "points": 21
     },
     {
+      "pos": 11,
+      "team": "Tottenham Hotspur",
+      "played": 14,
+      "won": 5,
       "drawn": 5,
+      "lost": 4,
+      "gf": 16,
       "ga": 13,
       "gd": 3,
-      "gf": 16,
-      "lost": 4,
-      "played": 14,
-      "points": 20,
-      "pos": 10,
-      "team": "Tottenham Hotspur",
-      "won": 5
+      "points": 20
     },
     {
+      "pos": 12,
+      "team": "Aston Villa",
+      "played": 14,
+      "won": 4,
       "drawn": 7,
+      "lost": 3,
+      "gf": 21,
       "ga": 23,
       "gd": -2,
-      "gf": 21,
-      "lost": 3,
-      "played": 14,
-      "points": 19,
-      "pos": 11,
-      "team": "Aston Villa",
-      "won": 4
+      "points": 19
     },
     {
-      "drawn": 4,
-      "ga": 20,
-      "gd": -2,
-      "gf": 18,
-      "lost": 5,
-      "played": 14,
-      "points": 19,
-      "pos": 12,
-      "team": "Newcastle United",
-      "won": 5
-    },
-    {
-      "drawn": 6,
-      "ga": 19,
-      "gd": -3,
-      "gf": 16,
-      "lost": 4,
-      "played": 14,
-      "points": 18,
       "pos": 13,
       "team": "Everton",
-      "won": 4
+      "played": 14,
+      "won": 4,
+      "drawn": 6,
+      "lost": 4,
+      "gf": 16,
+      "ga": 19,
+      "gd": -3,
+      "points": 18
     },
     {
-      "drawn": 0,
-      "ga": 27,
-      "gd": -11,
-      "gf": 16,
-      "lost": 9,
-      "played": 14,
-      "points": 15,
       "pos": 14,
       "team": "Coventry City",
-      "won": 5
+      "played": 14,
+      "won": 5,
+      "drawn": 0,
+      "lost": 9,
+      "gf": 16,
+      "ga": 27,
+      "gd": -11,
+      "points": 15
     },
     {
-      "drawn": 5,
-      "ga": 18,
-      "gd": -5,
-      "gf": 13,
-      "lost": 6,
-      "played": 14,
-      "points": 14,
       "pos": 15,
       "team": "Nottingham Forest",
-      "won": 3
+      "played": 14,
+      "won": 3,
+      "drawn": 5,
+      "lost": 6,
+      "gf": 13,
+      "ga": 18,
+      "gd": -5,
+      "points": 14
     },
     {
-      "drawn": 7,
-      "ga": 18,
-      "gd": -3,
-      "gf": 15,
-      "lost": 5,
-      "played": 14,
-      "points": 13,
       "pos": 16,
       "team": "Fulham",
-      "won": 2
+      "played": 15,
+      "won": 2,
+      "drawn": 7,
+      "lost": 6,
+      "gf": 15,
+      "ga": 20,
+      "gd": -5,
+      "points": 13
     },
     {
-      "drawn": 3,
-      "ga": 28,
-      "gd": -10,
-      "gf": 18,
-      "lost": 8,
-      "played": 14,
-      "points": 12,
       "pos": 17,
-      "team": "Ipswich Town",
-      "won": 3
-    },
-    {
+      "team": "Sunderland",
+      "played": 14,
+      "won": 3,
       "drawn": 3,
+      "lost": 8,
+      "gf": 10,
       "ga": 21,
       "gd": -11,
-      "gf": 10,
-      "lost": 8,
-      "played": 14,
-      "points": 12,
-      "pos": 18,
-      "team": "Sunderland",
-      "won": 3
+      "points": 12
     },
     {
-      "drawn": 5,
-      "ga": 30,
-      "gd": -12,
+      "pos": 18,
+      "team": "Ipswich Town",
+      "played": 15,
+      "won": 3,
+      "drawn": 3,
+      "lost": 9,
       "gf": 18,
-      "lost": 7,
-      "played": 14,
-      "points": 11,
+      "ga": 31,
+      "gd": -13,
+      "points": 12
+    },
+    {
       "pos": 19,
       "team": "Manchester United",
-      "won": 2
+      "played": 14,
+      "won": 2,
+      "drawn": 5,
+      "lost": 7,
+      "gf": 18,
+      "ga": 30,
+      "gd": -12,
+      "points": 11
     },
     {
-      "drawn": 2,
-      "ga": 35,
-      "gd": -17,
-      "gf": 18,
-      "lost": 10,
-      "played": 14,
-      "points": 8,
       "pos": 20,
       "team": "Crystal Palace",
-      "won": 2
+      "played": 14,
+      "won": 2,
+      "drawn": 2,
+      "lost": 10,
+      "gf": 18,
+      "ga": 35,
+      "gd": -17,
+      "points": 8
     }
   ],
   "scorers": [
@@ -262,7 +261,7 @@
       "rank": 1,
       "player": "Erling Haaland",
       "team": "Manchester City",
-      "goals": 12
+      "goals": 13
     },
     {
       "rank": 2,
@@ -314,9 +313,9 @@
     },
     {
       "rank": 10,
-      "player": "Bruno Fernandes",
-      "team": "Manchester United",
-      "goals": 5
+      "player": "Morgan Rogers",
+      "team": "Chelsea",
+      "goals": 6
     }
   ],
   "assists": [
@@ -340,184 +339,156 @@
     },
     {
       "rank": 4,
+      "player": "Pedro Neto",
+      "team": "Chelsea",
+      "assists": 5
+    },
+    {
+      "rank": 5,
       "player": "Jaidon Anthony",
       "team": "Brentford",
       "assists": 4
     },
     {
-      "rank": 5,
+      "rank": 6,
       "player": "Bradley Barcola",
       "team": "Liverpool",
       "assists": 4
     },
     {
-      "rank": 6,
+      "rank": 7,
       "player": "Bruno Fernandes",
       "team": "Manchester United",
       "assists": 4
     },
     {
-      "rank": 7,
+      "rank": 8,
       "player": "Morgan Gibbs-White",
       "team": "Nottingham Forest",
       "assists": 4
     },
     {
-      "rank": 8,
+      "rank": 9,
       "player": "Pascal Groß",
       "team": "Brighton & Hove Albion",
       "assists": 4
     },
     {
-      "rank": 9,
+      "rank": 10,
       "player": "Josko Gvardiol",
       "team": "Manchester City",
       "assists": 4
-    },
-    {
-      "rank": 10,
-      "player": "Johan Manzambi",
-      "team": "Aston Villa",
-      "assists": 4
     }
   ],
-  "notes": "Matchweek 14 snapshot as of Dec 12, 2026 (04:00 ET): 140 matches played; all 10 MW14 fixtures complete (last played Dec 6); verified no Premier League matches Dec 11 (Footipedia: no games Fri Dec 11, MW15 starts Sat Dec 12) and Dec 12 MW15 matches are NOT included. Table/scorers/assists unchanged in totals from Dec 11 edition. Arsenal lead on 31 points, four clear of Manchester City. Standings cross-checked TheStatsAPI updated Dec 12 08:57 UTC (all 20 rows identical to yesterday) and Sportradar. Scorers/assists now ordered per official premierleague.com/en/stats (crawled Dec 12): Haaland 12, Calvert-Lewin 8, Barry/Isak 7; Rice 6 assists, Wirtz/Evanilson 5. PROVIDER DISAGREEMENT — ordering/ties: yesterday's plstats ordering put Isak before Barry, Joao Pedro 10th scorer on 5, and Robertson/Ndiaye/McGinn among the 4-assist group; official PL list puts Barry before Isak, Bruno Fernandes 10th on 5, and Anthony/Barcola/Bruno/Gibbs-White/Gross/Gvardiol/Manzambi as ranks 4-10 on 4 assists (ten players tied on 4, assists provider-defined). Followed official premierleague.com. Carried disagreements: NBC credited Evanilson 5 goals vs official/FotMob 6 (followed 6); NBC table showed Brighton 23pts/2 draws vs majority 24/3 (followed 24). No matches in progress at snapshot.",
+  "notes": "Matchweek 15 in progress, snapshot Dec 13, 2026 04:00 ET: 144 matches played; Sat Dec 12 MW15 results INCLUDED — Fulham 0-2 Brentford (Anthony, Lewis-Potter), Ipswich Town 0-3 Newcastle United (Fernandez-Pardo x2, O'Shea og), Liverpool 0-0 Leeds United, Manchester City 3-3 Chelsea (Haaland, Ndiaye, Colwill og; Colwill, Rogers, Palmer). Sun Dec 13 / Mon Dec 14 fixtures NOT included; no matches in progress at snapshot. Arsenal lead on 31 (14 played), three clear of Man City (28, 15 played); Brentford up to 4th (25), Ipswich drop to 18th. Standings identical at TheStatsAPI (updated Dec 13 08:49 UTC) and xGstats (updated Dec 12 23:30 UTC), all 20 rows. Scorers: Haaland's Sat goal makes 13 (xGstats/GlobalScoreX/ESPN agree); Rogers' Sat goal makes 6 and enters top 10, Bruno Fernandes (5) drops out. PROVIDER DISAGREEMENT — Calvert-Lewin: official premierleague.com (Dec 12 crawl, pre-Sat) and Dec 11-12 previews credit 8; xGstats and premierleaguefixtures.net credit 7. Followed official 8 (Leeds scored none Sat, so total unchanged). Ordering within tied 7s/6s follows yesterday's official order with Rogers appended; xGstats orders the 6-goal group differently (Evanilson first). Assists: Rice 6; Neto's two Sat assists (Colwill, Rogers goals) take him to 5, joining Wirtz/Evanilson (xGstats/StatMuse agree Neto 5). Ordering within 5s/4s follows yesterday's official order with Neto appended to the 5s; at least nine players are tied on 4 (also Manzambi, Robertson, McGinn outside this top 10) and xGstats orders them differently — assists are provider-defined. Official PL stats crawl available was pre-Saturday (Haaland 12), so post-Sat totals are cross-checked secondary sources anchored to official pre-Sat totals plus Sat scorers/assists.",
   "news": [
     {
-      "date": "2026-12-11",
-      "headline": "'I'm so, so thankful' - Emery signs new Aston Villa contract until 2031",
-      "source": "Aston Villa (avfc.co.uk)",
-      "url": "https://www.avfc.co.uk/news/2026/december/11/news-unai-emery-on-new-contract/"
+      "date": "2026-12-12",
+      "headline": "Man City 3-3 Chelsea: Colwill scores at both ends as VAR drama denies Maresca win over former club",
+      "source": "Sky Sports",
+      "url": "https://www.skysports.com/football/man-city-vs-chelsea/report/559592"
     },
     {
-      "date": "2026-12-11",
-      "headline": "Mitchell and Freedman lead Man Utd director of football search, Sky reports",
-      "source": "EPLNews",
-      "url": "https://eplnews.com/man-united-director-of-football-paul-mitchell-dougie-freedman/"
+      "date": "2026-12-12",
+      "headline": "Liverpool held goalless by Leeds, Brentford beat Fulham to go fourth",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/sports/soccer/liverpool-held-goalless-by-leeds-brentford-beat-fulham-go-fourth-2026-12-12/"
     },
     {
-      "date": "2026-12-11",
-      "headline": "Man City auditors under investigation by watchdog over financial breaches",
-      "source": "LiveScore",
-      "url": "https://www.livescore.com/en/news/football/premier-league/man-city-auditors-under-investigation-by-watchdog-over-financial-breaches-the-independent/"
-    },
-    {
-      "date": "2026-12-10",
-      "headline": "KMI panel verdict: Arsenal equaliser should have been disallowed and Man City denied a penalty in 2-2 draw",
-      "source": "OneFootball",
-      "url": "https://onefootball.com.br/en/news/damning-premier-league-verdict-arrives-on-referee-officiating-in-manchester-citys-arsenal-draw-43936077"
-    },
-    {
-      "date": "2026-12-09",
-      "headline": "Christian Eriksen retires from football at 34 after second on-field heart scare",
+      "date": "2026-12-12",
+      "headline": "Szoboszlai frustrated as 'greedy' Leeds claim point at Anfield; Brentford and Newcastle win away",
       "source": "TNT Sports",
-      "url": "https://www.tntsports.co.uk/football/christian-eriksen-retire-tottenham-manchester-united-denmark_sto23363008/story.shtml"
+      "url": "https://www.tntsports.co.uk/football/premier-league/2026-2027/liverpool-leeds-united-draw-anfield-fulham-brentford-newcastle-ipswich-town-reaction-dominik-szoboszlai-daniel-farke-jacob-ramsey_sto23364062/story.shtml"
+    },
+    {
+      "date": "2026-12-12",
+      "headline": "Premier League round-up: Brentford go fourth as Newcastle thrash Ipswich",
+      "source": "101 Great Goals",
+      "url": "https://www.101greatgoals.com/football/premier-league/premier-league-round-up-fulham-brentford-newcastle-ipswich/"
+    },
+    {
+      "date": "2026-12-12",
+      "headline": "Preview: Arsenal v Bournemouth — Zubimendi could return, Saka still out as leaders seek first win in seven",
+      "source": "Arsenal (arsenal.com)",
+      "url": "https://www.arsenal.com/news/preview-arsenal-v-bournemouth-adIcP1V5i97u"
     }
   ],
-  "fixtures_note": "Matchweek 15 in full (12-14 Dec 2026), upcoming at snapshot; kickoffs ET verified vs talkSPORT/Sportradar GMT listings (GMT=ET+5): Sat three 15:00 GMT/10:00 ET plus Man City-Chelsea 17:30/12:30, Sun 14:00/09:00 x3, 16:30/11:30, 19:00/14:00, Mon Hull-Tottenham 20:00/15:00. Venues as yesterday/Sportradar.",
+  "fixtures_note": "Remaining Matchweek 15 fixtures (Sun Dec 13 x5, Mon Dec 14 x1) at snapshot; Sat Dec 12 four matches complete and included in table. Kickoffs ET as verified in Dec 12 edition (GMT=ET+5): Sun 14:00 GMT/09:00 ET x3, 16:30/11:30, 19:00/14:00; Mon Hull-Tottenham 20:00/15:00.",
   "fixtures": [
     {
-      "away": "Brentford",
-      "date": "2026-12-12",
-      "home": "Fulham",
-      "time_et": "10:00",
-      "venue": "Craven Cottage"
-    },
-    {
-      "away": "Newcastle United",
-      "date": "2026-12-12",
-      "home": "Ipswich Town",
-      "time_et": "10:00",
-      "venue": "Portman Road"
-    },
-    {
-      "away": "Leeds United",
-      "date": "2026-12-12",
-      "home": "Liverpool",
-      "time_et": "10:00",
-      "venue": "Anfield"
-    },
-    {
-      "away": "Chelsea",
-      "date": "2026-12-12",
-      "home": "Manchester City",
-      "time_et": "12:30",
-      "venue": "Etihad Stadium"
-    },
-    {
-      "away": "AFC Bournemouth",
       "date": "2026-12-13",
-      "home": "Arsenal",
       "time_et": "09:00",
+      "home": "Arsenal",
+      "away": "AFC Bournemouth",
       "venue": "Emirates Stadium"
     },
     {
-      "away": "Everton",
       "date": "2026-12-13",
-      "home": "Brighton & Hove Albion",
       "time_et": "09:00",
+      "home": "Brighton & Hove Albion",
+      "away": "Everton",
       "venue": "American Express Stadium"
     },
     {
-      "away": "Nottingham Forest",
       "date": "2026-12-13",
-      "home": "Sunderland",
       "time_et": "09:00",
+      "home": "Sunderland",
+      "away": "Nottingham Forest",
       "venue": "Stadium of Light"
     },
     {
-      "away": "Aston Villa",
       "date": "2026-12-13",
-      "home": "Coventry City",
       "time_et": "11:30",
+      "home": "Coventry City",
+      "away": "Aston Villa",
       "venue": "Coventry Building Society Arena"
     },
     {
-      "away": "Manchester United",
       "date": "2026-12-13",
-      "home": "Crystal Palace",
       "time_et": "14:00",
+      "home": "Crystal Palace",
+      "away": "Manchester United",
       "venue": "Selhurst Park"
     },
     {
-      "away": "Tottenham Hotspur",
       "date": "2026-12-14",
-      "home": "Hull City",
       "time_et": "15:00",
+      "home": "Hull City",
+      "away": "Tottenham Hotspur",
       "venue": "MKM Stadium"
     }
   ],
   "highlights": [
     {
-      "match": "Tottenham Hotspur 1–1 Arsenal",
+      "match": "Manchester City 3–3 Chelsea",
+      "title": "Extended HLs: Man City v. Chelsea Matchweek 15",
       "source": "NBC Sports",
-      "title": "Extended HLs: Tottenham v. Arsenal Matchweek 14",
-      "url": "https://www.nbcsports.com/watch/watch/premier-league/extended-highlights-tottenham-hotspur-1-arsenal-1-matchweek-14"
+      "url": "https://www.nbcsports.com/watch/watch/premier-league/extended-highlights-manchester-city-3-chelsea-3-matchweek-15"
     },
     {
-      "match": "Newcastle United 0–1 Sunderland",
+      "match": "Liverpool 0–0 Leeds United",
+      "title": "Extended HLs: Liverpool v. Leeds Matchweek 15",
       "source": "NBC Sports",
-      "title": "Extended HLs: Newcastle v. Sunderland Matchweek 14",
-      "url": "https://www.nbcsports.com/watch/watch/premier-league/extended-highlights-newcastle-united-0-sunderland-1-matchweek-14"
+      "url": "https://www.nbcsports.com/watch/watch/premier-league/extended-highlights-liverpool-0-leeds-united-0-matchweek-15"
     },
     {
-      "match": "Everton 2–2 Fulham",
+      "match": "Fulham 0–2 Brentford",
+      "title": "Extended HLs: Fulham v. Brentford Matchweek 15",
       "source": "NBC Sports",
-      "title": "Extended HLs: Everton v. Fulham Matchweek 14",
-      "url": "https://www.nbcsports.com/watch/watch/premier-league/extended-highlights-everton-2-fulham-2-matchweek-14"
+      "url": "https://www.nbcsports.com/watch/watch/premier-league/extended-highlights-fulham-0-brentford-2-matchweek-15"
     },
     {
-      "match": "Manchester United 3–1 Coventry City",
+      "match": "Matchweek 15 — Saturday round-up",
+      "title": "PL Update: Manchester City, Chelsea share spoils in scintillating draw",
       "source": "NBC Sports",
-      "title": "Extended HLs: Man United v. Coventry Matchweek 14",
-      "url": "https://www.nbcsports.com/watch/watch/premier-league/extended-highlights-manchester-united-3-coventry-city-1-matchweek-14"
+      "url": "https://www.nbcsports.com/watch/watch/premier-league/pl-update-manchester-city-chelsea-share-spoils-in-scintillating-draw"
     },
     {
-      "match": "Matchweek 14 — all goals",
+      "match": "Ipswich Town 0–3 Newcastle United",
+      "title": "Fernandez-Pardo slots home Newcastle's opener against Ipswich",
       "source": "NBC Sports",
-      "title": "Every Premier League goal from Matchweek 14",
-      "url": "https://www.nbcsports.com/watch/watch/premier-league/every-premier-league-goal-from-matchweek-14-2026-27"
+      "url": "https://www.nbcsports.com/watch/watch/premier-league/matias-fernandez-pardo-slots-home-newcastles-opener-against-ipswich"
     }
   ],
-  "sections_note": "News (5, Dec 9-11), fixtures (MW15, 10) and highlights (5 NBC Sports MW14 extended/all-goals, re-verified Tottenham-Arsenal in Dec 12 search; no PL matches since Dec 6 so MW14 remains most recent) as of Dec 12, 2026."
+  "sections_note": "News (5, all Dec 12), fixtures (remaining MW15, 6) and highlights (5 NBC Sports MW15: three extended, Saturday PL Update round-up, and Fernandez-Pardo opener clip — the Ipswich-Newcastle extended-highlights page appeared in NBC related-videos but its URL was not returned verbatim in search, so the verified opener clip is used instead of a constructed link) as of Dec 13, 2026."
 }

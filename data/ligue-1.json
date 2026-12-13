@@ -2,482 +2,496 @@
   "league": "Ligue 1",
   "slug": "ligue-1",
   "season": "2026-27",
-  "as_of": "2026-12-12",
+  "as_of": "2026-12-13",
   "sources": [
-    "https://globalsportsarchive.com/en/soccer/competition/ligue-1-mcdonalds-2026-2027/80398",
     "https://xgstats.com/leagues/ligue-1",
-    "https://lodiscore.com/football/france/ligue-1/table/",
-    "https://www.flashscore.com/match/football/auxerre-MTLr36WA/toulouse-MLmY2yB1/report/?mid=Uk44Jhpn",
-    "https://www.soccernews.com/soccer-stats/ligue-1/top-scorers-assists/",
-    "https://www.youtube.com/watch?v=epzuxXjuND4",
-    "https://www.scoretable.live/blog/ligue-1-matchday-14-preview",
-    "https://onefootball.com.br/en/news/derby-day-at-parc-des-princes-psg-host-paris-fc-for-city-bragging-rights-43937166"
+    "https://en.wikipedia.org/wiki/Template:2026%E2%80%9327_Ligue_1_table",
+    "https://www.reuters.com/sports/soccer/psg-cruise-derby-win-over-paris-fc-extend-ligue-1-lead-2026-12-12/",
+    "https://www.soccerway.com/news/nice-lens-ligue-1-report-december-12-2026/vLnxmNLq/",
+    "https://www.vavel.com/en-us/data/ligue-1/fixtures/",
+    "https://www.youtube.com/watch?v=rGB9-EadeCE",
+    "https://www.youtube.com/watch?v=woI_IhzDW74",
+    "https://www.youtube.com/watch?v=AqadRB8YWlA"
   ],
   "standings": [
     {
-      "drawn": 2,
-      "ga": 12,
-      "gd": 17,
-      "gf": 29,
-      "lost": 1,
-      "played": 13,
-      "points": 32,
       "pos": 1,
       "team": "Paris Saint-Germain",
-      "won": 10
+      "played": 14,
+      "won": 11,
+      "drawn": 2,
+      "lost": 1,
+      "gf": 31,
+      "ga": 12,
+      "gd": 19,
+      "points": 35
     },
     {
-      "drawn": 0,
-      "ga": 17,
-      "gd": 10,
-      "gf": 27,
-      "lost": 5,
-      "played": 13,
-      "points": 24,
       "pos": 2,
       "team": "Olympique Marseille",
-      "won": 8
+      "played": 13,
+      "won": 8,
+      "drawn": 0,
+      "lost": 5,
+      "gf": 27,
+      "ga": 17,
+      "gd": 10,
+      "points": 24
     },
     {
-      "drawn": 3,
-      "ga": 11,
-      "gd": 10,
-      "gf": 21,
-      "lost": 3,
-      "played": 13,
-      "points": 24,
       "pos": 3,
       "team": "Paris FC",
-      "won": 7
+      "played": 14,
+      "won": 7,
+      "drawn": 3,
+      "lost": 4,
+      "gf": 21,
+      "ga": 13,
+      "gd": 8,
+      "points": 24
     },
     {
-      "drawn": 2,
-      "ga": 13,
-      "gd": 6,
-      "gf": 19,
-      "lost": 4,
-      "played": 13,
-      "points": 23,
       "pos": 4,
       "team": "Olympique Lyonnais",
-      "won": 7
+      "played": 13,
+      "won": 7,
+      "drawn": 2,
+      "lost": 4,
+      "gf": 19,
+      "ga": 13,
+      "gd": 6,
+      "points": 23
     },
     {
-      "drawn": 5,
-      "ga": 14,
-      "gd": 5,
-      "gf": 19,
-      "lost": 2,
-      "played": 13,
-      "points": 23,
       "pos": 5,
       "team": "AS Monaco",
-      "won": 6
+      "played": 13,
+      "won": 6,
+      "drawn": 5,
+      "lost": 2,
+      "gf": 19,
+      "ga": 14,
+      "gd": 5,
+      "points": 23
     },
     {
-      "drawn": 4,
-      "ga": 11,
-      "gd": 5,
-      "gf": 16,
-      "lost": 3,
-      "played": 13,
-      "points": 22,
       "pos": 6,
       "team": "Lille OSC",
-      "won": 6
+      "played": 13,
+      "won": 6,
+      "drawn": 4,
+      "lost": 3,
+      "gf": 16,
+      "ga": 11,
+      "gd": 5,
+      "points": 22
     },
     {
-      "drawn": 3,
-      "ga": 16,
-      "gd": 7,
-      "gf": 23,
-      "lost": 4,
-      "played": 13,
-      "points": 21,
       "pos": 7,
       "team": "Stade Brest 29",
-      "won": 6
-    },
-    {
-      "drawn": 2,
-      "ga": 17,
-      "gd": 4,
-      "gf": 21,
+      "played": 14,
+      "won": 6,
+      "drawn": 3,
       "lost": 5,
-      "played": 13,
-      "points": 20,
-      "pos": 8,
-      "team": "OGC Nice",
-      "won": 6
+      "gf": 23,
+      "ga": 17,
+      "gd": 6,
+      "points": 21
     },
     {
+      "pos": 8,
+      "team": "RC Lens",
+      "played": 14,
+      "won": 6,
       "drawn": 2,
+      "lost": 6,
+      "gf": 25,
+      "ga": 20,
+      "gd": 5,
+      "points": 20
+    },
+    {
+      "pos": 9,
+      "team": "OGC Nice",
+      "played": 14,
+      "won": 6,
+      "drawn": 2,
+      "lost": 6,
+      "gf": 22,
+      "ga": 19,
+      "gd": 3,
+      "points": 20
+    },
+    {
+      "pos": 10,
+      "team": "Stade Rennais",
+      "played": 13,
+      "won": 6,
+      "drawn": 2,
+      "lost": 5,
+      "gf": 28,
       "ga": 28,
       "gd": 0,
-      "gf": 28,
-      "lost": 5,
-      "played": 13,
-      "points": 20,
-      "pos": 9,
-      "team": "Stade Rennais",
-      "won": 6
+      "points": 20
     },
     {
+      "pos": 11,
+      "team": "FC Lorient",
+      "played": 13,
+      "won": 5,
       "drawn": 4,
+      "lost": 4,
+      "gf": 12,
       "ga": 11,
       "gd": 1,
-      "gf": 12,
-      "lost": 4,
-      "played": 13,
-      "points": 19,
-      "pos": 10,
-      "team": "FC Lorient",
-      "won": 5
+      "points": 19
     },
     {
+      "pos": 12,
+      "team": "Toulouse FC",
+      "played": 14,
+      "won": 4,
       "drawn": 6,
+      "lost": 4,
+      "gf": 20,
       "ga": 20,
       "gd": 0,
-      "gf": 20,
-      "lost": 4,
-      "played": 14,
-      "points": 18,
-      "pos": 11,
-      "team": "Toulouse FC",
-      "won": 4
+      "points": 18
     },
     {
-      "drawn": 2,
-      "ga": 19,
-      "gd": 4,
-      "gf": 23,
-      "lost": 6,
-      "played": 13,
-      "points": 17,
-      "pos": 12,
-      "team": "RC Lens",
-      "won": 5
-    },
-    {
-      "drawn": 6,
-      "ga": 22,
-      "gd": -5,
-      "gf": 17,
-      "lost": 4,
-      "played": 13,
-      "points": 15,
       "pos": 13,
       "team": "Le Mans FC",
-      "won": 3
+      "played": 14,
+      "won": 3,
+      "drawn": 6,
+      "lost": 5,
+      "gf": 17,
+      "ga": 24,
+      "gd": -7,
+      "points": 15
     },
     {
-      "drawn": 1,
-      "ga": 26,
-      "gd": -5,
-      "gf": 21,
-      "lost": 8,
-      "played": 13,
-      "points": 13,
       "pos": 14,
-      "team": "RC Strasbourg",
-      "won": 4
+      "team": "ESTAC Troyes",
+      "played": 14,
+      "won": 4,
+      "drawn": 2,
+      "lost": 8,
+      "gf": 13,
+      "ga": 24,
+      "gd": -11,
+      "points": 14
     },
     {
+      "pos": 15,
+      "team": "RC Strasbourg",
+      "played": 14,
+      "won": 4,
+      "drawn": 1,
+      "lost": 9,
+      "gf": 21,
+      "ga": 27,
+      "gd": -6,
+      "points": 13
+    },
+    {
+      "pos": 16,
+      "team": "AJ Auxerre",
+      "played": 14,
+      "won": 3,
       "drawn": 4,
+      "lost": 7,
+      "gf": 16,
       "ga": 29,
       "gd": -13,
-      "gf": 16,
-      "lost": 7,
-      "played": 14,
-      "points": 13,
-      "pos": 15,
-      "team": "AJ Auxerre",
-      "won": 3
+      "points": 13
     },
     {
-      "drawn": 2,
-      "ga": 24,
-      "gd": -12,
-      "gf": 12,
-      "lost": 8,
-      "played": 13,
-      "points": 11,
-      "pos": 16,
-      "team": "ESTAC Troyes",
-      "won": 3
-    },
-    {
-      "drawn": 2,
-      "ga": 30,
-      "gd": -18,
-      "gf": 12,
-      "lost": 9,
-      "played": 13,
-      "points": 8,
       "pos": 17,
       "team": "Angers SCO",
-      "won": 2
+      "played": 14,
+      "won": 3,
+      "drawn": 2,
+      "lost": 9,
+      "gf": 13,
+      "ga": 30,
+      "gd": -17,
+      "points": 11
     },
     {
-      "drawn": 2,
-      "ga": 28,
-      "gd": -16,
-      "gf": 12,
-      "lost": 10,
-      "played": 13,
-      "points": 5,
       "pos": 18,
       "team": "Le Havre AC",
-      "won": 1
+      "played": 14,
+      "won": 2,
+      "drawn": 2,
+      "lost": 10,
+      "gf": 14,
+      "ga": 28,
+      "gd": -14,
+      "points": 8
     }
   ],
   "scorers": [
     {
-      "goals": 11,
-      "player": "Estéban Lepaul",
       "rank": 1,
-      "team": "Stade Rennais"
+      "player": "Estéban Lepaul",
+      "team": "Stade Rennais",
+      "goals": 11
     },
     {
-      "goals": 9,
-      "player": "Amine Gouiri",
       "rank": 2,
-      "team": "Olympique Marseille"
+      "player": "Amine Gouiri",
+      "team": "Olympique Marseille",
+      "goals": 9
     },
     {
-      "goals": 9,
-      "player": "Elye Wahi",
       "rank": 3,
-      "team": "OGC Nice"
+      "player": "Elye Wahi",
+      "team": "OGC Nice",
+      "goals": 9
     },
     {
-      "goals": 9,
-      "player": "Lassine Sinayoko",
       "rank": 4,
-      "team": "Paris FC"
+      "player": "Lassine Sinayoko",
+      "team": "Paris FC",
+      "goals": 9
     },
     {
-      "goals": 7,
-      "player": "Cameron Archer",
       "rank": 5,
-      "team": "AJ Auxerre"
+      "player": "Cameron Archer",
+      "team": "AJ Auxerre",
+      "goals": 7
     },
     {
-      "goals": 6,
-      "player": "Abdallah Sima",
       "rank": 6,
-      "team": "RC Lens"
+      "player": "Abdallah Sima",
+      "team": "RC Lens",
+      "goals": 6
     },
     {
-      "goals": 6,
-      "player": "Boulaye Dia",
       "rank": 7,
-      "team": "Stade Rennais"
+      "player": "Amine El Ouazzani",
+      "team": "Angers SCO",
+      "goals": 6
     },
     {
-      "goals": 6,
-      "player": "Casper Tengstedt",
       "rank": 8,
-      "team": "Toulouse FC"
+      "player": "Boulaye Dia",
+      "team": "Stade Rennais",
+      "goals": 6
     },
     {
-      "goals": 6,
-      "player": "Ferran Torres",
       "rank": 9,
-      "team": "Paris Saint-Germain"
+      "player": "Casper Tengstedt",
+      "team": "Toulouse FC",
+      "goals": 6
     },
     {
-      "goals": 6,
-      "player": "Louis Mafouta",
       "rank": 10,
-      "team": "Le Mans FC"
+      "player": "Ferran Torres",
+      "team": "Paris Saint-Germain",
+      "goals": 6
     }
   ],
   "assists": [
     {
-      "assists": 8,
-      "player": "Florian Thauvin",
       "rank": 1,
-      "team": "RC Lens"
+      "player": "Florian Thauvin",
+      "team": "RC Lens",
+      "assists": 9
     },
     {
-      "assists": 6,
-      "player": "Cristian Cásseres Jr.",
       "rank": 2,
-      "team": "Toulouse FC"
+      "player": "Cristian Cásseres Jr.",
+      "team": "Toulouse FC",
+      "assists": 6
     },
     {
-      "assists": 5,
-      "player": "Lassine Sinayoko",
       "rank": 3,
-      "team": "Paris FC"
+      "player": "Lassine Sinayoko",
+      "team": "Paris FC",
+      "assists": 5
     },
     {
-      "assists": 4,
-      "player": "Amine Gouiri",
       "rank": 4,
-      "team": "Olympique Marseille"
+      "player": "Amine Gouiri",
+      "team": "Olympique Marseille",
+      "assists": 4
     },
     {
-      "assists": 4,
-      "player": "Corentin Tolisso",
       "rank": 5,
-      "team": "Olympique Lyonnais"
+      "player": "Corentin Tolisso",
+      "team": "Olympique Lyonnais",
+      "assists": 4
     },
     {
-      "assists": 4,
-      "player": "Gessime Yassine",
       "rank": 6,
-      "team": "RC Strasbourg"
+      "player": "Gessime Yassine",
+      "team": "RC Strasbourg",
+      "assists": 4
     },
     {
-      "assists": 4,
-      "player": "Jonathan Clauss",
       "rank": 7,
-      "team": "OGC Nice"
+      "player": "Jonathan Clauss",
+      "team": "OGC Nice",
+      "assists": 4
     },
     {
-      "assists": 3,
-      "player": "Achraf Hakimi",
       "rank": 8,
-      "team": "Paris Saint-Germain"
+      "player": "Achraf Hakimi",
+      "team": "Paris Saint-Germain",
+      "assists": 3
     },
     {
-      "assists": 3,
-      "player": "Adrien Thomasson",
       "rank": 9,
-      "team": "Stade Rennais"
+      "player": "Adrien Thomasson",
+      "team": "Stade Rennais",
+      "assists": 3
     },
     {
-      "assists": 3,
-      "player": "Aleksandr Golovin",
       "rank": 10,
-      "team": "AS Monaco"
+      "player": "Aleksandr Golovin",
+      "team": "AS Monaco",
+      "assists": 3
     }
   ],
-  "notes": "Snapshot Sat 2026-12-12 04:00 ET: Matchday 14 opener Fri Dec 11 AJ Auxerre 1-1 Toulouse FC COMPLETED and included (Ismail Diallo 49' for Toulouse, assist Dönnum; Christ Tapé own goal 79' for Auxerre) — Toulouse move to 11th (14 played, 18 pts), Auxerre stay 15th (14, 13 pts); all other 16 teams still on 13 played. Remaining Matchday 14 fixtures Dec 12-13 (incl. PSG v Paris FC Sat Dec 12) are AFTER snapshot, upcoming only, nothing in progress. Cross-checked Global Sports Archive and lodiscore agree on all 18 rows P/W/D/L/GF/GA/GD/Pts after Dec 11; xGstats data updated Dec 11 23:30 UTC. Marseille 2nd ahead of Paris FC on goals scored (both 24 pts, GD +10; GF 27 vs 21) — GSA sorts points-then-GD only and lists Paris FC 2nd (ordering disagreement flagged, as prior editions). Scorers unchanged (Diallo first Ligue 1 goal, OG): Lepaul 11; Gouiri/Wahi/Sinayoko 9; Archer 7; Sima/Dia/Tengstedt/Torres/Mafouta 6. Assists unchanged in top 10: Thauvin 8 per xGstats, Cásseres 6, Sinayoko 5. CONFLICT persists: soccernews/Sportradar/Vavel list Thauvin on 9 assists — following xGstats 8 as in prior editions. Matchday 14 Dec 11-13 is last round before winter break.",
+  "notes": "Snapshot Sun 2026-12-13 04:00 ET: Matchday 14 Fri Dec 11 Auxerre 1-1 Toulouse and all five Sat Dec 12 matches INCLUDED — PSG 2-0 Paris FC (Vitinha pen 10', Ndjantou 42', Torres assist), Nice 1-2 Lens (Sotoca 13' Thauvin assist, Baidoo 53'; Clauss 64'), Angers 1-0 Strasbourg (El Ouazzani 45+1'), Brest 0-1 Troyes (Diawara pen 90+10'), Le Havre 2-0 Le Mans (Maja 18', Bouneb 70'). Sun Dec 13 fixtures (Lorient-Lille, Rennes-Monaco, Lyon-Marseille) NOT included, nothing in progress at snapshot. Table cross-checked: xGstats (data updated 12 Dec 23:30 UTC) and Wikipedia table template (source: Ligue 1, updated to matches played 12 Dec) agree on all 18 rows P/W/D/L/GF/GA/GD/Pts; ligue1.com itself not directly readable in search crawl, official-sourced template used instead. PSG 35 pts, 11 clear of Marseille (13 played) and Paris FC. Scorers: Lepaul 11; Gouiri/Wahi/Sinayoko 9; Archer 7; six-goal tie Sima/El Ouazzani (new, scored Dec 12)/Dia/Tengstedt/Torres in top 10 per xGstats ordering, with Maja/Mafouta/Ajorque also on 6 just outside — ordering within the 6-goal tie is provider-defined. Assists: Thauvin 9 per xGstats/Sportradar/soccernews (his Dec 12 assist for Sotoca moved him from xGstats' prior 8 to 9, aligning with soccernews); FLAG: some providers (Footyntel/Koppa) list Thauvin on 10 — following xGstats/Sportradar 9. Matchday 14 concludes Sun Dec 13, then winter break until Matchday 15 Jan 2-3, 2027.",
   "news": [
     {
       "date": "2026-12-12",
-      "headline": "Ligue 1 : AJ Auxerre et Toulouse FC se quittent sur un nul (1-1)",
-      "source": "Football Club de Marseille",
-      "url": "https://www.footballclubdemarseille.fr/om-actualites/ligue-1-aj-auxerre-et-toulouse-fc-se-quittent-sur-un-nul-1-1.html"
+      "headline": "PSG cruise to derby win over Paris FC to extend Ligue 1 lead",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/sports/soccer/psg-cruise-derby-win-over-paris-fc-extend-ligue-1-lead-2026-12-12/"
     },
     {
-      "date": "2026-12-11",
-      "headline": "Toulouse domine mais ne gagne pas face à un Auxerre miraculé",
+      "date": "2026-12-12",
+      "headline": "Sotoca and Baidoo lead Lens to victory over Nice to get back to winning ways",
       "source": "Soccerway",
-      "url": "https://fr.soccerway.com/actualites/toulouse-domine-mais-ne-gagne-pas-face-a-un-auxerre-miracule/xQafEzHk/"
+      "url": "https://www.soccerway.com/news/nice-lens-ligue-1-report-december-12-2026/vLnxmNLq/"
     },
     {
-      "date": "2026-12-11",
-      "headline": "Lyon host Marseille with eight players out and no away fans at the Olympico",
-      "source": "Football Live Score",
-      "url": "https://football-live-score.com/en/article/lyon-host-marseille-with-eight-players-out-and-no-away-fans-at-the-olympico"
+      "date": "2026-12-12",
+      "headline": "Ligue 1 Saturday Roundup: PSG Win Paris Derby as Lens Triumph and Troyes Snatch Dramatic Late Victory",
+      "source": "MatchHeadlines",
+      "url": "https://www.matchheadlines.com/2026/12/ligue-1-saturday-roundup-psg-win-paris.html"
     },
     {
-      "date": "2026-12-11",
-      "headline": "Ligue 1 matchday 14 preview: PSG v Paris FC, Lyon v Marseille, Rennes v Monaco",
-      "source": "ScoreTable",
-      "url": "https://www.scoretable.live/blog/ligue-1-matchday-14-preview"
+      "date": "2026-12-12",
+      "headline": "The Rouge et Bleu win the derby!",
+      "source": "Paris Saint-Germain (psg.fr)",
+      "url": "https://www.psg.fr/en/content/the-rouge-et-bleu-win-the-derby-match-report-paris-saint-germain-paris-fc-ligue-1-20262027"
     },
     {
-      "date": "2026-12-10",
-      "headline": "Derby day at Parc des Princes: PSG host Paris FC for city bragging rights",
-      "source": "OneFootball",
-      "url": "https://onefootball.com.br/en/news/derby-day-at-parc-des-princes-psg-host-paris-fc-for-city-bragging-rights-43937166"
+      "date": "2026-12-12",
+      "headline": "Sunday's Ligue 1 predictions including Lyon vs. Marseille, Rennes vs. Monaco",
+      "source": "Sports Mole",
+      "url": "https://www.sportsmole.co.uk/football/lyon/ligue-1-predictions/feature/will-lyon-leapfrog-marseille-sundays-ligue-1-predictions_611095.html"
     }
   ],
-  "fixtures_note": "Remaining Matchday 14 fixtures (8, Dec 12-13) — last round before winter break; Fri Dec 11 Auxerre 1-1 Toulouse already played and reflected in standings, not listed. Kick-offs ET converted from CET (17:15/20:45/15:00 CET = 11:15/14:45/09:00 ET), confirmed by Global Sports Archive listing. Headliners: Paris derby PSG-Paris FC Sat Dec 12, Lyon-Marseille Sun Dec 13 at Groupama Stadium.",
+  "fixtures_note": "Next 10 fixtures in date order: remaining Matchday 14 Sun Dec 13 (3, last round before winter break; headliner Lyon-Marseille), then Matchday 15 after the break Sat Jan 2 (5) and Sun Jan 3, 2027 (first 2 of 4; Paris FC-Le Havre also Jan 3 11:15 ET and Lens-PSG Jan 3 14:45 ET fall beyond the 10-fixture cut). Kick-offs ET converted from CET (CET = ET + 6h): Dec 13 15:00/17:15/20:45 CET = 09:00/11:15/14:45 ET; Jan 2 17:00/21:00 CET = 11:00/15:00 ET; Jan 3 15:00/17:15 CET = 09:00/11:15 ET, cross-checked against Vavel ET listing.",
   "fixtures": [
     {
-      "away": "Paris FC",
-      "date": "2026-12-12",
-      "home": "Paris Saint-Germain",
-      "time_et": "11:15",
-      "venue": "Parc des Princes"
-    },
-    {
-      "away": "RC Lens",
-      "date": "2026-12-12",
-      "home": "OGC Nice",
-      "time_et": "14:45",
-      "venue": "Allianz Riviera"
-    },
-    {
-      "away": "Le Mans FC",
-      "date": "2026-12-12",
-      "home": "Le Havre AC",
-      "time_et": "14:45",
-      "venue": "Stade Océane"
-    },
-    {
-      "away": "ESTAC Troyes",
-      "date": "2026-12-12",
-      "home": "Stade Brest 29",
-      "time_et": "14:45",
-      "venue": "Stade Francis-Le Blé"
-    },
-    {
-      "away": "RC Strasbourg",
-      "date": "2026-12-12",
-      "home": "Angers SCO",
-      "time_et": "14:45",
-      "venue": "Stade Raymond Kopa"
-    },
-    {
-      "away": "Lille OSC",
       "date": "2026-12-13",
-      "home": "FC Lorient",
       "time_et": "09:00",
+      "home": "FC Lorient",
+      "away": "Lille OSC",
       "venue": "Stade du Moustoir"
     },
     {
-      "away": "AS Monaco",
       "date": "2026-12-13",
-      "home": "Stade Rennais",
       "time_et": "11:15",
+      "home": "Stade Rennais",
+      "away": "AS Monaco",
       "venue": "Roazhon Park"
     },
     {
-      "away": "Olympique Marseille",
       "date": "2026-12-13",
-      "home": "Olympique Lyonnais",
       "time_et": "14:45",
+      "home": "Olympique Lyonnais",
+      "away": "Olympique Marseille",
       "venue": "Groupama Stadium"
+    },
+    {
+      "date": "2027-01-02",
+      "time_et": "11:00",
+      "home": "Stade Brest 29",
+      "away": "Olympique Marseille",
+      "venue": "Stade Francis-Le Blé"
+    },
+    {
+      "date": "2027-01-02",
+      "time_et": "15:00",
+      "home": "AS Monaco",
+      "away": "OGC Nice",
+      "venue": "Stade Louis II"
+    },
+    {
+      "date": "2027-01-02",
+      "time_et": "15:00",
+      "home": "ESTAC Troyes",
+      "away": "Stade Rennais",
+      "venue": "Stade de l'Aube"
+    },
+    {
+      "date": "2027-01-02",
+      "time_et": "15:00",
+      "home": "FC Lorient",
+      "away": "AJ Auxerre",
+      "venue": "Stade du Moustoir"
+    },
+    {
+      "date": "2027-01-02",
+      "time_et": "15:00",
+      "home": "Toulouse FC",
+      "away": "Angers SCO",
+      "venue": "Stadium de Toulouse"
+    },
+    {
+      "date": "2027-01-03",
+      "time_et": "09:00",
+      "home": "Le Mans FC",
+      "away": "Olympique Lyonnais",
+      "venue": "MMArena"
+    },
+    {
+      "date": "2027-01-03",
+      "time_et": "11:15",
+      "home": "Lille OSC",
+      "away": "RC Strasbourg",
+      "venue": "Stade Pierre Mauroy"
     }
   ],
   "highlights": [
     {
+      "match": "Paris Saint-Germain 2–0 Paris FC",
+      "title": "Paris Saint-Germain vs Paris FC | HIGHLIGHTS | Ligue 1 | 12/12/2026 | beIN SPORTS USA",
+      "source": "beIN SPORTS USA (YouTube)",
+      "url": "https://www.youtube.com/watch?v=rGB9-EadeCE"
+    },
+    {
+      "match": "Paris Saint-Germain 2–0 Paris FC",
+      "title": "Paris Saint-Germain vs Paris FC | EXTENDED HIGHLIGHTS | Ligue 1 | 12/12/2026 | beIN SPORTS USA",
+      "source": "beIN SPORTS USA (YouTube)",
+      "url": "https://www.youtube.com/watch?v=4PriN7AocXk"
+    },
+    {
+      "match": "Stade Brest 29 0–1 ESTAC Troyes",
+      "title": "Brest vs Troyes | HIGHLIGHTS Ligue 1 | 12/12/2026 | beIN SPORTS USA",
+      "source": "beIN SPORTS USA (YouTube)",
+      "url": "https://www.youtube.com/watch?v=woI_IhzDW74"
+    },
+    {
+      "match": "Le Havre AC 2–0 Le Mans FC",
+      "title": "Le Havre vs Le Mans | HIGHLIGHTS Ligue 1 | 12/12/2026 | beIN SPORTS USA",
+      "source": "beIN SPORTS USA (YouTube)",
+      "url": "https://www.youtube.com/watch?v=AqadRB8YWlA"
+    },
+    {
       "match": "AJ Auxerre 1–1 Toulouse FC",
-      "source": "beIN SPORTS USA (YouTube)",
       "title": "Auxerre vs Toulouse | HIGHLIGHTS | Ligue 1 | 12/11/2026 | beIN SPORTS USA",
+      "source": "beIN SPORTS USA (YouTube)",
       "url": "https://www.youtube.com/watch?v=epzuxXjuND4"
-    },
-    {
-      "match": "All Matchday 13 goals",
-      "source": "beIN SPORTS USA (YouTube)",
-      "title": "Marseille's Miracle, Braces & More! | Best Goals – Matchday 13 | Ligue 1 2026/27 | beIN SPORTS USA",
-      "url": "https://www.youtube.com/watch?v=4MsRgzo35x0"
-    },
-    {
-      "match": "All Matchday 13 goals",
-      "source": "Ligue 1 McDonald's (YouTube)",
-      "title": "TOUS LES BUTS de la 13ème journée | Ligue 1 McDonald's 26/27",
-      "url": "https://www.youtube.com/watch?v=fxjMO_CQFa0"
-    },
-    {
-      "match": "Olympique Marseille 1–0 OGC Nice",
-      "source": "Ligue 1 McDonald's (YouTube)",
-      "title": "OLYMPIQUE DE MARSEILLE - OGC NICE (1-0) | Week 13 - Ligue 1 McDonald's 26/27",
-      "url": "https://www.youtube.com/watch?v=68efhxlDkGY"
-    },
-    {
-      "match": "Olympique Marseille 1–0 OGC Nice",
-      "source": "beIN SPORTS USA (YouTube)",
-      "title": "Marseille’s Last-Gasp, Disputed Derby Winner Sparks Nice’s Fury in Ligue 1 | beIN SPORTS USA",
-      "url": "https://www.youtube.com/watch?v=Pf9FwFoDAyg"
     }
   ],
-  "sections_note": "Highlights: 5 verified from registry channels (beIN SPORTS USA, Ligue 1 McDonald's YouTube) — Dec 11 Matchday 14 opener plus Matchday 13 compilations. News: 5 dated Dec 10-12. Fixture times ET from CET as in fixtures_note."
+  "sections_note": "Highlights: 5 verified from registry channel beIN SPORTS USA (YouTube) — four Sat Dec 12 Matchday 14 videos (PSG-Paris FC highlights + extended, Brest-Troyes, Le Havre-Le Mans) plus Fri Dec 11 Auxerre-Toulouse; no verified registry-channel video found in search for Nice-Lens or Angers-Strasbourg, so not padded. News: 5 dated Dec 12. Fixtures: next 10 (see fixtures_note for the Jan 3 cut)."
 }

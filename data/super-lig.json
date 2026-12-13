@@ -1,280 +1,32 @@
 {
-  "as_of": "2026-12-12",
-  "assists": [
-    {
-      "assists": 6,
-      "player": "Ivan Brnić",
-      "rank": 1,
-      "team": "İstanbul Başakşehir"
-    },
-    {
-      "assists": 6,
-      "player": "Ernest Muçi",
-      "rank": 2,
-      "team": "Trabzonspor"
-    },
-    {
-      "assists": 6,
-      "player": "Gabriel Sara",
-      "rank": 3,
-      "team": "Galatasaray"
-    },
-    {
-      "assists": 6,
-      "player": "Oğuz Aydın",
-      "rank": 4,
-      "team": "Fenerbahçe"
-    },
-    {
-      "assists": 5,
-      "player": "Kerem Aktürkoğlu",
-      "rank": 5,
-      "team": "Fenerbahçe"
-    },
-    {
-      "assists": 5,
-      "player": "Leandro Trossard",
-      "rank": 6,
-      "team": "Beşiktaş"
-    },
-    {
-      "assists": 4,
-      "player": "İrfan Kahveci",
-      "rank": 7,
-      "team": "Fenerbahçe"
-    },
-    {
-      "assists": 4,
-      "player": "Mason Greenwood",
-      "rank": 8,
-      "team": "Fenerbahçe"
-    },
-    {
-      "assists": 4,
-      "player": "Gift Orban",
-      "rank": 9,
-      "team": "Amed SK"
-    },
-    {
-      "assists": 4,
-      "player": "Alexandros Kyziridis",
-      "rank": 10,
-      "team": "Çorum FK"
-    }
-  ],
-  "fixtures": [
-    {
-      "away": "Kasımpaşa",
-      "date": "2026-12-12",
-      "home": "Erzurumspor FK",
-      "time_et": "05:30",
-      "venue": "Kazım Karabekir Stadium"
-    },
-    {
-      "away": "Samsunspor",
-      "date": "2026-12-12",
-      "home": "Alanyaspor",
-      "time_et": "08:00",
-      "venue": "Alanya Oba Stadium"
-    },
-    {
-      "away": "Galatasaray",
-      "date": "2026-12-12",
-      "home": "Eyüpspor",
-      "time_et": "11:00",
-      "venue": "Recep Tayyip Erdoğan Stadium"
-    },
-    {
-      "away": "Gençlerbirliği",
-      "date": "2026-12-13",
-      "home": "Kocaelispor",
-      "time_et": "05:30",
-      "venue": "Turka Araç Muayene Kocaeli Stadyumu"
-    },
-    {
-      "away": "Konyaspor",
-      "date": "2026-12-13",
-      "home": "Göztepe",
-      "time_et": "08:00",
-      "venue": "Gürsel Aksel Stadium"
-    },
-    {
-      "away": "İstanbul Başakşehir",
-      "date": "2026-12-13",
-      "home": "Çaykur Rizespor",
-      "time_et": "08:00",
-      "venue": "Çaykur Didi Stadium"
-    },
-    {
-      "away": "Trabzonspor",
-      "date": "2026-12-13",
-      "home": "Fenerbahçe",
-      "time_et": "11:00",
-      "venue": "Chobani Stadı (Şükrü Saracoğlu)"
-    },
-    {
-      "away": "Beşiktaş",
-      "date": "2026-12-14",
-      "home": "Gaziantep FK",
-      "time_et": "12:00",
-      "venue": "Gaziantep Stadium"
-    }
-  ],
-  "fixtures_note": "Remaining Matchweek 15 fixtures (Dec 12-14, eight matches) after the Fri Dec 11 opener Çorum FK 0-4 Amed SK, which is included in the standings. Kickoffs converted from TRT (ET = TRT - 8h in winter), re-verified against Global Sports Archive and the TFF programme reporting. Eyüpspor–Galatasaray (Sat Dec 12) is at Recep Tayyip Erdoğan Stadium, 19:00 TRT / 11:00 ET; Fenerbahçe–Trabzonspor Sun Dec 13 19:00 TRT / 11:00 ET.",
-  "highlights": [
-    {
-      "match": "Çorum FK 0–4 Amed SK",
-      "source": "beIN SPORTS USA (YouTube)",
-      "title": "Çorum vs Amedspor | HIGHLIGHTS | Turkish Süper Lig | 12/11/2026 | beIN SPORTS USA",
-      "url": "https://www.youtube.com/watch?v=JodSRhr2QMo"
-    },
-    {
-      "match": "Matchweek 14 — Best Goals",
-      "source": "beIN SPORTS USA (YouTube)",
-      "title": "Mohamed Salah and Fabio Miretti Impress | Best Goals – Week 14 | Süper Lig 2026/27",
-      "url": "https://www.youtube.com/watch?v=2i51LtWQT3o"
-    },
-    {
-      "match": "Kasımpaşa 1–1 Göztepe",
-      "source": "beIN SPORTS Türkiye (YouTube)",
-      "title": "Kasımpaşa - Göztepe - Highlights/Özet | Trendyol Süper Lig - 2026/27",
-      "url": "https://www.youtube.com/watch?v=nNI6V7pZblY"
-    },
-    {
-      "match": "Trabzonspor 3–0 Çorum FK",
-      "source": "beIN SPORTS Türkiye (YouTube)",
-      "title": "Trabzonspor - Çorum FK - Highlights/Özet | Trendyol Süper Lig - 2026/27",
-      "url": "https://www.youtube.com/watch?v=C0N1om-V5pI"
-    },
-    {
-      "match": "Beşiktaş 6–2 Samsunspor",
-      "source": "beIN SPORTS Türkiye (YouTube)",
-      "title": "Beşiktaş - Samsunspor - Highlights/Özet | Trendyol Süper Lig - 2026/27",
-      "url": "https://www.youtube.com/watch?v=njXjJp68iqY"
-    }
-  ],
   "league": "Süper Lig",
-  "news": [
-    {
-      "date": "2026-12-11",
-      "headline": "Amedspor deplasmanda farklı kazandı. Süper Lig'de gol kralı değişti",
-      "source": "Nefes",
-      "url": "https://www.nefes.com.tr/amedspor-deplasmanda-farkli-kazandi-super-ligde-gol-krali-degisti-170452"
-    },
-    {
-      "date": "2026-12-11",
-      "headline": "Turkey: Gift Orban overtakes Dusan Vlahovic at the top of the scoring charts",
-      "source": "Yardbarker",
-      "url": "https://www.yardbarker.com/soccer/articles/turkey_gift_orban_overtakes_dusan_vlahovic_at_the_top_of_the_scoring_charts/s1_17790_44699019"
-    },
-    {
-      "date": "2026-12-11",
-      "headline": "Süper Lig'de Gift Orban fırtınası! Durdurulamıyor....",
-      "source": "Fanatik",
-      "url": "https://www.fanatik.com.tr/amed-sportif/galeri-super-ligde-gift-orban-firtinasi-durdurulamiyor-2647847"
-    },
-    {
-      "date": "2026-12-11",
-      "headline": "Reis takes a perfect Süper Lig record into Trabzonspor's trip to Fenerbahçe",
-      "source": "Goalystats",
-      "url": "https://goalystats.com/news/story/442662"
-    },
-    {
-      "date": "2026-12-11",
-      "headline": "Süper Lig Matchday 15 Previews: Fenerbahçe Host Trabzonspor in Blockbuster Showdown as Galatasaray Face Eyüpspor",
-      "source": "Turkish Football",
-      "url": "https://turkish-football.com/super-lig-matchday-15-previews-fenerbahce-host-trabzonspor-in-blockbuster-showdown-as-galatasaray-face-eyupspor/"
-    }
-  ],
-  "notes": "Snapshot as of 04:00 ET Sat Dec 12, 2026, including the completed Matchweek 15 opener Fri Dec 11: Çorum FK 0-4 Amed SK (Çağlar Söyüncü own goal 18', Gift Orban 39' and 51', both assisted by Yira Sor, Samuel Ballet 63'; Jesús Ramírez sent off 45+3'). Amed SK move to 3rd on 30 points from 15 played, ahead of Beşiktaş (29 from 14); Çorum FK stay 11th on 16 from 15. All other clubs have played 14; Dec 12-14 fixtures are upcoming and excluded. Totals: 127 matches, 387 goals. Standings/scorers/assists verified against Global Sports Archive (crawled Dec 12) and cross-checked with OddsCalendar/Sahametrix (updated Dec 11 evening) — all rows agree. Ordering disagreement persists: GSA lists İstanbul Başakşehir 5th ahead of Fenerbahçe 6th despite Fenerbahçe's superior goal difference (+22 vs +8) among the four 24-point clubs; this file follows the goal-difference order (Fenerbahçe, İstanbul Başakşehir, Kasımpaşa, Kocaelispor) also used by OddsCalendar. Orban's brace takes him to 14 goals, overtaking Dušan Vlahović (13) as top scorer. Assists unchanged (four players on 6; Yira Sor's two assists do not enter the top 10). Provider disagreements carried from Dec 11 (assists provider-defined; GSA followed): SoccerNews omits Ivan Brnić and Kerem Aktürkoğlu from its assist top 10 and credits Mason Greenwood with 5 assists vs GSA's 4. No points deductions mentioned by sources consulted. TFF site search returned no directly readable table page; GSA plus cross-checks used.",
-  "scorers": [
-    {
-      "goals": 14,
-      "player": "Gift Orban",
-      "rank": 1,
-      "team": "Amed SK"
-    },
-    {
-      "goals": 13,
-      "player": "Dušan Vlahović",
-      "rank": 2,
-      "team": "Beşiktaş"
-    },
-    {
-      "goals": 10,
-      "player": "Mohamed Salah",
-      "rank": 3,
-      "team": "Trabzonspor"
-    },
-    {
-      "goals": 9,
-      "player": "Adrian Benedyczak",
-      "rank": 4,
-      "team": "Kasımpaşa"
-    },
-    {
-      "goals": 9,
-      "player": "Eldor Shomurodov",
-      "rank": 5,
-      "team": "İstanbul Başakşehir"
-    },
-    {
-      "goals": 9,
-      "player": "Victor Osimhen",
-      "rank": 6,
-      "team": "Galatasaray"
-    },
-    {
-      "goals": 9,
-      "player": "Mason Greenwood",
-      "rank": 7,
-      "team": "Fenerbahçe"
-    },
-    {
-      "goals": 7,
-      "player": "Vedat Muriqi",
-      "rank": 8,
-      "team": "Fenerbahçe"
-    },
-    {
-      "goals": 7,
-      "player": "Jesús Ramírez",
-      "rank": 9,
-      "team": "Çorum FK"
-    },
-    {
-      "goals": 7,
-      "player": "Juan Santos",
-      "rank": 10,
-      "team": "Göztepe"
-    }
-  ],
-  "season": "2026-27",
-  "sections_note": "News: five items dated Dec 11 (Amed's 4-0 win / Orban top scorer x3, Reis/Trabzonspor preview, Matchweek 15 previews). Fixtures: remaining eight Matchweek 15 matches Dec 12-14, TRT kickoffs converted to ET (TRT = ET + 8h). Highlights: new verified beIN SPORTS USA Çorum–Amed highlights prepended, followed by Best Goals Week 14 and the three latest verified beIN SPORTS Türkiye per-match uploads; no unverified links.",
   "slug": "super-lig",
+  "season": "2026-27",
+  "as_of": "2026-12-13",
   "sources": [
     "https://globalsportsarchive.com/en/soccer/competition/trendyol-super-lig-2026-2027/80283",
-    "https://www.oddscalendar.com/football/turkiye/super-lig/standings",
-    "https://www.sahametrix.com/rehber/super-lig",
-    "https://www.nefes.com.tr/amedspor-deplasmanda-farkli-kazandi-super-ligde-gol-krali-degisti-170452",
-    "https://www.yardbarker.com/soccer/articles/turkey_gift_orban_overtakes_dusan_vlahovic_at_the_top_of_the_scoring_charts/s1_17790_44699019",
-    "https://www.fanatik.com.tr/amed-sportif/galeri-super-ligde-gift-orban-firtinasi-durdurulamiyor-2647847",
-    "https://goalystats.com/news/story/442662",
+    "https://texttv.nu/341/fotboll-turkiska-ligan-37532664",
+    "https://www.fotomac.com.tr/galatasaray/2026/12/12/galatasaraydan-eyupspora-karsi-deplasmanda-rahat-galibiyet/amp",
+    "https://www.galatasaray.org/haber/futbol/eyupspor-0-4-galatasaray/61620",
+    "https://www.usmuslims.com/leaders-galatasaray-cruise-past-eyupspor-4-0-in-turkish-super-lig-386903h.htm",
+    "https://minutaprima.com/en/news/2026-12-12-site-spor-3-super-lig-15-hafta-samsunspor-alanyasporu-kasimpasa-erzurumsporu-depla",
     "https://turkish-football.com/super-lig-matchday-15-previews-fenerbahce-host-trabzonspor-in-blockbuster-showdown-as-galatasaray-face-eyupspor/",
-    "https://www.youtube.com/watch?v=JodSRhr2QMo"
+    "https://www.thestatsapi.com/football/league/super-lig/fixtures",
+    "https://www.youtube.com/watch?v=m1rC-xk4g_o",
+    "https://www.youtube.com/watch?v=Ac9mTPWfWws"
   ],
   "standings": [
     {
       "drawn": 2,
       "ga": 19,
-      "gd": 14,
-      "gf": 33,
+      "gd": 18,
+      "gf": 37,
       "lost": 1,
-      "played": 14,
-      "points": 35,
+      "played": 15,
+      "points": 38,
       "pos": 1,
       "team": "Galatasaray",
-      "won": 11
+      "won": 12
     },
     {
       "drawn": 1,
@@ -313,6 +65,18 @@
       "won": 9
     },
     {
+      "drawn": 6,
+      "ga": 16,
+      "gd": 7,
+      "gf": 23,
+      "lost": 2,
+      "played": 15,
+      "points": 27,
+      "pos": 5,
+      "team": "Kasımpaşa",
+      "won": 7
+    },
+    {
       "drawn": 3,
       "ga": 14,
       "gd": 22,
@@ -320,7 +84,7 @@
       "lost": 4,
       "played": 14,
       "points": 24,
-      "pos": 5,
+      "pos": 6,
       "team": "Fenerbahçe",
       "won": 7
     },
@@ -332,21 +96,9 @@
       "lost": 4,
       "played": 14,
       "points": 24,
-      "pos": 6,
+      "pos": 7,
       "team": "İstanbul Başakşehir",
       "won": 7
-    },
-    {
-      "drawn": 6,
-      "ga": 16,
-      "gd": 6,
-      "gf": 22,
-      "lost": 2,
-      "played": 14,
-      "points": 24,
-      "pos": 7,
-      "team": "Kasımpaşa",
-      "won": 6
     },
     {
       "drawn": 3,
@@ -410,11 +162,11 @@
     },
     {
       "drawn": 3,
-      "ga": 23,
-      "gd": -11,
+      "ga": 24,
+      "gd": -12,
       "gf": 12,
-      "lost": 7,
-      "played": 14,
+      "lost": 8,
+      "played": 15,
       "points": 15,
       "pos": 13,
       "team": "Erzurumspor FK",
@@ -434,11 +186,11 @@
     },
     {
       "drawn": 4,
-      "ga": 23,
-      "gd": -11,
-      "gf": 12,
-      "lost": 7,
-      "played": 14,
+      "ga": 25,
+      "gd": -12,
+      "gf": 13,
+      "lost": 8,
+      "played": 15,
       "points": 13,
       "pos": 15,
       "team": "Alanyaspor",
@@ -446,15 +198,15 @@
     },
     {
       "drawn": 1,
-      "ga": 35,
-      "gd": -18,
-      "gf": 17,
+      "ga": 36,
+      "gd": -17,
+      "gf": 19,
       "lost": 10,
-      "played": 14,
-      "points": 10,
+      "played": 15,
+      "points": 13,
       "pos": 16,
       "team": "Samsunspor",
-      "won": 3
+      "won": 4
     },
     {
       "drawn": 2,
@@ -470,15 +222,278 @@
     },
     {
       "drawn": 1,
-      "ga": 36,
-      "gd": -32,
+      "ga": 40,
+      "gd": -36,
       "gf": 4,
-      "lost": 12,
-      "played": 14,
+      "lost": 13,
+      "played": 15,
       "points": 4,
       "pos": 18,
       "team": "Eyüpspor",
       "won": 1
     }
-  ]
+  ],
+  "scorers": [
+    {
+      "goals": 14,
+      "player": "Gift Orban",
+      "rank": 1,
+      "team": "Amed SK"
+    },
+    {
+      "goals": 13,
+      "player": "Dušan Vlahović",
+      "rank": 2,
+      "team": "Beşiktaş"
+    },
+    {
+      "goals": 10,
+      "player": "Mohamed Salah",
+      "rank": 3,
+      "team": "Trabzonspor"
+    },
+    {
+      "goals": 9,
+      "player": "Adrian Benedyczak",
+      "rank": 4,
+      "team": "Kasımpaşa"
+    },
+    {
+      "goals": 9,
+      "player": "Eldor Shomurodov",
+      "rank": 5,
+      "team": "İstanbul Başakşehir"
+    },
+    {
+      "goals": 9,
+      "player": "Victor Osimhen",
+      "rank": 6,
+      "team": "Galatasaray"
+    },
+    {
+      "goals": 9,
+      "player": "Mason Greenwood",
+      "rank": 7,
+      "team": "Fenerbahçe"
+    },
+    {
+      "goals": 7,
+      "player": "Vedat Muriqi",
+      "rank": 8,
+      "team": "Fenerbahçe"
+    },
+    {
+      "goals": 7,
+      "player": "Jesús Ramírez",
+      "rank": 9,
+      "team": "Çorum FK"
+    },
+    {
+      "goals": 7,
+      "player": "Juan Santos",
+      "rank": 10,
+      "team": "Göztepe"
+    }
+  ],
+  "assists": [
+    {
+      "rank": 1,
+      "player": "Gabriel Sara",
+      "team": "Galatasaray",
+      "assists": 7
+    },
+    {
+      "rank": 2,
+      "player": "Ernest Muçi",
+      "team": "Trabzonspor",
+      "assists": 6
+    },
+    {
+      "rank": 3,
+      "player": "Ivan Brnić",
+      "team": "İstanbul Başakşehir",
+      "assists": 6
+    },
+    {
+      "rank": 4,
+      "player": "Oğuz Aydın",
+      "team": "Fenerbahçe",
+      "assists": 6
+    },
+    {
+      "rank": 5,
+      "player": "Kerem Aktürkoğlu",
+      "team": "Fenerbahçe",
+      "assists": 5
+    },
+    {
+      "rank": 6,
+      "player": "Leandro Trossard",
+      "team": "Beşiktaş",
+      "assists": 5
+    },
+    {
+      "rank": 7,
+      "player": "İrfan Kahveci",
+      "team": "Fenerbahçe",
+      "assists": 4
+    },
+    {
+      "rank": 8,
+      "player": "Mason Greenwood",
+      "team": "Fenerbahçe",
+      "assists": 4
+    },
+    {
+      "rank": 9,
+      "player": "Gift Orban",
+      "team": "Amed SK",
+      "assists": 4
+    },
+    {
+      "rank": 10,
+      "player": "Alexandros Kyziridis",
+      "team": "Çorum FK",
+      "assists": 4
+    }
+  ],
+  "notes": "Snapshot as of 04:00 ET Sun Dec 13, 2026, including Sat Dec 12 Matchweek 15 matches: Erzurumspor FK 0-1 Kasımpaşa (Haris Hajradinović 8'), Alanyaspor 1-2 Samsunspor (Antoine Sekongo 31', Mohamed Bayo 45'; Gaius Makouta 59'), Eyüpspor 0-4 Galatasaray (Aleksey Batrakov 17', Eren Elmalı 32', Gabriel Sara 34', Renato Nhaga 83'), plus Fri Dec 11 Çorum FK 0-4 Amed SK. Sun Dec 13 fixtures (incl. Fenerbahçe–Trabzonspor 11:00 ET) and Mon Dec 14 Gaziantep FK–Beşiktaş are NOT included. Galatasaray lead on 38 from 15, Trabzonspor 34 from 14, Kasımpaşa rise to 5th on 27 from 15. Totals: 130 matches, 395 goals. Standings/scorers/assists verified against Global Sports Archive (crawled Dec 12-13) and cross-checked with SVT Text / Fotomaç / All90 — all rows agree. Ordering disagreement: GSA lists Samsunspor 15th ahead of Alanyaspor 16th (both 13 pts; Samsunspor won the head-to-head Dec 12) while Fotomaç/All90 use goal difference (Alanyaspor −12 ahead of Samsunspor −17); this file keeps the goal-difference order used in prior editions. Scorers unchanged (Gift Orban 14, Dušan Vlahović 13, Mohamed Salah 10). Gabriel Sara's assist for Nhaga takes him to 7 assists, sole leader ahead of Muçi/Brnić/Oğuz Aydın on 6 (GSA; Galatasaray.org also credits Sara with 7, league-best). Provider disagreements carried: SoccerNews stale/omits Ivan Brnić and Kerem Aktürkoğlu from its assist top 10 and has Orban on 12 goals; GSA followed. No points deductions mentioned. TFF site returned no directly readable table page; GSA plus cross-checks used.",
+  "news": [
+    {
+      "date": "2026-12-12",
+      "headline": "Galatasaray’dan Eyüpspor’a karşı deplasmanda rahat galibiyet!",
+      "source": "Fotomaç",
+      "url": "https://www.fotomac.com.tr/galatasaray/2026/12/12/galatasaraydan-eyupspora-karsi-deplasmanda-rahat-galibiyet/amp"
+    },
+    {
+      "date": "2026-12-12",
+      "headline": "Leaders Galatasaray cruise past Eyupspor 4-0 in Turkish Super Lig",
+      "source": "AA via US Muslims",
+      "url": "https://www.usmuslims.com/leaders-galatasaray-cruise-past-eyupspor-4-0-in-turkish-super-lig-386903h.htm"
+    },
+    {
+      "date": "2026-12-12",
+      "headline": "Eyüpspor 0-4 Galatasaray",
+      "source": "Galatasaray.org",
+      "url": "https://www.galatasaray.org/haber/futbol/eyupspor-0-4-galatasaray/61620"
+    },
+    {
+      "date": "2026-12-12",
+      "headline": "Süper Lig Week 15: Samsunspor beat Alanyaspor, Kasımpaşa beat Erzurumspor on the road",
+      "source": "MinutaPrima",
+      "url": "https://minutaprima.com/en/news/2026-12-12-site-spor-3-super-lig-15-hafta-samsunspor-alanyasporu-kasimpasa-erzurumsporu-depla"
+    },
+    {
+      "date": "2026-12-11",
+      "headline": "Süper Lig Matchday 15 Previews: Fenerbahçe Host Trabzonspor in Blockbuster Showdown as Galatasaray Face Eyüpspor",
+      "source": "Turkish Football",
+      "url": "https://turkish-football.com/super-lig-matchday-15-previews-fenerbahce-host-trabzonspor-in-blockbuster-showdown-as-galatasaray-face-eyupspor/"
+    }
+  ],
+  "fixtures_note": "Next 10 fixtures: remaining five Matchweek 15 matches (Sun Dec 13–Mon Dec 14, incl. Fenerbahçe–Trabzonspor Sun 19:00 TRT / 11:00 ET) plus the first five Matchweek 16 matches (Dec 18–19). Kickoffs converted from TRT (ET = TRT − 8h in winter), cross-checked against Global Sports Archive / fixture listings (UTC times converted to ET).",
+  "fixtures": [
+    {
+      "date": "2026-12-13",
+      "time_et": "05:30",
+      "home": "Kocaelispor",
+      "away": "Gençlerbirliği",
+      "venue": "Turka Araç Muayene Kocaeli Stadyumu"
+    },
+    {
+      "date": "2026-12-13",
+      "time_et": "08:00",
+      "home": "Göztepe",
+      "away": "Konyaspor",
+      "venue": "Gürsel Aksel Stadium"
+    },
+    {
+      "date": "2026-12-13",
+      "time_et": "08:00",
+      "home": "Çaykur Rizespor",
+      "away": "İstanbul Başakşehir",
+      "venue": "Çaykur Didi Stadium"
+    },
+    {
+      "date": "2026-12-13",
+      "time_et": "11:00",
+      "home": "Fenerbahçe",
+      "away": "Trabzonspor",
+      "venue": "Chobani Stadı (Şükrü Saracoğlu)"
+    },
+    {
+      "date": "2026-12-14",
+      "time_et": "12:00",
+      "home": "Gaziantep FK",
+      "away": "Beşiktaş",
+      "venue": "Gaziantep Stadium"
+    },
+    {
+      "date": "2026-12-18",
+      "time_et": "12:00",
+      "home": "Amed SK",
+      "away": "Göztepe",
+      "venue": null
+    },
+    {
+      "date": "2026-12-18",
+      "time_et": "12:00",
+      "home": "Kasımpaşa",
+      "away": "Fenerbahçe",
+      "venue": null
+    },
+    {
+      "date": "2026-12-19",
+      "time_et": "05:30",
+      "home": "Konyaspor",
+      "away": "Eyüpspor",
+      "venue": null
+    },
+    {
+      "date": "2026-12-19",
+      "time_et": "08:00",
+      "home": "İstanbul Başakşehir",
+      "away": "Erzurumspor FK",
+      "venue": null
+    },
+    {
+      "date": "2026-12-19",
+      "time_et": "11:00",
+      "home": "Galatasaray",
+      "away": "Alanyaspor",
+      "venue": "Rams Park"
+    }
+  ],
+  "highlights": [
+    {
+      "match": "Eyüpspor 0–4 Galatasaray",
+      "title": "Eyüpspor vs Galatasaray | HIGHLIGHTS Turkish Süper Lig | 12/12/2026 | beIN SPORTS USA",
+      "source": "beIN SPORTS USA (YouTube)",
+      "url": "https://www.youtube.com/watch?v=m1rC-xk4g_o"
+    },
+    {
+      "match": "Alanyaspor 1–2 Samsunspor",
+      "title": "Alanyaspor - Samsunspor - Highlights/Özet | Trendyol Süper Lig - 2026/27",
+      "source": "beIN SPORTS Türkiye (YouTube)",
+      "url": "https://www.youtube.com/watch?v=Ac9mTPWfWws"
+    },
+    {
+      "match": "Çorum FK 0–4 Amed SK",
+      "title": "Çorum vs Amedspor | HIGHLIGHTS | Turkish Süper Lig | 12/11/2026 | beIN SPORTS USA",
+      "source": "beIN SPORTS USA (YouTube)",
+      "url": "https://www.youtube.com/watch?v=JodSRhr2QMo"
+    },
+    {
+      "match": "Matchweek 14 — Best Goals",
+      "title": "Mohamed Salah and Fabio Miretti Impress | Best Goals – Week 14 | Süper Lig 2026/27",
+      "source": "beIN SPORTS USA (YouTube)",
+      "url": "https://www.youtube.com/watch?v=2i51LtWQT3o"
+    },
+    {
+      "match": "Kasımpaşa 1–1 Göztepe",
+      "title": "Kasımpaşa - Göztepe - Highlights/Özet | Trendyol Süper Lig - 2026/27",
+      "source": "beIN SPORTS Türkiye (YouTube)",
+      "url": "https://www.youtube.com/watch?v=nNI6V7pZblY"
+    }
+  ],
+  "sections_note": "News: four Dec 12 items (Galatasaray 4-0 at Eyüpspor x3, Samsunspor/Kasımpaşa away wins) plus Dec 11 Matchweek 15 preview. Fixtures: next 10 (remaining Matchweek 15 Dec 13-14 + first Matchweek 16 Dec 18-19), TRT kickoffs converted to ET. Highlights: verified beIN SPORTS USA Eyüpspor–Galatasaray and beIN SPORTS Türkiye Alanyaspor–Samsunspor prepended; no verified direct YouTube link found for Erzurumspor–Kasımpaşa, so prior verified items retained; no unverified links."
 }
