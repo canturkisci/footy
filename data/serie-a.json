@@ -2,63 +2,61 @@
   "league": "Serie A",
   "slug": "serie-a",
   "season": "2026-27",
-  "as_of": "2026-12-13",
+  "as_of": "2026-12-14",
   "sources": [
     "https://globalsportsarchive.com/en/soccer/competition/serie-a-enilive-2026-2027/80361",
     "https://xgstats.com/leagues/serie-a",
-    "https://www.topscorersfootball.com/serie-a",
-    "https://football-italia.net/serie-a-como-2-1-bologna-defenders-end-drought/",
-    "https://football-italia.net/serie-a-lecce-0-1-sassuolo-thorstvedt-drought/",
-    "https://www.reuters.com/sports/soccer/como-close-serie-leaders-with-comeback-win-over-bologna-2026-12-12/",
-    "https://en.legaseriea.it/serie-a/news/udinese-vs-frosinone-opens-matchday-15"
+    "https://football-italia.net/serie-a-liveblog-lazio-roma-napoli-milan/?noamp=mobile",
+    "https://football-italia.net/serie-a-inter-3-3-torino-lautaro-rescues-point/?utm_source=bleacherreport&utm_medium=referral",
+    "https://en.legaseriea.it/serie-a/news/atalanta-vs-genoa-to-keep-climbing-the-table"
   ],
   "standings": [
     {
       "pos": 1,
       "team": "Lazio",
-      "played": 14,
-      "won": 11,
+      "played": 15,
+      "won": 12,
       "drawn": 3,
       "lost": 0,
-      "gf": 32,
-      "ga": 12,
-      "gd": 20,
-      "points": 36
+      "gf": 34,
+      "ga": 13,
+      "gd": 21,
+      "points": 39
     },
     {
       "pos": 2,
-      "team": "Roma",
-      "played": 14,
+      "team": "Inter",
+      "played": 15,
       "won": 10,
-      "drawn": 3,
+      "drawn": 4,
       "lost": 1,
-      "gf": 40,
-      "ga": 12,
-      "gd": 28,
-      "points": 33
+      "gf": 43,
+      "ga": 24,
+      "gd": 19,
+      "points": 34
     },
     {
       "pos": 3,
-      "team": "Inter",
-      "played": 14,
+      "team": "Milan",
+      "played": 15,
       "won": 10,
-      "drawn": 3,
+      "drawn": 4,
       "lost": 1,
-      "gf": 40,
-      "ga": 21,
-      "gd": 19,
-      "points": 33
+      "gf": 31,
+      "ga": 15,
+      "gd": 16,
+      "points": 34
     },
     {
       "pos": 4,
-      "team": "Milan",
-      "played": 14,
+      "team": "Roma",
+      "played": 15,
       "won": 10,
       "drawn": 3,
-      "lost": 1,
-      "gf": 30,
+      "lost": 2,
+      "gf": 41,
       "ga": 14,
-      "gd": 16,
+      "gd": 27,
       "points": 33
     },
     {
@@ -112,14 +110,14 @@
     {
       "pos": 9,
       "team": "Napoli",
-      "played": 14,
+      "played": 15,
       "won": 5,
-      "drawn": 4,
+      "drawn": 5,
       "lost": 5,
-      "gf": 19,
-      "ga": 15,
+      "gf": 20,
+      "ga": 16,
       "gd": 4,
-      "points": 19
+      "points": 20
     },
     {
       "pos": 10,
@@ -160,14 +158,14 @@
     {
       "pos": 13,
       "team": "Torino",
-      "played": 14,
+      "played": 15,
       "won": 4,
-      "drawn": 3,
+      "drawn": 4,
       "lost": 7,
-      "gf": 18,
-      "ga": 22,
+      "gf": 21,
+      "ga": 25,
       "gd": -4,
-      "points": 15
+      "points": 16
     },
     {
       "pos": 14,
@@ -196,13 +194,13 @@
     {
       "pos": 16,
       "team": "Fiorentina",
-      "played": 14,
+      "played": 15,
       "won": 3,
       "drawn": 3,
-      "lost": 8,
+      "lost": 9,
       "gf": 20,
-      "ga": 30,
-      "gd": -10,
+      "ga": 31,
+      "gd": -11,
       "points": 12
     },
     {
@@ -219,6 +217,18 @@
     },
     {
       "pos": 18,
+      "team": "Parma",
+      "played": 15,
+      "won": 3,
+      "drawn": 2,
+      "lost": 10,
+      "gf": 11,
+      "ga": 26,
+      "gd": -15,
+      "points": 11
+    },
+    {
+      "pos": 19,
       "team": "Venezia FC",
       "played": 15,
       "won": 3,
@@ -230,7 +240,7 @@
       "points": 11
     },
     {
-      "pos": 19,
+      "pos": 20,
       "team": "Udinese",
       "played": 15,
       "won": 2,
@@ -240,18 +250,6 @@
       "ga": 33,
       "gd": -17,
       "points": 9
-    },
-    {
-      "pos": 20,
-      "team": "Parma",
-      "played": 14,
-      "won": 2,
-      "drawn": 2,
-      "lost": 10,
-      "gf": 10,
-      "ga": 26,
-      "gd": -16,
-      "points": 8
     }
   ],
   "scorers": [
@@ -259,7 +257,7 @@
       "rank": 1,
       "player": "Donyell Malen",
       "team": "Roma",
-      "goals": 13
+      "goals": 14
     },
     {
       "rank": 2,
@@ -293,21 +291,21 @@
     },
     {
       "rank": 7,
-      "player": "Anastasios Douvikas",
-      "team": "Como 1907",
+      "player": "Tijjani Noslin",
+      "team": "Lazio",
       "goals": 7
     },
     {
       "rank": 8,
-      "player": "Alphadjo Cissè",
-      "team": "Milan",
-      "goals": 6
+      "player": "Lautaro Martínez",
+      "team": "Inter",
+      "goals": 7
     },
     {
       "rank": 9,
-      "player": "Mateo Pellegrino",
-      "team": "Fiorentina",
-      "goals": 6
+      "player": "Anastasios Douvikas",
+      "team": "Como 1907",
+      "goals": 7
     },
     {
       "rank": 10,
@@ -319,14 +317,14 @@
   "assists": [
     {
       "rank": 1,
-      "player": "Mattia Zaccagni",
-      "team": "Lazio",
+      "player": "Nicola Zalewski",
+      "team": "Atalanta",
       "assists": 7
     },
     {
       "rank": 2,
-      "player": "Nicola Zalewski",
-      "team": "Atalanta",
+      "player": "Mattia Zaccagni",
+      "team": "Lazio",
       "assists": 7
     },
     {
@@ -343,104 +341,76 @@
     },
     {
       "rank": 5,
-      "player": "Farès Ghedjemis",
-      "team": "Frosinone",
-      "assists": 5
-    },
-    {
-      "rank": 6,
-      "player": "Andy Diouf",
-      "team": "Inter",
-      "assists": 5
-    },
-    {
-      "rank": 7,
       "player": "Nico Paz",
       "team": "Como 1907",
       "assists": 5
     },
     {
-      "rank": 8,
+      "rank": 6,
       "player": "Wesley",
       "team": "Roma",
       "assists": 5
     },
     {
-      "rank": 9,
+      "rank": 7,
       "player": "Tijjani Noslin",
       "team": "Lazio",
       "assists": 5
     },
     {
+      "rank": 8,
+      "player": "Andy Diouf",
+      "team": "Inter",
+      "assists": 5
+    },
+    {
+      "rank": 9,
+      "player": "Gvidas Gineitis",
+      "team": "Torino",
+      "assists": 5
+    },
+    {
       "rank": 10,
-      "player": "Paulo Dybala",
-      "team": "Roma",
-      "assists": 4
+      "player": "Farès Ghedjemis",
+      "team": "Frosinone",
+      "assists": 5
     }
   ],
-  "notes": "Snapshot as of Sun Dec 13, 2026 04:00 America/New_York. Matchday 15 through Sat Dec 12 IS included: Fri Udinese 2-3 Frosinone; Sat Cagliari 0-0 Venezia, Lecce 0-1 Sassuolo (Thorstvedt 34', assist Sulemana), Como 1907 2-1 Bologna (Ferguson 31' assist Miranda; Ramon 70' assist Nico Paz, Alex Valle 76' assist Douvikas). Sun Dec 13 fixtures incl. Lazio-Roma derby 06:30 ET and Mon Dec 14 fixtures are NOT included. Eight teams have played 15, twelve have played 14. Como move to 32 pts (5th, one behind Roma/Inter/Milan); Sassuolo climb out of relegation zone to 17th on 12, Venezia drop to 18th on 11. Standings/scorers/assists verified row-for-row against Global Sports Archive (registry cross-check, crawled Dec 13) and cross-checked vs xGstats (data updated Dec 12 23:30 UTC) and topscorersfootball (updated Sat Dec 12 22:36 CET): Malen 13, Varela 12; Zaccagni and Zalewski 7 assists. Miranda's assist lifts him to 6, Nico Paz to 5. Official Lega Serie A table page not successfully read; official site confirms MD15/MD16 scheduling. PROVIDER DISAGREEMENTS: Sportradar credits Andy Diouf and Wesley with 6 assists vs 5 followed here (GSA/topscorersfootball/xGstats); SoccerNews lists Zaccagni sole assist leader and does not credit Zalewski at top — not followed. Tied cutoffs: further players on 6 goals and on 4 assists sit outside top 10 shown; ordering among tied players follows GSA.",
+  "notes": "Snapshot as of Mon Dec 14, 2026 04:00 America/New_York. Matchday 15 through Sun Dec 13 IS included: Fri Udinese 2-3 Frosinone; Sat Cagliari 0-0 Venezia, Lecce 0-1 Sassuolo, Como 1907 2-1 Bologna; Sun Lazio 2-1 Roma (Noslin 4' assist Isaksen, Malen 31' assist Cristante, Zaccagni pen 73'), Inter 3-3 Torino (Adams, Barella, Mandragora, Lautaro Martinez x2, Simeone; Gineitis 2 assists), Parma 1-0 Fiorentina (Elphege), Napoli 1-1 Milan (Pulisic 46', McTominay 52'). Mon Dec 14 Atalanta-Genoa and Juventus-Monza are NOT included. Sixteen teams have played 15, four (Juventus, Atalanta, Genoa, Monza) have played 14. Lazio unbeaten on 39, five clear of Inter and Milan (34); Roma drop to 4th on 33; Parma climb off bottom to 18th on 11, Udinese bottom on 9. Standings/scorers/assists verified row-for-row against Global Sports Archive (registry cross-check, crawled Dec 14) and cross-checked vs xGstats (data updated Dec 13 23:30 UTC): identical standings and identical scorer/assist sets and counts; ordering among tied players follows GSA. Malen's derby goal makes 14; Noslin and Lautaro (brace) reach 7 and enter the top 10; Gineitis's two assists lift him to 5 and into the assists top 10. Official Lega Serie A table page not successfully read; official site confirms MD15/MD16 scheduling. PROVIDER DISAGREEMENTS: ordering among tied scorers/assists differs between GSA and xGstats (e.g. Zaccagni/Zalewski order at 7 assists) — counts agree; earlier Sportradar/SoccerNews assist disagreements noted yesterday not re-verified today. Tied cutoffs: further players on 6 goals and on 4 assists sit outside top 10 shown.",
   "news": [
     {
-      "date": "2026-12-12",
-      "headline": "Serie A | Como 2-1 Bologna: Defenders end goal drought for victory",
-      "source": "Football Italia",
-      "url": "https://football-italia.net/serie-a-como-2-1-bologna-defenders-end-drought/"
-    },
-    {
-      "date": "2026-12-12",
-      "headline": "Serie A | Lecce 0-1 Sassuolo: Thorstvedt ends long drought with victory",
-      "source": "Football Italia",
-      "url": "https://football-italia.net/serie-a-lecce-0-1-sassuolo-thorstvedt-drought/"
-    },
-    {
-      "date": "2026-12-12",
-      "headline": "Serie A | Cagliari 0-0 Venezia: Heroic Stankovic saves earn precious point",
+      "date": "2026-12-13",
+      "headline": "Serie A | Lazio 2-1 Roma: Zaccagni penalty wins feisty derby for leaders",
       "source": "Football Italia via LiveScore",
-      "url": "https://www.livescore.com/en/news/football/serie-a/serie-a-cagliari-0-0-venezia-heroic-stankovic-saves-earn-precious-point-football-italia/"
+      "url": "https://www.livescore.com/en/news/football/serie-a/serie-a-lazio-2-1-roma-zaccagni-penalty-wins-feisty-derby-for-leaders-football-italia/"
     },
     {
-      "date": "2026-12-12",
-      "headline": "Como close in on Serie A leaders with comeback win over Bologna",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/sports/soccer/como-close-serie-leaders-with-comeback-win-over-bologna-2026-12-12/"
+      "date": "2026-12-13",
+      "headline": "Serie A | Inter 3-3 Torino: Lautaro Martinez rescues a point despite dreadful defence",
+      "source": "Football Italia",
+      "url": "https://football-italia.net/serie-a-inter-3-3-torino-lautaro-rescues-point/?utm_source=bleacherreport&utm_medium=referral"
     },
     {
-      "date": "2026-12-12",
-      "headline": "Gasperini on derby showdown",
-      "source": "AS Roma",
-      "url": "https://www.asroma.com/en/news/76370/gasperini-on-derby-showdown"
+      "date": "2026-12-13",
+      "headline": "Leaders Lazio pull clear with Roma win as Inter Milan held",
+      "source": "SuperSport",
+      "url": "https://supersport.com/football/news/aeb2068b-7e9d-4131-937d-99663bc5b301/title-race-tilts-leaders-lazio-pull-clear-with-roma-win-as-inter-milan-held"
+    },
+    {
+      "date": "2026-12-13",
+      "headline": "European roundup: Lazio victorious in fiery Rome Derby",
+      "source": "Sportsnet",
+      "url": "https://www.sportsnet.ca/article/european-roundup-lazio-victorious-in-fiery-rome-derby/"
+    },
+    {
+      "date": "2026-12-13",
+      "headline": "Serie A | Parma 1-0 Fiorentina: Ducali win crucial relegation battle",
+      "source": "Football Italia via Over The Bar Football",
+      "url": "https://www.overthebarfootball.com/story/1lnouwiccrg-serie-a-parma-1-0-fiorentina-ducali-win"
     }
   ],
-  "fixtures_note": "Next 10 fixtures: remaining 6 of Matchday 15 (Sun Dec 13-Mon Dec 14) plus first 4 of Matchday 16 (Fri Dec 18-Sat Dec 19). Kick-offs ET, converted from CET (CET = ET + 6h in December). Headline fixture: Derby della Capitale, Lazio vs Roma (1st vs 2nd), Sun Dec 13 06:30 ET — not included in this snapshot's table.",
+  "fixtures_note": "Next 10 fixtures: remaining 2 of Matchday 15 (Mon Dec 14) plus first 8 of Matchday 16 (Fri Dec 18-Sun Dec 20). Kick-offs ET, converted from CET (CET = ET + 6h in December). Headline fixture: Roma vs Juventus, Sat Dec 19 14:45 ET.",
   "fixtures": [
-    {
-      "date": "2026-12-13",
-      "time_et": "06:30",
-      "home": "Lazio",
-      "away": "Roma",
-      "venue": "Stadio Olimpico"
-    },
-    {
-      "date": "2026-12-13",
-      "time_et": "09:00",
-      "home": "Inter",
-      "away": "Torino",
-      "venue": "Stadio Giuseppe Meazza"
-    },
-    {
-      "date": "2026-12-13",
-      "time_et": "12:00",
-      "home": "Parma",
-      "away": "Fiorentina",
-      "venue": "Stadio Ennio Tardini"
-    },
-    {
-      "date": "2026-12-13",
-      "time_et": "14:45",
-      "home": "Napoli",
-      "away": "Milan",
-      "venue": "Stadio Diego Armando Maradona"
-    },
     {
       "date": "2026-12-14",
       "time_et": "12:30",
@@ -482,39 +452,67 @@
       "home": "Milan",
       "away": "Como 1907",
       "venue": "Stadio Giuseppe Meazza"
+    },
+    {
+      "date": "2026-12-19",
+      "time_et": "14:45",
+      "home": "Roma",
+      "away": "Juventus",
+      "venue": "Stadio Olimpico"
+    },
+    {
+      "date": "2026-12-20",
+      "time_et": "06:30",
+      "home": "Fiorentina",
+      "away": "Bologna",
+      "venue": "Stadio Artemio Franchi"
+    },
+    {
+      "date": "2026-12-20",
+      "time_et": "09:00",
+      "home": "Torino",
+      "away": "Cagliari",
+      "venue": "Olimpico Grande Torino"
+    },
+    {
+      "date": "2026-12-20",
+      "time_et": "09:00",
+      "home": "Venezia FC",
+      "away": "Monza",
+      "venue": "Stadio Pier Luigi Penzo"
     }
   ],
   "highlights": [
+    {
+      "match": "Napoli 1-1 Milan",
+      "title": "Pulisic and McTominay Share the Glory | NAPOLI-MILAN | HIGHLIGHTS | Serie A 2026/27",
+      "source": "Serie A (YouTube)",
+      "url": "https://www.youtube.com/watch?v=mXslB7tABoE"
+    },
+    {
+      "match": "Lazio 2-1 Roma",
+      "title": "Zaccagni Derby Hero from the Spot | LAZIO-ROMA | HIGHLIGHTS | Serie A 2026/27",
+      "source": "Serie A (YouTube)",
+      "url": "https://www.youtube.com/watch?v=XDyV5243jlY"
+    },
+    {
+      "match": "Inter 3-3 Torino",
+      "title": "Lautaro to the Rescue Again! | INTER-TORINO | HIGHLIGHTS | Serie A 2026/27",
+      "source": "Serie A (YouTube)",
+      "url": "https://www.youtube.com/embed/JkIGomObti0?si=eHxs4RkuN2ezfS3X"
+    },
+    {
+      "match": "Parma 1-0 Fiorentina",
+      "title": "Elphege Wins It With a Header | PARMA-FIORENTINA | HIGHLIGHTS | Serie A 2026/27",
+      "source": "Serie A (YouTube)",
+      "url": "https://www.youtube.com/watch?v=OdfkeVvxTnM"
+    },
     {
       "match": "Como 1907 2-1 Bologna",
       "title": "Como Defenders Turn It Around | COMO-BOLOGNA | HIGHLIGHTS | Serie A 2026/27",
       "source": "Serie A (YouTube)",
       "url": "https://www.youtube.com/embed/n10tAy9dYR0?si=omQuIX4F55d4DDZy"
-    },
-    {
-      "match": "Lecce 0-1 Sassuolo",
-      "title": "Thorstvedt Ends Three-Month Winless Run | LECCE-SASSUOLO | HIGHLIGHTS | Serie A 2026/27",
-      "source": "Serie A (YouTube)",
-      "url": "https://www.youtube.com/watch?v=B4tcXvn7CPk"
-    },
-    {
-      "match": "Cagliari 0-0 Venezia FC",
-      "title": "Superb Stankovic Performance! | CAGLIARI-VENEZIA | HIGHLIGHTS | Serie A 2026/27",
-      "source": "Serie A (YouTube)",
-      "url": "https://www.youtube.com/watch?v=3-T5MZHQrdg"
-    },
-    {
-      "match": "Udinese 2-3 Frosinone",
-      "title": "Monterisi Nets Stoppage Time Winner | UDINESE-FROSINONE | HIGHLIGHTS | Serie A 2026/27",
-      "source": "Serie A (YouTube)",
-      "url": "https://www.youtube.com/watch?v=U6TPJ3bGJgE"
-    },
-    {
-      "match": "Bologna 1-0 Roma",
-      "title": "Pobega Shocks Roma | BOLOGNA-ROMA | HIGHLIGHTS | Serie A 2026/27",
-      "source": "Serie A (YouTube)",
-      "url": "https://www.youtube.com/watch?v=6VWihE-oauc"
     }
   ],
-  "sections_note": "News, fixtures and highlights as of Sun Dec 13, 2026 04:00 ET. News: three Sat Dec 12 MD15 reports (Football Italia), Reuters Saturday roundup, and Roma derby press conference. Highlights: official Serie A YouTube for all three Sat Dec 12 matches plus Fri Udinese-Frosinone, verified in today's search, followed by one MD14 video carried from yesterday's verified set. Fixtures: remaining 6 of MD15 plus first 4 of MD16."
+  "sections_note": "News, fixtures and highlights as of Mon Dec 14, 2026 04:00 ET. News: five Sun Dec 13 MD15 items (Football Italia derby/Inter/Parma reports, SuperSport and Sportsnet roundups). Highlights: official Serie A YouTube for all four Sun Dec 13 matches, verified in today's search/Football Italia embeds, plus Sat Como-Bologna carried from yesterday's verified set. Fixtures: remaining 2 of MD15 plus first 8 of MD16."
 }

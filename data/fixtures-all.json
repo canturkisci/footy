@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-13T04:03:46-05:00",
+ "generatedAt": "2026-12-14T04:02:52-05:00",
  "season": "2026-27",
  "source": "ESPN public scoreboard endpoints (site.api.espn.com)",
  "competitions": {
@@ -14794,7 +14794,7 @@
    "kickoffUtc": "2026-12-13T10:30Z",
    "date": "2026-12-13",
    "tbd": false,
-   "status": "scheduled",
+   "status": "played",
    "round": null,
    "venue": "Yildiz Entegre Kocaeli Stadyumu"
   },
@@ -14810,7 +14810,7 @@
    "kickoffUtc": "2026-12-13T11:30Z",
    "date": "2026-12-13",
    "tbd": false,
-   "status": "scheduled",
+   "status": "played",
    "round": null,
    "venue": "Olimpico"
   },
@@ -14826,7 +14826,7 @@
    "kickoffUtc": "2026-12-13T13:00Z",
    "date": "2026-12-13",
    "tbd": false,
-   "status": "scheduled",
+   "status": "played",
    "round": null,
    "venue": "Riyadh Air Metropolitano"
   },
@@ -14842,7 +14842,7 @@
    "kickoffUtc": "2026-12-13T13:00Z",
    "date": "2026-12-13",
    "tbd": false,
-   "status": "scheduled",
+   "status": "played",
    "round": null,
    "venue": "Göztepe Gürsel Aksel Stadi"
   },
@@ -14858,7 +14858,7 @@
    "kickoffUtc": "2026-12-13T13:00Z",
    "date": "2026-12-13",
    "tbd": false,
-   "status": "scheduled",
+   "status": "played",
    "round": null,
    "venue": "Estadio Caykur Didi"
   },
@@ -14874,7 +14874,7 @@
    "kickoffUtc": "2026-12-13T14:00Z",
    "date": "2026-12-13",
    "tbd": false,
-   "status": "scheduled",
+   "status": "played",
    "round": null,
    "venue": "Stade du Moustoir - Yves Allainmat"
   },
@@ -14890,7 +14890,7 @@
    "kickoffUtc": "2026-12-13T14:00Z",
    "date": "2026-12-13",
    "tbd": false,
-   "status": "scheduled",
+   "status": "played",
    "round": null,
    "venue": "Emirates Stadium"
   },
@@ -14906,7 +14906,7 @@
    "kickoffUtc": "2026-12-13T14:00Z",
    "date": "2026-12-13",
    "tbd": false,
-   "status": "scheduled",
+   "status": "played",
    "round": null,
    "venue": "American Express Stadium"
   },
@@ -14922,7 +14922,7 @@
    "kickoffUtc": "2026-12-13T14:00Z",
    "date": "2026-12-13",
    "tbd": false,
-   "status": "scheduled",
+   "status": "played",
    "round": null,
    "venue": "Stadium of Light"
   },
@@ -14938,7 +14938,7 @@
    "kickoffUtc": "2026-12-13T14:00Z",
    "date": "2026-12-13",
    "tbd": false,
-   "status": "scheduled",
+   "status": "played",
    "round": null,
    "venue": "San Siro"
   },
@@ -14954,7 +14954,7 @@
    "kickoffUtc": "2026-12-13T14:30Z",
    "date": "2026-12-13",
    "tbd": false,
-   "status": "scheduled",
+   "status": "played",
    "round": null,
    "venue": "MEWA ARENA"
   },
@@ -14970,7 +14970,7 @@
    "kickoffUtc": "2026-12-13T15:15Z",
    "date": "2026-12-13",
    "tbd": false,
-   "status": "scheduled",
+   "status": "played",
    "round": null,
    "venue": "Riazor"
   },
@@ -14986,7 +14986,7 @@
    "kickoffUtc": "2026-12-13T16:00Z",
    "date": "2026-12-13",
    "tbd": false,
-   "status": "scheduled",
+   "status": "played",
    "round": null,
    "venue": "Şükrü Saracoğlu Stadium"
   },
@@ -15002,7 +15002,7 @@
    "kickoffUtc": "2026-12-13T16:15Z",
    "date": "2026-12-13",
    "tbd": false,
-   "status": "scheduled",
+   "status": "played",
    "round": null,
    "venue": "Roazhon Park"
   },
@@ -15018,7 +15018,7 @@
    "kickoffUtc": "2026-12-13T16:30Z",
    "date": "2026-12-13",
    "tbd": false,
-   "status": "scheduled",
+   "status": "played",
    "round": null,
    "venue": "PreZero Arena"
   },
@@ -15034,7 +15034,7 @@
    "kickoffUtc": "2026-12-13T16:30Z",
    "date": "2026-12-13",
    "tbd": false,
-   "status": "scheduled",
+   "status": "played",
    "round": null,
    "venue": "Coventry Building Society Arena"
   },
@@ -15050,7 +15050,7 @@
    "kickoffUtc": "2026-12-13T17:00Z",
    "date": "2026-12-13",
    "tbd": false,
-   "status": "scheduled",
+   "status": "played",
    "round": null,
    "venue": "Ennio Tardini"
   },
@@ -15066,7 +15066,7 @@
    "kickoffUtc": "2026-12-13T17:30Z",
    "date": "2026-12-13",
    "tbd": false,
-   "status": "scheduled",
+   "status": "played",
    "round": null,
    "venue": "Reale Arena"
   },
@@ -15082,7 +15082,7 @@
    "kickoffUtc": "2026-12-13T18:30Z",
    "date": "2026-12-13",
    "tbd": false,
-   "status": "scheduled",
+   "status": "played",
    "round": null,
    "venue": "Weserstadion"
   },
@@ -15098,7 +15098,7 @@
    "kickoffUtc": "2026-12-13T19:00Z",
    "date": "2026-12-13",
    "tbd": false,
-   "status": "scheduled",
+   "status": "played",
    "round": null,
    "venue": "Selhurst Park"
   },
@@ -15114,7 +15114,7 @@
    "kickoffUtc": "2026-12-13T19:45Z",
    "date": "2026-12-13",
    "tbd": false,
-   "status": "scheduled",
+   "status": "played",
    "round": null,
    "venue": "Groupama Stadium"
   },
@@ -15130,7 +15130,7 @@
    "kickoffUtc": "2026-12-13T19:45Z",
    "date": "2026-12-13",
    "tbd": false,
-   "status": "scheduled",
+   "status": "played",
    "round": null,
    "venue": "Stadio Diego Armando Maradona"
   },
@@ -15146,7 +15146,7 @@
    "kickoffUtc": "2026-12-13T20:00Z",
    "date": "2026-12-13",
    "tbd": false,
-   "status": "scheduled",
+   "status": "played",
    "round": null,
    "venue": "Santiago Bernabéu"
   },
