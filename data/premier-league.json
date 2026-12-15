@@ -2,15 +2,13 @@
   "league": "Premier League",
   "slug": "premier-league",
   "season": "2026-27",
-  "as_of": "2026-12-14",
+  "as_of": "2026-12-15",
   "sources": [
     "https://www.premierleague.com/en/stats",
-    "https://xgstats.com/leagues/premier-league",
     "https://footi.team/tables/",
-    "https://www.reuters.com/sports/soccer/odegaard-double-helps-arsenal-thrash-bournemouth-stretch-lead-six-points-2026-12-13/",
-    "https://www.reuters.com/sports/soccer/man-uniteds-relegation-fears-deepen-after-defeat-bottom-club-palace-2026-12-13/",
-    "https://www.nbcsports.com/soccer/news/premier-league-schedule-for-2026-27-season-released",
-    "https://www.premierleague.com/en/matches/premier-league/2026-27/matchweek-16"
+    "https://www.reuters.com/sports/soccer/hull-climb-into-premier-league-top-six-after-win-over-tottenham-2026-12-14/",
+    "https://www.nbcsports.com/soccer/live/hull-city-vs-tottenham-hotspur-live-updates-score-goals-highlights-stats-2026-december-14",
+    "https://www.nbcsports.com/soccer/news/premier-league-schedule-for-2026-27-season-released"
   ],
   "standings": [
     {
@@ -75,6 +73,18 @@
     },
     {
       "pos": 6,
+      "team": "Hull City",
+      "played": 15,
+      "won": 6,
+      "drawn": 6,
+      "lost": 3,
+      "gf": 21,
+      "ga": 14,
+      "gd": 7,
+      "points": 24
+    },
+    {
+      "pos": 7,
       "team": "Leeds United",
       "played": 15,
       "won": 6,
@@ -86,7 +96,7 @@
       "points": 24
     },
     {
-      "pos": 7,
+      "pos": 8,
       "team": "Chelsea",
       "played": 15,
       "won": 7,
@@ -98,7 +108,7 @@
       "points": 23
     },
     {
-      "pos": 8,
+      "pos": 9,
       "team": "Aston Villa",
       "played": 15,
       "won": 5,
@@ -110,7 +120,7 @@
       "points": 22
     },
     {
-      "pos": 9,
+      "pos": 10,
       "team": "Newcastle United",
       "played": 15,
       "won": 6,
@@ -122,7 +132,7 @@
       "points": 22
     },
     {
-      "pos": 10,
+      "pos": 11,
       "team": "AFC Bournemouth",
       "played": 15,
       "won": 6,
@@ -134,27 +144,15 @@
       "points": 22
     },
     {
-      "pos": 11,
-      "team": "Hull City",
-      "played": 14,
-      "won": 5,
-      "drawn": 6,
-      "lost": 3,
-      "gf": 19,
-      "ga": 14,
-      "gd": 5,
-      "points": 21
-    },
-    {
       "pos": 12,
       "team": "Tottenham Hotspur",
-      "played": 14,
+      "played": 15,
       "won": 5,
       "drawn": 5,
-      "lost": 4,
+      "lost": 5,
       "gf": 16,
-      "ga": 13,
-      "gd": 3,
+      "ga": 15,
+      "gd": 1,
       "points": 20
     },
     {
@@ -287,14 +285,14 @@
     },
     {
       "rank": 6,
-      "player": "Harvey Barnes",
-      "team": "Newcastle United",
-      "goals": 6
+      "player": "Oliver McBurnie",
+      "team": "Hull City",
+      "goals": 7
     },
     {
       "rank": 7,
-      "player": "Oliver McBurnie",
-      "team": "Hull City",
+      "player": "Harvey Barnes",
+      "team": "Newcastle United",
       "goals": 6
     },
     {
@@ -331,55 +329,73 @@
     },
     {
       "rank": 3,
+      "player": "Johan Manzambi",
+      "team": "Aston Villa",
+      "assists": 5
+    },
+    {
+      "rank": 4,
+      "player": "John McGinn",
+      "team": "Aston Villa",
+      "assists": 5
+    },
+    {
+      "rank": 5,
       "player": "Florian Wirtz",
       "team": "Liverpool",
       "assists": 5
     },
     {
-      "rank": 4,
+      "rank": 6,
       "player": "Evanilson",
       "team": "AFC Bournemouth",
       "assists": 5
     },
     {
-      "rank": 5,
+      "rank": 7,
       "player": "Jaidon Anthony",
       "team": "Brentford",
       "assists": 4
     },
     {
-      "rank": 6,
+      "rank": 8,
       "player": "Bradley Barcola",
       "team": "Liverpool",
       "assists": 4
     },
     {
-      "rank": 7,
+      "rank": 9,
       "player": "Bruno Fernandes",
       "team": "Manchester United",
       "assists": 4
     },
     {
-      "rank": 8,
+      "rank": 10,
       "player": "Morgan Gibbs-White",
       "team": "Nottingham Forest",
       "assists": 4
-    },
-    {
-      "rank": 9,
-      "player": "Pascal Groß",
-      "team": "Brighton & Hove Albion",
-      "assists": 4
-    },
-    {
-      "rank": 10,
-      "player": "Josko Gvardiol",
-      "team": "Manchester City",
-      "assists": 4
     }
   ],
-  "notes": "Matchweek 15 nearly complete, snapshot Mon Dec 14, 2026 04:00 ET: 149 matches played; Sat Dec 12 and Sun Dec 13 MW15 results INCLUDED — Sun: Arsenal 4-1 AFC Bournemouth (Havertz pen, Odegaard x2 incl pen, Guimaraes; Hill), Brighton 2-1 Everton (Gross, Kostoulas; Dibling), Sunderland 2-2 Nottingham Forest (Isidor, O'Nien; Ndoye, Delap), Coventry City 0-6 Aston Villa (Jackson hat-trick, Manzambi, Alysson x2), Crystal Palace 2-1 Manchester United (Mateta x2; Mbeumo). Mon Dec 14 Hull City v Tottenham Hotspur NOT included; no matches in progress at snapshot. Arsenal lead on 34, six clear of Man City (28); Brighton up to 3rd (27); Palace (20th) join Man Utd (19th) on 11. Standings identical at xGstats (updated Dec 13 23:30 UTC) and Footi (updated Dec 14), all 20 rows. Scorers/assists follow official premierleague.com stats (crawled Dec 14 02:22 UTC, post-Sunday): Jackson's hat-trick takes him 2nd on 9, Alysson's brace takes him to 6 and into the official top 10. PROVIDER DISAGREEMENTS: (1) Calvert-Lewin official 8 vs xGstats 7 — followed official. (2) Evanilson also has 6 goals (xGstats) but sits outside the official top-10 display among six players tied on 6; ordering within tied groups follows official. (3) Assists are provider-defined: xGstats credits Johan Manzambi and John McGinn (both Aston Villa) with 5 assists each — avfc.co.uk also credits Manzambi 5 — but neither appears in the official top 10 (official shows only Neto/Wirtz/Evanilson on 5); followed official and flagged. xGstats also lists Andy Robertson and Diego Gomez on 4 outside this top 10.",
+  "notes": "Matchweek 15 complete, snapshot Tue Dec 15, 2026 04:00 ET: 150 matches played, all teams on 15. Mon Dec 14 Hull City 2-0 Tottenham Hotspur INCLUDED (Kinsky own goal 10', McBurnie penalty 21' — his 7th of the season; McBurnie later forced off with a quad injury, scan due Tue). No matches in progress at snapshot; nothing later Dec 15 included. Hull climb to 6th on 24, ahead of Leeds on goals scored (both +7 GD); Spurs drop to 12th on 20. Arsenal lead on 34, six clear of Man City (28). Standings cross-checked Footi (updated Dec 15) against prior verified table plus the Hull result — all 20 rows consistent. Scorers/assists follow official premierleague.com stats crawled Dec 15 03:52 UTC (post-Monday): McBurnie's penalty takes him to 7, joint-4th. PROVIDER DISAGREEMENTS: (1) Calvert-Lewin official 8 vs some providers (xGstats/ESPN-based lists) 7 — followed official. (2) Evanilson also has 6 goals but sits outside the official top-10 display among players tied on 6; ordering within tied groups follows official. (3) Assists are provider-defined: official now credits Manzambi and McGinn (both Aston Villa) with 5 each, resolving yesterday's omission and pushing Pascal Gross and Josko Gvardiol (4 each) out of the official top-10 display; followed official.",
   "news": [
+    {
+      "date": "2026-12-14",
+      "headline": "Hull climb into Premier League top six after win over Tottenham",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/sports/soccer/hull-climb-into-premier-league-top-six-after-win-over-tottenham-2026-12-14/"
+    },
+    {
+      "date": "2026-12-14",
+      "headline": "Hull City vs Tottenham Hotspur: Recap, analysis, Roberto De Zerbi reaction, goals, highlights",
+      "source": "NBC Sports",
+      "url": "https://www.nbcsports.com/soccer/live/hull-city-vs-tottenham-hotspur-live-updates-score-goals-highlights-stats-2026-december-14"
+    },
+    {
+      "date": "2026-12-14",
+      "headline": "Hull beat Spurs after nightmare Antonin Kinsky and Mohammed Kudus errors",
+      "source": "The Times",
+      "url": "https://www.thetimes.com/sport/football/article/hull-city-tottenham-hotspur-premier-league-kinsky-kudus-pkts06v2j"
+    },
     {
       "date": "2026-12-13",
       "headline": "Odegaard double helps Arsenal thrash Bournemouth, stretch lead to six points",
@@ -391,35 +407,10 @@
       "headline": "Man United's relegation fears deepen after defeat at bottom club Palace",
       "source": "Reuters",
       "url": "https://www.reuters.com/sports/soccer/man-uniteds-relegation-fears-deepen-after-defeat-bottom-club-palace-2026-12-13/"
-    },
-    {
-      "date": "2026-12-13",
-      "headline": "Coventry City 0-6 Aston Villa: Jackson hat-trick seals scintillating thrashing",
-      "source": "Aston Villa (avfc.co.uk)",
-      "url": "http://www.avfc.co.uk/news/2026/december/13/report-coventry-city-0-6-aston-villa/"
-    },
-    {
-      "date": "2026-12-13",
-      "headline": "Arsenal 4-1 Bournemouth: Martin Odegaard scores twice as Gunners go six points clear at top of Premier League",
-      "source": "Sky Sports",
-      "url": "https://www.skysports.com/football/news/13622325/arsenal-4-1-bournemouth-martin-odegaard-scores-twice-as-gunners-go-six-points-clear-at-top-of-premier-"
-    },
-    {
-      "date": "2026-12-13",
-      "headline": "Manchester United fall deeper into relegation trouble — Premier League Sunday as it happened",
-      "source": "The Times",
-      "url": "https://www.thetimes.com/sport/football/article/premier-league-live-score-analysis-commentary-arsenal-bournemouth-manchester-united-crystal-palace-latest-news-03bs876lb"
     }
   ],
-  "fixtures_note": "Next 10 fixtures in date order: remaining Matchweek 15 fixture Mon Dec 14 (Hull City v Tottenham Hotspur, 15:00 ET) followed by first 9 of Matchweek 16 (Sat Dec 19–Sun Dec 20); Chelsea v Aston Villa Mon Dec 21 is the 11th and falls outside the next-10 cut. Kickoffs ET verified vs NBC Sports schedule and premierleague.com matchweek-16 page (GMT=ET+5). Note: premierleague.com's all-380-fixtures article lists Nottingham Forest v Everton on Sat Dec 19, but its matchweek-16 page, NBC and other listings place it Sun Dec 20 09:00 ET — followed the latter.",
+  "fixtures_note": "Full Matchweek 16 set (10 fixtures, Sat Dec 19–Mon Dec 21). Kickoffs ET verified vs NBC Sports schedule (GMT=ET+5 in winter): Chelsea v Aston Villa Mon Dec 21 15:00 ET at Stamford Bridge closes the matchweek.",
   "fixtures": [
-    {
-      "date": "2026-12-14",
-      "time_et": "15:00",
-      "home": "Hull City",
-      "away": "Tottenham Hotspur",
-      "venue": "MKM Stadium"
-    },
     {
       "date": "2026-12-19",
       "time_et": "07:30",
@@ -482,9 +473,22 @@
       "home": "Arsenal",
       "away": "Manchester United",
       "venue": "Emirates Stadium"
+    },
+    {
+      "date": "2026-12-21",
+      "time_et": "15:00",
+      "home": "Chelsea",
+      "away": "Aston Villa",
+      "venue": "Stamford Bridge"
     }
   ],
   "highlights": [
+    {
+      "match": "Hull City 2–0 Tottenham Hotspur",
+      "title": "Extended HLs: Hull v. Spurs Matchweek 15",
+      "source": "NBC Sports",
+      "url": "https://www.nbcsports.com/watch/watch/premier-league/extended-highlights-hull-city-2-tottenham-hotspur-0-matchweek-15"
+    },
     {
       "match": "Arsenal 4–1 AFC Bournemouth",
       "title": "Extended HLs: Arsenal v. Bournemouth Matchweek 15",
@@ -508,13 +512,7 @@
       "title": "Extended HLs: Brighton v. Everton Matchweek 15",
       "source": "NBC Sports",
       "url": "https://www.nbcsports.com/watch/watch/premier-league/extended-highlights-brighton-2-everton-1-matchweek-15"
-    },
-    {
-      "match": "Matchweek 15 — Sunday round-up",
-      "title": "PL Update: Palace down Man Utd in basement battle",
-      "source": "NBC Sports",
-      "url": "https://www.nbcsports.com/watch/watch/premier-league/pl-update-crystal-palace-bewilder-manchester-united-in-basement-battle"
     }
   ],
-  "sections_note": "News (5, all Dec 13), fixtures (remaining MW15 + full MW16, 11) and highlights (5 NBC Sports MW15 Sunday: four extended plus Sunday PL Update round-up; Sunderland-Forest extended page appeared in NBC related videos but its URL was not returned verbatim in search, so the verified round-up is used instead of a constructed link) as of Dec 14, 2026."
+  "sections_note": "News (5: three Dec 14 Hull-Spurs, two Dec 13), fixtures (full Matchweek 16, 10) and highlights (5 NBC Sports Matchweek 15 extended, incl. Monday Hull-Spurs) as of Dec 15, 2026."
 }

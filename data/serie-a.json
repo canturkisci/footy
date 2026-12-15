@@ -2,13 +2,13 @@
   "league": "Serie A",
   "slug": "serie-a",
   "season": "2026-27",
-  "as_of": "2026-12-14",
+  "as_of": "2026-12-15",
   "sources": [
     "https://globalsportsarchive.com/en/soccer/competition/serie-a-enilive-2026-2027/80361",
     "https://xgstats.com/leagues/serie-a",
-    "https://football-italia.net/serie-a-liveblog-lazio-roma-napoli-milan/?noamp=mobile",
-    "https://football-italia.net/serie-a-inter-3-3-torino-lautaro-rescues-point/?utm_source=bleacherreport&utm_medium=referral",
-    "https://en.legaseriea.it/serie-a/news/atalanta-vs-genoa-to-keep-climbing-the-table"
+    "https://football-italia.net/serie-a-atalanta-3-0-genoa-krstovic-cant-stop/",
+    "https://football-italia.net/serie-a-juventus-1-2-monza-unexpected-collapse/",
+    "https://football-italia.net/official-serie-a-dates-times-for-week-12-to-19/amp/"
   ],
   "standings": [
     {
@@ -86,13 +86,13 @@
     {
       "pos": 7,
       "team": "Juventus",
-      "played": 14,
+      "played": 15,
       "won": 7,
       "drawn": 3,
-      "lost": 4,
-      "gf": 23,
-      "ga": 15,
-      "gd": 8,
+      "lost": 5,
+      "gf": 24,
+      "ga": 17,
+      "gd": 7,
       "points": 24
     },
     {
@@ -109,6 +109,18 @@
     },
     {
       "pos": 9,
+      "team": "Atalanta",
+      "played": 15,
+      "won": 6,
+      "drawn": 4,
+      "lost": 5,
+      "gf": 28,
+      "ga": 27,
+      "gd": 1,
+      "points": 22
+    },
+    {
+      "pos": 10,
       "team": "Napoli",
       "played": 15,
       "won": 5,
@@ -120,27 +132,15 @@
       "points": 20
     },
     {
-      "pos": 10,
-      "team": "Atalanta",
-      "played": 14,
-      "won": 5,
-      "drawn": 4,
-      "lost": 5,
-      "gf": 25,
-      "ga": 27,
-      "gd": -2,
-      "points": 19
-    },
-    {
       "pos": 11,
       "team": "Genoa",
-      "played": 14,
+      "played": 15,
       "won": 5,
       "drawn": 2,
-      "lost": 7,
+      "lost": 8,
       "gf": 15,
-      "ga": 22,
-      "gd": -7,
+      "ga": 25,
+      "gd": -10,
       "points": 17
     },
     {
@@ -170,14 +170,14 @@
     {
       "pos": 14,
       "team": "Monza",
-      "played": 14,
-      "won": 4,
+      "played": 15,
+      "won": 5,
       "drawn": 1,
       "lost": 9,
-      "gf": 22,
-      "ga": 29,
-      "gd": -7,
-      "points": 13
+      "gf": 24,
+      "ga": 30,
+      "gd": -6,
+      "points": 16
     },
     {
       "pos": 15,
@@ -269,7 +269,7 @@
       "rank": 3,
       "player": "Nikola Krstović",
       "team": "Atalanta",
-      "goals": 9
+      "goals": 10
     },
     {
       "rank": 4,
@@ -376,55 +376,41 @@
       "assists": 5
     }
   ],
-  "notes": "Snapshot as of Mon Dec 14, 2026 04:00 America/New_York. Matchday 15 through Sun Dec 13 IS included: Fri Udinese 2-3 Frosinone; Sat Cagliari 0-0 Venezia, Lecce 0-1 Sassuolo, Como 1907 2-1 Bologna; Sun Lazio 2-1 Roma (Noslin 4' assist Isaksen, Malen 31' assist Cristante, Zaccagni pen 73'), Inter 3-3 Torino (Adams, Barella, Mandragora, Lautaro Martinez x2, Simeone; Gineitis 2 assists), Parma 1-0 Fiorentina (Elphege), Napoli 1-1 Milan (Pulisic 46', McTominay 52'). Mon Dec 14 Atalanta-Genoa and Juventus-Monza are NOT included. Sixteen teams have played 15, four (Juventus, Atalanta, Genoa, Monza) have played 14. Lazio unbeaten on 39, five clear of Inter and Milan (34); Roma drop to 4th on 33; Parma climb off bottom to 18th on 11, Udinese bottom on 9. Standings/scorers/assists verified row-for-row against Global Sports Archive (registry cross-check, crawled Dec 14) and cross-checked vs xGstats (data updated Dec 13 23:30 UTC): identical standings and identical scorer/assist sets and counts; ordering among tied players follows GSA. Malen's derby goal makes 14; Noslin and Lautaro (brace) reach 7 and enter the top 10; Gineitis's two assists lift him to 5 and into the assists top 10. Official Lega Serie A table page not successfully read; official site confirms MD15/MD16 scheduling. PROVIDER DISAGREEMENTS: ordering among tied scorers/assists differs between GSA and xGstats (e.g. Zaccagni/Zalewski order at 7 assists) — counts agree; earlier Sportradar/SoccerNews assist disagreements noted yesterday not re-verified today. Tied cutoffs: further players on 6 goals and on 4 assists sit outside top 10 shown.",
+  "notes": "Snapshot as of Tue Dec 15, 2026 04:00 America/New_York. Matchday 15 is complete and included through Mon Dec 14: Atalanta 3-0 Genoa (Elmas 28, Krstovic 56, Scamacca 90+1) and Juventus 1-2 Monza (Woltemade 35; Toure 77, Gatti og 87), plus Fri-Sun results carried from Dec 14 edition. No Dec 15 matches included. All 20 teams have played 15. Lazio unbeaten on 39, five clear of Inter and Milan (34); Atalanta climb to 9th on 22, leapfrogging Napoli; Monza climb to 14th on 16; Juventus stay 7th on 24; Udinese bottom on 9. Krstovic's goal makes 10, third in scorers. Standings/scorers/assists verified row-for-row against Global Sports Archive (registry cross-check, crawled Dec 15) and cross-checked vs xGstats (data updated Dec 14 23:30 UTC): identical standings numbers and identical scorer/assist sets and counts; ordering among tied players follows GSA. Official Lega Serie A table page not successfully read in search; Football Italia (registry primary news) confirms both Monday results and MD16 scheduling. PROVIDER DISAGREEMENTS: ordering among tied teams/players differs between providers (some list Milan 2nd ahead of Inter, Atalanta 8th ahead of Bologna; xGstats orders Zaccagni before Zalewski at 7 assists and Douvikas/Lautaro/Noslin among 7-goal scorers) — counts/points agree, GSA order followed. Tied cutoffs: further players on 6 goals and on 4 assists sit outside top 10 shown.",
   "news": [
     {
-      "date": "2026-12-13",
-      "headline": "Serie A | Lazio 2-1 Roma: Zaccagni penalty wins feisty derby for leaders",
-      "source": "Football Italia via LiveScore",
-      "url": "https://www.livescore.com/en/news/football/serie-a/serie-a-lazio-2-1-roma-zaccagni-penalty-wins-feisty-derby-for-leaders-football-italia/"
+      "date": "2026-12-14",
+      "headline": "Serie A | Juventus 1-2 Monza: Unexpected collapse for Old Lady",
+      "source": "Football Italia",
+      "url": "https://football-italia.net/serie-a-juventus-1-2-monza-unexpected-collapse/"
+    },
+    {
+      "date": "2026-12-14",
+      "headline": "Serie A | Atalanta 3-0 Genoa: Krstovic can't stop and Dea leapfrog Napoli",
+      "source": "Football Italia",
+      "url": "https://football-italia.net/serie-a-atalanta-3-0-genoa-krstovic-cant-stop/"
+    },
+    {
+      "date": "2026-12-14",
+      "headline": "Sarri 'can finally feel Atalanta are my team' after 3-0 victory",
+      "source": "Football Italia",
+      "url": "https://football-italia.net/sarri-can-finally-feel-atalanta-are-my-team/amp/"
+    },
+    {
+      "date": "2026-12-14",
+      "headline": "McKennie warning : 'Juventus must take responsibility and match Monza intensity' in 2-1 loss",
+      "source": "Football Italia",
+      "url": "https://football-italia.net/mckennie-juventus-must-take-responsibility/"
     },
     {
       "date": "2026-12-13",
       "headline": "Serie A | Inter 3-3 Torino: Lautaro Martinez rescues a point despite dreadful defence",
       "source": "Football Italia",
       "url": "https://football-italia.net/serie-a-inter-3-3-torino-lautaro-rescues-point/?utm_source=bleacherreport&utm_medium=referral"
-    },
-    {
-      "date": "2026-12-13",
-      "headline": "Leaders Lazio pull clear with Roma win as Inter Milan held",
-      "source": "SuperSport",
-      "url": "https://supersport.com/football/news/aeb2068b-7e9d-4131-937d-99663bc5b301/title-race-tilts-leaders-lazio-pull-clear-with-roma-win-as-inter-milan-held"
-    },
-    {
-      "date": "2026-12-13",
-      "headline": "European roundup: Lazio victorious in fiery Rome Derby",
-      "source": "Sportsnet",
-      "url": "https://www.sportsnet.ca/article/european-roundup-lazio-victorious-in-fiery-rome-derby/"
-    },
-    {
-      "date": "2026-12-13",
-      "headline": "Serie A | Parma 1-0 Fiorentina: Ducali win crucial relegation battle",
-      "source": "Football Italia via Over The Bar Football",
-      "url": "https://www.overthebarfootball.com/story/1lnouwiccrg-serie-a-parma-1-0-fiorentina-ducali-win"
     }
   ],
-  "fixtures_note": "Next 10 fixtures: remaining 2 of Matchday 15 (Mon Dec 14) plus first 8 of Matchday 16 (Fri Dec 18-Sun Dec 20). Kick-offs ET, converted from CET (CET = ET + 6h in December). Headline fixture: Roma vs Juventus, Sat Dec 19 14:45 ET.",
+  "fixtures_note": "Matchday 16, all 10 fixtures Fri Dec 18-Sun Dec 20. Kick-offs ET, converted from CET (CET = ET + 6h in December). Headline fixture: Roma vs Juventus, Sat Dec 19 14:45 ET.",
   "fixtures": [
-    {
-      "date": "2026-12-14",
-      "time_et": "12:30",
-      "home": "Atalanta",
-      "away": "Genoa",
-      "venue": "New Balance Arena"
-    },
-    {
-      "date": "2026-12-14",
-      "time_et": "14:45",
-      "home": "Juventus",
-      "away": "Monza",
-      "venue": "Allianz Stadium"
-    },
     {
       "date": "2026-12-18",
       "time_et": "12:30",
@@ -480,9 +466,35 @@
       "home": "Venezia FC",
       "away": "Monza",
       "venue": "Stadio Pier Luigi Penzo"
+    },
+    {
+      "date": "2026-12-20",
+      "time_et": "12:00",
+      "home": "Genoa",
+      "away": "Udinese",
+      "venue": "Stadio Luigi Ferraris"
+    },
+    {
+      "date": "2026-12-20",
+      "time_et": "14:45",
+      "home": "Atalanta",
+      "away": "Napoli",
+      "venue": "New Balance Arena"
     }
   ],
   "highlights": [
+    {
+      "match": "Juventus 1-2 Monza",
+      "title": "Absolute Scenes in Turin | JUVENTUS-MONZA | HIGHLIGHTS | Serie A 2026/27",
+      "source": "Serie A (YouTube)",
+      "url": "https://www.youtube.com/watch?v=irTuvFKMtnk"
+    },
+    {
+      "match": "Atalanta 3-0 Genoa",
+      "title": "La Dea End Winless Run At Home | ATALANTA-GENOA | HIGHLIGHTS | Serie A 2026/27",
+      "source": "Serie A (YouTube)",
+      "url": "https://www.youtube.com/watch?v=HMmq3-IwRtE"
+    },
     {
       "match": "Napoli 1-1 Milan",
       "title": "Pulisic and McTominay Share the Glory | NAPOLI-MILAN | HIGHLIGHTS | Serie A 2026/27",
@@ -500,19 +512,7 @@
       "title": "Lautaro to the Rescue Again! | INTER-TORINO | HIGHLIGHTS | Serie A 2026/27",
       "source": "Serie A (YouTube)",
       "url": "https://www.youtube.com/embed/JkIGomObti0?si=eHxs4RkuN2ezfS3X"
-    },
-    {
-      "match": "Parma 1-0 Fiorentina",
-      "title": "Elphege Wins It With a Header | PARMA-FIORENTINA | HIGHLIGHTS | Serie A 2026/27",
-      "source": "Serie A (YouTube)",
-      "url": "https://www.youtube.com/watch?v=OdfkeVvxTnM"
-    },
-    {
-      "match": "Como 1907 2-1 Bologna",
-      "title": "Como Defenders Turn It Around | COMO-BOLOGNA | HIGHLIGHTS | Serie A 2026/27",
-      "source": "Serie A (YouTube)",
-      "url": "https://www.youtube.com/embed/n10tAy9dYR0?si=omQuIX4F55d4DDZy"
     }
   ],
-  "sections_note": "News, fixtures and highlights as of Mon Dec 14, 2026 04:00 ET. News: five Sun Dec 13 MD15 items (Football Italia derby/Inter/Parma reports, SuperSport and Sportsnet roundups). Highlights: official Serie A YouTube for all four Sun Dec 13 matches, verified in today's search/Football Italia embeds, plus Sat Como-Bologna carried from yesterday's verified set. Fixtures: remaining 2 of MD15 plus first 8 of MD16."
+  "sections_note": "News, fixtures and highlights as of Tue Dec 15, 2026 04:00 ET. News: four Mon Dec 14 Football Italia items (Juventus-Monza, Atalanta-Genoa, Sarri, McKennie) plus Sun Dec 13 Inter-Torino. Highlights: official Serie A YouTube for both Mon Dec 14 matches (verified in today's search) plus three Sun Dec 13 matches carried from yesterday's verified set. Fixtures: full Matchday 16 (10)."
 }

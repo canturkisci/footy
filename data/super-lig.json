@@ -2,20 +2,22 @@
   "league": "Süper Lig",
   "slug": "super-lig",
   "season": "2026-27",
-  "as_of": "2026-12-14",
+  "as_of": "2026-12-15",
   "sources": [
     "https://globalsportsarchive.com/en/soccer/competition/trendyol-super-lig-2026-2027/80283",
-    "https://www.all90.net/lig/",
+    "https://www.all90.net/en/league/",
     "https://sportstats.ru/en/tournaments/super-lig",
+    "https://turkeydailynews.com/gaziantep-fk-besiktas-1-3-hyeon-gyu-oh-double-vlahovic-super-lig/",
+    "https://www.fotomac.com.tr/besiktas/2026/12/15/4-dakikada-oh-cekti",
+    "https://www.fanatik.com.tr/video/video-ozet-gaziantep-fk-besiktas-1-3-2648130",
     "https://www.livescore.com/en/news/football/turkish-super-lig/despite-salahs-goal-trabzonspors-train-is-derailed-by-fenerbahce-goal/",
-    "https://www.fanatik.com.tr/fenerbahce/live-ozet-kadikoyde-seri-sonu-derbide-zafer-fenerbahcenin-fenerbahce-trabzonspor-mac-sonucu-3-1-2647950",
     "https://www.ntvspor.net/futbol/galeri-caykur-rizespor-basaksehirin-5-maclik-yenilmezlik-serisine-son-verdi-434726",
-    "https://www.fotomac.com.tr/superlig/2026/12/13/kocaelispor-sahasinda-genclerbirligini-maglup-etti",
-    "https://forzagolazo.com/haber/goztepe-juan-in-iki-goluyle-konyaspor-u-gecti-593?lang=en",
     "https://www.thestatsapi.com/football/league/super-lig/fixtures",
+    "https://www.youtube.com/watch?v=D9MQGFe8syA",
     "https://www.youtube.com/watch?v=wqmrfRpPAUo",
     "https://www.youtube.com/watch?v=I-4C0IzIMtI",
-    "https://hoofoot.net/full-matches/super-lig/caykur-rizespor-vs-istanbul-basaksehir-highlights-december-13-2026/"
+    "https://hoofoot.net/full-matches/super-lig/caykur-rizespor-vs-istanbul-basaksehir-highlights-december-13-2026/",
+    "https://www.youtube.com/watch?v=m1rC-xk4g_o"
   ],
   "standings": [
     {
@@ -44,6 +46,18 @@
     },
     {
       "pos": 3,
+      "team": "Beşiktaş",
+      "played": 15,
+      "won": 10,
+      "drawn": 2,
+      "lost": 3,
+      "gf": 37,
+      "ga": 18,
+      "gd": 19,
+      "points": 32
+    },
+    {
+      "pos": 4,
       "team": "Amed SK",
       "played": 15,
       "won": 9,
@@ -53,18 +67,6 @@
       "ga": 19,
       "gd": 16,
       "points": 30
-    },
-    {
-      "pos": 4,
-      "team": "Beşiktaş",
-      "played": 14,
-      "won": 9,
-      "drawn": 2,
-      "lost": 3,
-      "gf": 34,
-      "ga": 17,
-      "gd": 17,
-      "points": 29
     },
     {
       "pos": 5,
@@ -213,13 +215,13 @@
     {
       "pos": 17,
       "team": "Gaziantep FK",
-      "played": 14,
+      "played": 15,
       "won": 2,
       "drawn": 2,
-      "lost": 10,
-      "gf": 10,
-      "ga": 24,
-      "gd": -14,
+      "lost": 11,
+      "gf": 11,
+      "ga": 27,
+      "gd": -16,
       "points": 8
     },
     {
@@ -246,7 +248,7 @@
       "rank": 2,
       "player": "Dušan Vlahović",
       "team": "Beşiktaş",
-      "goals": 13
+      "goals": 14
     },
     {
       "rank": 3,
@@ -359,8 +361,26 @@
       "assists": 4
     }
   ],
-  "notes": "Snapshot as of 04:00 ET Mon Dec 14, 2026, including Sun Dec 13 Matchweek 15 matches: Kocaelispor 2-1 Gençlerbirliği (Baku 3', Tongya pen 31', Ayé 37'), Çaykur Rizespor 2-0 İstanbul Başakşehir (Sanuç 30', Borrelli 60'), Göztepe 3-1 Konyaspor (Juan Santos 24',77', André Henrique 61'; Jevtović 46'), Fenerbahçe 3-1 Trabzonspor (Salah 10'; Škriniar 44', Muriqi 46', Greenwood 51'). Mon Dec 14 Gaziantep FK-Beşiktaş (12:00 ET) NOT included. Galatasaray lead 38 from 15, Trabzonspor 34 from 15, Fenerbahçe 5th on 27. Totals: 134 matches, 408 goals. Standings/scorers/assists verified against Global Sports Archive (crawled Dec 14) cross-checked All90 (134 matches/408 goals, full table agrees) and SportStats (top-5 scorers/assists agree except below). Ordering disagreements: GSA lists Kocaelispor 6th ahead of Kasımpaşa 7th (both 27; Kocaelispor more wins) and Samsunspor 15th ahead of Alanyaspor 16th (both 13; head-to-head), while All90 uses goal difference (Kasımpaşa +7 ahead of Kocaelispor +6; Alanyaspor -12 ahead of Samsunspor -17); this file keeps goal-difference order as prior editions. Scorers: Salah 11 and Greenwood 10 and Juan Santos 9 (brace Dec 13) move up; Orban 14 still leads Vlahović 13. Assists: Gabriel Sara 7 sole leader; Deniz Türüç (5, assist Dec 13) enters GSA top 10. Provider disagreements: SportStats credits Mason Greenwood 6 assists vs GSA 5 (followed GSA); SoccerNews/FootballScale stale (Orban 12 goals, pre-Dec 11). No points deductions mentioned. TFF site returned no directly readable table page; GSA plus cross-checks used.",
+  "notes": "Snapshot as of 04:00 ET Tue Dec 15, 2026, including completed Matchweek 15 finale Mon Dec 14 Gaziantep FK 1-3 Beşiktaş (Oh 74',78', Hansen 87', Vlahović 90+3'). No matches Dec 15 included. Galatasaray lead 38 from 15, Trabzonspor 34, Beşiktaş move 3rd on 32 from 15, Amed SK 4th on 30, Fenerbahçe 5th on 27; Gaziantep FK 17th on 8. Totals: 135 matches, 412 goals (All90). Standings/scorers/assists verified against Global Sports Archive (crawled Dec 15) cross-checked All90 full table (135/412, agrees on all rows) and SportStats (after Matchday 15; top scorers Orban/Vlahović 14, Sara 7 assists). Ordering disagreements: GSA lists Kocaelispor 6th ahead of Kasımpaşa 7th (both 27; Kocaelispor more wins) and Samsunspor 15th ahead of Alanyaspor 16th (both 13; head-to-head), while All90/SportStats use goal difference (Kasımpaşa +7 ahead of Kocaelispor +6; Alanyaspor -12 ahead of Samsunspor -17); this file keeps goal-difference order as prior editions. Scorers: Vlahović's Dec 14 goal takes him to 14, level with Gift Orban (GSA ranks Orban 1st, Vlahović 2nd); Salah 11, Greenwood 10. Assists unchanged in GSA top 10: Gabriel Sara 7 sole leader. Provider disagreement: SportStats credits Mason Greenwood 6 assists vs GSA 5 (followed GSA); stale providers (FootballScale/SoccerNews pre-Dec 13) show Orban 12/Vlahović 13, not followed. No points deductions mentioned. TFF site returned no directly readable table page; GSA plus cross-checks used.",
   "news": [
+    {
+      "date": "2026-12-15",
+      "headline": "4 dakikada Oh çekti",
+      "source": "Fotomaç",
+      "url": "https://www.fotomac.com.tr/besiktas/2026/12/15/4-dakikada-oh-cekti"
+    },
+    {
+      "date": "2026-12-14",
+      "headline": "Gaziantep FK 1-3 Beşiktaş: Oh double lifts Beşiktaş",
+      "source": "Turkey Daily News",
+      "url": "https://turkeydailynews.com/gaziantep-fk-besiktas-1-3-hyeon-gyu-oh-double-vlahovic-super-lig/"
+    },
+    {
+      "date": "2026-12-14",
+      "headline": "(ÖZET) Gaziantep FK -Beşiktaş: 1-3",
+      "source": "Fanatik",
+      "url": "https://www.fanatik.com.tr/video/video-ozet-gaziantep-fk-besiktas-1-3-2648130"
+    },
     {
       "date": "2026-12-13",
       "headline": "Despite Salah's goal, Trabzonspor's train is derailed by Fenerbahce",
@@ -369,38 +389,13 @@
     },
     {
       "date": "2026-12-13",
-      "headline": "(ÖZET) Kadıköy'de seri sonu! Derbide zafer Fenerbahçe'nin.... Fenerbahçe - Trabzonspor maç sonucu 3-1",
-      "source": "Fanatik",
-      "url": "https://www.fanatik.com.tr/fenerbahce/live-ozet-kadikoyde-seri-sonu-derbide-zafer-fenerbahcenin-fenerbahce-trabzonspor-mac-sonucu-3-1-2647950"
-    },
-    {
-      "date": "2026-12-13",
       "headline": "Çaykur Rizespor, Başakşehir'in 5 maçlık yenilmezlik serisine son verdi",
       "source": "NTV Spor",
       "url": "https://www.ntvspor.net/futbol/galeri-caykur-rizespor-basaksehirin-5-maclik-yenilmezlik-serisine-son-verdi-434726"
-    },
-    {
-      "date": "2026-12-13",
-      "headline": "Kocaelispor sahasında Gençlerbirliği’ni mağlup etti! Ligde 7 maçtır yenilmiyorlar",
-      "source": "Fotomaç",
-      "url": "https://www.fotomac.com.tr/superlig/2026/12/13/kocaelispor-sahasinda-genclerbirligini-maglup-etti"
-    },
-    {
-      "date": "2026-12-13",
-      "headline": "Juan strikes twice as Göztepe beat Konyaspor",
-      "source": "Forza Golazo",
-      "url": "https://forzagolazo.com/haber/goztepe-juan-in-iki-goluyle-konyaspor-u-gecti-593?lang=en"
     }
   ],
-  "fixtures_note": "Next 10 fixtures: remaining Matchweek 15 match Mon Dec 14 Gaziantep FK-Beşiktaş (20:00 TRT / 12:00 ET) plus all nine Matchweek 16 matches Dec 18-21. Kickoffs converted TRT-8h to ET, cross-checked Sportradar/TheStatsAPI (UTC).",
+  "fixtures_note": "Next matchday: full Matchweek 16, nine matches Dec 18-21. Kickoffs converted TRT-8h (UTC-5h) to ET, cross-checked TheStatsAPI/Transfermarkt (UTC times).",
   "fixtures": [
-    {
-      "date": "2026-12-14",
-      "time_et": "12:00",
-      "home": "Gaziantep FK",
-      "away": "Beşiktaş",
-      "venue": "Gaziantep Stadium"
-    },
     {
       "date": "2026-12-18",
       "time_et": "12:00",
@@ -467,6 +462,12 @@
   ],
   "highlights": [
     {
+      "match": "Gaziantep FK 1–3 Beşiktaş",
+      "title": "Gaziantep FK - Beşiktaş - Highlights/Özet | Trendyol Süper Lig - 2026/27",
+      "source": "beIN SPORTS Türkiye (YouTube)",
+      "url": "https://www.youtube.com/watch?v=D9MQGFe8syA"
+    },
+    {
       "match": "Fenerbahçe 3–1 Trabzonspor",
       "title": "Fenerbahçe vs Trabzonspor | HIGHLIGHTS Turkish Süper Lig | 12/13/2026 | beIN SPORTS USA",
       "source": "beIN SPORTS USA (YouTube)",
@@ -489,13 +490,7 @@
       "title": "Eyüpspor vs Galatasaray | HIGHLIGHTS Turkish Süper Lig | 12/12/2026 | beIN SPORTS USA",
       "source": "beIN SPORTS USA (YouTube)",
       "url": "https://www.youtube.com/watch?v=m1rC-xk4g_o"
-    },
-    {
-      "match": "Alanyaspor 1–2 Samsunspor",
-      "title": "Alanyaspor - Samsunspor - Highlights/Özet | Trendyol Süper Lig - 2026/27",
-      "source": "beIN SPORTS Türkiye (YouTube)",
-      "url": "https://www.youtube.com/watch?v=Ac9mTPWfWws"
     }
   ],
-  "sections_note": "News: five Dec 13 items covering all four Sunday matches. Fixtures: next 10 (Dec 14 Matchweek 15 finale + full Matchweek 16 Dec 18-21), TRT kickoffs converted to ET. Highlights: verified beIN SPORTS USA Fenerbahçe-Trabzonspor, beIN SPORTS Türkiye Göztepe-Konyaspor and Hoofoot Rizespor-Başakşehir prepended; no verified direct beIN link found for Kocaelispor-Gençlerbirliği, so two prior verified Dec 12 items retained; no unverified links."
+  "sections_note": "News: Dec 15 Fotomaç and two Dec 14 items on Gaziantep-Beşiktaş plus two Dec 13 items. Fixtures: full Matchweek 16 (9 matches Dec 18-21), TRT kickoffs converted to ET. Highlights: verified beIN SPORTS Türkiye Gaziantep-Beşiktaş prepended, followed by verified Dec 13/12 beIN/Hoofoot items; no unverified links."
 }

@@ -2,29 +2,23 @@
   "league": "UEFA Champions League",
   "slug": "champions-league",
   "season": "2026-27",
-  "as_of": "2026-12-14",
+  "as_of": "2026-12-15",
   "sources": [
     "https://www.uefa.com/uefachampionsleague/statistics/",
     "https://www.uefa.com/uefachampionsleague/news/02a9-218f8e669a0a-debba167a199-1000--champions-league-top-scorer-nicolo-tresoldi/",
     "https://fbref.com/en/comps/8/",
-    "https://www.uefa.com/uefachampionsleague/news/02a8-2174c9e9019d-f909a77bd77a-1000--champions-league-all-league-phase-f/",
-    "https://onefootball.com/en/news/where-real-madrid-sit-in-the-champions-league-table-after-beating-arsenal-43931676",
-    "https://soccerguidely.com/soccer-competitions/uefa-champions-league/champions-league-matchday-6-2026-fixtures-table/",
+    "https://www.uefa.com/uefachampionsleague/news/02a8-2176fa83582b-d99f0b27f405-1000--champions-league-league-phase-fixtures-and-results-by-team/",
     "https://footi.team/top-assists/",
+    "https://direktinfo.live/en/news/laporta-we-want-to-win-the-champions-league-at-all-costs",
     "https://www.livescore.com/en/news/football/club-world-cup/all-roads-lead-to-the-final-of-the-century-real-madrid-and-barcelona-face-an-unprecedented-opportunity-goal/",
-    "https://onefootball.com.br/en/news/real-madrid-first-into-champions-league-last-16-after-4-2-win-at-arsenal-43945991",
+    "https://onefootball.com/en/news/real-madrid-first-into-champions-league-last-16-after-4-2-win-at-arsenal-43945991",
     "https://www.footballverge.com/news/champions-league-table-after-matchday-6-real-madrid-perfect-slavia-5-3-bayern",
-    "https://www.uefa.com/uefachampionsleague/news/02ac-22462dbbeaf3-07eca2b1d6fa-1000--champions-league-team-of-the-week-matchday-6/",
-    "https://www.livescore.com/en/news/football/champions-league/mbappe-pips-two-four-goal-stars-to-champions-league-player-of-the-week-goal/",
-    "https://www.nbcsports.com/soccer/news/uefa-champions-league-2026-27-league-phase-schedule-scores-how-to-watch-live",
-    "https://sportnewsafrica.com/en/fixtures/champions-league/",
-    "https://www.youtube.com/watch?v=M5NRnIEUveY",
+    "https://onefootball.com/en/news/barcelona-president-rules-out-january-reinforcement-and-outlines-champions-league-ambitions-there-will-be-no-signings-43939312",
     "https://www.youtube.com/watch?v=Gf1AXEbhacc",
     "https://www.youtube.com/watch?v=raauoWTuzy8",
-    "https://www.arsenal.com/news/highlights-arsenal-2-4-real-madrid-a3e4k1R55KwN",
-    "https://www.liverpoolfc.com/news/liverpool-porto-champions-league-highlights-full-match",
-    "https://koralive.com/en/match/4828397",
-    "https://koralive.com/en/match/4828399"
+    "https://www.youtube.com/watch?v=l4JkXMj9YjQ",
+    "https://arsenal.com/news/highlights-arsenal-2-4-real-madrid-a3e4k1R55KwN",
+    "https://www.liverpoolfc.com/news/liverpool-porto-champions-league-highlights-full-match"
   ],
   "standings": [
     {
@@ -584,8 +578,14 @@
       "team": "Paris Saint-Germain"
     }
   ],
-  "notes": "Snapshot as of 04:00 ET Mon 14 Dec 2026. No Champions League matches were played Thu 10 - Sun 13 Dec and none are included from Mon 14 Dec (Matchday 6 completed Tue 8-Wed 9 Dec; competition on winter break until Matchday 7, 19-20 Jan 2027), so standings, scorers and assists are unchanged from the 13 Dec edition, re-verified today: full 36-team table (order, W/D/L, GF/GA/GD, points) matches FBref's league-phase table row for row (Real Madrid 18 pts, 6 wins, first team into round of 16; Barcelona 15; Paris Saint-Germain 14; Arsenal 9th on 11; Slovan Bratislava 36th on 0), cross-checked against OneFootball/SoccerGuidely/FootballVerge; scorers against UEFA.com's official 9 Dec top-scorer article and UEFA statistics page (Mbappé 8; Douvikas, Haaland, Suárez, Tresoldi 6; Guirassy, Malen, Raphinha 5; ranks 9-10 a subset of the six-player 4-goal tie group: Batrakov, Dembélé, Demirović, Bruno Fernandes, Kane, Fabián Ruiz). Assists per UEFA statistics: Nico Paz and Arda Güler 5; Brahim Díaz, Carlos Forbs, Zlatko Tripić, Lamine Yamal 4; ranks 7-10 a subset of the large 3-assist group (Malen, Dembélé, Kane, João Neves, all confirmed in Footi's list updated 14 Dec). CONFLICT FLAGS: (1) Some providers count qualifying rounds and list Sabah's Veljko Simić on 7 goals and Tymoteusz Puchacz on 6 assists; UEFA's league-phase-only list is used here, consistent with prior editions. (2) Assists are provider-defined: some FotMob/StatMuse-derived lists credit Güler with 4 assists, not UEFA's 5; UEFA figures followed as primary. No match was in progress at snapshot time.",
+  "notes": "Snapshot as of 04:00 ET Tue 15 Dec 2026. No Champions League matches were played Thu 10 - Mon 14 Dec and none from Tue 15 Dec are included (Matchday 6 completed Tue 8-Wed 9 Dec; competition on winter break until Matchday 7, 19-20 Jan 2027), so standings, scorers and assists are unchanged from the 14 Dec edition, re-verified today: full 36-team table (order, W/D/L, GF/GA/GD, points) matches FBref's league-phase table row for row (Real Madrid 18 pts, 6 wins; Barcelona 15; Paris Saint-Germain 14; Arsenal 9th on 11; AEK Athens 33rd on 4; Slovan Bratislava 36th on 0), cross-checked against UEFA statistics and other tables; scorers against UEFA.com's official 9 Dec top-scorer article (Mbappé 8; Douvikas, Haaland, Suárez, Tresoldi 6; Guirassy, Malen, Raphinha 5; ranks 9-10 a subset of the six-player 4-goal tie group: Batrakov, Dembélé, Demirović, Bruno Fernandes, Kane, Fabián Ruiz). Assists per UEFA statistics/article: Nico Paz and Arda Güler 5; Brahim Díaz, Carlos Forbs, Zlatko Tripić, Lamine Yamal 4; ranks 7-10 a subset of the large 3-assist group (Malen, Dembélé, Kane, João Neves, all confirmed in Footi's list updated 15 Dec). CONFLICT FLAGS: (1) Some providers count qualifying rounds and list Sabah's Veljko Simić on 7 goals and Tymoteusz Puchacz on 6 assists; UEFA's league-phase-only list is used here, consistent with prior editions. (2) Assists are provider-defined: some FotMob/StatMuse-derived lists credit Güler with 4 assists, not UEFA's 5; UEFA figures followed as primary. No match was in progress at snapshot time.",
   "news": [
+    {
+      "date": "2026-12-13",
+      "headline": "Laporta: We want to win the Champions League at all costs",
+      "source": "Direkt Info",
+      "url": "https://direktinfo.live/en/news/laporta-we-want-to-win-the-champions-league-at-all-costs"
+    },
     {
       "date": "2026-12-13",
       "headline": "All roads lead to the final of the century: Real Madrid and Barcelona face an unprecedented opportunity",
@@ -596,7 +596,7 @@
       "date": "2026-12-12",
       "headline": "Real Madrid first into Champions League last 16 after 4-2 win at Arsenal",
       "source": "OneFootball",
-      "url": "https://onefootball.com.br/en/news/real-madrid-first-into-champions-league-last-16-after-4-2-win-at-arsenal-43945991"
+      "url": "https://onefootball.com/en/news/real-madrid-first-into-champions-league-last-16-after-4-2-win-at-arsenal-43945991"
     },
     {
       "date": "2026-12-11",
@@ -605,19 +605,13 @@
       "url": "https://www.footballverge.com/news/champions-league-table-after-matchday-6-real-madrid-perfect-slavia-5-3-bayern"
     },
     {
-      "date": "2026-12-10",
-      "headline": "Champions League Team of the Week: Matchday 6",
-      "source": "UEFA.com",
-      "url": "https://www.uefa.com/uefachampionsleague/news/02ac-22462dbbeaf3-07eca2b1d6fa-1000--champions-league-team-of-the-week-matchday-6/"
-    },
-    {
-      "date": "2026-12-10",
-      "headline": "Mbappe pips two four-goal stars to Champions League Player of the Week",
-      "source": "LiveScore",
-      "url": "https://www.livescore.com/en/news/football/champions-league/mbappe-pips-two-four-goal-stars-to-champions-league-player-of-the-week-goal/"
+      "date": "2026-12-11",
+      "headline": "Barcelona president rules out January reinforcement and outlines Champions League ambitions: ‘There will be no signings’",
+      "source": "OneFootball",
+      "url": "https://onefootball.com/en/news/barcelona-president-rules-out-january-reinforcement-and-outlines-champions-league-ambitions-there-will-be-no-signings-43939312"
     }
   ],
-  "fixtures_note": "Matchday 7 (league phase), Tue 19 - Wed 20 Jan 2027: the competition resumes after the winter break with 18 matches over two nights; the next 10 fixtures in date order are listed (the 9 Tuesday matches plus the first Wednesday match, Fenerbahçe vs Villarreal). Kick-off times per UEFA.com fixture list (18:45 CET = 12:45 ET, 21:00 CET = 15:00 ET in winter), cross-checked against NBC Sports / sportnewsafrica listings. Matchday 8, the final league-phase round, follows Wed 27 Jan 2027.",
+  "fixtures_note": "Matchday 7 (league phase), Tue 19 - Wed 20 Jan 2027: the competition resumes after the winter break with 18 matches over two nights; the next 10 fixtures in date order are listed (the 9 Tuesday matches plus the first Wednesday match, Fenerbahçe vs Villarreal). Kick-off times per UEFA.com fixture list (18:45 CET = 12:45 ET, 21:00 CET = 15:00 ET in winter), cross-checked against other listings 15 Dec. Matchday 8, the final league-phase round, follows Wed 27 Jan 2027.",
   "fixtures": [
     {
       "away": "Atlético Madrid",
@@ -692,12 +686,6 @@
   ],
   "highlights": [
     {
-      "match": "Matchday 6 - Wednesday 9 Dec, all 9 matches",
-      "source": "TNT Sports (YouTube)",
-      "title": "GOALS, UPSETS & LAST MINUTE WINNERS! | FULL UEFA Champions League 2026/27 League Phase Highlights",
-      "url": "https://www.youtube.com/watch?v=M5NRnIEUveY"
-    },
-    {
       "match": "Matchday 6 - Arsenal 2-4 Real Madrid",
       "source": "CBS Sports Golazo (YouTube)",
       "title": "Arsenal vs. Real Madrid: Extended Highlights | UCL League Phase MD 6 | CBS Sports",
@@ -710,10 +698,16 @@
       "url": "https://www.youtube.com/watch?v=raauoWTuzy8"
     },
     {
+      "match": "Matchday 6 - Borussia Dortmund 2-1 Inter",
+      "source": "CBS Sports Golazo (YouTube)",
+      "title": "Dortmund vs. Inter: Extended Highlights | UCL League Phase MD 6 | CBS Sports Golazo",
+      "url": "https://www.youtube.com/watch?v=l4JkXMj9YjQ"
+    },
+    {
       "match": "Matchday 6 - Arsenal 2-4 Real Madrid",
       "source": "Arsenal.com",
       "title": "Highlights: Arsenal 2-4 Real Madrid",
-      "url": "https://www.arsenal.com/news/highlights-arsenal-2-4-real-madrid-a3e4k1R55KwN"
+      "url": "https://arsenal.com/news/highlights-arsenal-2-4-real-madrid-a3e4k1R55KwN"
     },
     {
       "match": "Matchday 6 - Liverpool 1-2 Porto",
@@ -722,5 +716,5 @@
       "url": "https://www.liverpoolfc.com/news/liverpool-porto-champions-league-highlights-full-match"
     }
   ],
-  "sections_note": "News refreshed 2026-12-14 (5 items dated 10-13 Dec: LiveScore on a possible Real Madrid-Barcelona final, OneFootball on Real Madrid reaching the last 16, FootballVerge Matchday 6 table, UEFA Team of the Week, LiveScore Mbappé Player of the Week). Fixtures unchanged: next 10 in date order, Matchday 7 Tue 19-Wed 20 Jan 2027, re-verified against UEFA.com's official fixture list; times ET (18:45 CET=12:45 ET, 21:00 CET=15:00 ET in winter). Highlights: 5 verified Matchday 6 Wednesday links (no matches since): TNT Sports round-up and CBS Sports Golazo extended highlights (Arsenal-Real Madrid, Liverpool-Porto) and Arsenal.com re-confirmed via search 14 Dec; LiverpoolFC.com official highlights page replaces the prior TNT Liverpool-Porto link, whose URL was not re-confirmed verbatim today."
+  "sections_note": "News refreshed 2026-12-15 (5 items dated 11-13 Dec: Laporta targeting the Champions League, LiveScore on a possible Real Madrid-Barcelona final, OneFootball on Real Madrid reaching the last 16, FootballVerge Matchday 6 table, OneFootball on Laporta ruling out January signings). Fixtures unchanged: next 10 in date order, Matchday 7 Tue 19-Wed 20 Jan 2027, re-verified against UEFA.com's official fixture list; times ET (18:45 CET=12:45 ET, 21:00 CET=15:00 ET in winter). Highlights: 5 verified Matchday 6 Wednesday links (no matches since), all re-confirmed verbatim via search 15 Dec: three CBS Sports Golazo extended highlights (Arsenal-Real Madrid, Liverpool-Porto, Dortmund-Inter, the last replacing the prior TNT round-up whose URL was not re-confirmed verbatim today) plus Arsenal.com and LiverpoolFC.com official pages."
 }

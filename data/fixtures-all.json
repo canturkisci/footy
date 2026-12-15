@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-14T04:02:52-05:00",
+ "generatedAt": "2026-12-15T04:01:01-05:00",
  "season": "2026-27",
  "source": "ESPN public scoreboard endpoints (site.api.espn.com)",
  "competitions": {
@@ -15162,7 +15162,7 @@
    "kickoffUtc": "2026-12-14T17:00Z",
    "date": "2026-12-14",
    "tbd": false,
-   "status": "scheduled",
+   "status": "played",
    "round": null,
    "venue": "Gaziantep Stadium"
   },
@@ -15178,7 +15178,7 @@
    "kickoffUtc": "2026-12-14T17:30Z",
    "date": "2026-12-14",
    "tbd": false,
-   "status": "scheduled",
+   "status": "played",
    "round": null,
    "venue": "New Balance Arena"
   },
@@ -15194,7 +15194,7 @@
    "kickoffUtc": "2026-12-14T19:45Z",
    "date": "2026-12-14",
    "tbd": false,
-   "status": "scheduled",
+   "status": "played",
    "round": null,
    "venue": "Allianz Stadium"
   },
@@ -15210,7 +15210,7 @@
    "kickoffUtc": "2026-12-14T20:00Z",
    "date": "2026-12-14",
    "tbd": false,
-   "status": "scheduled",
+   "status": "played",
    "round": null,
    "venue": "RCDE Stadium"
   },
@@ -15226,7 +15226,7 @@
    "kickoffUtc": "2026-12-14T20:00Z",
    "date": "2026-12-14",
    "tbd": false,
-   "status": "scheduled",
+   "status": "played",
    "round": null,
    "venue": "The MKM Stadium"
   },
