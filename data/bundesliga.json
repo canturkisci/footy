@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-15",
+  "as_of": "2026-12-16",
   "assists": [
     {
       "assists": 8,
@@ -163,37 +163,37 @@
   "league": "Bundesliga",
   "news": [
     {
-      "date": "2026-12-14",
-      "headline": "Igor Matanović, Younes Ebnoutalib and Phillip Tietz new names in top scorer's race",
+      "date": "2026-12-15",
+      "headline": "Sky the limit for swashbuckling Bundesliga debutants Elversberg",
       "source": "Bundesliga",
-      "url": "https://www.bundesliga.com/en/bundesliga/news/ebnoutalib-matanovic-tietz-in-top-scorers-race-2026-27-40425"
+      "url": "https://www.bundesliga.com/en/bundesliga/news/sky-the-limit-for-elversberg-record-bayern-wagner-onyeka-petkov-40433"
     },
     {
-      "date": "2026-12-14",
+      "date": "2026-12-15",
+      "headline": "Bayern Munich's Harry Kane making progress following ankle surgery",
+      "source": "Bundesliga",
+      "url": "https://www.bundesliga.com/en/bundesliga/news/harry-kane-bayern-munich-injury-progress-no-crutches-christmas-party-40440"
+    },
+    {
+      "date": "2026-12-15",
       "headline": "Three-way tussle to be top of the Bundesliga at Christmas - without Bayern Munich!",
       "source": "Bundesliga",
       "url": "https://www.bundesliga.com/en/bundesliga/news/most-exciting-bundesliga-title-race-in-years-dortmund-bayern-leipzig-freiburg-40096"
     },
     {
-      "date": "2026-12-14",
+      "date": "2026-12-15",
       "headline": "Vincent Kompany and Bayern Munich navigating uncharted waters after Hoffenheim defeat",
       "source": "Bundesliga",
       "url": "https://www.bundesliga.com/en/bundesliga/news/vincent-kompany-bayern-munich-navigating-uncharted-waters-40423"
     },
     {
-      "date": "2026-12-14",
-      "headline": "Bundesliga Matchday 13 video highlights",
+      "date": "2026-12-15",
+      "headline": "How come Freiburg are so good this season?",
       "source": "Bundesliga",
-      "url": "https://www.bundesliga.com/en/bundesliga/news/bundesliga-video-highlights-bayern-munich-borussia-dortmund-leverkusen-leipzig-937"
-    },
-    {
-      "date": "2026-12-14",
-      "headline": "Bayern Munich's Jonathan Tah says 'it’s about carrying on and believing in ourselves' after defeat to Hoffenheim",
-      "source": "Bundesliga",
-      "url": "https://www.bundesliga.com/en/bundesliga/news/bayern-munich-hoffenheim-defeat-quotes-tah-kompany-pavlovic-40413"
+      "url": "https://www.bundesliga.com/en/bundesliga/news/how-come-freiburg-are-so-good-this-season-schuster-matanovic-scherhant-40412"
     }
   ],
-  "notes": "Snapshot as of 2026-12-15 04:00 ET: Matchday 13 complete (11-13 Dec); no Bundesliga fixtures on Mon 14 Dec, so standings/scorers/assists unchanged from 2026-12-14 edition. All 18 teams have played 13. Dortmund lead on 30 points, two clear of Leverkusen (28), Freiburg third (27), Bayern fourth (26). Standings identical across bundesliga.com and Global Sports Archive (both re-read 2026-12-15). Scorers per GSA (bundesliga.com agrees on Schick 13, Füllkrug 11, Matanović/Tietz/Ebnoutalib 8; GSA ordering for 6-goal cut). Assist counts differ by provider and GSA figures are used, as before: Kane GSA 8 vs bundesliga.com 7, Grüll GSA 7 vs bundesliga.com 6, Scherhant GSA 4 vs bundesliga.com 5; bundesliga.com's 4-assist group also includes Sheraldo Becker and Saïd El Mala, while GSA's top 10 includes Beier and Gutiérrez at 4.",
+  "notes": "Snapshot as of 2026-12-16 04:00 ET: Matchday 13 complete (11-13 Dec); no Bundesliga fixtures on Mon 14 or Tue 15 Dec and none on Wed 16 Dec before the snapshot, so standings/scorers/assists unchanged from the 2026-12-15 edition. All 18 teams have played 13. Dortmund lead on 30 points, two clear of Leverkusen (28), Freiburg third (27), Bayern fourth (26). Standings re-verified 2026-12-16 against bundesliga.com (points order) and Global Sports Archive (full W-D-L/GF/GA rows, identical). Scorers per GSA, agreeing with bundesliga.com on Schick 13, Füllkrug 11, Matanović/Tietz/Ebnoutalib 8. Assist counts differ by provider and GSA figures are used, as before: Kane GSA 8 vs bundesliga.com 7, Grüll GSA 7 vs bundesliga.com 6, Scherhant GSA 4 vs bundesliga.com 5 (per 2026-12-15 check); bundesliga.com's top-5 assists (Kane 7, Nusa 7, Grüll 6, Rieder 6, Grønbæk 5) re-read 2026-12-16.",
   "scorers": [
     {
       "goals": 13,
@@ -257,13 +257,13 @@
     }
   ],
   "season": "2026-27",
-  "sections_note": "News are the five latest bundesliga.com items dated 14 Dec 2026 (a 15 Dec item was excluded as its publication time relative to the 04:00 ET snapshot could not be verified). Fixture kick-offs are CET listings (bundesliga.com Matchday 14) converted to ET (CET = ET + 6h in December), cross-checked against Sportradar listings; venues as listed there. Highlights are the five most recent verified Matchday 13 official Bundesliga YouTube videos (Sun 13 Dec Werder-Leverkusen, Hoffenheim-Bayern, Mainz-Freiburg, plus Sat 12 Dec Gladbach-Frankfurt and Dortmund-Augsburg).",
+  "sections_note": "News are the five latest bundesliga.com items dated 15 Dec 2026 (16 Dec items excluded as their publication time relative to the 04:00 ET snapshot could not be verified). Fixtures are Matchday 14 (18-20 Dec), kick-offs CET converted to ET (CET = ET + 6h in December), cross-checked 2026-12-16 against fixture listings showing 19:30 UTC Fri / 14:30 & 17:30 UTC Sat / 14:30, 16:30 & 18:30 UTC Sun; venues as listed previously. Highlights are the five most recent verified Matchday 13 official Bundesliga YouTube videos (Sun 13 Dec Werder-Leverkusen, Hoffenheim-Bayern, Mainz-Freiburg, plus Sat 12 Dec Gladbach-Frankfurt and Dortmund-Augsburg), re-verified via search 2026-12-16.",
   "slug": "bundesliga",
   "sources": [
-    "https://www.bundesliga.com/en/bundesliga/table",
-    "https://globalsportsarchive.com/en/soccer/competition/bundesliga-2026-2027/80261",
-    "https://www.bundesliga.com/en/bundesliga/stats/players/assists",
-    "https://www.bundesliga.com/en/bundesliga/news"
+    "https://www.bundesliga.com/en/bundesliga/stats/players",
+    "https://ru.globalsportsarchive.com/competition/soccer/bundesliga-2026-2027/regular-season/152189/",
+    "https://www.bundesliga.com/en/bundesliga/news",
+    "https://uniquescores.com/football/league/bundesliga/fixtures/"
   ],
   "standings": [
     {

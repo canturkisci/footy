@@ -2,13 +2,14 @@
   "league": "Serie A",
   "slug": "serie-a",
   "season": "2026-27",
-  "as_of": "2026-12-15",
+  "as_of": "2026-12-16",
   "sources": [
     "https://globalsportsarchive.com/en/soccer/competition/serie-a-enilive-2026-2027/80361",
     "https://xgstats.com/leagues/serie-a",
-    "https://football-italia.net/serie-a-atalanta-3-0-genoa-krstovic-cant-stop/",
-    "https://football-italia.net/serie-a-juventus-1-2-monza-unexpected-collapse/",
-    "https://football-italia.net/official-serie-a-dates-times-for-week-12-to-19/amp/"
+    "https://en.legaseriea.it/serie-a/news/lazio-s-title-dream-gathers-pace",
+    "https://football-italia.net/official-gasperini-2-game-ban-red-card-v-lazio/",
+    "https://football-italia.net/juventus-record-teams-survival-concerns-deep/",
+    "https://www.whoscored.com/regions/108/tournaments/5/seasons/11126/stages/25518/fixtures/italy-serie-a-2026-2027"
   ],
   "standings": [
     {
@@ -376,37 +377,37 @@
       "assists": 5
     }
   ],
-  "notes": "Snapshot as of Tue Dec 15, 2026 04:00 America/New_York. Matchday 15 is complete and included through Mon Dec 14: Atalanta 3-0 Genoa (Elmas 28, Krstovic 56, Scamacca 90+1) and Juventus 1-2 Monza (Woltemade 35; Toure 77, Gatti og 87), plus Fri-Sun results carried from Dec 14 edition. No Dec 15 matches included. All 20 teams have played 15. Lazio unbeaten on 39, five clear of Inter and Milan (34); Atalanta climb to 9th on 22, leapfrogging Napoli; Monza climb to 14th on 16; Juventus stay 7th on 24; Udinese bottom on 9. Krstovic's goal makes 10, third in scorers. Standings/scorers/assists verified row-for-row against Global Sports Archive (registry cross-check, crawled Dec 15) and cross-checked vs xGstats (data updated Dec 14 23:30 UTC): identical standings numbers and identical scorer/assist sets and counts; ordering among tied players follows GSA. Official Lega Serie A table page not successfully read in search; Football Italia (registry primary news) confirms both Monday results and MD16 scheduling. PROVIDER DISAGREEMENTS: ordering among tied teams/players differs between providers (some list Milan 2nd ahead of Inter, Atalanta 8th ahead of Bologna; xGstats orders Zaccagni before Zalewski at 7 assists and Douvikas/Lautaro/Noslin among 7-goal scorers) — counts/points agree, GSA order followed. Tied cutoffs: further players on 6 goals and on 4 assists sit outside top 10 shown.",
+  "notes": "Snapshot as of Wed Dec 16, 2026 04:00 America/New_York. No Serie A matches were played Tue Dec 15 or before the Dec 16 04:00 ET snapshot, and none are scheduled Dec 16-17; Matchday 15 (Fri Dec 11-Mon Dec 14) remains the latest completed round and is fully included. All 20 teams have played 15. Lazio unbeaten on 39, five clear of Inter and Milan (34); Roma 33, Como 1907 32; Udinese bottom on 9. Standings, scorers and assists re-verified fresh Dec 16 row-for-row against Global Sports Archive (registry cross-check, crawled Dec 16) and cross-checked vs xGstats (data updated Dec 14 23:30 UTC): identical standings numbers and identical scorer/assist sets and counts; ordering among tied players follows GSA. Official Lega Serie A site confirms Lazio 15 unbeaten, 39 points, five clear of Inter and AC Milan; its full table page was not successfully read in search. Football Italia (registry primary news) confirms Dec 15 developments. PROVIDER DISAGREEMENTS: ordering among tied players differs (xGstats orders Zaccagni before Zalewski at 7 assists, and Douvikas/Lautaro/Noslin among 7-goal scorers); some secondary providers credit Juan Miranda with 7 assists and Andy Diouf with 6, vs 6 and 5 respectively on GSA/xGstats — GSA followed. Tied cutoffs: further players on 6 goals and on 4 assists sit outside top 10 shown.",
   "news": [
     {
-      "date": "2026-12-14",
-      "headline": "Serie A | Juventus 1-2 Monza: Unexpected collapse for Old Lady",
+      "date": "2026-12-15",
+      "headline": "Juventus' record against teams fighting for survival deepens 2026-27 concerns",
       "source": "Football Italia",
-      "url": "https://football-italia.net/serie-a-juventus-1-2-monza-unexpected-collapse/"
+      "url": "https://football-italia.net/juventus-record-teams-survival-concerns-deep/"
+    },
+    {
+      "date": "2026-12-15",
+      "headline": "Official: AS Roma coach Gasperini gets 2-game ban after red card vs. Lazio",
+      "source": "Football Italia",
+      "url": "https://football-italia.net/official-gasperini-2-game-ban-red-card-v-lazio/"
+    },
+    {
+      "date": "2026-12-15",
+      "headline": "Scaroni: Krösche 'another step' forward for AC Milan, Italy national team 'top of the list' for Galliani",
+      "source": "Football Italia",
+      "url": "https://football-italia.net/scaroni-krosche-step-forward-italy-tgalliani/amp/"
+    },
+    {
+      "date": "2026-12-15",
+      "headline": "Galliani has already made his stance on Maldini's Italy return clear after FIGC election victory",
+      "source": "Football Italia",
+      "url": "https://football-italia.net/galliani-stance-maldini-clear-figc-election/"
     },
     {
       "date": "2026-12-14",
-      "headline": "Serie A | Atalanta 3-0 Genoa: Krstovic can't stop and Dea leapfrog Napoli",
+      "headline": "Galliani wins election to become FIGC President on December 14",
       "source": "Football Italia",
-      "url": "https://football-italia.net/serie-a-atalanta-3-0-genoa-krstovic-cant-stop/"
-    },
-    {
-      "date": "2026-12-14",
-      "headline": "Sarri 'can finally feel Atalanta are my team' after 3-0 victory",
-      "source": "Football Italia",
-      "url": "https://football-italia.net/sarri-can-finally-feel-atalanta-are-my-team/amp/"
-    },
-    {
-      "date": "2026-12-14",
-      "headline": "McKennie warning : 'Juventus must take responsibility and match Monza intensity' in 2-1 loss",
-      "source": "Football Italia",
-      "url": "https://football-italia.net/mckennie-juventus-must-take-responsibility/"
-    },
-    {
-      "date": "2026-12-13",
-      "headline": "Serie A | Inter 3-3 Torino: Lautaro Martinez rescues a point despite dreadful defence",
-      "source": "Football Italia",
-      "url": "https://football-italia.net/serie-a-inter-3-3-torino-lautaro-rescues-point/?utm_source=bleacherreport&utm_medium=referral"
+      "url": "https://football-italia.net/galliani-win-elections-figc-president/"
     }
   ],
   "fixtures_note": "Matchday 16, all 10 fixtures Fri Dec 18-Sun Dec 20. Kick-offs ET, converted from CET (CET = ET + 6h in December). Headline fixture: Roma vs Juventus, Sat Dec 19 14:45 ET.",
@@ -514,5 +515,5 @@
       "url": "https://www.youtube.com/embed/JkIGomObti0?si=eHxs4RkuN2ezfS3X"
     }
   ],
-  "sections_note": "News, fixtures and highlights as of Tue Dec 15, 2026 04:00 ET. News: four Mon Dec 14 Football Italia items (Juventus-Monza, Atalanta-Genoa, Sarri, McKennie) plus Sun Dec 13 Inter-Torino. Highlights: official Serie A YouTube for both Mon Dec 14 matches (verified in today's search) plus three Sun Dec 13 matches carried from yesterday's verified set. Fixtures: full Matchday 16 (10)."
+  "sections_note": "News, fixtures and highlights as of Wed Dec 16, 2026 04:00 ET. News: four Tue Dec 15 Football Italia items (Juventus survival record, Gasperini ban, Scaroni/Krösche, Galliani/Maldini) plus Mon Dec 14 Galliani FIGC election. Highlights: no new matches since Mon Dec 14, so the five most recent official Serie A YouTube highlights remain the two Mon Dec 14 and three Sun Dec 13 matches (Juventus-Monza re-verified in today's search; others carried from yesterday's verified set). Fixtures: full Matchday 16 (10), re-verified Dec 16."
 }

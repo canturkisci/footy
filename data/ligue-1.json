@@ -2,22 +2,22 @@
   "league": "Ligue 1",
   "slug": "ligue-1",
   "season": "2026-27",
-  "as_of": "2026-12-15",
+  "as_of": "2026-12-16",
   "sources": [
     "https://globalsportsarchive.com/en/soccer/competition/ligue-1-mcdonalds-2026-2027/80398",
     "https://xgstats.com/leagues/ligue-1",
     "https://ligue1.com/en/articles/l1_article_5292-",
     "https://www.vavel.com/en-us/data/ligue-1/fixtures/",
-    "https://www.flashscore.com/news/soccer-ligue-1-walid-regragui-named-rennes-head-coach/lQGqsdlo/",
-    "https://gwf-media.com/2026-27-ligue-1-roundup-matchday-14/",
-    "https://www.devdiscourse.com/article/international/4020628-soccer-gouiri-double-fires-marseille-past-lyon-to-cut-psgs-ligue-1-lead?amp",
-    "https://calcioxg.com/football/news/marseille-win-at-lyon-lille-and-monaco-lose-in-ligue-1/",
-    "https://www.abovethespread.com/articles/ligue-1-daily-report-2026-12-14-regragui-appointed-rennes-manager-after-monaco-2752",
+    "https://www.abovethespread.com/articles/ligue-1-daily-report-2026-12-15-rennes-appoint-walid-regragui-as-new-head-coach-2757",
+    "https://headlinesxtra.com/2026/12/15/bein-sports-ligue-1-broadcast-rights-2027-2032-deal-december-2026/",
+    "https://www.laola1.com/en/editorial-tree/football/international/france/ismael-after-two-wins/",
+    "https://www.a360.network/en/news/french-soccer-federation-opens-proceedings-against-2-referee-officials",
+    "https://www.thescore.com/news/3683843",
+    "https://www.youtube.com/watch?v=-LyQcUBYhvc",
     "https://www.youtube.com/watch?v=3L7fEGHbGzk",
-    "https://www.youtube.com/watch?v=W0JgicM2ujA",
     "https://www.youtube.com/watch?v=MMv5MwAqK80",
     "https://www.youtube.com/watch?v=v102P40OmzY",
-    "https://www.youtube.com/watch?v=rGB9-EadeCE"
+    "https://www.youtube.com/watch?v=4PriN7AocXk"
   ],
   "standings": [
     {
@@ -94,18 +94,6 @@
     },
     {
       "pos": 7,
-      "team": "Lille OSC",
-      "played": 14,
-      "won": 6,
-      "drawn": 4,
-      "lost": 4,
-      "gf": 16,
-      "ga": 13,
-      "gd": 3,
-      "points": 22
-    },
-    {
-      "pos": 8,
       "team": "FC Lorient",
       "played": 14,
       "won": 6,
@@ -113,6 +101,18 @@
       "lost": 4,
       "gf": 14,
       "ga": 11,
+      "gd": 3,
+      "points": 22
+    },
+    {
+      "pos": 8,
+      "team": "Lille OSC",
+      "played": 14,
+      "won": 6,
+      "drawn": 4,
+      "lost": 4,
+      "gf": 16,
+      "ga": 13,
       "gd": 3,
       "points": 22
     },
@@ -361,40 +361,40 @@
       "assists": 3
     }
   ],
-  "notes": "Snapshot Tue 2026-12-15 04:00 ET: Matchday 14 complete (Dec 11-13), no Ligue 1 matches Mon Dec 14 and none in progress; league in winter break until Matchday 15 Jan 2-3, 2027 (ligue1.com calendar confirms Matchday 14 weekend of Dec 12 starts winter break, resuming weekend of Jan 2). Standings cross-checked Global Sports Archive (registry) vs xGstats (data updated 13 Dec 23:30 UTC): all 18 rows agree P/W/D/L/GF/GA/GD/Pts. FLAG ordering: GSA/xGstats sort Lorient 7th / Lille 8th on equal points+GD, but Lille (GF 16 vs 14) are 7th on goals scored per prior official-sourced ordering and Dec 14 reporting (Lorient moved up to eighth) — following Lille 7th, Lorient 8th. PSG 35 pts, 8 clear of Marseille (27). Scorers/assists following xGstats primary, cross-checked GSA: Lepaul 12, Gouiri 11, Wahi/Sinayoko 9; Thauvin 9 assists, Casseres Jr. 6, Sinayoko/Nagida 5. FLAG tie ordering is provider-defined: GSA orders Sinayoko before Wahi, Archer before Dia, and its 6-goal top-10 slots are Ajorque/Torres/Mafouta/Tengstedt (excluding Sima/El Ouazzani, also 6, plus Maja 6); xGstats ordering retained for continuity. FLAG assists: GSA 3-assist slots 9-10 are Romain Faivre/Pavel Sulc vs xGstats Achraf Hakimi/Adrien Thomasson (many tied on 3); some providers (Vavel/Footyntel/OddAlerts) list Thauvin on 10 assists — following xGstats/GSA 9.",
+  "notes": "Snapshot Wed 2026-12-16 04:00 ET: Matchday 14 complete (Dec 11-13), no Ligue 1 matches Mon Dec 14 or Tue Dec 15 and none in progress; league in winter break until Matchday 15 Jan 2-3, 2027 (ligue1.com calendar confirms Matchday 14 weekend of Dec 12 starts winter break, resuming weekend of Jan 2). PSG's Intercontinental Cup final later Wed Dec 16 is not a Ligue 1 match and is excluded. Standings cross-checked Global Sports Archive (registry, crawled Dec 16) vs xGstats (data updated 13 Dec 23:30 UTC): all 18 rows agree P/W/D/L/GF/GA/GD/Pts and ordering. CORRECTION vs Dec 15 edition: Lorient are 7th and Lille 8th (both 22 pts, GD +3; Lorient beat Lille 2-0 on Dec 13 and Flashscore reported Lorient moved up to seventh) — Dec 15 file had them reversed on goals scored. PSG 35 pts, 8 clear of Marseille (27). Scorers/assists following xGstats primary, cross-checked GSA: Lepaul 12, Gouiri 11, Wahi/Sinayoko 9; Thauvin 9 assists, Casseres Jr. 6, Sinayoko/Nagida 5. FLAG tie ordering is provider-defined: GSA orders Sinayoko before Wahi, Archer before Dia, and its 6-goal top-10 slots are Ajorque/Torres/Mafouta/Tengstedt (excluding Sima/El Ouazzani, also 6, plus Maja 6); xGstats ordering retained for continuity. FLAG assists: GSA 3-assist slots 9-10 are Romain Faivre/Pavel Sulc vs xGstats Achraf Hakimi/Adrien Thomasson (many tied on 3); some providers (Vavel/Footyntel) list Thauvin on 10 assists — following xGstats/GSA 9.",
   "news": [
     {
-      "date": "2026-12-14",
-      "headline": "Ligue 1: Walid Regragui named head coach of Rennes",
-      "source": "Flashscore",
-      "url": "https://www.flashscore.com/news/soccer-ligue-1-walid-regragui-named-rennes-head-coach/lQGqsdlo/"
-    },
-    {
-      "date": "2026-12-14",
-      "headline": "2026/27 Ligue 1 Roundup, Matchday 14: Marseille triumph Lyon in the Choc des Olympiques",
-      "source": "Get French Football News (GWF Media)",
-      "url": "https://gwf-media.com/2026-27-ligue-1-roundup-matchday-14/"
-    },
-    {
-      "date": "2026-12-14",
-      "headline": "Soccer-Gouiri double fires Marseille past Lyon to cut PSG's Ligue 1 lead",
-      "source": "Devdiscourse (Reuters)",
-      "url": "https://www.devdiscourse.com/article/international/4020628-soccer-gouiri-double-fires-marseille-past-lyon-to-cut-psgs-ligue-1-lead?amp"
-    },
-    {
-      "date": "2026-12-14",
-      "headline": "Marseille win at Lyon as Lille and Monaco lose in Ligue 1",
-      "source": "CalcioXG",
-      "url": "https://calcioxg.com/football/news/marseille-win-at-lyon-lille-and-monaco-lose-in-ligue-1/"
-    },
-    {
-      "date": "2026-12-14",
-      "headline": "Ligue 1 Daily Report - 2026-12-14: Regragui appointed Rennes manager after Monaco victory",
+      "date": "2026-12-15",
+      "headline": "Ligue 1 Daily Report - 2026-12-15: Rennes appoint Walid Regragui as new head coach",
       "source": "Above The Spread",
-      "url": "https://www.abovethespread.com/articles/ligue-1-daily-report-2026-12-14-regragui-appointed-rennes-manager-after-monaco-2752"
+      "url": "https://www.abovethespread.com/articles/ligue-1-daily-report-2026-12-15-rennes-appoint-walid-regragui-as-new-head-coach-2757"
+    },
+    {
+      "date": "2026-12-15",
+      "headline": "beIN Sports Wins Ligue 1 Rights in €1.5 Billion Five-Year Broadcasting Deal",
+      "source": "Headlines Xtra",
+      "url": "https://headlinesxtra.com/2026/12/15/bein-sports-ligue-1-broadcast-rights-2027-2032-deal-december-2026/"
+    },
+    {
+      "date": "2026-12-15",
+      "headline": "\"Patient revived\" - Ex-LASK coach makes his mark in Ligue 1",
+      "source": "laola1",
+      "url": "https://www.laola1.com/en/editorial-tree/football/international/france/ismael-after-two-wins/"
+    },
+    {
+      "date": "2026-12-15",
+      "headline": "French Soccer Federation opens proceedings against 2 referee officials",
+      "source": "Atlas360",
+      "url": "https://www.a360.network/en/news/french-soccer-federation-opens-proceedings-against-2-referee-officials"
+    },
+    {
+      "date": "2026-12-14",
+      "headline": "Ex-Morocco coach Regragui takes over at French club Rennes",
+      "source": "theScore (AFP)",
+      "url": "https://www.thescore.com/news/3683843"
     }
   ],
-  "fixtures_note": "Next matchday in full: Matchday 15 after the winter break, Sat Jan 2 (5) and Sun Jan 3, 2027 (4) — 9 fixtures. Kick-offs ET converted from CET (CET = ET + 6h): Jan 2 17:00/21:00 CET = 11:00/15:00 ET; Jan 3 15:00/17:15/20:45 CET = 09:00/11:15/14:45 ET, cross-checked against Vavel ET listing and Sportradar PST times/venues.",
+  "fixtures_note": "Next matchday in full: Matchday 15 after the winter break, Sat Jan 2 (5) and Sun Jan 3, 2027 (4) — 9 fixtures. Kick-offs ET converted from CET (CET = ET + 6h): Jan 2 17:00/21:00 CET = 11:00/15:00 ET; Jan 3 15:00/17:15/20:45 CET = 09:00/11:15/14:45 ET, cross-checked against Vavel ET listing (11:00/15:00, 09:00/11:15/14:45) and GMT listings (16:00/20:00, 14:00/16:15/19:45).",
   "fixtures": [
     {
       "date": "2027-01-02",
@@ -462,16 +462,16 @@
   ],
   "highlights": [
     {
+      "match": "Matchday 14 (all matches)",
+      "title": "Best Goals - Week 14 | Ligue 1 | beIN SPORTS USA",
+      "source": "beIN SPORTS USA (YouTube)",
+      "url": "https://www.youtube.com/watch?v=-LyQcUBYhvc"
+    },
+    {
       "match": "Olympique Lyonnais 1–2 Olympique Marseille",
       "title": "Lyon vs Marseille | HIGHLIGHTS Ligue 1 | 12/13/2026 | beIN SPORTS USA",
       "source": "beIN SPORTS USA (YouTube)",
       "url": "https://www.youtube.com/watch?v=3L7fEGHbGzk"
-    },
-    {
-      "match": "Olympique Lyonnais 1–2 Olympique Marseille",
-      "title": "Lyon vs Marseille | EXTENDED HIGHLIGHTS Ligue 1 | 12/13/2026 | beIN SPORTS USA",
-      "source": "beIN SPORTS USA (YouTube)",
-      "url": "https://www.youtube.com/watch?v=W0JgicM2ujA"
     },
     {
       "match": "Stade Rennais 4–2 AS Monaco",
@@ -487,10 +487,10 @@
     },
     {
       "match": "Paris Saint-Germain 2–0 Paris FC",
-      "title": "Paris Saint-Germain vs Paris FC | HIGHLIGHTS | Ligue 1 | 12/12/2026 | beIN SPORTS USA",
+      "title": "Paris Saint-Germain vs Paris FC | EXTENDED HIGHLIGHTS | Ligue 1 | 12/12/2026 | beIN SPORTS USA",
       "source": "beIN SPORTS USA (YouTube)",
-      "url": "https://www.youtube.com/watch?v=rGB9-EadeCE"
+      "url": "https://www.youtube.com/watch?v=4PriN7AocXk"
     }
   ],
-  "sections_note": "Highlights: 5 verified from registry channel beIN SPORTS USA (YouTube) — all three Sun Dec 13 Matchday 14 matches (Lyon-Marseille highlights + extended, Rennes-Monaco, Lorient-Lille) plus Sat Dec 12 PSG-Paris FC; no newer Ligue 1 matches since (winter break). News: 5 dated Dec 14. Fixtures: full Matchday 15 (9, Jan 2-3 after winter break)."
+  "sections_note": "Highlights: 5 verified from registry channel beIN SPORTS USA (YouTube) — Best Goals Week 14 compilation (newest) plus Lyon-Marseille, Rennes-Monaco, Lorient-Lille (all Sun Dec 13) and PSG-Paris FC extended (Sat Dec 12); no newer Ligue 1 matches since (winter break). News: 4 dated Dec 15, 1 dated Dec 14. Fixtures: full Matchday 15 (9, Jan 2-3 after winter break)."
 }

@@ -2,16 +2,16 @@
   "league": "Süper Lig",
   "slug": "super-lig",
   "season": "2026-27",
-  "as_of": "2026-12-15",
+  "as_of": "2026-12-16",
   "sources": [
     "https://globalsportsarchive.com/en/soccer/competition/trendyol-super-lig-2026-2027/80283",
-    "https://www.all90.net/en/league/",
+    "https://sportstats.ru/en/tournaments/super-lig/table",
     "https://sportstats.ru/en/tournaments/super-lig",
-    "https://turkeydailynews.com/gaziantep-fk-besiktas-1-3-hyeon-gyu-oh-double-vlahovic-super-lig/",
-    "https://www.fotomac.com.tr/besiktas/2026/12/15/4-dakikada-oh-cekti",
-    "https://www.fanatik.com.tr/video/video-ozet-gaziantep-fk-besiktas-1-3-2648130",
-    "https://www.livescore.com/en/news/football/turkish-super-lig/despite-salahs-goal-trabzonspors-train-is-derailed-by-fenerbahce-goal/",
-    "https://www.ntvspor.net/futbol/galeri-caykur-rizespor-basaksehirin-5-maclik-yenilmezlik-serisine-son-verdi-434726",
+    "https://www.internetspor.com/haber/super-lig-15-hafta-puan-durumu-sonuclar-galatasaray-4-puan-fark-ilk-yari-lider-trabzonspor-besiktas-fenerbahce-16-hafta-programi",
+    "https://www.flashscore.ca/news/soccer-super-lig-super-lig-weekly-galatasaray-enjoy-dream-weekend-at-top-as-fenerbahce-down-trabzonspor/E5V7uvtg/",
+    "https://www.completesports.com/osimhen-bags-turkish-player-of-the-year-award/",
+    "https://sportsync.dev/2026/12/15/galatasaray-go-four-points-clear-as-fenerbahce-end-trabzonspors-nine-match-winning-run/",
+    "https://zspor.com.tr/super-ligde-15-hafta-tamamlandi-galatasaray-zirvede-farki-acti-besiktas-ucuncu-siraya-yerlesti",
     "https://www.thestatsapi.com/football/league/super-lig/fixtures",
     "https://www.youtube.com/watch?v=D9MQGFe8syA",
     "https://www.youtube.com/watch?v=wqmrfRpPAUo",
@@ -361,40 +361,40 @@
       "assists": 4
     }
   ],
-  "notes": "Snapshot as of 04:00 ET Tue Dec 15, 2026, including completed Matchweek 15 finale Mon Dec 14 Gaziantep FK 1-3 Beşiktaş (Oh 74',78', Hansen 87', Vlahović 90+3'). No matches Dec 15 included. Galatasaray lead 38 from 15, Trabzonspor 34, Beşiktaş move 3rd on 32 from 15, Amed SK 4th on 30, Fenerbahçe 5th on 27; Gaziantep FK 17th on 8. Totals: 135 matches, 412 goals (All90). Standings/scorers/assists verified against Global Sports Archive (crawled Dec 15) cross-checked All90 full table (135/412, agrees on all rows) and SportStats (after Matchday 15; top scorers Orban/Vlahović 14, Sara 7 assists). Ordering disagreements: GSA lists Kocaelispor 6th ahead of Kasımpaşa 7th (both 27; Kocaelispor more wins) and Samsunspor 15th ahead of Alanyaspor 16th (both 13; head-to-head), while All90/SportStats use goal difference (Kasımpaşa +7 ahead of Kocaelispor +6; Alanyaspor -12 ahead of Samsunspor -17); this file keeps goal-difference order as prior editions. Scorers: Vlahović's Dec 14 goal takes him to 14, level with Gift Orban (GSA ranks Orban 1st, Vlahović 2nd); Salah 11, Greenwood 10. Assists unchanged in GSA top 10: Gabriel Sara 7 sole leader. Provider disagreement: SportStats credits Mason Greenwood 6 assists vs GSA 5 (followed GSA); stale providers (FootballScale/SoccerNews pre-Dec 13) show Orban 12/Vlahović 13, not followed. No points deductions mentioned. TFF site returned no directly readable table page; GSA plus cross-checks used.",
+  "notes": "Snapshot as of 04:00 ET Wed Dec 16, 2026, including completed Matchweek 15 (finale Mon Dec 14 Gaziantep FK 1-3 Beşiktaş). No Süper Lig matches Dec 15 or Dec 16 before snapshot; next matches are Matchweek 16 starting Fri Dec 18, so standings/scorers/assists are unchanged from Dec 15 edition. Galatasaray lead 38 from 15, Trabzonspor 34, Beşiktaş 32, Amed SK 30, Fenerbahçe 27; Eyüpspor bottom on 4. Totals: 135 matches played (SportStats, table data as of 16 December 2026). Standings/scorers/assists verified against Global Sports Archive (crawled Dec 16) cross-checked SportStats full table after Matchday 15 (agrees on all rows) and İnternet Spor full table. Ordering disagreements: GSA lists Kocaelispor 6th ahead of Kasımpaşa 7th (both 27) and Samsunspor 15th ahead of Alanyaspor 16th (both 13), while SportStats/İnternet Spor use goal difference (Kasımpaşa +7 ahead of Kocaelispor +6; Alanyaspor -12 ahead of Samsunspor -17); this file keeps goal-difference order as prior editions. Scorers: Gift Orban and Dušan Vlahović level on 14 (GSA ranks Orban 1st), Salah 11, Greenwood 10. Assists: Gabriel Sara 7 sole leader. Provider disagreement: SportStats credits Mason Greenwood 6 assists vs GSA 5 (followed GSA, primary source). No points deductions mentioned. TFF site returned no directly readable table page; GSA plus cross-checks used.",
   "news": [
     {
+      "date": "2026-12-16",
+      "headline": "Osimhen Bags Turkish Player Of The Year Award",
+      "source": "Complete Sports",
+      "url": "https://www.completesports.com/osimhen-bags-turkish-player-of-the-year-award/"
+    },
+    {
       "date": "2026-12-15",
-      "headline": "4 dakikada Oh çekti",
-      "source": "Fotomaç",
-      "url": "https://www.fotomac.com.tr/besiktas/2026/12/15/4-dakikada-oh-cekti"
+      "headline": "Galatasaray go four points clear as Fenerbahce end Trabzonspor’s nine-match winning run",
+      "source": "SportSync",
+      "url": "https://sportsync.dev/2026/12/15/galatasaray-go-four-points-clear-as-fenerbahce-end-trabzonspors-nine-match-winning-run/"
     },
     {
-      "date": "2026-12-14",
-      "headline": "Gaziantep FK 1-3 Beşiktaş: Oh double lifts Beşiktaş",
-      "source": "Turkey Daily News",
-      "url": "https://turkeydailynews.com/gaziantep-fk-besiktas-1-3-hyeon-gyu-oh-double-vlahovic-super-lig/"
+      "date": "2026-12-15",
+      "headline": "Super Lig: Galatasaray win, Fenerbahce down Trabzonspor",
+      "source": "Flashscore",
+      "url": "https://www.flashscore.ca/news/soccer-super-lig-super-lig-weekly-galatasaray-enjoy-dream-weekend-at-top-as-fenerbahce-down-trabzonspor/E5V7uvtg/"
     },
     {
-      "date": "2026-12-14",
-      "headline": "(ÖZET) Gaziantep FK -Beşiktaş: 1-3",
-      "source": "Fanatik",
-      "url": "https://www.fanatik.com.tr/video/video-ozet-gaziantep-fk-besiktas-1-3-2648130"
+      "date": "2026-12-15",
+      "headline": "Süper Lig’de 15. Hafta Tamamlandı: Galatasaray Zirvede Farkı Açtı, Beşiktaş Üçüncü Sıraya Yerleşti",
+      "source": "Z Spor",
+      "url": "https://zspor.com.tr/super-ligde-15-hafta-tamamlandi-galatasaray-zirvede-farki-acti-besiktas-ucuncu-siraya-yerlesti"
     },
     {
-      "date": "2026-12-13",
-      "headline": "Despite Salah's goal, Trabzonspor's train is derailed by Fenerbahce",
-      "source": "LiveScore",
-      "url": "https://www.livescore.com/en/news/football/turkish-super-lig/despite-salahs-goal-trabzonspors-train-is-derailed-by-fenerbahce-goal/"
-    },
-    {
-      "date": "2026-12-13",
-      "headline": "Çaykur Rizespor, Başakşehir'in 5 maçlık yenilmezlik serisine son verdi",
-      "source": "NTV Spor",
-      "url": "https://www.ntvspor.net/futbol/galeri-caykur-rizespor-basaksehirin-5-maclik-yenilmezlik-serisine-son-verdi-434726"
+      "date": "2026-12-15",
+      "headline": "Süper Lig 15. hafta puan durumu: Galatasaray 4 puan önde",
+      "source": "İnternet Spor",
+      "url": "https://www.internetspor.com/haber/super-lig-15-hafta-puan-durumu-sonuclar-galatasaray-4-puan-fark-ilk-yari-lider-trabzonspor-besiktas-fenerbahce-16-hafta-programi"
     }
   ],
-  "fixtures_note": "Next matchday: full Matchweek 16, nine matches Dec 18-21. Kickoffs converted TRT-8h (UTC-5h) to ET, cross-checked TheStatsAPI/Transfermarkt (UTC times).",
+  "fixtures_note": "Next matchday: full Matchweek 16, nine matches Dec 18-21. Kickoffs converted TRT-8h (UTC-5h) to ET, cross-checked TheStatsAPI (UTC times, updated 16 Dec) and Sportradar venues.",
   "fixtures": [
     {
       "date": "2026-12-18",
@@ -492,5 +492,5 @@
       "url": "https://www.youtube.com/watch?v=m1rC-xk4g_o"
     }
   ],
-  "sections_note": "News: Dec 15 Fotomaç and two Dec 14 items on Gaziantep-Beşiktaş plus two Dec 13 items. Fixtures: full Matchweek 16 (9 matches Dec 18-21), TRT kickoffs converted to ET. Highlights: verified beIN SPORTS Türkiye Gaziantep-Beşiktaş prepended, followed by verified Dec 13/12 beIN/Hoofoot items; no unverified links."
+  "sections_note": "News: Dec 16 Osimhen award item plus four Dec 15 Matchweek 15 wrap items. Fixtures: full Matchweek 16 (9 matches Dec 18-21), TRT kickoffs converted to ET. Highlights: no new matches since Dec 14, so verified Dec 14/13/12 beIN/Hoofoot items retained, all re-verified in Dec 16 search results; no unverified links."
 }

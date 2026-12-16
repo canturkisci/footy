@@ -2,13 +2,13 @@
   "league": "Premier League",
   "slug": "premier-league",
   "season": "2026-27",
-  "as_of": "2026-12-15",
+  "as_of": "2026-12-16",
   "sources": [
     "https://www.premierleague.com/en/stats",
     "https://footi.team/tables/",
-    "https://www.reuters.com/sports/soccer/hull-climb-into-premier-league-top-six-after-win-over-tottenham-2026-12-14/",
-    "https://www.nbcsports.com/soccer/live/hull-city-vs-tottenham-hotspur-live-updates-score-goals-highlights-stats-2026-december-14",
-    "https://www.nbcsports.com/soccer/news/premier-league-schedule-for-2026-27-season-released"
+    "https://eplnews.com/top-scorers/",
+    "https://www.nbcsports.com/soccer/news/premier-league-schedule-for-2026-27-season-released",
+    "https://www.espn.ph/football/story/_/id/50783751/de-zerbi-hull-city-tottenham-premier-league"
   ],
   "standings": [
     {
@@ -376,40 +376,40 @@
       "assists": 4
     }
   ],
-  "notes": "Matchweek 15 complete, snapshot Tue Dec 15, 2026 04:00 ET: 150 matches played, all teams on 15. Mon Dec 14 Hull City 2-0 Tottenham Hotspur INCLUDED (Kinsky own goal 10', McBurnie penalty 21' — his 7th of the season; McBurnie later forced off with a quad injury, scan due Tue). No matches in progress at snapshot; nothing later Dec 15 included. Hull climb to 6th on 24, ahead of Leeds on goals scored (both +7 GD); Spurs drop to 12th on 20. Arsenal lead on 34, six clear of Man City (28). Standings cross-checked Footi (updated Dec 15) against prior verified table plus the Hull result — all 20 rows consistent. Scorers/assists follow official premierleague.com stats crawled Dec 15 03:52 UTC (post-Monday): McBurnie's penalty takes him to 7, joint-4th. PROVIDER DISAGREEMENTS: (1) Calvert-Lewin official 8 vs some providers (xGstats/ESPN-based lists) 7 — followed official. (2) Evanilson also has 6 goals but sits outside the official top-10 display among players tied on 6; ordering within tied groups follows official. (3) Assists are provider-defined: official now credits Manzambi and McGinn (both Aston Villa) with 5 each, resolving yesterday's omission and pushing Pascal Gross and Josko Gvardiol (4 each) out of the official top-10 display; followed official.",
+  "notes": "Matchweek 15 complete, snapshot Wed Dec 16, 2026 04:00 ET: 150 matches played, all teams on 15. No Premier League matches were played Tue Dec 15 (Carabao Cup ties that day do not affect league standings/scorers/assists) and no matches were in progress at snapshot; nothing later Dec 16 included. Last league match Mon Dec 14 Hull City 2-0 Tottenham Hotspur included. Arsenal lead on 34, six clear of Man City (28); Hull 6th on 24, Spurs 12th on 20. Standings verified fresh Footi table updated 16 Dec 2026 08:02 UTC, identical to Dec 15 edition. Scorers/assists follow official premierleague.com stats (Haaland 13, Jackson 9, Calvert-Lewin 8; Rice 6 assists), cross-checked EPLNews/ESPN-FotMob updated 15 Dec after MW15. PROVIDER DISAGREEMENTS: (1) Calvert-Lewin official/FotMob 8 vs ESPN 7 - followed official. (2) Evanilson also has 6 goals but sits outside official top-10 display among players tied on 6; ordering within tied groups follows official. (3) Assists provider-defined: official top-10 display (Rice 6; Neto, Manzambi, McGinn, Wirtz, Evanilson 5; Anthony, Barcola, Fernandes, Gibbs-White 4) excludes other 4-assist players (Gross, Gomez, Gvardiol, Robertson, Ndiaye per EPLNews) - followed official.",
   "news": [
     {
-      "date": "2026-12-14",
-      "headline": "Hull climb into Premier League top six after win over Tottenham",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/sports/soccer/hull-climb-into-premier-league-top-six-after-win-over-tottenham-2026-12-14/"
+      "date": "2026-12-15",
+      "headline": "De Zerbi regrets Christmas gift to Hull in Tottenham loss",
+      "source": "ESPN",
+      "url": "https://www.espn.ph/football/story/_/id/50783751/de-zerbi-hull-city-tottenham-premier-league"
+    },
+    {
+      "date": "2026-12-15",
+      "headline": "Squawka Score Premier League Team of the Week: Gameweek 15",
+      "source": "Squawka",
+      "url": "https://www.squawka.com/en/features/team-of-the-week-premier-league-2026-27-gameweek-15/"
+    },
+    {
+      "date": "2026-12-15",
+      "headline": "Liverpool vs. Bournemouth: Team news, likely lineups & how to watch free",
+      "source": "This Is Anfield",
+      "url": "https://www.thisisanfield.com/2026/12/liverpool-vs-bournemouth-team-news-lineups-how-to-watch-tv/"
+    },
+    {
+      "date": "2026-12-15",
+      "headline": "2026-27 Premier League: Week 15 Roundup",
+      "source": "Sport Grill",
+      "url": "https://sportgrill.co.uk/2026/12/15/2026-27-premier-league-week-15-roundup/"
     },
     {
       "date": "2026-12-14",
       "headline": "Hull City vs Tottenham Hotspur: Recap, analysis, Roberto De Zerbi reaction, goals, highlights",
       "source": "NBC Sports",
       "url": "https://www.nbcsports.com/soccer/live/hull-city-vs-tottenham-hotspur-live-updates-score-goals-highlights-stats-2026-december-14"
-    },
-    {
-      "date": "2026-12-14",
-      "headline": "Hull beat Spurs after nightmare Antonin Kinsky and Mohammed Kudus errors",
-      "source": "The Times",
-      "url": "https://www.thetimes.com/sport/football/article/hull-city-tottenham-hotspur-premier-league-kinsky-kudus-pkts06v2j"
-    },
-    {
-      "date": "2026-12-13",
-      "headline": "Odegaard double helps Arsenal thrash Bournemouth, stretch lead to six points",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/sports/soccer/odegaard-double-helps-arsenal-thrash-bournemouth-stretch-lead-six-points-2026-12-13/"
-    },
-    {
-      "date": "2026-12-13",
-      "headline": "Man United's relegation fears deepen after defeat at bottom club Palace",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/sports/soccer/man-uniteds-relegation-fears-deepen-after-defeat-bottom-club-palace-2026-12-13/"
     }
   ],
-  "fixtures_note": "Full Matchweek 16 set (10 fixtures, Sat Dec 19–Mon Dec 21). Kickoffs ET verified vs NBC Sports schedule (GMT=ET+5 in winter): Chelsea v Aston Villa Mon Dec 21 15:00 ET at Stamford Bridge closes the matchweek.",
+  "fixtures_note": "Full Matchweek 16 set (10 fixtures, Sat Dec 19-Mon Dec 21). Kickoffs ET verified vs NBC Sports schedule (GMT=ET+5 in winter): Chelsea v Aston Villa Mon Dec 21 15:00 ET at Stamford Bridge closes the matchweek.",
   "fixtures": [
     {
       "date": "2026-12-19",
@@ -484,35 +484,35 @@
   ],
   "highlights": [
     {
-      "match": "Hull City 2–0 Tottenham Hotspur",
-      "title": "Extended HLs: Hull v. Spurs Matchweek 15",
+      "match": "Matchweek 15",
+      "title": "Top Premier League highlights from Matchweek 15",
       "source": "NBC Sports",
-      "url": "https://www.nbcsports.com/watch/watch/premier-league/extended-highlights-hull-city-2-tottenham-hotspur-0-matchweek-15"
+      "url": "https://www.nbcsports.com/watch/watch/premier-league/top-premier-league-highlights-from-matchweek-15-2026-27"
     },
     {
-      "match": "Arsenal 4–1 AFC Bournemouth",
+      "match": "Matchweek 15",
+      "title": "Every Premier League goal from Matchweek 15",
+      "source": "NBC Sports",
+      "url": "https://www.nbcsports.com/watch/watch/premier-league/every-premier-league-goal-from-matchweek-15-2026-27"
+    },
+    {
+      "match": "Hull City 2-0 Tottenham Hotspur",
+      "title": "PL Update: Hull City unmask Tottenham Hotspur",
+      "source": "NBC Sports",
+      "url": "https://www.nbcsports.com/watch/watch/premier-league/pl-update-hull-city-unmask-maul-tottenham-hotspur"
+    },
+    {
+      "match": "Arsenal 4-1 AFC Bournemouth",
       "title": "Extended HLs: Arsenal v. Bournemouth Matchweek 15",
       "source": "NBC Sports",
       "url": "https://www.nbcsports.com/watch/watch/premier-league/extended-highlights-arsenal-4-bournemouth-1-matchweek-15"
     },
     {
-      "match": "Crystal Palace 2–1 Manchester United",
-      "title": "Extended HLs: Palace v. Man United Matchweek 15",
-      "source": "NBC Sports",
-      "url": "https://www.nbcsports.com/watch/watch/premier-league/extended-highlights-crystal-palace-2-manchester-united-1-matchweek-15"
-    },
-    {
-      "match": "Coventry City 0–6 Aston Villa",
+      "match": "Coventry City 0-6 Aston Villa",
       "title": "Extended HLs: Coventry v. Aston Villa Matchweek 15",
       "source": "NBC Sports",
       "url": "https://www.nbcsports.com/watch/watch/premier-league/extended-highlights-coventry-city-0-aston-villa-6-matchweek-15"
-    },
-    {
-      "match": "Brighton & Hove Albion 2–1 Everton",
-      "title": "Extended HLs: Brighton v. Everton Matchweek 15",
-      "source": "NBC Sports",
-      "url": "https://www.nbcsports.com/watch/watch/premier-league/extended-highlights-brighton-2-everton-1-matchweek-15"
     }
   ],
-  "sections_note": "News (5: three Dec 14 Hull-Spurs, two Dec 13), fixtures (full Matchweek 16, 10) and highlights (5 NBC Sports Matchweek 15 extended, incl. Monday Hull-Spurs) as of Dec 15, 2026."
+  "sections_note": "News (5: four Dec 15, one Dec 14), fixtures (full Matchweek 16, 10) and highlights (5 NBC Sports Matchweek 15, incl. Dec 15 top-highlights reel) as of Dec 16, 2026. No league matches since Dec 14, so highlights remain Matchweek 15."
 }

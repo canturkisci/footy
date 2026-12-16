@@ -2,13 +2,14 @@
   "league": "La Liga",
   "slug": "la-liga",
   "season": "2026-27",
-  "as_of": "2026-12-15",
+  "as_of": "2026-12-16",
   "sources": [
     "https://www.laliga.com/en-ES/laliga-easports/standing",
     "https://www.laliga.com/en-ES/laliga-easports",
     "https://globalsportsarchive.com/en/soccer/competition/la-liga-ea-sports-2026-2027/80342",
     "https://uniquescores.com/football/league/laliga/",
-    "https://www.omnisports.net/en/articles/espanyol-celta-puado-radu-20261214/"
+    "https://www.fotmob.com/players/251269/ante-budimir",
+    "https://www.vavel.com/en-us/data/laliga/fixtures/"
   ],
   "standings": [
     {
@@ -376,40 +377,40 @@
       "assists": 5
     }
   ],
-  "notes": "Snapshot as of Tue Dec 15, 2026 04:00 ET. Matchday 16 complete through Mon Dec 14 and included: Espanyol 1-1 Celta Vigo (Javi Hernández 16', Ilaix Moriba 84', Javi Puado missed stoppage-time penalty) closing the round Dec 11-14; no Dec 15 fixtures included. Barcelona lead on 48 from 17, 8 clear of Real Madrid (40), Atlético Madrid third on 35. Official laliga.com confirms Barcelona top, then Real Madrid, Atlético Madrid, Real Betis, European spots Sevilla/Real Sociedad, drop zone Getafe/Elche/Málaga, and lists Espanyol 1-1 Celta Dec 14 (full table script-rendered). Global Sports Archive (crawled Dec 15) gives all 20 rows exactly as shown; UniqueScores cross-check agrees (Espanyol 13th 18pts 17-17, Celta 16th 14pts 14-19). sum(GF)=sum(GA)=495 (162 matches). Scorers/assists follow GSA top 10 unchanged by Dec 14 result (Hernández goal, Roberto Fernández/Swedberg assists do not enter top 10), cross-checked vs Sportradar leaders (Raphinha 22, Mbappé 15, Zabiri 13; Yamal 11 assists, Güler/Hernández/Moleiro 7). Provider disagreements: assists are provider-defined; some providers differ at lower ranks (e.g. Vavel Bellingham 7 vs GSA 6; others order 5-assist cutoff differently) and 7-goal scorers Aubameyang/Camello also on 7 outside GSA top 10. GSA followed for consistency. Played counts uneven (16-17) due to brought-forward fixtures.",
+  "notes": "Snapshot as of Wed Dec 16, 2026 04:00 ET. No La Liga matches were played Dec 15 or before the Dec 16 04:00 ET cutoff (Copa del Rey ties Dec 15 are not La Liga and are excluded; no Dec 16 La Liga fixtures included), so the table is unchanged from Matchday 16, complete through Mon Dec 14 (Espanyol 1-1 Celta Vigo closing the round Dec 11-14). Barcelona lead on 48 from 17, 8 clear of Real Madrid (40), Atlético Madrid third on 35. Official laliga.com confirms Barcelona top, then Real Madrid, Atlético Madrid, Real Betis, European spots Sevilla/Real Sociedad, drop zone Getafe/Elche/Málaga (full table script-rendered). Global Sports Archive (crawled Dec 16) gives all 20 rows, top-10 scorers and top-10 assists exactly as shown; UniqueScores cross-check agrees on leader and totals. sum(GF)=sum(GA)=495 (162 matches). Provider disagreements: some providers list Ante Budimir on 11 goals (e.g. xGstats/SoccerNews) vs GSA/Opta/FotMob on 10 — GSA followed, consistent with prior editions; assists are provider-defined and some providers differ at lower ranks (e.g. Bellingham 7 elsewhere vs GSA 6; 5-assist cutoff ordering varies) and 7-goal scorers Aubameyang/Camello also sit outside the GSA top 10. Played counts uneven (16-17) due to brought-forward fixtures.",
   "news": [
     {
-      "date": "2026-12-14",
-      "headline": "Puado misses retaken penalty as Espanyol draw with Celta",
-      "source": "OmniSports",
-      "url": "https://www.omnisports.net/en/articles/espanyol-celta-puado-radu-20261214/"
+      "date": "2026-12-15",
+      "headline": "Tebas answers Mourinho: Barça 'extraordinary', Madrid eight back",
+      "source": "GoatMatchday",
+      "url": "https://goatmatchday.com/en/news/tebas-mourinho-barcelona-relato-real-madrid-eight-points"
+    },
+    {
+      "date": "2026-12-15",
+      "headline": "LaLiga Table After Matchday 16: Results & Fixtures",
+      "source": "FootballVerge",
+      "url": "https://www.footballverge.com/news/laliga-table-after-matchday-16-barcelona-eight-clear-real-madrid-mourinho"
     },
     {
       "date": "2026-12-14",
-      "headline": "Espanyol 1-1 Celta Vigo: Moriba 84th-Minute Equaliser and Puado 90+7 Penalty Miss as Sarabia Stays Unbeaten in 6",
-      "source": "SportNuvia",
-      "url": "https://sportnuvia.com/la-liga/espanyol-1-1-celta-vigo-moriba-puado-penalty-miss/"
+      "headline": "Match Report: RCD Espanyol held to 1-1 draw by Celta Vigo",
+      "source": "RCD Espanyol",
+      "url": "https://www.rcdespanyol.com/en/new/match-report-rcd-espanyol-held-to-11-draw-by-celta-vigo/21176"
     },
     {
       "date": "2026-12-13",
-      "headline": "Real hit five past Osasuna as Atletico stumble again",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/sports/soccer/real-hit-five-past-osasuna-atletico-stumble-again-2026-12-13/"
+      "headline": "Real Madrid 5-0 Osasuna: Mourinho brings up century of LaLiga victories in style",
+      "source": "FotMob",
+      "url": "https://www.fotmob.com/news/1r0j8t593fl0t1h8q95hvnab0n-real-madrid-5-0-osasuna-mourinho-brings-up-century-laliga-victories-style"
     },
     {
       "date": "2026-12-13",
-      "headline": "Mourinho asks fans to leave Vini in peace after Madrid goal",
-      "source": "ESPN",
-      "url": "https://www.espn.ph/football/story/_/id/50774596/mourinho-vincius-junior-real-madrid"
-    },
-    {
-      "date": "2026-12-12",
-      "headline": "Málaga 0-6 FC Barcelona: Six of the best",
-      "source": "FC Barcelona",
-      "url": "https://www.fcbarcelona.com/en/football/first-team/news/4622784"
+      "headline": "Atletico dip continues with Valencia Liga draw",
+      "source": "theScore",
+      "url": "https://cms.thescore.com/esp_fed/news/3682848"
     }
   ],
-  "fixtures_note": "Matchday 17 full set (10 fixtures, Dec 19-21). Kickoffs converted CET=ET+6 / UTC=ET+5 (14:00 CET=08:00 ET, 16:15=10:15, 18:30=12:30, 21:00=15:00), cross-checked vs GMT/ET listings.",
+  "fixtures_note": "Matchday 17 full set (10 fixtures, Dec 19-21). Kickoffs converted CET=ET+6 / UTC=ET+5 (14:00 CET=08:00 ET, 16:15=10:15, 18:30=12:30, 21:00=15:00), cross-checked vs VAVEL ET and Sportradar listings Dec 16.",
   "fixtures": [
     {
       "date": "2026-12-19",
@@ -503,9 +504,9 @@
     },
     {
       "match": "Atlético Madrid 2–2 Valencia",
-      "title": "ATLÉTICO DE MADRID 2 - 2 VALENCIA CF | RESUMEN LALIGA EA SPORTS",
-      "source": "LALIGA EA SPORTS (YouTube)",
-      "url": "https://www.youtube.com/watch?v=_M0kCeGlO1w"
+      "title": "Atletico Madrid vs. Valencia | LALIGA Highlights | ESPN FC",
+      "source": "ESPN FC (YouTube)",
+      "url": "https://www.youtube.com/watch?v=ULbO-9uLTy0"
     },
     {
       "match": "Málaga 0–6 Barcelona",
@@ -514,5 +515,5 @@
       "url": "https://www.youtube.com/watch?v=TReyy9KoewM"
     }
   ],
-  "sections_note": "Highlights: 5 verified (official LALIGA EA SPORTS Espanyol-Celta Dec 14 + 3 official Dec 13 + ESPN FC Málaga-Barcelona Dec 12). News: 2 Dec 14 + 2 Dec 13 + 1 Dec 12. Fixtures: full Matchday 17, 10 games Dec 19-21."
+  "sections_note": "No La Liga matches since Dec 14, so highlights remain the 5 most recent verified (official LALIGA EA SPORTS Espanyol-Celta Dec 14, Real Madrid-Osasuna and Real Sociedad-Getafe Dec 13; ESPN FC Atlético-Valencia Dec 13 and Málaga-Barcelona Dec 12). News: 2 Dec 15 + 1 Dec 14 + 2 Dec 13. Fixtures: full Matchday 17, 10 games Dec 19-21."
 }
