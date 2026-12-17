@@ -2,13 +2,13 @@
   "league": "Premier League",
   "slug": "premier-league",
   "season": "2026-27",
-  "as_of": "2026-12-16",
+  "as_of": "2026-12-17",
   "sources": [
     "https://www.premierleague.com/en/stats",
     "https://footi.team/tables/",
-    "https://eplnews.com/top-scorers/",
+    "https://eplnews.com/premier-league-assists/",
     "https://www.nbcsports.com/soccer/news/premier-league-schedule-for-2026-27-season-released",
-    "https://www.espn.ph/football/story/_/id/50783751/de-zerbi-hull-city-tottenham-premier-league"
+    "https://www.skysports.com/football/news/13624413/liverpool-4-2-bournemouth-victor-munoz-scores-two-to-send-reds-through-in-carabao-cup-quarter-final"
   ],
   "standings": [
     {
@@ -376,37 +376,37 @@
       "assists": 4
     }
   ],
-  "notes": "Matchweek 15 complete, snapshot Wed Dec 16, 2026 04:00 ET: 150 matches played, all teams on 15. No Premier League matches were played Tue Dec 15 (Carabao Cup ties that day do not affect league standings/scorers/assists) and no matches were in progress at snapshot; nothing later Dec 16 included. Last league match Mon Dec 14 Hull City 2-0 Tottenham Hotspur included. Arsenal lead on 34, six clear of Man City (28); Hull 6th on 24, Spurs 12th on 20. Standings verified fresh Footi table updated 16 Dec 2026 08:02 UTC, identical to Dec 15 edition. Scorers/assists follow official premierleague.com stats (Haaland 13, Jackson 9, Calvert-Lewin 8; Rice 6 assists), cross-checked EPLNews/ESPN-FotMob updated 15 Dec after MW15. PROVIDER DISAGREEMENTS: (1) Calvert-Lewin official/FotMob 8 vs ESPN 7 - followed official. (2) Evanilson also has 6 goals but sits outside official top-10 display among players tied on 6; ordering within tied groups follows official. (3) Assists provider-defined: official top-10 display (Rice 6; Neto, Manzambi, McGinn, Wirtz, Evanilson 5; Anthony, Barcola, Fernandes, Gibbs-White 4) excludes other 4-assist players (Gross, Gomez, Gvardiol, Robertson, Ndiaye per EPLNews) - followed official.",
+  "notes": "Matchweek 15 complete, snapshot Thu Dec 17, 2026 04:00 ET: 150 matches played, all teams on 15. No Premier League matches were played Wed Dec 16 and none were in progress at snapshot; nothing later Dec 17 included. Wed Dec 16 Carabao Cup quarter-finals (Liverpool 4-2 AFC Bournemouth, Crystal Palace 1-0 Sunderland) do not affect league standings/scorers/assists. Last league match Mon Dec 14 Hull City 2-0 Tottenham Hotspur included. Arsenal lead on 34, six clear of Man City (28); Hull 6th on 24, Spurs 12th on 20. Standings verified fresh Footi table updated 17 Dec 2026 08:02, identical to Dec 16 edition. Scorers/assists follow official premierleague.com stats (Haaland 13, Jackson 9, Calvert-Lewin 8; Rice 6 assists), cross-checked NBC Sports/EPLNews updated after MW15. PROVIDER DISAGREEMENTS: (1) Calvert-Lewin official 8 vs ESPN-based board 7 - followed official. (2) Evanilson also has 6 goals but sits outside official top-10 display among players tied on 6; ordering within tied groups follows official. (3) Assists provider-defined: official top-10 display (Rice 6; Neto, Manzambi, McGinn, Wirtz, Evanilson 5; Anthony, Barcola, Fernandes, Gibbs-White 4) excludes other 4-assist players (Gross, Gomez, Gvardiol, Robertson, Ndiaye per EPLNews/ESPN; Gvardiol 5 per some providers, Ndiaye 3 per ESPN) - followed official.",
   "news": [
     {
-      "date": "2026-12-15",
-      "headline": "De Zerbi regrets Christmas gift to Hull in Tottenham loss",
+      "date": "2026-12-16",
+      "headline": "Liverpool 4-2 Bournemouth: Victor Munoz scores two to send Reds through in Carabao Cup quarter-final",
+      "source": "Sky Sports",
+      "url": "https://www.skysports.com/football/news/13624413/liverpool-4-2-bournemouth-victor-munoz-scores-two-to-send-reds-through-in-carabao-cup-quarter-final"
+    },
+    {
+      "date": "2026-12-16",
+      "headline": "Crystal Palace 1-0 Sunderland: Quinten Timber fires Eagles into Carabao Cup semi-finals as Thomas Frank's side earn back-to-back wins",
+      "source": "Sky Sports",
+      "url": "https://www.skysports.com/football/news/13624375/crystal-palace-1-0-sunderland-quinten-timber-fires-eagles-into-carabao-cup-semi-finals-as-thomas-franks-side-earn-back-to-back-wins"
+    },
+    {
+      "date": "2026-12-16",
+      "headline": "Timber signs new Arsenal contract through to 2031",
       "source": "ESPN",
-      "url": "https://www.espn.ph/football/story/_/id/50783751/de-zerbi-hull-city-tottenham-premier-league"
+      "url": "https://www.espn.ph/football/story/_/id/50797212/jurrien-timber-arsenal-new-contract-arteta"
     },
     {
-      "date": "2026-12-15",
-      "headline": "Squawka Score Premier League Team of the Week: Gameweek 15",
-      "source": "Squawka",
-      "url": "https://www.squawka.com/en/features/team-of-the-week-premier-league-2026-27-gameweek-15/"
+      "date": "2026-12-16",
+      "headline": "Newcastle United announce plans for new 'world-class stadium' to replace St James' Park",
+      "source": "TNT Sports",
+      "url": "https://www.tntsports.co.uk/football/premier-league/2026-2027/newcastle-united-announce-plans-new-world-class-stadium_sto23365173/story.shtml"
     },
     {
-      "date": "2026-12-15",
-      "headline": "Liverpool vs. Bournemouth: Team news, likely lineups & how to watch free",
-      "source": "This Is Anfield",
-      "url": "https://www.thisisanfield.com/2026/12/liverpool-vs-bournemouth-team-news-lineups-how-to-watch-tv/"
-    },
-    {
-      "date": "2026-12-15",
-      "headline": "2026-27 Premier League: Week 15 Roundup",
-      "source": "Sport Grill",
-      "url": "https://sportgrill.co.uk/2026/12/15/2026-27-premier-league-week-15-roundup/"
-    },
-    {
-      "date": "2026-12-14",
-      "headline": "Hull City vs Tottenham Hotspur: Recap, analysis, Roberto De Zerbi reaction, goals, highlights",
-      "source": "NBC Sports",
-      "url": "https://www.nbcsports.com/soccer/live/hull-city-vs-tottenham-hotspur-live-updates-score-goals-highlights-stats-2026-december-14"
+      "date": "2026-12-16",
+      "headline": "How Manchester City could be offered European olive branch by FA Cup and Carabao Cup - whatever happens with Premier League appeal",
+      "source": "TNT Sports",
+      "url": "https://www.tntsports.co.uk/football/league-cup/2026-2027/manchester-city-guilty-verdict-european-qualification-domestic-cups-exeter-city-third-round-tie_sto23365346/story.shtml"
     }
   ],
   "fixtures_note": "Full Matchweek 16 set (10 fixtures, Sat Dec 19-Mon Dec 21). Kickoffs ET verified vs NBC Sports schedule (GMT=ET+5 in winter): Chelsea v Aston Villa Mon Dec 21 15:00 ET at Stamford Bridge closes the matchweek.",
@@ -514,5 +514,5 @@
       "url": "https://www.nbcsports.com/watch/watch/premier-league/extended-highlights-coventry-city-0-aston-villa-6-matchweek-15"
     }
   ],
-  "sections_note": "News (5: four Dec 15, one Dec 14), fixtures (full Matchweek 16, 10) and highlights (5 NBC Sports Matchweek 15, incl. Dec 15 top-highlights reel) as of Dec 16, 2026. No league matches since Dec 14, so highlights remain Matchweek 15."
+  "sections_note": "News (5, all Dec 16), fixtures (full Matchweek 16, 10) and highlights (5 NBC Sports Matchweek 15) as of Dec 17, 2026. No league matches since Dec 14 (Dec 16 was Carabao Cup only), so highlights remain Matchweek 15."
 }

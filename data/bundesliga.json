@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-16",
+  "as_of": "2026-12-17",
   "assists": [
     {
       "assists": 8,
@@ -127,7 +127,7 @@
       "venue": "VELTINS-Arena, Gelsenkirchen"
     }
   ],
-  "fixtures_note": "Matchday 14, Fri 18-Sun 20 Dec 2026 (all 9 fixtures). Kick-offs converted to ET (CET = ET + 6h in December), cross-checked against Sportradar EST listings.",
+  "fixtures_note": "Matchday 14, Fri 18-Sun 20 Dec 2026 (all 9 fixtures). Kick-offs converted to ET (CET = ET + 6h in December): Fri 20:30 CET, Sat 15:30/18:30 CET, Sun 15:30/17:30/19:30 CET, per bundesliga.com matchday page re-checked 2026-12-17.",
   "highlights": [
     {
       "match": "Werder Bremen 0–3 Bayer Leverkusen",
@@ -163,37 +163,37 @@
   "league": "Bundesliga",
   "news": [
     {
-      "date": "2026-12-15",
-      "headline": "Sky the limit for swashbuckling Bundesliga debutants Elversberg",
+      "date": "2026-12-16",
+      "headline": "Bundesliga frontrunners face tough assignments in mouthwatering final weekend of 2026",
       "source": "Bundesliga",
-      "url": "https://www.bundesliga.com/en/bundesliga/news/sky-the-limit-for-elversberg-record-bayern-wagner-onyeka-petkov-40433"
+      "url": "https://www.bundesliga.com/en/bundesliga/news/blockbuster-final-weekend-leipzig-dortmund-leverkusen-frankfurt-freiburg-stuttgart-40435"
     },
     {
-      "date": "2026-12-15",
-      "headline": "Bayern Munich's Harry Kane making progress following ankle surgery",
+      "date": "2026-12-16",
+      "headline": "Bayern Munich aren’t top over Christmas - what does that mean for the title race?",
       "source": "Bundesliga",
-      "url": "https://www.bundesliga.com/en/bundesliga/news/harry-kane-bayern-munich-injury-progress-no-crutches-christmas-party-40440"
+      "url": "https://www.bundesliga.com/en/bundesliga/news/bayern-munich-not-top-christmas-impact-title-race-dortmund-leverkusen-40438"
     },
     {
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "headline": "Three-way tussle to be top of the Bundesliga at Christmas - without Bayern Munich!",
       "source": "Bundesliga",
       "url": "https://www.bundesliga.com/en/bundesliga/news/most-exciting-bundesliga-title-race-in-years-dortmund-bayern-leipzig-freiburg-40096"
     },
     {
-      "date": "2026-12-15",
+      "date": "2026-12-16",
+      "headline": "Sky the limit for swashbuckling Bundesliga debutants Elversberg",
+      "source": "Bundesliga",
+      "url": "https://www.bundesliga.com/en/bundesliga/news/sky-the-limit-for-elversberg-record-bayern-wagner-onyeka-petkov-40433"
+    },
+    {
+      "date": "2026-12-16",
       "headline": "Vincent Kompany and Bayern Munich navigating uncharted waters after Hoffenheim defeat",
       "source": "Bundesliga",
       "url": "https://www.bundesliga.com/en/bundesliga/news/vincent-kompany-bayern-munich-navigating-uncharted-waters-40423"
-    },
-    {
-      "date": "2026-12-15",
-      "headline": "How come Freiburg are so good this season?",
-      "source": "Bundesliga",
-      "url": "https://www.bundesliga.com/en/bundesliga/news/how-come-freiburg-are-so-good-this-season-schuster-matanovic-scherhant-40412"
     }
   ],
-  "notes": "Snapshot as of 2026-12-16 04:00 ET: Matchday 13 complete (11-13 Dec); no Bundesliga fixtures on Mon 14 or Tue 15 Dec and none on Wed 16 Dec before the snapshot, so standings/scorers/assists unchanged from the 2026-12-15 edition. All 18 teams have played 13. Dortmund lead on 30 points, two clear of Leverkusen (28), Freiburg third (27), Bayern fourth (26). Standings re-verified 2026-12-16 against bundesliga.com (points order) and Global Sports Archive (full W-D-L/GF/GA rows, identical). Scorers per GSA, agreeing with bundesliga.com on Schick 13, Füllkrug 11, Matanović/Tietz/Ebnoutalib 8. Assist counts differ by provider and GSA figures are used, as before: Kane GSA 8 vs bundesliga.com 7, Grüll GSA 7 vs bundesliga.com 6, Scherhant GSA 4 vs bundesliga.com 5 (per 2026-12-15 check); bundesliga.com's top-5 assists (Kane 7, Nusa 7, Grüll 6, Rieder 6, Grønbæk 5) re-read 2026-12-16.",
+  "notes": "Snapshot as of 2026-12-17 04:00 ET: Matchday 13 complete (11-13 Dec); no Bundesliga fixtures on Wed 16 Dec and none before the snapshot on Thu 17 Dec (next is Matchday 14, Fri 18-Sun 20 Dec), so standings/scorers/assists unchanged from the 2026-12-16 edition. All 18 teams have played 13. Dortmund lead on 30 points, two clear of Leverkusen (28), Freiburg third (27), Bayern fourth (26). Standings re-verified 2026-12-17 against bundesliga.com official table (all 18 rows identical) and Global Sports Archive. Scorers per GSA top 10, agreeing with bundesliga.com on Schick 13, Füllkrug 11, Matanović/Tietz/Ebnoutalib 8. Assist counts differ by provider and GSA figures are used, as before: Kane GSA 8 vs bundesliga.com 7, Grüll GSA 7 vs bundesliga.com 6, Scherhant GSA 4 vs bundesliga.com 5; bundesliga.com top assists re-read 2026-12-17 (Kane 7, Nusa 7, Grüll 6, Rieder 6, Grønbæk 5, Gruda 5, Scherhant 5).",
   "scorers": [
     {
       "goals": 13,
@@ -257,13 +257,14 @@
     }
   ],
   "season": "2026-27",
-  "sections_note": "News are the five latest bundesliga.com items dated 15 Dec 2026 (16 Dec items excluded as their publication time relative to the 04:00 ET snapshot could not be verified). Fixtures are Matchday 14 (18-20 Dec), kick-offs CET converted to ET (CET = ET + 6h in December), cross-checked 2026-12-16 against fixture listings showing 19:30 UTC Fri / 14:30 & 17:30 UTC Sat / 14:30, 16:30 & 18:30 UTC Sun; venues as listed previously. Highlights are the five most recent verified Matchday 13 official Bundesliga YouTube videos (Sun 13 Dec Werder-Leverkusen, Hoffenheim-Bayern, Mainz-Freiburg, plus Sat 12 Dec Gladbach-Frankfurt and Dortmund-Augsburg), re-verified via search 2026-12-16.",
+  "sections_note": "News are the five latest bundesliga.com items dated 16 Dec 2026 (a 17 Dec item was excluded as its publication time relative to the 04:00 ET snapshot could not be verified). Fixtures are Matchday 14 (18-20 Dec), kick-offs CET converted to ET, re-verified 2026-12-17; venues as listed previously. Highlights are the five most recent verified Matchday 13 official Bundesliga YouTube videos (Sun 13 Dec Werder-Leverkusen, Hoffenheim-Bayern, Mainz-Freiburg, plus Sat 12 Dec Gladbach-Frankfurt and Dortmund-Augsburg), re-verified via search 2026-12-17; no newer Bundesliga highlights exist as no matches were played 14-16 Dec.",
   "slug": "bundesliga",
   "sources": [
+    "https://www.bundesliga.com/en/bundesliga/table",
     "https://www.bundesliga.com/en/bundesliga/stats/players",
-    "https://ru.globalsportsarchive.com/competition/soccer/bundesliga-2026-2027/regular-season/152189/",
+    "https://globalsportsarchive.com/en/soccer/competition/bundesliga-2026-2027/80261",
     "https://www.bundesliga.com/en/bundesliga/news",
-    "https://uniquescores.com/football/league/bundesliga/fixtures/"
+    "https://www.bundesliga.com/en/bundesliga/matchday"
   ],
   "standings": [
     {
