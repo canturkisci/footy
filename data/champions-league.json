@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-17",
+  "as_of": "2026-12-18",
   "assists": [
     {
       "assists": 5,
@@ -99,18 +99,18 @@
       "venue": "San Siro"
     },
     {
-      "away": "Slovan Bratislava",
-      "date": "2027-01-19",
-      "home": "Lille",
-      "time_et": "15:00",
-      "venue": "Stade Pierre-Mauroy"
-    },
-    {
       "away": "Slavia Prague",
       "date": "2027-01-19",
       "home": "Porto",
       "time_et": "15:00",
       "venue": "Estádio do Dragão"
+    },
+    {
+      "away": "Slovan Bratislava",
+      "date": "2027-01-19",
+      "home": "Lille",
+      "time_et": "15:00",
+      "venue": "Stade Pierre-Mauroy"
     },
     {
       "away": "LASK",
@@ -134,7 +134,7 @@
       "venue": "Şükrü Saracoğlu Stadium"
     }
   ],
-  "fixtures_note": "Matchday 7 (league phase), Tue 19 - Wed 20 Jan 2027: the competition resumes after the winter break with 18 matches over two nights; the next 10 fixtures in date order are listed (the 9 Tuesday matches plus the first Wednesday match, Fenerbahçe vs Villarreal). Kick-off times per UEFA.com fixture list (18:45 CET = 12:45 ET, 21:00 CET = 15:00 ET in winter), re-verified 17 Dec. Matchday 8, the final league-phase round, follows Wed 27 Jan 2027.",
+  "fixtures_note": "Matchday 7 (league phase), Tue 19 - Wed 20 Jan 2027: the competition resumes after the winter break with 18 matches over two nights; the next 10 fixtures in date order are listed (the 9 Tuesday matches plus the first Wednesday match in UEFA's list, Fenerbahçe vs Villarreal; Sabah vs Napoli also kicks off at the same early Wednesday time). Kick-off times per UEFA.com fixture list (18:45 CET = 12:45 ET, 21:00 CET = 15:00 ET in winter), re-verified 18 Dec. Matchday 8, the final league-phase round, follows Wed 27 Jan 2027.",
   "highlights": [
     {
       "match": "Matchday 6 - Arsenal 2-4 Real Madrid",
@@ -170,6 +170,18 @@
   "league": "UEFA Champions League",
   "news": [
     {
+      "date": "2026-12-17",
+      "headline": "Alongside Nusa: Arsenal Must Sign Endrick in January to Win Champions League",
+      "source": "GiveMeSport",
+      "url": "https://www.givemesport.com/arsenal-must-sign-endrick-real-madrid-instead-of-vini-jr/"
+    },
+    {
+      "date": "2026-12-17",
+      "headline": "Points in the Premier League and Champions League",
+      "source": "Aston Villa",
+      "url": "https://www.avfc.co.uk/news/2026/december/17/feature-points-in-the-premier-league-and-champions-league"
+    },
+    {
       "date": "2026-12-16",
       "headline": "Barcelona Renew Hopes of Signing Erling Haaland as Camp Nou Dream Refuses to Die",
       "source": "7M Sport",
@@ -183,24 +195,12 @@
     },
     {
       "date": "2026-12-14",
-      "headline": "Laporta Praises Cubarsi After Impressive Display Against Haaland",
-      "source": "SportsCafe",
-      "url": "https://sportscafe.in/amp/football/articles/2026/dec/14/laporta-praises-cubarsi-after-impressive-display-against-haaland"
-    },
-    {
-      "date": "2026-12-14",
       "headline": "Champions League winter break: Real Madrid alone through to round of 16 on 18 points",
       "source": "The Quiet Listener News",
       "url": "https://thequietlistenernews.com/news/champions-league-winter-break-real-madrid-only-team-through-round-of-16-18-points"
-    },
-    {
-      "date": "2026-12-13",
-      "headline": "All roads lead to the final of the century: Real Madrid and Barcelona face an unprecedented opportunity",
-      "source": "LiveScore",
-      "url": "https://www.livescore.com/en/news/football/club-world-cup/all-roads-lead-to-the-final-of-the-century-real-madrid-and-barcelona-face-an-unprecedented-opportunity-goal/"
     }
   ],
-  "notes": "Snapshot as of 04:00 ET Thu 17 Dec 2026. No men's Champions League matches were played Thu 10 - Wed 16 Dec and none from Thu 17 Dec are included (Matchday 6 completed Tue 8-Wed 9 Dec; competition on winter break until Matchday 7, 19-20 Jan 2027; the 16 Dec Champions League matches were the Women's competition and do not affect this table), so standings, scorers and assists are unchanged from the 16 Dec edition, re-verified today: full 36-team table (order, W/D/L, GF/GA/GD, points) matches FBref's league-phase table row for row as crawled 17 Dec (Real Madrid 18 pts, 6 wins; Barcelona 15; Paris Saint-Germain 14; Arsenal 9th on 11; AEK Athens 33rd on 4; Slovan Bratislava 36th on 0), cross-checked against UEFA statistics; scorers against UEFA.com's official top-scorer article (Mbappé 8; Douvikas, Haaland, Suárez, Tresoldi 6; Guirassy, Malen, Raphinha 5; ranks 9-10 a subset of the six-player 4-goal tie group: Batrakov, Dembélé, Demirović, Bruno Fernandes, Kane, Fabián Ruiz). Assists per UEFA statistics/article: Nico Paz and Arda Güler 5; Brahim Díaz, Carlos Forbs, Zlatko Tripić, Lamine Yamal 4; ranks 7-10 a subset of the large 3-assist group (Malen, Dembélé, Kane, João Neves, all confirmed in Footi's list updated 17 Dec). CONFLICT FLAGS: (1) Some providers count qualifying rounds and list Sabah's Veljko Simić on 7 goals and Tymoteusz Puchacz on 6 assists; UEFA's league-phase-only list is used here, consistent with prior editions. (2) Assists are provider-defined: some FotMob/StatMuse-derived lists credit Güler with 4 assists (and Malen with 2), not UEFA's 5 (Malen 3); UEFA/Footi figures followed as primary. No match was in progress at snapshot time.",
+  "notes": "Snapshot as of 04:00 ET Fri 18 Dec 2026. No men's Champions League matches were played Thu 10 - Thu 17 Dec and none from Fri 18 Dec are included (Matchday 6 completed Tue 8-Wed 9 Dec; competition on winter break until Matchday 7, 19-20 Jan 2027; the 16 Dec Champions League matches were the Women's competition and do not affect this table), so standings, scorers and assists are unchanged from the 17 Dec edition, re-verified today: full 36-team table (order, W/D/L, GF/GA/GD, points) matches FBref's league-phase table row for row as crawled 18 Dec (Real Madrid 18 pts, 6 wins; Barcelona 15; Paris Saint-Germain 14; Arsenal 9th on 11; AEK Athens 33rd on 4; Slovan Bratislava 36th on 0), cross-checked against UEFA statistics; scorers against UEFA.com's official top-scorer article (Mbappé 8; Douvikas, Haaland, Suárez, Tresoldi 6; Guirassy, Malen, Raphinha 5; ranks 9-10 a subset of the six-player 4-goal tie group: Batrakov, Dembélé, Demirović, Bruno Fernandes, Kane, Fabián Ruiz). Assists per UEFA statistics/article: Nico Paz and Arda Güler 5; Brahim Díaz, Carlos Forbs, Zlatko Tripić, Lamine Yamal 4; ranks 7-10 a subset of the large 3-assist group (Malen, Dembélé, Kane, João Neves, all confirmed in Footi's list updated 18 Dec). CONFLICT FLAGS: (1) Some providers count qualifying rounds and list Sabah's Veljko Simić on 7 goals and Tymoteusz Puchacz on 6 assists; UEFA's league-phase-only list is used here, consistent with prior editions. (2) Assists are provider-defined: some FotMob/StatMuse-derived lists credit Güler with 4 assists (and Malen with 2), not UEFA's 5 (Malen 3); UEFA/Footi figures followed as primary. No match was in progress at snapshot time.",
   "scorers": [
     {
       "goals": 8,
@@ -264,19 +264,19 @@
     }
   ],
   "season": "2026-27",
-  "sections_note": "News refreshed 2026-12-17 (5 items dated 13-16 Dec: 7M Sport on Barcelona/Haaland, FreelaNews on Real Madrid leading into January, SportsCafe on Laporta praising Cubarsí, The Quiet Listener News winter-break round-up, LiveScore on a possible first Clásico final, published 13 Dec and updated 16 Dec). Fixtures unchanged: next 10 in date order, Matchday 7 Tue 19-Wed 20 Jan 2027, re-verified against UEFA.com's official fixture list; times ET (18:45 CET=12:45 ET, 21:00 CET=15:00 ET in winter). Highlights: 5 verified Matchday 6 Wednesday links (no men's matches since), all re-confirmed verbatim via search/open 17 Dec: three CBS Sports Golazo extended highlights (Arsenal-Real Madrid, Liverpool-Porto, Dortmund-Inter) plus Arsenal.com and LiverpoolFC.com official pages.",
+  "sections_note": "News refreshed 2026-12-18 (5 items dated 14-17 Dec: GiveMeSport on Arsenal's January needs to win the Champions League, Aston Villa's official week review including the PSG draw, 7M Sport on Barcelona/Haaland, FreelaNews on Real Madrid leading into January, The Quiet Listener News winter-break round-up; men's news is thin during the winter break and Women's Champions League items were excluded). Fixtures: next 10 in date order, Matchday 7 Tue 19-Wed 20 Jan 2027, re-verified against UEFA.com's official fixture list 18 Dec; times ET (18:45 CET=12:45 ET, 21:00 CET=15:00 ET in winter). Highlights: 5 verified Matchday 6 Wednesday links (no men's matches since), all re-confirmed verbatim via search 18 Dec: three CBS Sports Golazo extended highlights (Arsenal-Real Madrid, Liverpool-Porto, Dortmund-Inter) plus Arsenal.com and LiverpoolFC.com official pages.",
   "slug": "champions-league",
   "sources": [
-    "https://www.uefa.com/uefachampionsleague/statistics/",
+    "https://www.uefa.com/uefachampionsleague/statistics",
     "https://www.uefa.com/uefachampionsleague/news/02a9-218f8e669a0a-debba167a199-1000--champions-league-top-scorer-nicolo-tresoldi/",
-    "https://fbref.com/en/comps/8/",
+    "https://fbref.com/en/comps/8/UEFA-Champions-League-Stats",
     "https://www.uefa.com/uefachampionsleague/news/02a8-2174c9e9019d-f909a77bd77a-1000--champions-league-all-league-phase-f/",
     "https://footi.team/top-assists/",
+    "https://www.givemesport.com/arsenal-must-sign-endrick-real-madrid-instead-of-vini-jr/",
+    "https://www.avfc.co.uk/news/2026/december/17/feature-points-in-the-premier-league-and-champions-league",
     "https://news.7msport.com/news/newsdata/20261216/277612.shtml",
     "https://freelanews.com/champions-league-real-madrid-lead-as-january-fixtures-loom/",
-    "https://sportscafe.in/amp/football/articles/2026/dec/14/laporta-praises-cubarsi-after-impressive-display-against-haaland",
     "https://thequietlistenernews.com/news/champions-league-winter-break-real-madrid-only-team-through-round-of-16-18-points",
-    "https://www.livescore.com/en/news/football/club-world-cup/all-roads-lead-to-the-final-of-the-century-real-madrid-and-barcelona-face-an-unprecedented-opportunity-goal/",
     "https://www.youtube.com/watch?v=Gf1AXEbhacc",
     "https://www.youtube.com/watch?v=raauoWTuzy8",
     "https://www.youtube.com/watch?v=l4JkXMj9YjQ",

@@ -2,13 +2,13 @@
   "league": "Serie A",
   "slug": "serie-a",
   "season": "2026-27",
-  "as_of": "2026-12-17",
+  "as_of": "2026-12-18",
   "sources": [
+    "https://en.legaseriea.it/serie-a/news/frosinone-lazio-the-league-leaders-set-the-stage",
     "https://globalsportsarchive.com/en/soccer/competition/serie-a-enilive-2026-2027/80361",
     "https://xgstats.com/leagues/serie-a",
-    "https://en.legaseriea.it/serie-a/news/lazio-s-title-dream-gathers-pace",
-    "https://football-italia.net/coppa-italia-napoli-1-1-fiorentina-4-5-pens/",
-    "https://football-italia.net/todays-papers-chivu-more-inter-juventus-alone/",
+    "https://football-italia.net/napoli-go-into-early-training-retreat-atalanta/",
+    "https://football-italia.net/match-preview-race-champions-league-spots/amp/",
     "https://www.whoscored.com/regions/108/tournaments/5/seasons/11126/stages/25518/fixtures/italy-serie-a-2026-2027"
   ],
   "standings": [
@@ -377,37 +377,37 @@
       "assists": 5
     }
   ],
-  "notes": "Snapshot as of Thu Dec 17, 2026 04:00 America/New_York. No Serie A matches were played Tue Dec 15 or Wed Dec 16, and none are scheduled Thu Dec 17; Matchday 15 (Fri Dec 11-Mon Dec 14) remains the latest completed round and is fully included. The Wed Dec 16 evening Coppa Italia tie Napoli 1-1 Fiorentina (Fiorentina won 5-4 on sudden-death penalties) does not affect the league table, scorers or assists and is excluded from league data. All 20 teams have played 15. Lazio unbeaten on 39, five clear of Inter and Milan (34); Roma 33, Como 1907 32; Udinese bottom on 9. Standings, scorers and assists re-verified fresh Dec 17 row-for-row against Global Sports Archive (registry cross-check, crawled Dec 17) and cross-checked vs xGstats (data updated Dec 14 23:30 UTC): identical standings numbers and identical scorer/assist sets and counts; ordering among tied players follows GSA. Official Lega Serie A site confirms Lazio 15 unbeaten, 39 points, five clear of Inter and AC Milan; its full table page was not successfully read in search. Football Italia (registry primary news) confirms Dec 16 Coppa Italia developments. PROVIDER DISAGREEMENTS: ordering among tied players differs (xGstats orders Zaccagni before Zalewski at 7 assists, and Douvikas/Lautaro/Noslin among 7-goal scorers); some secondary providers credit Juan Miranda with 7 assists and Andy Diouf and Wesley with 6, vs 6, 5 and 5 respectively on GSA/xGstats — GSA followed. Tied cutoffs: further players on 6 goals and on 4 assists sit outside top 10 shown.",
+  "notes": "Snapshot as of Fri Dec 18, 2026 04:00 America/New_York. No Serie A matches were played Tue Dec 15-Thu Dec 17, and Fri Dec 18 Matchday 16 fixtures (Frosinone-Lazio, Lecce-Inter, later that day) are NOT included; Matchday 15 (Fri Dec 11-Mon Dec 14) remains the latest completed round and is fully included. Thu Dec 17 Atalanta 4-0 Mjallby was UEFA Conference League and Wed Dec 16 Napoli-Fiorentina was Coppa Italia; neither affects league data. All 20 teams have played 15. Lazio unbeaten on 39, five clear of Inter and Milan (34); Roma 33, Como 1907 32; Udinese bottom on 9. Standings, scorers and assists re-verified fresh Dec 18 row-for-row against Global Sports Archive (registry cross-check, crawled Dec 18) and cross-checked vs xGstats: identical standings numbers and scorer/assist leaders (Malen 14; Zalewski/Zaccagni 7). Official Lega Serie A Frosinone-Lazio preview confirms Lazio +5, 39 points after 15, Frosinone 27. PROVIDER DISAGREEMENTS: ordering among tied players differs (xGstats orders Zaccagni before Zalewski at 7 assists); some secondary providers credit Juan Miranda with 7 assists, Andy Diouf and Wesley with 6, and Football Italia's Dec 17 Rabiot piece credits Rabiot with 7 assists, vs Miranda 6, Diouf/Wesley 5 and Rabiot 6 on GSA — GSA followed. Tied cutoffs: further players on 6 goals and on 4 assists sit outside top 10 shown.",
   "news": [
+    {
+      "date": "2026-12-17",
+      "headline": "Sarri confession: 'I listen to Atalanta players more' after difficult start to season",
+      "source": "Football Italia",
+      "url": "https://football-italia.net/sarri-i-listen-to-atalanta-players-more-now/"
+    },
+    {
+      "date": "2026-12-17",
+      "headline": "Napoli in crisis go into early training retreat to prepare for Atalanta after Coppa Italia R16 exit",
+      "source": "Football Italia",
+      "url": "https://football-italia.net/napoli-go-into-early-training-retreat-atalanta/"
+    },
+    {
+      "date": "2026-12-17",
+      "headline": "Rabiot: 'My desire is to win Serie A with Milan, never say never'",
+      "source": "Football Italia",
+      "url": "https://football-italia.net/rabiot-my-desire-to-win-the-league-with-milan/amp/"
+    },
+    {
+      "date": "2026-12-17",
+      "headline": "Match Preview: The Race for Champions League Spots Heats Up",
+      "source": "Football Italia",
+      "url": "https://football-italia.net/match-preview-race-champions-league-spots/amp/"
+    },
     {
       "date": "2026-12-16",
       "headline": "Coppa Italia | Napoli 1-1 Fiorentina (4-5 pens): Sudden death penalties stun Allegri",
       "source": "Football Italia",
       "url": "https://football-italia.net/coppa-italia-napoli-1-1-fiorentina-4-5-pens/"
-    },
-    {
-      "date": "2026-12-16",
-      "headline": "Vanoli had 'no doubts' on Fiorentina success after knocking Napoli out of Coppa Italia R16",
-      "source": "Football Italia",
-      "url": "https://football-italia.net/vanoli-had-no-doubts-on-fiorentina-napoli/"
-    },
-    {
-      "date": "2026-12-16",
-      "headline": "Video: McTominay and Viery sent off for violent brawl",
-      "source": "Football Italia",
-      "url": "https://football-italia.net/mctominay-viery-sent-off-for-violent-brawl/"
-    },
-    {
-      "date": "2026-12-16",
-      "headline": "Chivu's warning on Pio Esposito: 'We have to be careful', Lazio 'dominating' Serie A",
-      "source": "Football Italia",
-      "url": "https://football-italia.net/chivu-pio-esposito-careful-lazio-serie-a/?utm_source=bleacherreport&utm_medium=referral"
-    },
-    {
-      "date": "2026-12-16",
-      "headline": "Today's Papers - Chivu wants more from Inter, Juventus are alone",
-      "source": "Football Italia",
-      "url": "https://football-italia.net/todays-papers-chivu-more-inter-juventus-alone/"
     }
   ],
   "fixtures_note": "Matchday 16, all 10 fixtures Fri Dec 18-Sun Dec 20. Kick-offs ET, converted from CET (CET = ET + 6h in December). Headline fixture: Roma vs Juventus, Sat Dec 19 14:45 ET.",
@@ -515,5 +515,5 @@
       "url": "https://www.youtube.com/embed/JkIGomObti0?si=eHxs4RkuN2ezfS3X"
     }
   ],
-  "sections_note": "News, fixtures and highlights as of Thu Dec 17, 2026 04:00 ET. News: five Wed Dec 16 Football Italia items, led by Fiorentina knocking Napoli out of the Coppa Italia on penalties (cup tie, no league-table effect), plus Vanoli reaction, McTominay/Viery brawl, Chivu on Pio Esposito/Lazio, and Today's Papers. Highlights: no new Serie A matches since Mon Dec 14, so the five most recent official Serie A YouTube highlights remain the two Mon Dec 14 and three Sun Dec 13 matches (Juventus-Monza, Atalanta-Genoa and Lazio-Roma re-verified in today's search; Napoli-Milan and Inter-Torino carried from yesterday's verified set). Fixtures: full Matchday 16 (10), re-verified Dec 17."
+  "sections_note": "News, fixtures and highlights as of Fri Dec 18, 2026 04:00 ET. News: four Thu Dec 17 Football Italia items (Sarri after Atalanta's Conference League win, Napoli training retreat, Rabiot on Milan title chase, Matchday 16 preview) plus Wed Dec 16 Coppa Italia Napoli-Fiorentina. Highlights: no new Serie A matches since Mon Dec 14, so the five most recent official Serie A YouTube highlights remain the two Mon Dec 14 and three Sun Dec 13 matches (Juventus-Monza, Atalanta-Genoa and Lazio-Roma re-verified in today's search; Napoli-Milan and Inter-Torino carried from yesterday's verified set). Fixtures: full Matchday 16 (10), re-verified Dec 18."
 }

@@ -2,7 +2,7 @@
 """Build Footytube index.html from data/*.json.
 
 Each data file: {league, slug, season, as_of, sources[], standings[], scorers[], assists[], notes}
-Validation is a HARD gate: points == 3W+D, gd == gf-ga, played == W+D+L, and
+Validation is a HARD gate: points == 3W+D-points_deduction (default 0), gd == gf-ga, played == W+D+L, and
 league totals sum(GF) == sum(GA). Any failure aborts the build.
 Usage: python3 tools/build_page.py [YYYY-MM-DD]   (default: as_of from data files)
 """
@@ -28,7 +28,7 @@ def load():
         assert d["slug"] == slug, slug
         rows = d["standings"]
         for r in rows:
-            assert r["points"] == 3 * r["won"] + r["drawn"], (slug, r)
+            assert r["points"] == 3 * r["won"] + r["drawn"] - r.get("points_deduction", 0), (slug, r)
             assert r["gd"] == r["gf"] - r["ga"], (slug, r)
             assert r["played"] == r["won"] + r["drawn"] + r["lost"], (slug, r)
         assert sum(r["gf"] for r in rows) == sum(r["ga"] for r in rows), slug
@@ -185,7 +185,7 @@ footer{{margin-top:48px;border-top:1px solid var(--line);padding-top:16px;color:
 <p class="snapshot">Snapshot · {as_of} (America/New_York) · Leaders — {leaders_line}</p>
 <nav>{nav}</nav>
 {body}
-<footer>Data as of {as_of}. Every standings row is machine-checked before publishing: points = 3×wins + draws, goal difference = goals for − against, and total goals for = total goals against across each table. Assists are provider-defined and can differ slightly between sources; known disagreements are flagged in each section's notes. Top-10 lists follow the primary source's ordering inside tie groups.</footer>
+<footer>Data as of {as_of}. Every standings row is machine-checked before publishing: points = 3×wins + draws − any documented points deduction, goal difference = goals for − against, and total goals for = total goals against across each table. Assists are provider-defined and can differ slightly between sources; known disagreements are flagged in each section's notes. Top-10 lists follow the primary source's ordering inside tie groups.</footer>
 </main>
 </body>
 </html>
