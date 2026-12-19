@@ -2,17 +2,17 @@
   "league": "Ligue 1",
   "slug": "ligue-1",
   "season": "2026-27",
-  "as_of": "2026-12-18",
+  "as_of": "2026-12-19",
   "sources": [
-    "https://globalsportsarchive.com/en/soccer/competition/ligue-1-mcdonalds-2026-2027/80398",
     "https://xgstats.com/leagues/ligue-1",
+    "https://fbref.com/en/comps/13/Ligue-1-Stats",
     "https://www.vavel.com/en/data/ligue-1/fixtures/",
-    "https://cms.thescore.com/fra_fed/news/3686611",
+    "https://www.livescore.com/en/news/football/ligue-1/marseille-receive-points-deduction-by-ligue-1s-financial-watchdog-the-independent/",
     "https://news1.fr/news/marseille-accepts-one-point-deduction-as-french-regulator-lifts-spending-controls",
+    "https://isportant.com/en/articles/nice-toulouse-3-1-french-cup-december-2026/",
+    "https://football-live-score.com/en/article/regragui-starts-at-rennes-who-have-scored-32-league-goals-but-conceded-30",
     "https://wire-media.net/en/football/articles/3a428f5a-75bc-4e0e-9b07-70be042509b5",
-    "https://m.taiwanweekly.com/detail/2612170018",
     "https://supersport.com/football/news/87b67165-017f-4ce2-a2d4-e2aa4d25a2dd/psg-see-off-sundowns-to-retain-intercontinental-cup",
-    "https://sportxg.com/news/external-85de57dd6185284c70fa295cb025a4cf5971379570ed0277fb1589a2f0b3a2dc?from=related",
     "https://www.youtube.com/watch?v=-LyQcUBYhvc",
     "https://www.youtube.com/watch?v=3L7fEGHbGzk",
     "https://www.youtube.com/watch?v=MMv5MwAqK80",
@@ -362,13 +362,25 @@
       "assists": 3
     }
   ],
-  "notes": "Snapshot Fri 2026-12-18 04:00 ET: Matchday 14 complete (Dec 11-13), no Ligue 1 matches Dec 14-17 and none in progress; league in winter break until Matchday 15 Jan 2-3, 2027 (Coupe de France ties Dec 18-20 are not Ligue 1 and excluded). POINTS DEDUCTION: Thu Dec 17 the DNCG deducted Olympique Marseille 1 point with immediate effect for missing summer wage-reduction targets; Marseille said it will not appeal, and DNCG lifted wage/transfer restrictions. Marseille therefore 2nd on 26 points (9 behind PSG 35, 2 ahead of Paris FC 24), not 27 from 9W-0D-5L on the pitch — row carries points_deduction=1 so points == 3*won+drawn-points_deduction; builder validation must allow this documented deduction or it will abort. FLAG: table providers GSA (crawled Dec 18 09:01 UTC) and xGstats still showed Marseille on 27 at crawl time, i.e. had not yet applied the deduction; all other 17 rows and Marseille P/W/D/L/GF/GA/GD agree row-for-row between GSA and xGstats, unchanged vs Dec 17 edition. Wed Dec 16 PSG beat Mamelodi Sundowns 2-0 in FIFA Intercontinental Cup final — not Ligue 1, excluded. Scorers/assists following xGstats primary, cross-checked GSA: Lepaul 12, Gouiri 11, Wahi/Sinayoko 9; Thauvin 9 assists, Casseres Jr. 6, Sinayoko/Nagida 5. FLAG tie ordering provider-defined: GSA orders Sinayoko before Wahi, Archer before Dia, and its 6-goal top-10 slots are Ajorque/Torres/Mafouta/Tengstedt (excluding Sima/El Ouazzani, also 6, plus Maja 6); xGstats ordering retained. FLAG assists: GSA 3-assist slots 9-10 Romain Faivre/Pavel Sulc vs xGstats Achraf Hakimi/Adrien Thomasson (many tied on 3); some providers (Vavel/Footyntel) list Thauvin on 10 assists — following xGstats/GSA 9.",
+  "notes": "Snapshot Sat 2026-12-19 04:00 ET: Matchday 14 complete (Dec 11-13); no Ligue 1 matches Dec 14-18, none in progress, and any Dec 19 matches excluded — league in winter break until Matchday 15 Jan 2-3, 2027. Fri Dec 18 OGC Nice beat Toulouse FC 3-1 in Coupe de France (only all-Ligue 1 tie) — cup, excluded from league table/stats. POINTS DEDUCTION: Thu Dec 17 DNCG deducted Olympique Marseille 1 point with immediate effect for missing summer wage-reduction targets; Marseille will not appeal and DNCG lifted wage/transfer restrictions. Marseille 2nd on 26 (9 behind PSG 35, 2 ahead of Paris FC 24), not 27 from 9W-0D-5L on pitch — row carries points_deduction=1 so points == 3*won+drawn-points_deduction. FLAG: table providers xGstats (crawled Dec 19) and FBref/ESPN-derived listings still show Marseille on 27, i.e. have not applied deduction; all other rows and Marseille P/W/D/L/GF/GA/GD agree, unchanged vs Dec 18 edition. Scorers/assists following xGstats primary, cross-checked FBref/Vavel/soccernews: Lepaul 12, Gouiri 11, Wahi/Sinayoko 9; Thauvin 9 assists, Casseres Jr. 6, Sinayoko/Nagida 5. FLAG tie ordering provider-defined at 6 goals (Sima/El Ouazzani/Tengstedt/Torres in top 10; Maja/Mafouta/Ajorque also 6) and 3 assists (Hakimi/Thomasson slots 9-10, many tied). FLAG assists: some providers (Vavel/Footyntel/myfootballfacts) list Thauvin on 10 assists — following xGstats/soccernews 9.",
   "news": [
     {
-      "date": "2026-12-17",
-      "headline": "Marseille docked 1 point over finances",
-      "source": "theScore",
-      "url": "https://cms.thescore.com/fra_fed/news/3686611"
+      "date": "2026-12-18",
+      "headline": "Nice beat Toulouse 3-1 to reach the French Cup last 32",
+      "source": "iSportant",
+      "url": "https://isportant.com/en/articles/nice-toulouse-3-1-french-cup-december-2026/"
+    },
+    {
+      "date": "2026-12-18",
+      "headline": "Marseille receive points deduction by Ligue 1's financial watchdog",
+      "source": "LiveScore",
+      "url": "https://www.livescore.com/en/news/football/ligue-1/marseille-receive-points-deduction-by-ligue-1s-financial-watchdog-the-independent/"
+    },
+    {
+      "date": "2026-12-18",
+      "headline": "Regragui starts at Rennes, who have scored 32 league goals but conceded 30",
+      "source": "Football Live Score",
+      "url": "https://football-live-score.com/en/article/regragui-starts-at-rennes-who-have-scored-32-league-goals-but-conceded-30"
     },
     {
       "date": "2026-12-17",
@@ -377,25 +389,13 @@
       "url": "https://wire-media.net/en/football/articles/3a428f5a-75bc-4e0e-9b07-70be042509b5"
     },
     {
-      "date": "2026-12-17",
-      "headline": "French club Rennes hires former Morocco coach Walid Regragui",
-      "source": "Taiwan Weekly",
-      "url": "https://m.taiwanweekly.com/detail/2612170018"
-    },
-    {
       "date": "2026-12-16",
       "headline": "PSG see off Sundowns to retain Intercontinental Cup",
       "source": "SuperSport",
       "url": "https://supersport.com/football/news/87b67165-017f-4ce2-a2d4-e2aa4d25a2dd/psg-see-off-sundowns-to-retain-intercontinental-cup"
-    },
-    {
-      "date": "2026-12-16",
-      "headline": "beIN Sports raises four reservations over Ligue 1 broadcast deal",
-      "source": "SportXG (L'Equipe)",
-      "url": "https://sportxg.com/news/external-85de57dd6185284c70fa295cb025a4cf5971379570ed0277fb1589a2f0b3a2dc?from=related"
     }
   ],
-  "fixtures_note": "Next matchday in full: Matchday 15 after the winter break, Sat Jan 2 (5) and Sun Jan 3, 2027 (4) — 9 fixtures. Kick-offs ET converted from CET (CET = ET + 6h): Jan 2 17:00/21:00 CET = 11:00/15:00 ET; Jan 3 15:00/17:15/20:45 CET = 09:00/11:15/14:45 ET, re-verified Dec 18 against GMT listings (Jan 2 16:00/20:00 GMT; Jan 3 14:00/16:15/19:45 GMT) and Vavel fixtures.",
+  "fixtures_note": "Next matchday in full: Matchday 15 after winter break, Sat Jan 2 (5) and Sun Jan 3, 2027 (4) — 9 fixtures. Kick-offs ET converted from CET (CET = ET + 6h): Jan 2 17:00/21:00 CET = 11:00/15:00 ET; Jan 3 15:00/17:15/20:45 CET = 09:00/11:15/14:45 ET, re-verified Dec 19 against GMT listings (Jan 2 16:00/20:00 GMT; Jan 3 14:00/16:15/19:45 GMT) and Vavel fixtures.",
   "fixtures": [
     {
       "date": "2027-01-02",
@@ -493,5 +493,5 @@
       "url": "https://www.youtube.com/watch?v=4PriN7AocXk"
     }
   ],
-  "sections_note": "Highlights: 5 verified from registry channel beIN SPORTS USA (YouTube) — Best Goals Week 14 plus Lyon-Marseille, Rennes-Monaco, Lorient-Lille (Sun Dec 13) and PSG-Paris FC extended (Sat Dec 12); re-verified Dec 18, no newer Ligue 1 matches since (winter break). News: 5, Dec 16-17, led by Marseille DNCG 1-point deduction. Fixtures: full Matchday 15 (9, Jan 2-3), kick-offs re-verified Dec 18."
+  "sections_note": "Highlights: 5 verified from registry channel beIN SPORTS USA (YouTube) — Best Goals Week 14 plus Lyon-Marseille, Rennes-Monaco, Lorient-Lille (Sun Dec 13) and PSG-Paris FC extended (Sat Dec 12); no newer Ligue 1 matches since (winter break; Dec 18 Nice-Toulouse was Coupe de France, excluded). News: 5, Dec 16-18, led by Nice cup win and Marseille DNCG deduction. Fixtures: full Matchday 15 (9, Jan 2-3), kick-offs re-verified Dec 19."
 }

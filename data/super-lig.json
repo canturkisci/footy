@@ -2,21 +2,22 @@
   "league": "Süper Lig",
   "slug": "super-lig",
   "season": "2026-27",
-  "as_of": "2026-12-18",
+  "as_of": "2026-12-19",
   "sources": [
     "https://globalsportsarchive.com/en/soccer/competition/trendyol-super-lig-2026-2027/80283",
+    "https://www.all90.net/en/league/",
     "https://sportstats.ru/en/tournaments/super-lig",
-    "https://www.trtspor.com.tr/haber/futbol/super-ligde-15-hafta-gorunumu-34531294",
-    "https://ajansspor.com/haber/futbol-haftanin-programi-741008",
-    "https://www.flashscore.co.ke/news/crvena-trabzonspor-report-conference-league-december-17th-2026/Gnyuq5B7/",
-    "https://www.sportsmole.co.uk/football/galatasaray/preview/galatasaray-vs-alanyaspor-prediction-team-news-lineups_611411.html",
+    "https://propsytypera.pl/en/league/super-lig",
+    "https://ezco-web.ricka0695.workers.dev/news/kasimpasa-0-0-fenerbahce-report-super-lig-gianniotis-muriqi-belozoglu/",
+    "https://pitchlabstats.com/recap/gift-orban-double-lifts-amedspor-past-goztepe-1584502",
+    "https://www.futbolradar.com/en/columns/kasimpasa-0-0-fenerbahce-emre-belozoglu-by-the-numbers-18-december-2026.html",
     "https://turkish-football.com/super-lig-matchday-16-previews-kasimpasa-host-fenerbahce-as-galatasaray-face-alanyaspor-and-besiktas-welcome-caykur-rizespor/",
-    "https://goalballlive.com/osimhen-turkuvaz-award-galatasaray-unbeaten-seven-without-him/",
+    "https://www.sportsmole.co.uk/football/galatasaray/preview/galatasaray-vs-alanyaspor-prediction-team-news-lineups_611411.html",
+    "https://www.youtube.com/watch?v=U2YBtH6NlOM",
+    "https://www.youtube.com/watch?v=kE0dlXBwRls",
     "https://www.youtube.com/watch?v=D9MQGFe8syA",
     "https://www.youtube.com/watch?v=qEF9ifm4JXk",
-    "https://www.youtube.com/watch?v=I-4C0IzIMtI",
-    "https://hoofoot.net/full-matches/super-lig/caykur-rizespor-vs-istanbul-basaksehir-highlights-december-13-2026/",
-    "https://www.youtube.com/watch?v=m1rC-xk4g_o"
+    "https://www.youtube.com/watch?v=I-4C0IzIMtI"
   ],
   "standings": [
     {
@@ -45,6 +46,18 @@
     },
     {
       "pos": 3,
+      "team": "Amed SK",
+      "played": 16,
+      "won": 10,
+      "drawn": 3,
+      "lost": 3,
+      "gf": 38,
+      "ga": 19,
+      "gd": 19,
+      "points": 33
+    },
+    {
+      "pos": 4,
       "team": "Beşiktaş",
       "played": 15,
       "won": 10,
@@ -56,40 +69,28 @@
       "points": 32
     },
     {
-      "pos": 4,
-      "team": "Amed SK",
-      "played": 15,
-      "won": 9,
-      "drawn": 3,
-      "lost": 3,
-      "gf": 35,
-      "ga": 19,
-      "gd": 16,
-      "points": 30
-    },
-    {
       "pos": 5,
       "team": "Fenerbahçe",
-      "played": 15,
+      "played": 16,
       "won": 8,
-      "drawn": 3,
+      "drawn": 4,
       "lost": 4,
       "gf": 39,
       "ga": 15,
       "gd": 24,
-      "points": 27
+      "points": 28
     },
     {
       "pos": 6,
       "team": "Kasımpaşa",
-      "played": 15,
+      "played": 16,
       "won": 7,
-      "drawn": 6,
+      "drawn": 7,
       "lost": 2,
       "gf": 23,
       "ga": 16,
       "gd": 7,
-      "points": 27
+      "points": 28
     },
     {
       "pos": 7,
@@ -130,13 +131,13 @@
     {
       "pos": 10,
       "team": "Göztepe",
-      "played": 15,
+      "played": 16,
       "won": 6,
       "drawn": 4,
-      "lost": 5,
+      "lost": 6,
       "gf": 27,
-      "ga": 22,
-      "gd": 5,
+      "ga": 25,
+      "gd": 2,
       "points": 22
     },
     {
@@ -241,7 +242,7 @@
       "rank": 1,
       "player": "Gift Orban",
       "team": "Amed SK",
-      "goals": 14
+      "goals": 16
     },
     {
       "rank": 2,
@@ -293,8 +294,8 @@
     },
     {
       "rank": 10,
-      "player": "Jesús Ramírez",
-      "team": "Çorum FK",
+      "player": "Dia Saba",
+      "team": "Amed SK",
       "goals": 7
     }
   ],
@@ -360,25 +361,25 @@
       "assists": 4
     }
   ],
-  "notes": "Snapshot as of 04:00 ET Fri Dec 18, 2026 (12:00 TRT), including completed Matchweek 15 (finale Mon Dec 14 Gaziantep FK 1-3 Beşiktaş). No Süper Lig matches Dec 15-17 and none before the snapshot on Dec 18; Matchweek 16 starts Fri Dec 18 20:00 TRT (12:00 ET, Kasımpaşa-Fenerbahçe and Amed SK-Göztepe), after the snapshot, so not included. Standings/scorers/assists unchanged from Dec 17 edition. Galatasaray lead 38 from 15, Trabzonspor 34, Beşiktaş 32, Amed SK 30, Fenerbahçe 27; Eyüpspor bottom on 4. Totals: 135 matches, 412 goals. Standings cross-checked: TRT Spor Matchweek 15 table and SportStats (after Matchday 15) agree on all 18 rows/order; scorers/assists from Global Sports Archive top-10 lists, cross-checked SportStats leaders (Orban/Vlahović 14, Salah 11, Greenwood 10; Sara 7 assists). Provider disagreements: GSA orders tied Kocaelispor (6th) ahead of Kasımpaşa (7th) and Samsunspor (15th) ahead of Alanyaspor (16th), whereas TRT/SportStats and goal-difference order put Kasımpaşa +7 ahead of Kocaelispor +6 (both 27) and Alanyaspor -12 ahead of Samsunspor -17 (both 13) — followed TRT/SportStats. Assists are provider-defined: SportStats credits Mason Greenwood 6 vs GSA 5, and some providers credit Ivan Brnić 7 vs GSA 6; followed GSA, Gabriel Sara sole leader on 7. No points deductions mentioned. TFF site returned no directly readable table page; TRT Spor/Ajansspor citing TFF programme used for fixtures.",
+  "notes": "Snapshot as of 04:00 ET Sat Dec 19, 2026 (12:00 TRT), including the two completed Matchweek 16 openers Fri Dec 18: Amed SK 3-0 Göztepe (Orban 4',14', Dia Saba 10' + assist) and Kasımpaşa 0-0 Fenerbahçe. Remaining Matchweek 16 matches Dec 19-21 are after the snapshot and NOT included. Galatasaray lead 38 from 15, Trabzonspor 34, Amed SK 33 from 16, Beşiktaş 32, Fenerbahçe and Kasımpaşa 28 from 16; Eyüpspor bottom on 4. Totals: 137 matches, 415 goals. Standings/scorers/assists primary Global Sports Archive (registry), cross-checked All90 full table (all 18 rows agree) and SportStats leaders (Orban 16, Vlahović 14, Salah 11, Greenwood 10; Sara 7 assists). Provider disagreements: GSA orders Samsunspor 15th ahead of Alanyaspor 16th (both 13) whereas All90/PropsyTypera and goal difference put Alanyaspor -12 ahead of Samsunspor -17 — followed All90. Assists are provider-defined: SportStats credits Mason Greenwood 6 vs GSA 5, some providers credit Ivan Brnić 7 vs GSA 6, and PropsyTypera puts Dia Saba (4, after his Dec 18 assist) 9th in its top 10 where GSA lists Gift Orban 4 and İrfan Kahveci 4 at 9-10 — followed GSA, Gabriel Sara sole leader on 7. GSA lists the 10th scorer as Diaa Sabi'a (7); rendered Dia Saba. No points deductions mentioned. TFF site returned no directly readable current table page in search; GSA/All90 used.",
   "news": [
     {
       "date": "2026-12-18",
-      "headline": "Futbol: Haftanın programı",
-      "source": "Ajansspor (AA)",
-      "url": "https://ajansspor.com/haber/futbol-haftanin-programi-741008"
+      "headline": "Kasımpaşa 0-0 Fenerbahçe: Süper Lig match report",
+      "source": "EZCO",
+      "url": "https://ezco-web.ricka0695.workers.dev/news/kasimpasa-0-0-fenerbahce-report-super-lig-gianniotis-muriqi-belozoglu/"
     },
     {
-      "date": "2026-12-17",
-      "headline": "Trabzonspor confirm top-eight finish despite stunning late comeback from Crvena zvezda",
-      "source": "Flashscore",
-      "url": "https://www.flashscore.co.ke/news/crvena-trabzonspor-report-conference-league-december-17th-2026/Gnyuq5B7/"
+      "date": "2026-12-18",
+      "headline": "Gift Orban double lifts Amedspor past Göztepe",
+      "source": "PitchLab Stats",
+      "url": "https://pitchlabstats.com/recap/gift-orban-double-lifts-amedspor-past-goztepe-1584502"
     },
     {
-      "date": "2026-12-17",
-      "headline": "Preview: Galatasaray vs Alanyaspor - prediction, team news, lineups",
-      "source": "Sports Mole",
-      "url": "https://www.sportsmole.co.uk/football/galatasaray/preview/galatasaray-vs-alanyaspor-prediction-team-news-lineups_611411.html"
+      "date": "2026-12-18",
+      "headline": "Kasımpaşa 0-0 Fenerbahçe: Emre Belözoğlu's Fenerbahçe by the numbers",
+      "source": "FutbolRadar",
+      "url": "https://www.futbolradar.com/en/columns/kasimpasa-0-0-fenerbahce-emre-belozoglu-by-the-numbers-18-december-2026.html"
     },
     {
       "date": "2026-12-17",
@@ -388,27 +389,13 @@
     },
     {
       "date": "2026-12-17",
-      "headline": "Osimhen Honoured in Turkey as Galatasaray Go Unbeaten Without Him",
-      "source": "GoalBall",
-      "url": "https://goalballlive.com/osimhen-turkuvaz-award-galatasaray-unbeaten-seven-without-him/"
+      "headline": "Preview: Galatasaray vs Alanyaspor - prediction, team news, lineups",
+      "source": "Sports Mole",
+      "url": "https://www.sportsmole.co.uk/football/galatasaray/preview/galatasaray-vs-alanyaspor-prediction-team-news-lineups_611411.html"
     }
   ],
-  "fixtures_note": "Next matchday: full Matchweek 16, nine matches Dec 18-21 (Ajansspor/AA Dec 18, citing TFF programme). Kickoffs converted TRT-8h to ET; Dec 18 pair kick off 20:00 TRT / 12:00 ET, after the 04:00 ET snapshot.",
+  "fixtures_note": "Next fixtures: remaining seven Matchweek 16 matches Dec 19-21 (the Dec 18 pair are completed and in the table). Kickoffs converted TRT-8h to ET.",
   "fixtures": [
-    {
-      "date": "2026-12-18",
-      "time_et": "12:00",
-      "home": "Amed SK",
-      "away": "Göztepe",
-      "venue": "Diyarbakir Stadium"
-    },
-    {
-      "date": "2026-12-18",
-      "time_et": "12:00",
-      "home": "Kasımpaşa",
-      "away": "Fenerbahçe",
-      "venue": "Recep Tayyip Erdogan Stadium"
-    },
     {
       "date": "2026-12-19",
       "time_et": "05:30",
@@ -461,6 +448,18 @@
   ],
   "highlights": [
     {
+      "match": "Amed SK 3–0 Göztepe",
+      "title": "Amed SF - Göztepe - Highlights/Özet | Trendyol Süper Lig - 2026/27",
+      "source": "beIN SPORTS Türkiye (YouTube)",
+      "url": "https://www.youtube.com/watch?v=U2YBtH6NlOM"
+    },
+    {
+      "match": "Kasımpaşa 0–0 Fenerbahçe",
+      "title": "Kasımpaşa - Fenerbahçe - Highlights/Özet | Trendyol Süper Lig - 2026/27",
+      "source": "beIN SPORTS Türkiye (YouTube)",
+      "url": "https://www.youtube.com/watch?v=kE0dlXBwRls"
+    },
+    {
       "match": "Gaziantep FK 1–3 Beşiktaş",
       "title": "Gaziantep FK - Beşiktaş - Highlights/Özet | Trendyol Süper Lig - 2026/27",
       "source": "beIN SPORTS Türkiye (YouTube)",
@@ -477,19 +476,7 @@
       "title": "Göztepe - Konyaspor - Highlights/Özet | Trendyol Süper Lig - 2026/27",
       "source": "beIN SPORTS Türkiye (YouTube)",
       "url": "https://www.youtube.com/watch?v=I-4C0IzIMtI"
-    },
-    {
-      "match": "Çaykur Rizespor 2–0 İstanbul Başakşehir",
-      "title": "Caykur Rizespor vs Istanbul Basaksehir Highlights - December 13, 2026",
-      "source": "Hoofoot",
-      "url": "https://hoofoot.net/full-matches/super-lig/caykur-rizespor-vs-istanbul-basaksehir-highlights-december-13-2026/"
-    },
-    {
-      "match": "Eyüpspor 0–4 Galatasaray",
-      "title": "Eyüpspor vs Galatasaray | HIGHLIGHTS Turkish Süper Lig | 12/12/2026 | beIN SPORTS USA",
-      "source": "beIN SPORTS USA (YouTube)",
-      "url": "https://www.youtube.com/watch?v=m1rC-xk4g_o"
     }
   ],
-  "sections_note": "News: Dec 18 morning Ajansspor programme (09:39 TRT, before 12:00 TRT snapshot) plus four Dec 17 items. Fixtures: full Matchweek 16 (9 matches Dec 18-21), TRT kickoffs converted to ET. Highlights: no new league matches since Dec 14, so verified Dec 14/13/12 beIN SPORTS Türkiye/USA and Hoofoot items retained and re-verified in Dec 18 search results; no unverified links."
+  "sections_note": "News: three Dec 18 match reports/columns plus two Dec 17 Matchweek 16 previews, all before the snapshot. Fixtures: remaining 7 Matchweek 16 matches Dec 19-21, TRT kickoffs converted to ET. Highlights: two new Dec 18 beIN SPORTS Türkiye videos plus three verified Dec 14/13 beIN SPORTS Türkiye items; no unverified links."
 }

@@ -2,13 +2,13 @@
   "league": "Premier League",
   "slug": "premier-league",
   "season": "2026-27",
-  "as_of": "2026-12-18",
+  "as_of": "2026-12-19",
   "sources": [
-    "https://www.premierleague.com/en/stats",
+    "https://www.premierleague.com/en/stats?se=22&cl=10",
     "https://footi.team/tables/",
-    "https://www.nbcsports.com/soccer/news/premier-league-schedule-for-2026-27-season-released",
-    "https://www.tntsports.co.uk/football/league-cup/2026-2027/fleetwood-town-everton_mtc21876980/live-commentary.shtml",
-    "https://www.reuters.com/sports/soccer/everton-end-fleetwoods-league-cup-dream-reach-semi-finals-2026-12-17/"
+    "https://premierleaguenewsnow.com/2026/12/10/premier-league-top-scorers/",
+    "https://www.premierleague.com/en/matches/premier-league/2026-27/matchweek-16",
+    "https://www.nbcsports.com/watch/watch/premier-league/every-premier-league-goal-from-matchweek-15-2026-27"
   ],
   "standings": [
     {
@@ -376,40 +376,40 @@
       "assists": 4
     }
   ],
-  "notes": "Matchweek 15 complete, snapshot Fri Dec 18, 2026 04:00 ET: 150 matches played, all teams on 15. No Premier League matches were played Thu Dec 17 and none were in progress at snapshot; nothing later Dec 18 included. Thu Dec 17 Carabao Cup quarter-final Fleetwood Town 0-4 Everton (semi-final draw: Everton v Manchester City, Liverpool v Crystal Palace) does not affect league standings/scorers/assists. Last league match Mon Dec 14 Hull City 2-0 Tottenham Hotspur included. Arsenal lead on 34, six clear of Man City (28); Hull 6th on 24, Spurs 12th on 20. Standings verified fresh Footi table updated 18 Dec 2026 08:02, identical to Dec 17 edition. Scorers/assists follow official premierleague.com stats (Haaland 13, Jackson 9, Calvert-Lewin 8; Rice 6 assists), cross-checked Sportradar/Sportra updated Dec 18. PROVIDER DISAGREEMENTS: (1) Calvert-Lewin official 8 vs some ESPN-based boards 7 - followed official. (2) Evanilson also has 6 goals but sits outside official top-10 display among players tied on 6; ordering within tied groups follows official. (3) Assists provider-defined: official top-10 display (Rice 6; Neto, Manzambi, McGinn, Wirtz, Evanilson 5; Anthony, Barcola, Fernandes, Gibbs-White 4) excludes other 4-assist players (Gross, Gomez, Gvardiol, Robertson, Ndiaye per other providers; Gvardiol 5 per some providers, Ndiaye 3 per ESPN) - followed official.",
+  "notes": "Matchweek 15 complete, snapshot Sat Dec 19, 2026 04:00 ET: 150 matches played, all teams on 15. No Premier League matches were played Fri Dec 18 and none were in progress at snapshot; Matchweek 16 starts later Sat Dec 19 (Brentford v Newcastle 07:30 ET) and none of it is included. Last league match Mon Dec 14 Hull City 2-0 Tottenham Hotspur included. Arsenal lead on 34, six clear of Man City (28); Hull 6th on 24, Spurs 12th on 20. Standings verified fresh Footi table updated 19 Dec 2026 08:02, identical to Dec 18 edition, cross-checked Sportradar/AFP Dec 18 table. Scorers/assists follow official premierleague.com stats (Haaland 13, Jackson 9, Calvert-Lewin 8; Rice 6 assists), cross-checked PremierLeagueNewsNow official-stats tracker correct as of Dec 15 (no league matches since). PROVIDER DISAGREEMENTS: (1) Calvert-Lewin official 8 vs FPL/some boards 7 - followed official. (2) Evanilson also has 6 goals but sits outside official top-10 display among five players tied on 6; ordering within tied groups follows official Dec 18 edition. (3) Assists provider-defined: official top-10 display (Rice 6; Neto, Manzambi, McGinn, Wirtz, Evanilson 5; Anthony, Barcola, Fernandes, Gibbs-White 4) excludes other 4-assist players (Gross, Gomez, Gvardiol, Robertson, Ndiaye); FPL counts differ (Wirtz 7, Gross 6) - followed official.",
   "news": [
     {
-      "date": "2026-12-17",
-      "headline": "Fleetwood Town 0-4 Everton - Carabao Cup quarter-final result as Toffees join Manchester City, Liverpool and Crystal Palace in last four",
-      "source": "TNT Sports",
-      "url": "https://www.tntsports.co.uk/football/league-cup/2026-2027/fleetwood-town-everton_mtc21876980/live-commentary.shtml"
+      "date": "2026-12-18",
+      "headline": "Arteta on Saka’s return, Odegaard contract talks and Arsenal’s January plans",
+      "source": "LiveScore",
+      "url": "https://www.livescore.com/en/news/football/premier-league/arteta-on-sakas-return-odegaard-contract-talks-and-arsenals-january-plans-hayters/"
     },
     {
-      "date": "2026-12-17",
-      "headline": "O'Neil's Ipswich future increasingly uncertain ahead of Brighton game",
-      "source": "Flashscore",
-      "url": "https://www.flashscore.co.uk/news/football-premier-league-o-neil-s-ipswich-future-increasingly-uncertain-ahead-of-brighton-game/QLChOhvm/"
+      "date": "2026-12-18",
+      "headline": "Every Word Mauricio Pochettino Said on January Transfers, Marcus Rashford, Injuries and Arsenal",
+      "source": "Roundtable",
+      "url": "https://roundtable.io/sports/soccer/premier-league/manchester-united/news/every-word-mauricio-pochettino-said-on-january-transfers-marcus-rashford-injuries-and-arsenal"
     },
     {
-      "date": "2026-12-17",
-      "headline": "Mohamed Simakan: Manchester United make contact with Al Nassr over French defender",
-      "source": "Sky Sports",
-      "url": "https://www.skysports.com/football/news/13624899/mohamed-simakan-manchester-united-make-contact-with-al-nassr-over-french-defender"
+      "date": "2026-12-18",
+      "headline": "Andoni Iraola confirms Virgil van Dijk injury latest as 6 Liverpool players could miss Tottenham",
+      "source": "Liverpool.com",
+      "url": "https://www.liverpool.com/liverpool-fc-news/features/van-dijk-injury-latest-tottenham-35074861"
     },
     {
-      "date": "2026-12-17",
-      "headline": "Two men - including football agent - charged over alleged threat against Tottenham Hotspur defender Destiny Udogie",
-      "source": "TNT Sports",
-      "url": "https://www.tntsports.co.uk/football/premier-league/2026-2027/destiny-udogie-tottenham-hotspur-charged-two-men-football-agent-threatened-gun_sto23365689/story.shtml"
+      "date": "2026-12-18",
+      "headline": "Chelsea handed triple injury boost as three stars ruled out for Aston Villa",
+      "source": "Football London",
+      "url": "https://www.football.london/chelsea-fc/news/aston-villa-chelsea-injury-news-35075552"
     },
     {
-      "date": "2026-12-17",
-      "headline": "Premier League Rivals Fume Over Man City January Transfer Loophole",
-      "source": "Heavy",
-      "url": "https://heavy.com/sports/soccer/premier-league-rivals-fume-over-man-city-january-transfer-loophole/"
+      "date": "2026-12-18",
+      "headline": "Arsenal vs Man Utd Prediction: Premier League Preview",
+      "source": "The Analyst (Opta)",
+      "url": "https://theanalyst.com/articles/arsenal-vs-man-utd-prediction-premier-league-preview-12-2026"
     }
   ],
-  "fixtures_note": "Full Matchweek 16 set (10 fixtures, Sat Dec 19-Mon Dec 21). Kickoffs ET verified vs NBC Sports schedule (GMT=ET+5 in winter): Chelsea v Aston Villa Mon Dec 21 15:00 ET at Stamford Bridge closes the matchweek.",
+  "fixtures_note": "Full Matchweek 16 set (10 fixtures, Sat Dec 19-Mon Dec 21), none included in standings at Dec 19 04:00 ET snapshot. Kickoffs ET (GMT=ET+5 in winter) verified vs premierleague.com Matchweek 16 / Vavel ET list: Brentford v Newcastle Sat 07:30 ET opens, Chelsea v Aston Villa Mon Dec 21 15:00 ET at Stamford Bridge closes.",
   "fixtures": [
     {
       "date": "2026-12-19",
@@ -485,34 +485,34 @@
   "highlights": [
     {
       "match": "Matchweek 15",
-      "title": "Top Premier League highlights from Matchweek 15",
-      "source": "NBC Sports",
-      "url": "https://www.nbcsports.com/watch/watch/premier-league/top-premier-league-highlights-from-matchweek-15-2026-27"
-    },
-    {
-      "match": "Matchweek 15",
       "title": "Every Premier League goal from Matchweek 15",
       "source": "NBC Sports",
       "url": "https://www.nbcsports.com/watch/watch/premier-league/every-premier-league-goal-from-matchweek-15-2026-27"
     },
     {
-      "match": "Crystal Palace 2-1 Manchester United",
-      "title": "Extended HLs: Palace v. Man United Matchweek 15",
+      "match": "Matchweek 15",
+      "title": "Best goals from Matchweek 15",
       "source": "NBC Sports",
-      "url": "https://www.nbcsports.com/watch/watch/premier-league/extended-highlights-crystal-palace-2-manchester-united-1-matchweek-15"
+      "url": "https://www.nbcsports.com/watch/watch/premier-league/premier-league-highlights-best-goals-from-matchweek-15-2026-27"
+    },
+    {
+      "match": "Hull City 2-0 Tottenham Hotspur",
+      "title": "Extended HLs: Hull v. Spurs Matchweek 15",
+      "source": "NBC Sports",
+      "url": "https://www.nbcsports.com/watch/watch/premier-league/extended-highlights-hull-city-2-tottenham-hotspur-0-matchweek-15"
+    },
+    {
+      "match": "Sunderland 2-2 Nottingham Forest",
+      "title": "Extended HLs: Sunderland v. Forest Matchweek 15",
+      "source": "NBC Sports",
+      "url": "https://www.nbcsports.com/watch/watch/premier-league/extended-highlights-sunderland-2-nottingham-forest-2-matchweek-15"
     },
     {
       "match": "Fulham 0-2 Brentford",
       "title": "Extended HLs: Fulham v. Brentford Matchweek 15",
-      "source": "NBC Sports",
-      "url": "https://www.nbcsports.com/watch/watch/premier-league/extended-highlights-fulham-0-brentford-2-matchweek-15"
-    },
-    {
-      "match": "Liverpool 0-0 Leeds United",
-      "title": "Extended HLs: Liverpool v. Leeds Matchweek 15",
-      "source": "NBC Sports",
-      "url": "https://www.nbcsports.com/watch/watch/premier-league/extended-highlights-liverpool-0-leeds-united-0-matchweek-15"
+      "source": "NBC",
+      "url": "https://www.nbc.com/premier-league-highlights/video/extended-highlights-fulham-0-brentford-2-matchweek-15/nbc_pl_fulbre_261212"
     }
   ],
-  "sections_note": "News (5, all Dec 17), fixtures (full Matchweek 16, 10) and highlights (5 NBC Sports Matchweek 15) as of Dec 18, 2026. No league matches since Dec 14 (Dec 16-17 was Carabao Cup only), so highlights remain Matchweek 15."
+  "sections_note": "News (5, all Dec 18), fixtures (full Matchweek 16, 10) and highlights (5 NBC Matchweek 15) as of Dec 19, 2026 04:00 ET. No league matches since Dec 14, so highlights remain Matchweek 15; Matchweek 16 fixtures later Dec 19 excluded from standings."
 }

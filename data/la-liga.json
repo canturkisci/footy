@@ -2,14 +2,15 @@
   "league": "La Liga",
   "slug": "la-liga",
   "season": "2026-27",
-  "as_of": "2026-12-18",
+  "as_of": "2026-12-19",
   "sources": [
     "https://www.laliga.com/en-ES/laliga-easports/standing",
     "https://mesgazette.com/laliga-table-2026-27/",
     "https://www.fotmob.com/en-GB/leagues/87/stats/laliga",
     "https://www.vavel.com/en-us/data/laliga/stats/",
     "https://www.topscorersfootball.com/la-liga",
-    "https://www.vavel.com/en-us/data/laliga/fixtures/"
+    "https://www.thescore.com/liga/leaders",
+    "https://findtime.io/soccer/la-liga/2026-12-18/"
   ],
   "standings": [
     {
@@ -377,40 +378,40 @@
       "assists": 5
     }
   ],
-  "notes": "Snapshot as of Fri Dec 18, 2026 04:00 ET. No La Liga matches were played Thu Dec 17 (Copa del Rey round-of-32 ties Dec 17 — Real Ávila 1-3 Real Madrid, Granada 0-6 Athletic Club, Cádiz 2-4 Sporting Gijón, FC Andorra 1-1 Tenerife, Tenerife on pens — are not La Liga and are excluded; no Dec 18 fixtures included), so the table is unchanged from Matchday 16, complete through Mon Dec 14 (Espanyol 1-1 Celta Vigo closing the round Dec 11-14). Barcelona lead on 48 from 17, 8 clear of Real Madrid (40), Atlético Madrid third on 35. Official laliga.com confirms Barcelona top, then Real Madrid, Atlético Madrid, Real Betis, European spots Sevilla/Real Sociedad, drop zone Getafe/Elche/Málaga (full table script-rendered). Més Gazette official-table reproduction (refreshed Dec 18) gives all 20 rows exactly as shown; FotMob/topscorersfootball agree on scorer/assist leaders (Raphinha 22, Lamine Yamal 11 assists). sum(GF)=sum(GA)=495 (162 matches). Provider disagreements: Més Gazette prose still says 493 goals/161 matches (stale pre-Espanyol-Celta text) though its table rows sum to 495 — table followed; Vavel lists Bellingham on 7 assists and Berenguer/Oyarzabal in its assist top 10 and Camello 10th scorer on 7 (tie ordering), vs FotMob/topscorersfootball/GSA-consistent prior edition Bellingham 6 — prior primary followed; some providers list Ante Budimir on 11 goals vs 10 here; assists are provider-defined and 5-assist cutoff ordering varies. Played counts uneven (16-17) due to brought-forward fixtures.",
+  "notes": "Snapshot as of Sat Dec 19, 2026 04:00 ET. No La Liga matches were played Fri Dec 18 (ESPN-feed schedule confirms no Dec 18 games; Matchday 17 opens Sat Dec 19, excluded from this snapshot), so the table is unchanged from Matchday 16, complete through Mon Dec 14 (Espanyol 1-1 Celta Vigo closing Dec 11-14). Copa del Rey ties Dec 15-17 and the Dec 18 last-16 draw are not La Liga and are excluded. Barcelona lead on 48 from 17, 8 clear of Real Madrid (40), Atlético Madrid third on 35. Official laliga.com confirms Barcelona top, then Real Madrid, Atlético Madrid, Real Betis, European spots Sevilla/Real Sociedad, drop zone Getafe/Elche/Málaga; Més Gazette official-table reproduction (refreshed Dec 19 00:23 CET) gives all 20 rows exactly as shown. FotMob/topscorersfootball/theScore agree on scorer/assist leaders (Raphinha 22, Lamine Yamal 11 assists). sum(GF)=sum(GA)=495 (162 matches). Provider disagreements: Més Gazette prose still says 493 goals/161 matches (stale pre-Espanyol-Celta text) though its table rows sum to 495 — table followed; Vavel lists Bellingham on 7 assists (vs 6 at topscorersfootball/theScore, followed here) and Berenguer on 6 assists (vs 5), with Berenguer/Oyarzabal in its assist top 10; scorer cutoff is a five-way tie on 7 goals (Niño, Baena, Boyé, Aubameyang, Camello) — Baena/Boyé kept at 9-10 for continuity, Vavel orders Camello 10th; assists are provider-defined and 5-assist cutoff ordering varies. Played counts uneven (16-17) due to brought-forward fixtures. No points deductions.",
   "news": [
     {
-      "date": "2026-12-17",
-      "headline": "Real Madrid, Athletic Bilbao advance to Copa del Rey last 16",
-      "source": "theScore",
-      "url": "https://www.thescore.com/news/3686803"
+      "date": "2026-12-18",
+      "headline": "Pedri, Espart set to return for Barcelona - Flick",
+      "source": "SuperSport",
+      "url": "https://supersport.com/football/news/bee23db5-b4cc-4e88-9892-5cc914cb1170/pedri-espart-set-to-return-for-barcelona-flick"
     },
     {
-      "date": "2026-12-17",
-      "headline": "Barcelona host Real Sociedad with eight-point La Liga lead",
-      "source": "New Kerala",
-      "url": "https://www.newkerala.com/news/a/la-liga-202627-barcelona-host-real-sociedad-as-745.htm"
+      "date": "2026-12-18",
+      "headline": "Flick: Yamal must work hard to ensure January return for Barcelona",
+      "source": "SoccerNews",
+      "url": "https://www.soccernews.com/flick-yamal-must-work-hard-to-ensure-january-return-for-barcelona/410330/"
     },
     {
-      "date": "2026-12-17",
-      "headline": "Aiming to end 2026 with a win",
+      "date": "2026-12-18",
+      "headline": "Endrick: I want to leave Real Madrid",
+      "source": "SoccerNews",
+      "url": "https://www.soccernews.com/endrick-i-want-to-leave-real-madrid/410299/"
+    },
+    {
+      "date": "2026-12-18",
+      "headline": "FC Barcelona to face Sporting Gijón in the last 16 of the Copa del Rey",
       "source": "FC Barcelona",
-      "url": "https://www.fcbarcelona.com/en/football/first-team/news/4625227/aiming-to-end-2026-with-a-win"
+      "url": "https://www.fcbarcelona.com/en/football/first-team/news/4625679/fc-barcelona-to-face-sporting-gijon-in-the-last-16-of-the-copa-del-rey"
     },
     {
-      "date": "2026-12-17",
-      "headline": "FC Barcelona news and rumors today, December 17, 2026: Pedri, Lamine Yamal, Real Sociedad, and more",
-      "source": "World Soccer Talk",
-      "url": "https://worldsoccertalk.com/news/fc-barcelona-news-and-rumors-today-december-17-2026/"
-    },
-    {
-      "date": "2026-12-16",
-      "headline": "Atletico stroll to victory in Copa del Rey; Rayo Majadahonda stun Osasuna",
-      "source": "theScore",
-      "url": "https://www.thescore.com/news/3686000"
+      "date": "2026-12-18",
+      "headline": "La Liga matchday 17 preview: Madrid at Deportivo, Barça lead",
+      "source": "Fanline",
+      "url": "https://fanline.io/news/la-liga-matchday-17-preview-2026-27/"
     }
   ],
-  "fixtures_note": "Matchday 17 full set (10 fixtures, Dec 19-21). Kickoffs converted CET=ET+6 (14:00 CET=08:00 ET, 16:15=10:15, 18:30=12:30, 21:00=15:00), re-verified Dec 18 vs Més Gazette official-calendar listing and Vavel ET listing.",
+  "fixtures_note": "Matchday 17 full set (10 fixtures, Dec 19-21). Kickoffs converted CET=ET+6 (14:00 CET=08:00 ET, 16:15=10:15, 18:30=12:30, 21:00=15:00), re-verified Dec 19 vs Més Gazette official-calendar listing.",
   "fixtures": [
     {
       "date": "2026-12-19",
@@ -515,5 +516,5 @@
       "url": "https://www.youtube.com/watch?v=TReyy9KoewM"
     }
   ],
-  "sections_note": "No La Liga matches since Dec 14, so highlights remain the 5 most recent verified (official LALIGA EA SPORTS Espanyol-Celta Dec 14 — link re-verified Dec 18 in search, Real Madrid-Osasuna and Real Sociedad-Getafe Dec 13; ESPN FC Atlético-Valencia Dec 13 and Málaga-Barcelona Dec 12). News: 4 Dec 17 + 1 Dec 16 (Copa del Rey and Matchday 17 preview/team news; no league matches Dec 15-17). Fixtures: full Matchday 17, 10 games Dec 19-21."
+  "sections_note": "No La Liga matches since Dec 14, so highlights remain the 5 most recent verified (official LALIGA EA SPORTS Espanyol-Celta Dec 14, Real Madrid-Osasuna and Real Sociedad-Getafe Dec 13; ESPN FC Atlético-Valencia Dec 13 and Málaga-Barcelona Dec 12; links re-verified in search Dec 19). News: 5 Dec 18 items (Matchday 17 team news/preview, Endrick, Copa del Rey draw; no league matches Dec 15-18). Fixtures: full Matchday 17, 10 games Dec 19-21."
 }

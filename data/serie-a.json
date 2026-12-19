@@ -2,39 +2,39 @@
   "league": "Serie A",
   "slug": "serie-a",
   "season": "2026-27",
-  "as_of": "2026-12-18",
+  "as_of": "2026-12-19",
   "sources": [
-    "https://en.legaseriea.it/serie-a/news/frosinone-lazio-the-league-leaders-set-the-stage",
     "https://globalsportsarchive.com/en/soccer/competition/serie-a-enilive-2026-2027/80361",
     "https://xgstats.com/leagues/serie-a",
-    "https://football-italia.net/napoli-go-into-early-training-retreat-atalanta/",
-    "https://football-italia.net/match-preview-race-champions-league-spots/amp/",
-    "https://www.whoscored.com/regions/108/tournaments/5/seasons/11126/stages/25518/fixtures/italy-serie-a-2026-2027"
+    "https://football-italia.net/serie-a-frosinone-2-6-lazio-gattuso-bulldozer/?utm_source=bleacherreport&utm_medium=referral",
+    "https://football-italia.net/serie-a-lecce-1-5-inter-chivu-matches-gattuso/",
+    "https://www.espn.ph/football/story/_/id/50821749/gattuso-quips-leader-lazio-safety-goal-rout-frosinone",
+    "https://en.legaseriea.it/serie-a/news/lazio-s-title-dream-gathers-pace"
   ],
   "standings": [
     {
       "pos": 1,
       "team": "Lazio",
-      "played": 15,
-      "won": 12,
+      "played": 16,
+      "won": 13,
       "drawn": 3,
       "lost": 0,
-      "gf": 34,
-      "ga": 13,
-      "gd": 21,
-      "points": 39
+      "gf": 40,
+      "ga": 15,
+      "gd": 25,
+      "points": 42
     },
     {
       "pos": 2,
       "team": "Inter",
-      "played": 15,
-      "won": 10,
+      "played": 16,
+      "won": 11,
       "drawn": 4,
       "lost": 1,
-      "gf": 43,
-      "ga": 24,
-      "gd": 19,
-      "points": 34
+      "gf": 48,
+      "ga": 25,
+      "gd": 23,
+      "points": 37
     },
     {
       "pos": 3,
@@ -75,13 +75,13 @@
     {
       "pos": 6,
       "team": "Frosinone",
-      "played": 15,
+      "played": 16,
       "won": 8,
       "drawn": 3,
-      "lost": 4,
-      "gf": 35,
-      "ga": 26,
-      "gd": 9,
+      "lost": 5,
+      "gf": 37,
+      "ga": 32,
+      "gd": 5,
       "points": 27
     },
     {
@@ -183,13 +183,13 @@
     {
       "pos": 15,
       "team": "Lecce",
-      "played": 15,
+      "played": 16,
       "won": 4,
       "drawn": 1,
-      "lost": 10,
-      "gf": 14,
-      "ga": 28,
-      "gd": -14,
+      "lost": 11,
+      "gf": 15,
+      "ga": 33,
+      "gd": -18,
       "points": 13
     },
     {
@@ -276,30 +276,30 @@
       "rank": 4,
       "player": "Marcus Thuram",
       "team": "Inter",
-      "goals": 9
+      "goals": 10
     },
     {
       "rank": 5,
       "player": "Antonio Raimondo",
       "team": "Frosinone",
-      "goals": 8
+      "goals": 9
     },
     {
       "rank": 6,
       "player": "Francesco Esposito",
       "team": "Inter",
-      "goals": 8
+      "goals": 9
     },
     {
       "rank": 7,
-      "player": "Tijjani Noslin",
-      "team": "Lazio",
+      "player": "Lautaro Martínez",
+      "team": "Inter",
       "goals": 7
     },
     {
       "rank": 8,
-      "player": "Lautaro Martínez",
-      "team": "Inter",
+      "player": "Tijjani Noslin",
+      "team": "Lazio",
       "goals": 7
     },
     {
@@ -342,90 +342,76 @@
     },
     {
       "rank": 5,
-      "player": "Nico Paz",
-      "team": "Como 1907",
-      "assists": 5
-    },
-    {
-      "rank": 6,
-      "player": "Wesley",
-      "team": "Roma",
-      "assists": 5
-    },
-    {
-      "rank": 7,
-      "player": "Tijjani Noslin",
-      "team": "Lazio",
-      "assists": 5
-    },
-    {
-      "rank": 8,
-      "player": "Andy Diouf",
-      "team": "Inter",
-      "assists": 5
-    },
-    {
-      "rank": 9,
       "player": "Gvidas Gineitis",
       "team": "Torino",
       "assists": 5
     },
     {
+      "rank": 6,
+      "player": "Andy Diouf",
+      "team": "Inter",
+      "assists": 5
+    },
+    {
+      "rank": 7,
+      "player": "Federico Dimarco",
+      "team": "Inter",
+      "assists": 5
+    },
+    {
+      "rank": 8,
+      "player": "Nico Paz",
+      "team": "Como 1907",
+      "assists": 5
+    },
+    {
+      "rank": 9,
+      "player": "Wesley",
+      "team": "Roma",
+      "assists": 5
+    },
+    {
       "rank": 10,
-      "player": "Farès Ghedjemis",
-      "team": "Frosinone",
+      "player": "Tijjani Noslin",
+      "team": "Lazio",
       "assists": 5
     }
   ],
-  "notes": "Snapshot as of Fri Dec 18, 2026 04:00 America/New_York. No Serie A matches were played Tue Dec 15-Thu Dec 17, and Fri Dec 18 Matchday 16 fixtures (Frosinone-Lazio, Lecce-Inter, later that day) are NOT included; Matchday 15 (Fri Dec 11-Mon Dec 14) remains the latest completed round and is fully included. Thu Dec 17 Atalanta 4-0 Mjallby was UEFA Conference League and Wed Dec 16 Napoli-Fiorentina was Coppa Italia; neither affects league data. All 20 teams have played 15. Lazio unbeaten on 39, five clear of Inter and Milan (34); Roma 33, Como 1907 32; Udinese bottom on 9. Standings, scorers and assists re-verified fresh Dec 18 row-for-row against Global Sports Archive (registry cross-check, crawled Dec 18) and cross-checked vs xGstats: identical standings numbers and scorer/assist leaders (Malen 14; Zalewski/Zaccagni 7). Official Lega Serie A Frosinone-Lazio preview confirms Lazio +5, 39 points after 15, Frosinone 27. PROVIDER DISAGREEMENTS: ordering among tied players differs (xGstats orders Zaccagni before Zalewski at 7 assists); some secondary providers credit Juan Miranda with 7 assists, Andy Diouf and Wesley with 6, and Football Italia's Dec 17 Rabiot piece credits Rabiot with 7 assists, vs Miranda 6, Diouf/Wesley 5 and Rabiot 6 on GSA — GSA followed. Tied cutoffs: further players on 6 goals and on 4 assists sit outside top 10 shown.",
+  "notes": "Snapshot as of Sat Dec 19, 2026 04:00 America/New_York. Matchday 16 is partially included: the two Fri Dec 18 fixtures are in (Frosinone 2-6 Lazio, Lecce 1-5 Inter); the Sat Dec 19 fixtures (Sassuolo-Parma, Milan-Como 1907, Roma-Juventus) and Sun Dec 20 fixtures are NOT included. Lazio, Inter, Frosinone and Lecce have played 16; the other 16 teams have played 15. Lazio unbeaten on 42, five clear of Inter (37); Milan 34, Roma 33, Como 1907 32; Udinese bottom on 9. No points deductions. Standings, scorers and assists verified row-for-row Dec 19 against Global Sports Archive (registry cross-check, crawled Dec 19, showing both Dec 18 results and the Dec 19-20 fixtures as upcoming) and cross-checked vs xGstats (same leaders: Malen 14; Zalewski/Zaccagni 7) and Football Italia/ESPN match reports for the Dec 18 scores. PROVIDER DISAGREEMENTS: ordering among tied players differs by provider; some secondary providers credit Juan Miranda with 7 assists and Andy Diouf/Wesley with 6 (vs 6/5/5 on GSA), and one secondary source lists Nikola Krstović on 9 goals vs 10 on GSA/xGstats — GSA followed. Federico Dimarco's two assists at Lecce lift him into the top 10 on 5; further players on 5 assists and on 6 goals sit outside the top 10 shown.",
   "news": [
     {
-      "date": "2026-12-17",
-      "headline": "Sarri confession: 'I listen to Atalanta players more' after difficult start to season",
+      "date": "2026-12-19",
+      "headline": "Today's Papers - Lazio keep Inter at a distance, Spalletti faces final verdict",
       "source": "Football Italia",
-      "url": "https://football-italia.net/sarri-i-listen-to-atalanta-players-more-now/"
+      "url": "https://football-italia.net/todays-papers-lazio-inter-distance-spalletti/"
     },
     {
-      "date": "2026-12-17",
-      "headline": "Napoli in crisis go into early training retreat to prepare for Atalanta after Coppa Italia R16 exit",
+      "date": "2026-12-18",
+      "headline": "Serie A | Lecce 1-5 Inter: Chivu matches Gattuso with a four-goal victory",
       "source": "Football Italia",
-      "url": "https://football-italia.net/napoli-go-into-early-training-retreat-atalanta/"
+      "url": "https://football-italia.net/serie-a-lecce-1-5-inter-chivu-matches-gattuso/"
     },
     {
-      "date": "2026-12-17",
-      "headline": "Rabiot: 'My desire is to win Serie A with Milan, never say never'",
+      "date": "2026-12-18",
+      "headline": "Chivu: 'Criticism is part of football, Lazio are the favourites right now'",
       "source": "Football Italia",
-      "url": "https://football-italia.net/rabiot-my-desire-to-win-the-league-with-milan/amp/"
+      "url": "https://football-italia.net/chivu-lazio-are-the-favourites-right-now/amp/"
     },
     {
-      "date": "2026-12-17",
-      "headline": "Match Preview: The Race for Champions League Spots Heats Up",
+      "date": "2026-12-18",
+      "headline": "Serie A | Frosinone 2-6 Lazio: Gattuso bulldozes Alvini in Friday night thriller",
       "source": "Football Italia",
-      "url": "https://football-italia.net/match-preview-race-champions-league-spots/amp/"
+      "url": "https://football-italia.net/serie-a-frosinone-2-6-lazio-gattuso-bulldozer/?utm_source=bleacherreport&utm_medium=referral"
     },
     {
-      "date": "2026-12-16",
-      "headline": "Coppa Italia | Napoli 1-1 Fiorentina (4-5 pens): Sudden death penalties stun Allegri",
+      "date": "2026-12-18",
+      "headline": "Gattuso: 'Thinking Lazio are suddenly great would be a mistake, I want Europe'",
       "source": "Football Italia",
-      "url": "https://football-italia.net/coppa-italia-napoli-1-1-fiorentina-4-5-pens/"
+      "url": "https://football-italia.net/gattuso-thinking-lazio-great-would-be-mistake/?utm_source=bleacherreport&utm_medium=referral"
     }
   ],
-  "fixtures_note": "Matchday 16, all 10 fixtures Fri Dec 18-Sun Dec 20. Kick-offs ET, converted from CET (CET = ET + 6h in December). Headline fixture: Roma vs Juventus, Sat Dec 19 14:45 ET.",
+  "fixtures_note": "Remaining Matchday 16 fixtures, Sat Dec 19-Sun Dec 20 (the two Fri Dec 18 fixtures are already played and included in the table). Kick-offs ET, converted from CET (CET = ET + 6h in December). Headline fixture: Roma vs Juventus, Sat Dec 19 14:45 ET.",
   "fixtures": [
-    {
-      "date": "2026-12-18",
-      "time_et": "12:30",
-      "home": "Frosinone",
-      "away": "Lazio",
-      "venue": "Stadio Benito Stirpe"
-    },
-    {
-      "date": "2026-12-18",
-      "time_et": "14:45",
-      "home": "Lecce",
-      "away": "Inter",
-      "venue": "Stadio Via del Mare"
-    },
     {
       "date": "2026-12-19",
       "time_et": "09:00",
@@ -485,6 +471,18 @@
   ],
   "highlights": [
     {
+      "match": "Lecce 1-5 Inter",
+      "title": "The Nerazzurri Strike Five in Lecce | LECCE-INTER | HIGHLIGHTS | Serie A 2026/27",
+      "source": "Serie A (YouTube)",
+      "url": "https://www.youtube.com/watch?v=E3Wwx_HwXUk"
+    },
+    {
+      "match": "Frosinone 2-6 Lazio",
+      "title": "Game, Set and Match Lazio | FROSINONE-LAZIO | HIGHLIGHTS | Serie A 2026/27",
+      "source": "Serie A (YouTube)",
+      "url": "https://www.youtube.com/watch?v=ZFhFniGKsMY"
+    },
+    {
       "match": "Juventus 1-2 Monza",
       "title": "Absolute Scenes in Turin | JUVENTUS-MONZA | HIGHLIGHTS | Serie A 2026/27",
       "source": "Serie A (YouTube)",
@@ -501,19 +499,7 @@
       "title": "Pulisic and McTominay Share the Glory | NAPOLI-MILAN | HIGHLIGHTS | Serie A 2026/27",
       "source": "Serie A (YouTube)",
       "url": "https://www.youtube.com/watch?v=mXslB7tABoE"
-    },
-    {
-      "match": "Lazio 2-1 Roma",
-      "title": "Zaccagni Derby Hero from the Spot | LAZIO-ROMA | HIGHLIGHTS | Serie A 2026/27",
-      "source": "Serie A (YouTube)",
-      "url": "https://www.youtube.com/watch?v=XDyV5243jlY"
-    },
-    {
-      "match": "Inter 3-3 Torino",
-      "title": "Lautaro to the Rescue Again! | INTER-TORINO | HIGHLIGHTS | Serie A 2026/27",
-      "source": "Serie A (YouTube)",
-      "url": "https://www.youtube.com/embed/JkIGomObti0?si=eHxs4RkuN2ezfS3X"
     }
   ],
-  "sections_note": "News, fixtures and highlights as of Fri Dec 18, 2026 04:00 ET. News: four Thu Dec 17 Football Italia items (Sarri after Atalanta's Conference League win, Napoli training retreat, Rabiot on Milan title chase, Matchday 16 preview) plus Wed Dec 16 Coppa Italia Napoli-Fiorentina. Highlights: no new Serie A matches since Mon Dec 14, so the five most recent official Serie A YouTube highlights remain the two Mon Dec 14 and three Sun Dec 13 matches (Juventus-Monza, Atalanta-Genoa and Lazio-Roma re-verified in today's search; Napoli-Milan and Inter-Torino carried from yesterday's verified set). Fixtures: full Matchday 16 (10), re-verified Dec 18."
+  "sections_note": "News, fixtures and highlights as of Sat Dec 19, 2026 04:00 ET. News: Football Italia Today's Papers published Dec 19 08:23 UTC (03:23 ET, before the snapshot) plus four Fri Dec 18 items (both match reports and both coaches' reactions). Highlights: the two Fri Dec 18 official Serie A YouTube highlights (Lecce-Inter, Frosinone-Lazio, both verified in today's search) plus the three most recent prior verified official highlights (Juventus-Monza and Atalanta-Genoa Mon Dec 14, Napoli-Milan Sun Dec 13). Fixtures: the 8 remaining Matchday 16 fixtures Dec 19-20, re-verified Dec 19 against Global Sports Archive kick-off times."
 }
