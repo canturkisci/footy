@@ -2,17 +2,17 @@
   "league": "Ligue 1",
   "slug": "ligue-1",
   "season": "2026-27",
-  "as_of": "2026-12-19",
+  "as_of": "2026-12-20",
   "sources": [
+    "https://www.psg.fr/en/mens-football/standings/season/2026-10",
     "https://xgstats.com/leagues/ligue-1",
-    "https://fbref.com/en/comps/13/Ligue-1-Stats",
+    "https://www.soccernews.com/soccer-stats/ligue-1/top-scorers-assists/",
     "https://www.vavel.com/en/data/ligue-1/fixtures/",
-    "https://www.livescore.com/en/news/football/ligue-1/marseille-receive-points-deduction-by-ligue-1s-financial-watchdog-the-independent/",
-    "https://news1.fr/news/marseille-accepts-one-point-deduction-as-french-regulator-lifts-spending-controls",
+    "https://www.fotmob.com/news/1xvz5eea5guc1okxqyn755od9-saint-pierre-milizac-0-6-paris-saint-germain-luis-enriques-men-coast-through-coupe-de-france",
+    "https://thedailyshot.co.uk/article/2026-12-19-fourth-tier-bayonne-knock-angers-out-with-emphatic-3-0-win",
+    "https://sharpstacks.pro/news/marseille-docked-one-point-by-frances-financial-watchdog-and-will-not-appeal-2026-12-19",
     "https://isportant.com/en/articles/nice-toulouse-3-1-french-cup-december-2026/",
     "https://football-live-score.com/en/article/regragui-starts-at-rennes-who-have-scored-32-league-goals-but-conceded-30",
-    "https://wire-media.net/en/football/articles/3a428f5a-75bc-4e0e-9b07-70be042509b5",
-    "https://supersport.com/football/news/87b67165-017f-4ce2-a2d4-e2aa4d25a2dd/psg-see-off-sundowns-to-retain-intercontinental-cup",
     "https://www.youtube.com/watch?v=-LyQcUBYhvc",
     "https://www.youtube.com/watch?v=3L7fEGHbGzk",
     "https://www.youtube.com/watch?v=MMv5MwAqK80",
@@ -95,18 +95,6 @@
     },
     {
       "pos": 7,
-      "team": "FC Lorient",
-      "played": 14,
-      "won": 6,
-      "drawn": 4,
-      "lost": 4,
-      "gf": 14,
-      "ga": 11,
-      "gd": 3,
-      "points": 22
-    },
-    {
-      "pos": 8,
       "team": "Lille OSC",
       "played": 14,
       "won": 6,
@@ -114,6 +102,18 @@
       "lost": 4,
       "gf": 16,
       "ga": 13,
+      "gd": 3,
+      "points": 22
+    },
+    {
+      "pos": 8,
+      "team": "FC Lorient",
+      "played": 14,
+      "won": 6,
+      "drawn": 4,
+      "lost": 4,
+      "gf": 14,
+      "ga": 11,
       "gd": 3,
       "points": 22
     },
@@ -362,8 +362,26 @@
       "assists": 3
     }
   ],
-  "notes": "Snapshot Sat 2026-12-19 04:00 ET: Matchday 14 complete (Dec 11-13); no Ligue 1 matches Dec 14-18, none in progress, and any Dec 19 matches excluded — league in winter break until Matchday 15 Jan 2-3, 2027. Fri Dec 18 OGC Nice beat Toulouse FC 3-1 in Coupe de France (only all-Ligue 1 tie) — cup, excluded from league table/stats. POINTS DEDUCTION: Thu Dec 17 DNCG deducted Olympique Marseille 1 point with immediate effect for missing summer wage-reduction targets; Marseille will not appeal and DNCG lifted wage/transfer restrictions. Marseille 2nd on 26 (9 behind PSG 35, 2 ahead of Paris FC 24), not 27 from 9W-0D-5L on pitch — row carries points_deduction=1 so points == 3*won+drawn-points_deduction. FLAG: table providers xGstats (crawled Dec 19) and FBref/ESPN-derived listings still show Marseille on 27, i.e. have not applied deduction; all other rows and Marseille P/W/D/L/GF/GA/GD agree, unchanged vs Dec 18 edition. Scorers/assists following xGstats primary, cross-checked FBref/Vavel/soccernews: Lepaul 12, Gouiri 11, Wahi/Sinayoko 9; Thauvin 9 assists, Casseres Jr. 6, Sinayoko/Nagida 5. FLAG tie ordering provider-defined at 6 goals (Sima/El Ouazzani/Tengstedt/Torres in top 10; Maja/Mafouta/Ajorque also 6) and 3 assists (Hakimi/Thomasson slots 9-10, many tied). FLAG assists: some providers (Vavel/Footyntel/myfootballfacts) list Thauvin on 10 assists — following xGstats/soccernews 9.",
+  "notes": "Snapshot Sun 2026-12-20 04:00 ET: Matchday 14 complete (Dec 11-13); no Ligue 1 matches Dec 14-19, none in progress, any Dec 20 matches excluded — winter break until Matchday 15 Jan 2-3, 2027 (ligue1.com calendar confirms MD14 weekend Dec 12 then resume Jan 2). Coupe de France round of 64 Fri-Sat Dec 18-19 excluded from league table/stats: Sat Dec 19 PSG won 6-0 at Saint-Pierre Milizac (Akliouche x2), Brest/Le Mans/Le Havre/Troyes also through, Auxerre drew 0-0 at Union Cosnoise; Fri Dec 18 Nice beat Toulouse 3-1 (only all-Ligue 1 tie), Angers lost 3-0 at fourth-tier Bayonne, Strasbourg 8-0, Lorient 5-1. POINTS DEDUCTION: Thu Dec 17 DNCG deducted Olympique Marseille 1 point immediate for missing summer wage-reduction targets; no appeal, restrictions lifted. Marseille 2nd on 26 (9 behind PSG 35, 2 ahead Paris FC 24), not 27 on pitch — points_deduction=1. PSG.fr official standings crawled Dec 20 confirm Marseille 26 and full table; FLAG xGstats and several providers still show 27 (deduction not applied), all other rows agree. ORDER CORRECTION vs Dec 19 edition: Lille OSC 7th ahead FC Lorient 8th per PSG.fr (both 22 pts, GD +3; Lille GF 16 vs Lorient 14) — xGstats/baseline had Lorient 7th. Scorers/assists xGstats primary cross-checked soccernews: Lepaul 12, Gouiri 11, Wahi/Sinayoko 9; Thauvin 9 assists, Casseres Jr. 6, Sinayoko/Nagida 5. FLAG tie ordering provider-defined at 6 goals (Sima/El Ouazzani/Tengstedt/Torres top-10; Maja/Mafouta/Ajorque also 6) and 3 assists (Hakimi/Thomasson 9-10, many tied). FLAG assists: Vavel/Footyntel/myfootballfacts list Thauvin 10 — following xGstats/soccernews 9.",
   "news": [
+    {
+      "date": "2026-12-19",
+      "headline": "Saint-Pierre Milizac 0-6 Paris Saint-Germain: Luis Enrique's men coast through in Coupe de France",
+      "source": "FotMob",
+      "url": "https://www.fotmob.com/news/1xvz5eea5guc1okxqyn755od9-saint-pierre-milizac-0-6-paris-saint-germain-luis-enriques-men-coast-through-coupe-de-france"
+    },
+    {
+      "date": "2026-12-19",
+      "headline": "Fourth-tier Bayonne knock Angers out with emphatic 3-0 win",
+      "source": "The Daily Shot",
+      "url": "https://thedailyshot.co.uk/article/2026-12-19-fourth-tier-bayonne-knock-angers-out-with-emphatic-3-0-win"
+    },
+    {
+      "date": "2026-12-19",
+      "headline": "Marseille docked one point by France's financial watchdog and will not appeal",
+      "source": "SharpStacks Pro",
+      "url": "https://sharpstacks.pro/news/marseille-docked-one-point-by-frances-financial-watchdog-and-will-not-appeal-2026-12-19"
+    },
     {
       "date": "2026-12-18",
       "headline": "Nice beat Toulouse 3-1 to reach the French Cup last 32",
@@ -372,30 +390,12 @@
     },
     {
       "date": "2026-12-18",
-      "headline": "Marseille receive points deduction by Ligue 1's financial watchdog",
-      "source": "LiveScore",
-      "url": "https://www.livescore.com/en/news/football/ligue-1/marseille-receive-points-deduction-by-ligue-1s-financial-watchdog-the-independent/"
-    },
-    {
-      "date": "2026-12-18",
       "headline": "Regragui starts at Rennes, who have scored 32 league goals but conceded 30",
       "source": "Football Live Score",
       "url": "https://football-live-score.com/en/article/regragui-starts-at-rennes-who-have-scored-32-league-goals-but-conceded-30"
-    },
-    {
-      "date": "2026-12-17",
-      "headline": "Coupe de France round of 32 starts Friday: Nice v Toulouse the only all-Ligue 1 tie, PSG at N2 side Milizac",
-      "source": "Football Wire (LFP / Ligue 1)",
-      "url": "https://wire-media.net/en/football/articles/3a428f5a-75bc-4e0e-9b07-70be042509b5"
-    },
-    {
-      "date": "2026-12-16",
-      "headline": "PSG see off Sundowns to retain Intercontinental Cup",
-      "source": "SuperSport",
-      "url": "https://supersport.com/football/news/87b67165-017f-4ce2-a2d4-e2aa4d25a2dd/psg-see-off-sundowns-to-retain-intercontinental-cup"
     }
   ],
-  "fixtures_note": "Next matchday in full: Matchday 15 after winter break, Sat Jan 2 (5) and Sun Jan 3, 2027 (4) — 9 fixtures. Kick-offs ET converted from CET (CET = ET + 6h): Jan 2 17:00/21:00 CET = 11:00/15:00 ET; Jan 3 15:00/17:15/20:45 CET = 09:00/11:15/14:45 ET, re-verified Dec 19 against GMT listings (Jan 2 16:00/20:00 GMT; Jan 3 14:00/16:15/19:45 GMT) and Vavel fixtures.",
+  "fixtures_note": "Next matchday in full: Matchday 15 after winter break, Sat Jan 2 (5) and Sun Jan 3, 2027 (4) — 9 fixtures. Kick-offs ET re-verified Dec 20 against GMT listings (Jan 2 16:00/20:00 GMT = 11:00/15:00 ET; Jan 3 14:00/16:15/19:45 GMT = 09:00/11:15/14:45 ET; CET = ET + 6h) and Vavel fixtures.",
   "fixtures": [
     {
       "date": "2027-01-02",
@@ -493,5 +493,5 @@
       "url": "https://www.youtube.com/watch?v=4PriN7AocXk"
     }
   ],
-  "sections_note": "Highlights: 5 verified from registry channel beIN SPORTS USA (YouTube) — Best Goals Week 14 plus Lyon-Marseille, Rennes-Monaco, Lorient-Lille (Sun Dec 13) and PSG-Paris FC extended (Sat Dec 12); no newer Ligue 1 matches since (winter break; Dec 18 Nice-Toulouse was Coupe de France, excluded). News: 5, Dec 16-18, led by Nice cup win and Marseille DNCG deduction. Fixtures: full Matchday 15 (9, Jan 2-3), kick-offs re-verified Dec 19."
+  "sections_note": "Highlights: 5 verified from registry channel beIN SPORTS USA (YouTube) — Best Goals Week 14 plus Lyon-Marseille, Rennes-Monaco, Lorient-Lille (Sun Dec 13) and PSG-Paris FC extended (Sat Dec 12); no newer Ligue 1 matches since (winter break; Dec 18-19 Coupe de France excluded). News: 5, Dec 18-19, led by PSG cup rout, Bayonne shocking Angers, Marseille DNCG deduction. Fixtures: full Matchday 15 (9, Jan 2-3), kick-offs re-verified Dec 20."
 }

@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-19",
+  "as_of": "2026-12-20",
   "assists": [
     {
       "assists": 5,
@@ -134,7 +134,7 @@
       "venue": "Şükrü Saracoğlu Stadium"
     }
   ],
-  "fixtures_note": "Matchday 7 (league phase), Tue 19 - Wed 20 Jan 2027: the competition resumes after the winter break with 18 matches over two nights; the next 10 fixtures in date order are listed (the 9 Tuesday matches plus the first Wednesday match in UEFA's list, Fenerbahçe vs Villarreal; Sabah vs Napoli also kicks off at the same early Wednesday time). Kick-off times per UEFA.com fixture list (18:45 CET = 12:45 ET, 21:00 CET = 15:00 ET in winter), re-verified 19 Dec. Matchday 8, the final league-phase round, follows Wed 27 Jan 2027.",
+  "fixtures_note": "Matchday 7 (league phase), Tue 19 - Wed 20 Jan 2027: the competition resumes after the winter break with 18 matches over two nights; the next 10 fixtures in date order are listed (the 9 Tuesday matches plus the first Wednesday match in UEFA's list, Fenerbahçe vs Villarreal; Sabah vs Napoli also kicks off at the same early Wednesday time). Kick-off times per UEFA.com fixture list (18:45 CET = 12:45 ET, 21:00 CET = 15:00 ET in winter), re-verified 20 Dec. Matchday 8, the final league-phase round, follows Wed 27 Jan 2027.",
   "highlights": [
     {
       "match": "Matchday 6 - Arsenal 2-4 Real Madrid",
@@ -170,6 +170,18 @@
   "league": "UEFA Champions League",
   "news": [
     {
+      "date": "2026-12-19",
+      "headline": "Mourinho: Door 'even more closed' on Endrick leaving Madrid",
+      "source": "theScore",
+      "url": "https://cms.thescore.com/liga/news/3687976"
+    },
+    {
+      "date": "2026-12-19",
+      "headline": "Endrick reaches personal agreement and could leave Real Madrid very soon",
+      "source": "Yardbarker",
+      "url": "https://www.yardbarker.com/soccer/articles/endrick_reaches_personal_agreement_and_could_leave_real_madrid_very_soon/s1_17790_44735073"
+    },
+    {
       "date": "2026-12-18",
       "headline": "Endrick makes transfer announcement – even his agent is shocked",
       "source": "LiveScore",
@@ -179,28 +191,16 @@
       "date": "2026-12-17",
       "headline": "Alongside Nusa: Arsenal Must Sign Endrick in January to Win Champions League",
       "source": "GiveMeSport",
-      "url": "https://www.givemesport.com/arsenal-must-sign-endrick-real-madrid-instead-of-vini-jr/"
+      "url": "https://www.GiveMeSport.com/arsenal-must-sign-endrick-real-madrid-instead-of-vini-jr/"
     },
     {
       "date": "2026-12-17",
       "headline": "Points in the Premier League and Champions League",
       "source": "Aston Villa",
       "url": "https://www.avfc.co.uk/news/2026/december/17/feature-points-in-the-premier-league-and-champions-league"
-    },
-    {
-      "date": "2026-12-16",
-      "headline": "Barcelona Renew Hopes of Signing Erling Haaland as Camp Nou Dream Refuses to Die",
-      "source": "7M Sport",
-      "url": "https://news.7msport.com/news/newsdata/20261216/277612.shtml"
-    },
-    {
-      "date": "2026-12-15",
-      "headline": "Champions League: Real Madrid lead as January fixtures loom",
-      "source": "FreelaNews",
-      "url": "https://freelanews.com/champions-league-real-madrid-lead-as-january-fixtures-loom/"
     }
   ],
-  "notes": "Snapshot as of 04:00 ET Sat 19 Dec 2026. No men's Champions League matches were played Thu 10 - Fri 18 Dec and none from Sat 19 Dec are included (Matchday 6 completed Tue 8-Wed 9 Dec; competition on winter break until Matchday 7, 19-20 Jan 2027; the 16 Dec Champions League matches and 18 Dec draw were the Women's competition and do not affect this table), so standings, scorers and assists are unchanged from the 18 Dec edition, re-verified today: full 36-team table (order, W/D/L, GF/GA/GD, points) matches FBref's league-phase table row for row as crawled 19 Dec (Real Madrid 18 pts, 6 wins; Barcelona 15; Paris Saint-Germain 14; Arsenal 9th on 11; AEK Athens 33rd on 4; Slovan Bratislava 36th on 0), cross-checked against UEFA; scorers against UEFA.com's official top-scorer article (Mbappé 8; Douvikas, Haaland, Suárez, Tresoldi 6; Guirassy, Malen, Raphinha 5; ranks 9-10 a subset of the six-player 4-goal tie group: Batrakov, Dembélé, Demirović, Bruno Fernandes, Kane, Fabián Ruiz). Assists per UEFA article: Nico Paz and Arda Güler 5; Brahim Díaz, Carlos Forbs, Zlatko Tripić, Lamine Yamal 4; ranks 7-10 a subset of the large 3-assist group (Malen, Dembélé, Kane, João Neves, all confirmed in Footi's list updated 18 Dec). CONFLICT FLAGS: (1) Some providers count qualifying rounds and list Sabah's Veljko Simić on 7 goals and Tymoteusz Puchacz on 6 assists; UEFA's league-phase-only list is used here, consistent with prior editions. (2) Assists are provider-defined: some FotMob/StatMuse-derived lists credit Güler with 4 assists (and Malen with 2), not UEFA's 5 (Malen 3); UEFA/Footi figures followed as primary. No match was in progress at snapshot time.",
+  "notes": "Snapshot as of 04:00 ET Sun 20 Dec 2026. No men's Champions League matches were played Thu 10 - Sat 19 Dec and none from Sun 20 Dec are included (Matchday 6 completed Tue 8-Wed 9 Dec; competition on winter break until Matchday 7, 19-20 Jan 2027; the 16 Dec Champions League matches and 18 Dec draw were the Women's competition and 19 Dec CAF Champions League matches do not affect this table), so standings, scorers and assists are unchanged from the 19 Dec edition, re-verified today: full 36-team table order/points cross-checked against theScore's post-Matchday-6 table and current standings pages crawled 20 Dec (Real Madrid 18 pts, 6 wins; Barcelona 15; Paris Saint-Germain 14; Arsenal 9th on 11; AEK Athens 33rd on 4; Slovan Bratislava 36th on 0); scorers against UEFA.com's official top-scorer article (Mbappé 8; Douvikas, Haaland, Suárez, Tresoldi 6; Guirassy, Malen, Raphinha 5; ranks 9-10 a subset of the six-player 4-goal tie group: Batrakov, Dembélé, Demirović, Bruno Fernandes, Kane, Fabián Ruiz). Assists per UEFA article: Nico Paz and Arda Güler 5; Brahim Díaz, Carlos Forbs, Zlatko Tripić, Lamine Yamal 4; ranks 7-10 a subset of the large 3-assist group (Malen, Dembélé, Kane, João Neves, all confirmed in Footi's list updated 19 Dec). CONFLICT FLAGS: (1) Some providers count qualifying rounds and list Sabah's Veljko Simić on 7 goals and Tymoteusz Puchacz on 6 assists; UEFA's league-phase-only list is used here, consistent with prior editions. (2) Assists are provider-defined: some FotMob/StatMuse-derived lists credit Güler with 4 assists (and Malen with 2), not UEFA's 5 (Malen 3); UEFA/Footi figures followed as primary. No match was in progress at snapshot time.",
   "scorers": [
     {
       "goals": 8,
@@ -264,18 +264,18 @@
     }
   ],
   "season": "2026-27",
-  "sections_note": "News refreshed 2026-12-19 (5 items dated 15-18 Dec: LiveScore on Endrick wanting to leave Real Madrid in January, GiveMeSport on Arsenal's January needs to win the Champions League, Aston Villa's official week review including the PSG draw, 7M Sport on Barcelona/Haaland, FreelaNews on Real Madrid leading into January; men's news is thin during the winter break and Women's/CAF Champions League items were excluded). Fixtures: next 10 in date order, Matchday 7 Tue 19-Wed 20 Jan 2027, re-verified against UEFA.com's official fixture list 19 Dec; times ET (18:45 CET=12:45 ET, 21:00 CET=15:00 ET in winter). Highlights: 5 verified Matchday 6 Wednesday links (no men's matches since), all re-confirmed verbatim via search 19 Dec: three CBS Sports Golazo extended highlights (Arsenal-Real Madrid, Liverpool-Porto, Dortmund-Inter) plus Arsenal.com and LiverpoolFC.com official pages.",
+  "sections_note": "News refreshed 2026-12-20 (5 items dated 17-19 Dec: theScore/AP on Mourinho ruling out Endrick's January exit, Yardbarker on Endrick's reported personal agreement with AC Milan, LiveScore on Endrick wanting to leave Real Madrid in January, GiveMeSport on Arsenal's January needs to win the Champions League, Aston Villa's official week review including the PSG draw; men's news is thin during the winter break and Women's/CAF Champions League items were excluded). Fixtures: next 10 in date order, Matchday 7 Tue 19-Wed 20 Jan 2027, re-verified against UEFA.com's official fixture list 20 Dec; times ET (18:45 CET=12:45 ET, 21:00 CET=15:00 ET in winter). Highlights: 5 verified Matchday 6 Wednesday links (no men's matches since), all re-confirmed verbatim via search 20 Dec: three CBS Sports Golazo extended highlights (Arsenal-Real Madrid, Liverpool-Porto, Dortmund-Inter) plus Arsenal.com and LiverpoolFC.com official pages.",
   "slug": "champions-league",
   "sources": [
     "https://www.uefa.com/uefachampionsleague/news/02a9-218f8e669a0a-debba167a199-1000--champions-league-top-scorer-nicolo-tresoldi/",
-    "https://fbref.com/en/comps/8/UEFA-Champions-League-Stats",
+    "https://www.thescore.com/news/3679931",
     "https://www.uefa.com/uefachampionsleague/news/02a8-2174c9e9019d-f909a77bd77a-1000--champions-league-all-league-phase-f/",
     "https://footi.team/top-assists/",
+    "https://cms.thescore.com/liga/news/3687976",
+    "https://www.yardbarker.com/soccer/articles/endrick_reaches_personal_agreement_and_could_leave_real_madrid_very_soon/s1_17790_44735073",
     "https://www.livescore.com/en/news/football/more/endrick-makes-transfer-announcement-even-his-agent-is-shocked-footballtransfers/",
-    "https://www.givemesport.com/arsenal-must-sign-endrick-real-madrid-instead-of-vini-jr/",
+    "https://www.GiveMeSport.com/arsenal-must-sign-endrick-real-madrid-instead-of-vini-jr/",
     "https://www.avfc.co.uk/news/2026/december/17/feature-points-in-the-premier-league-and-champions-league",
-    "https://news.7msport.com/news/newsdata/20261216/277612.shtml",
-    "https://freelanews.com/champions-league-real-madrid-lead-as-january-fixtures-loom/",
     "https://www.youtube.com/watch?v=Gf1AXEbhacc",
     "https://www.youtube.com/watch?v=raauoWTuzy8",
     "https://www.youtube.com/watch?v=l4JkXMj9YjQ",

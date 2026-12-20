@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T04:00:52-05:00",
+ "generatedAt": "2026-12-20T04:01:17-05:00",
  "season": "2026-27",
  "source": "ESPN public scoreboard endpoints (site.api.espn.com)",
  "competitions": {
@@ -15322,7 +15322,7 @@
    "kickoffUtc": "2026-12-19T10:30Z",
    "date": "2026-12-19",
    "tbd": false,
-   "status": "scheduled",
+   "status": "played",
    "round": null,
    "venue": "Medas Konya Büyüksehir Stadyumu"
   },
@@ -15338,7 +15338,7 @@
    "kickoffUtc": "2026-12-19T12:30Z",
    "date": "2026-12-19",
    "tbd": false,
-   "status": "scheduled",
+   "status": "played",
    "round": null,
    "venue": "Gtech Community Stadium"
   },
@@ -15354,7 +15354,7 @@
    "kickoffUtc": "2026-12-19T13:00Z",
    "date": "2026-12-19",
    "tbd": false,
-   "status": "scheduled",
+   "status": "played",
    "round": null,
    "venue": "Ramón Sánchez Pizjuán Stadium"
   },
@@ -15370,7 +15370,7 @@
    "kickoffUtc": "2026-12-19T13:00Z",
    "date": "2026-12-19",
    "tbd": false,
-   "status": "scheduled",
+   "status": "played",
    "round": null,
    "venue": "Basaksehir Fatih Terim Stadium"
   },
@@ -15386,7 +15386,7 @@
    "kickoffUtc": "2026-12-19T14:00Z",
    "date": "2026-12-19",
    "tbd": false,
-   "status": "scheduled",
+   "status": "played",
    "round": null,
    "venue": "Mapei Stadium"
   },
@@ -15402,7 +15402,7 @@
    "kickoffUtc": "2026-12-19T14:30Z",
    "date": "2026-12-19",
    "tbd": false,
-   "status": "scheduled",
+   "status": "played",
    "round": null,
    "venue": "BayArena"
   },
@@ -15418,7 +15418,7 @@
    "kickoffUtc": "2026-12-19T14:30Z",
    "date": "2026-12-19",
    "tbd": false,
-   "status": "scheduled",
+   "status": "played",
    "round": null,
    "venue": "WWK Arena"
   },
@@ -15434,7 +15434,7 @@
    "kickoffUtc": "2026-12-19T14:30Z",
    "date": "2026-12-19",
    "tbd": false,
-   "status": "scheduled",
+   "status": "played",
    "round": null,
    "venue": "MEWA ARENA"
   },
@@ -15450,7 +15450,7 @@
    "kickoffUtc": "2026-12-19T14:30Z",
    "date": "2026-12-19",
    "tbd": false,
-   "status": "scheduled",
+   "status": "played",
    "round": null,
    "venue": "URSAPHARM-Arena an der Kaiserlinde"
   },
@@ -15466,7 +15466,7 @@
    "kickoffUtc": "2026-12-19T15:00Z",
    "date": "2026-12-19",
    "tbd": false,
-   "status": "scheduled",
+   "status": "played",
    "round": null,
    "venue": "Vitality Stadium"
   },
@@ -15482,7 +15482,7 @@
    "kickoffUtc": "2026-12-19T15:00Z",
    "date": "2026-12-19",
    "tbd": false,
-   "status": "scheduled",
+   "status": "played",
    "round": null,
    "venue": "Elland Road"
   },
@@ -15498,7 +15498,7 @@
    "kickoffUtc": "2026-12-19T15:00Z",
    "date": "2026-12-19",
    "tbd": false,
-   "status": "scheduled",
+   "status": "played",
    "round": null,
    "venue": "Etihad Stadium"
   },
@@ -15514,7 +15514,7 @@
    "kickoffUtc": "2026-12-19T15:15Z",
    "date": "2026-12-19",
    "tbd": false,
-   "status": "scheduled",
+   "status": "played",
    "round": null,
    "venue": "Mestalla Stadium"
   },
@@ -15530,7 +15530,7 @@
    "kickoffUtc": "2026-12-19T16:00Z",
    "date": "2026-12-19",
    "tbd": false,
-   "status": "scheduled",
+   "status": "played",
    "round": null,
    "venue": "RAMS Park"
   },
@@ -15546,7 +15546,7 @@
    "kickoffUtc": "2026-12-19T17:00Z",
    "date": "2026-12-19",
    "tbd": false,
-   "status": "scheduled",
+   "status": "played",
    "round": null,
    "venue": "San Siro"
   },
@@ -15562,7 +15562,7 @@
    "kickoffUtc": "2026-12-19T17:30Z",
    "date": "2026-12-19",
    "tbd": false,
-   "status": "scheduled",
+   "status": "played",
    "round": null,
    "venue": "Red Bull Arena"
   },
@@ -15578,7 +15578,7 @@
    "kickoffUtc": "2026-12-19T17:30Z",
    "date": "2026-12-19",
    "tbd": false,
-   "status": "scheduled",
+   "status": "played",
    "round": null,
    "venue": "El Sadar"
   },
@@ -15594,7 +15594,7 @@
    "kickoffUtc": "2026-12-19T17:30Z",
    "date": "2026-12-19",
    "tbd": false,
-   "status": "scheduled",
+   "status": "played",
    "round": null,
    "venue": "Anfield"
   },
@@ -15610,7 +15610,7 @@
    "kickoffUtc": "2026-12-19T19:45Z",
    "date": "2026-12-19",
    "tbd": false,
-   "status": "scheduled",
+   "status": "played",
    "round": null,
    "venue": "Olimpico"
   },
@@ -15626,7 +15626,7 @@
    "kickoffUtc": "2026-12-19T20:00Z",
    "date": "2026-12-19",
    "tbd": false,
-   "status": "scheduled",
+   "status": "played",
    "round": null,
    "venue": "Spotify Camp Nou"
   },
