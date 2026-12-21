@@ -2,15 +2,14 @@
   "league": "La Liga",
   "slug": "la-liga",
   "season": "2026-27",
-  "as_of": "2026-12-20",
+  "as_of": "2026-12-21",
   "sources": [
     "https://www.laliga.com/en-ES/laliga-easports/standing",
     "https://uniquescores.com/football/league/laliga/",
-    "https://sportnewsafrica.com/en/fixtures/laliga/table/",
     "https://www.topscorersfootball.com/la-liga",
     "https://www.soccernews.com/soccer-stats/la-liga/top-scorers-assists/",
     "https://www.thescore.com/news/3688163/spanish-la-liga-results-collated",
-    "https://www.vavel.com/en-us/data/laliga/fixtures/"
+    "https://www.vavel.com/en/data/laliga/fixtures/"
   ],
   "standings": [
     {
@@ -28,26 +27,26 @@
     {
       "pos": 2,
       "team": "Real Madrid",
-      "played": 17,
-      "won": 13,
+      "played": 18,
+      "won": 14,
       "drawn": 1,
       "lost": 3,
-      "gf": 44,
+      "gf": 47,
       "ga": 14,
-      "gd": 30,
-      "points": 40
+      "gd": 33,
+      "points": 43
     },
     {
       "pos": 3,
       "team": "Atlético Madrid",
-      "played": 17,
-      "won": 11,
+      "played": 18,
+      "won": 12,
       "drawn": 2,
       "lost": 4,
-      "gf": 37,
+      "gf": 39,
       "ga": 22,
-      "gd": 15,
-      "points": 35
+      "gd": 17,
+      "points": 38
     },
     {
       "pos": 4,
@@ -111,6 +110,18 @@
     },
     {
       "pos": 9,
+      "team": "Alavés",
+      "played": 17,
+      "won": 6,
+      "drawn": 6,
+      "lost": 5,
+      "gf": 27,
+      "ga": 24,
+      "gd": 3,
+      "points": 24
+    },
+    {
+      "pos": 10,
       "team": "Espanyol",
       "played": 17,
       "won": 5,
@@ -122,19 +133,19 @@
       "points": 21
     },
     {
-      "pos": 10,
-      "team": "Alavés",
-      "played": 16,
-      "won": 5,
-      "drawn": 6,
-      "lost": 5,
-      "gf": 25,
-      "ga": 24,
-      "gd": 1,
+      "pos": 11,
+      "team": "Rayo Vallecano",
+      "played": 17,
+      "won": 6,
+      "drawn": 3,
+      "lost": 8,
+      "gf": 21,
+      "ga": 32,
+      "gd": -11,
       "points": 21
     },
     {
-      "pos": 11,
+      "pos": 12,
       "team": "Racing Santander",
       "played": 17,
       "won": 6,
@@ -146,19 +157,19 @@
       "points": 21
     },
     {
-      "pos": 12,
+      "pos": 13,
       "team": "Deportivo La Coruña",
-      "played": 16,
+      "played": 17,
       "won": 4,
       "drawn": 7,
-      "lost": 5,
+      "lost": 6,
       "gf": 20,
-      "ga": 24,
-      "gd": -4,
+      "ga": 27,
+      "gd": -7,
       "points": 19
     },
     {
-      "pos": 13,
+      "pos": 14,
       "team": "Osasuna",
       "played": 17,
       "won": 5,
@@ -168,18 +179,6 @@
       "ga": 32,
       "gd": -15,
       "points": 19
-    },
-    {
-      "pos": 14,
-      "team": "Rayo Vallecano",
-      "played": 16,
-      "won": 5,
-      "drawn": 3,
-      "lost": 8,
-      "gf": 18,
-      "ga": 30,
-      "gd": -12,
-      "points": 18
     },
     {
       "pos": 15,
@@ -195,62 +194,62 @@
     },
     {
       "pos": 16,
-      "team": "Celta Vigo",
-      "played": 16,
-      "won": 2,
-      "drawn": 8,
-      "lost": 6,
-      "gf": 14,
-      "ga": 19,
-      "gd": -5,
-      "points": 14
+      "team": "Getafe",
+      "played": 17,
+      "won": 4,
+      "drawn": 4,
+      "lost": 9,
+      "gf": 9,
+      "ga": 26,
+      "gd": -17,
+      "points": 16
     },
     {
       "pos": 17,
-      "team": "Levante",
-      "played": 16,
+      "team": "Celta Vigo",
+      "played": 17,
       "won": 2,
-      "drawn": 7,
+      "drawn": 8,
       "lost": 7,
-      "gf": 22,
-      "ga": 30,
-      "gd": -8,
-      "points": 13
+      "gf": 14,
+      "ga": 21,
+      "gd": -7,
+      "points": 14
     },
     {
       "pos": 18,
-      "team": "Getafe",
-      "played": 16,
-      "won": 3,
-      "drawn": 4,
-      "lost": 9,
-      "gf": 8,
-      "ga": 26,
-      "gd": -18,
+      "team": "Levante",
+      "played": 17,
+      "won": 2,
+      "drawn": 7,
+      "lost": 8,
+      "gf": 22,
+      "ga": 31,
+      "gd": -9,
       "points": 13
     },
     {
       "pos": 19,
       "team": "Elche",
-      "played": 16,
+      "played": 17,
       "won": 2,
       "drawn": 6,
-      "lost": 8,
+      "lost": 9,
       "gf": 17,
-      "ga": 26,
-      "gd": -9,
+      "ga": 28,
+      "gd": -11,
       "points": 12
     },
     {
       "pos": 20,
       "team": "Málaga",
-      "played": 16,
+      "played": 17,
       "won": 0,
       "drawn": 5,
-      "lost": 11,
-      "gf": 13,
-      "ga": 40,
-      "gd": -27,
+      "lost": 12,
+      "gf": 15,
+      "ga": 43,
+      "gd": -28,
       "points": 5
     }
   ],
@@ -265,7 +264,7 @@
       "rank": 2,
       "player": "Kylian Mbappé",
       "team": "Real Madrid",
-      "goals": 15
+      "goals": 17
     },
     {
       "rank": 3,
@@ -293,27 +292,27 @@
     },
     {
       "rank": 7,
+      "player": "Adrián Niño",
+      "team": "Málaga",
+      "goals": 9
+    },
+    {
+      "rank": 8,
       "player": "Roberto Fernández",
       "team": "Espanyol",
       "goals": 9
     },
     {
-      "rank": 8,
+      "rank": 9,
       "player": "Álex Grimaldo",
       "team": "Atlético Madrid",
       "goals": 8
     },
     {
-      "rank": 9,
+      "rank": 10,
       "player": "Georges Mikautadze",
       "team": "Villarreal",
       "goals": 8
-    },
-    {
-      "rank": 10,
-      "player": "Adrián Niño",
-      "team": "Málaga",
-      "goals": 7
     }
   ],
   "assists": [
@@ -327,7 +326,7 @@
       "rank": 2,
       "player": "Arda Güler",
       "team": "Real Madrid",
-      "assists": 7
+      "assists": 8
     },
     {
       "rank": 3,
@@ -343,111 +342,76 @@
     },
     {
       "rank": 5,
+      "player": "Ángel Pérez",
+      "team": "Alavés",
+      "assists": 6
+    },
+    {
+      "rank": 6,
       "player": "Julián Álvarez",
       "team": "Atlético Madrid",
       "assists": 6
     },
     {
-      "rank": 6,
+      "rank": 7,
       "player": "Fermín López",
       "team": "Barcelona",
       "assists": 6
     },
     {
-      "rank": 7,
+      "rank": 8,
       "player": "Jude Bellingham",
       "team": "Real Madrid",
       "assists": 6
     },
     {
-      "rank": 8,
+      "rank": 9,
       "player": "Anthony Gordon",
       "team": "Barcelona",
       "assists": 5
     },
     {
-      "rank": 9,
+      "rank": 10,
       "player": "Alex Berenguer",
       "team": "Athletic Club",
       "assists": 5
-    },
-    {
-      "rank": 10,
-      "player": "Javi Guerra",
-      "team": "Valencia",
-      "assists": 5
     }
   ],
-  "notes": "Snapshot as of Sun Dec 20, 2026 04:00 ET. Includes the four Matchday 17 matches completed Sat Dec 19: Sevilla 4-0 Racing Santander, Valencia 0-2 Espanyol, Osasuna 1-3 Villarreal, Barcelona 3-0 Real Sociedad. The remaining Matchday 17 fixtures Sun Dec 20-Mon Dec 21 are NOT included (listed under fixtures). Barcelona lead on 51 from 18, 11 clear of Real Madrid (40 from 17), Atlético Madrid third on 35; Sevilla fifth on 29 and Villarreal sixth on 27. Official laliga.com confirms Barcelona top, then Real Madrid, Atlético Madrid, Real Betis, European spots Sevilla/Villarreal, drop zone Getafe/Elche/Málaga; UniqueScores/Sport News Africa/eurofootball tables agree on all rows as shown, cross-checked against the Dec 19 baseline plus Dec 19 results. sum(GF)=sum(GA)=508 (166 matches). Provider disagreements: SoccerNews lists Budimir on 11 goals (vs 10 at topscorersfootball, updated Dec 19 23:00 CET, and he did not score Dec 19 — followed here), Mikautadze on 7 (vs 8 after his Dec 19 brace), Moleiro on 6 assists (vs 7) and Berenguer on 6 assists (vs 5); Vavel previously listed Bellingham on 7 assists (vs 6). GamePulse shows Athletic Club on 15 played/21 points, stale vs 16/24 elsewhere. Scorer cutoff is a five-way tie on 7 goals (Niño, Baena, Boyé, Aubameyang, Camello) — Niño kept 10th per topscorersfootball order; assists cutoff is an eight-way tie on 5 (incl. Raphinha, who assisted Cancelo on Dec 19) and ordering within ties is provider-defined. Played counts uneven (16-18) due to brought-forward fixtures. No points deductions, no matches in progress at snapshot.",
+  "notes": "Snapshot as of Mon Dec 21, 2026 04:00 ET. Includes all Sat Dec 19 Matchday 17 results plus the five Sun Dec 20 results completed before snapshot: Rayo Vallecano 3-2 Málaga, Celta Vigo 0-2 Atlético Madrid, Alavés 2-0 Elche, Getafe 1-0 Levante, Deportivo La Coruña 0-3 Real Madrid. Athletic Club v Real Betis Mon Dec 21 15:00 ET is NOT included (listed under fixtures); no matches in progress at snapshot. Barcelona lead on 51 from 18, 8 clear of Real Madrid (43 from 18), Atlético Madrid third on 38; Real Betis fourth on 31 with game pending, Sevilla fifth, Villarreal sixth; drop zone Levante/Elche/Málaga, Getafe climb to 16th on 16. Standings cross-checked UniqueScores (updated Dec 21) against Dec 20 baseline plus Dec 20 results and other tables; official laliga.com is primary registry source but its table was not directly readable in search crawl, so rows follow the cross-checked tables. sum(GF)=sum(GA)=521 (171 matches). Scorers/assists from topscorersfootball updated Sun Dec 20 22:50 CET, cross-checked SoccerNews (Raphinha 24, Mbappé 17 after Dec 20 brace, Yamal 11 assists, Güler 8 after assisting Mbappé). Provider disagreements: UniqueScores top-scorer widget still stale at Mbappé 15; SoccerNews previously listed Budimir 11 vs 10 here; assists are provider-defined (Vavel previously Bellingham 7 vs 6; Moleiro/Berenguer conflicts noted Dec 20). Scorer cutoff: Lucas Boyé also on 8 goals (11th row) — Mikautadze kept 10th per topscorersfootball order; assists cutoff is a multi-way tie on 5, ordering within ties provider-defined. Played counts uneven (16-18) due to brought-forward fixtures. No points deductions.",
   "news": [
     {
       "date": "2026-12-20",
-      "headline": "Deportivo A Coruna vs Real Madrid - Match preview and team news",
-      "source": "The Football Faithful",
-      "url": "https://thefootballfaithful.com/deportivo-a-coruna-vs-real-madrid-preview/"
+      "headline": "Mbappe double helps Real Madrid close out 2026 with win over Deportivo",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/sports/soccer/mbappe-double-helps-real-madrid-close-out-2026-with-win-over-deportivo-2026-12-20/"
+    },
+    {
+      "date": "2026-12-20",
+      "headline": "LaLiga Results December 20, 2026: Real Madrid Beat Deportivo 3–0",
+      "source": "Laliga Update",
+      "url": "https://laligaupdate.com/match-updates/laliga-results-december-20-2026-real-madrid-deportivo/"
+    },
+    {
+      "date": "2026-12-20",
+      "headline": "La Liga: Alaves and Getafe secure wins in Round 17",
+      "source": "The Goal Storm",
+      "url": "https://thegoalstorm.com/en/news/la-liga-alaves-beat-elche-getafe-edge-past-levante"
+    },
+    {
+      "date": "2026-12-20",
+      "headline": "Athletic Club vs Real Betis Prediction, Team News & Line-ups",
+      "source": "Bueon",
+      "url": "https://bueon.com/en/ai-predictions/2026-12-21/athletic-club-vs-real-betis"
     },
     {
       "date": "2026-12-19",
-      "headline": "Raphinha double helps 10-man Liga leaders Barca beat Real",
+      "headline": "Raphinha double helps 10-man Liga leaders Barca beat Real Sociedad",
       "source": "theScore",
-      "url": "https://www.thescore.com/news/3688407"
-    },
-    {
-      "date": "2026-12-19",
-      "headline": "Raphinha double powers Barcelona to big lead in Spain, Christian Pulisic scores as AC Milan draws with Como",
-      "source": "TSN",
-      "url": "https://www.TSN.ca/soccer/article/bayer-leverkusen-moves-atop-bundesliga-with-win-over-frankfurt/"
-    },
-    {
-      "date": "2026-12-19",
-      "headline": "Barcelona Maintain Dominance as Sevilla, Villarreal, and Espanyol Secure Wins",
-      "source": "SportKorner",
-      "url": "https://www.sportkorner.com/news/barcelona-maintain-dominance-as-sevilla-villarreal-and-espanyol-secure-wins"
-    },
-    {
-      "date": "2026-12-19",
-      "headline": "Ejuke assist as Sevilla beat Racing 4-0",
-      "source": "GistMatrix",
-      "url": "https://gistmatrix.com/sports/athletes/ejukes-sixth-assist-in-17-days-helps-sevilla-end-2026-with-a-4-0-win-over-racing/"
+      "url": "https://cms.thescore.com/topsn/news/3688407"
     }
   ],
-  "fixtures_note": "Next 10 fixtures in date order: remaining Matchday 17 (6 games, Dec 20-21) plus the first 4 of Matchday 18 on Jan 2, 2027 after the winter break. Kickoffs converted CET=ET+6 (14:00 CET=08:00 ET, 16:15=10:15, 18:30=12:30, 21:00=15:00).",
+  "fixtures_note": "Next 10 fixtures in date order: last Matchday 17 game Athletic Club v Real Betis Mon Dec 21, then Matchday 18 after winter break Jan 2-3, 2027 (9 games; Betis v Alavés Jan 4 is 11th and excluded). Kickoffs converted CET=ET+6 (14:00 CET=08:00 ET, 16:15=10:15, 18:30=12:30, 21:00=15:00).",
   "fixtures": [
-    {
-      "date": "2026-12-20",
-      "time_et": "08:00",
-      "home": "Rayo Vallecano",
-      "away": "Málaga",
-      "venue": "Estadio de Vallecas"
-    },
-    {
-      "date": "2026-12-20",
-      "time_et": "10:15",
-      "home": "Celta Vigo",
-      "away": "Atlético Madrid",
-      "venue": "Balaídos"
-    },
-    {
-      "date": "2026-12-20",
-      "time_et": "12:30",
-      "home": "Alavés",
-      "away": "Elche",
-      "venue": "Mendizorrotza"
-    },
-    {
-      "date": "2026-12-20",
-      "time_et": "12:30",
-      "home": "Getafe",
-      "away": "Levante",
-      "venue": "Estadio Coliseum"
-    },
-    {
-      "date": "2026-12-20",
-      "time_et": "15:00",
-      "home": "Deportivo La Coruña",
-      "away": "Real Madrid",
-      "venue": "Estadio Riazor"
-    },
     {
       "date": "2026-12-21",
       "time_et": "15:00",
@@ -482,39 +446,74 @@
       "home": "Espanyol",
       "away": "Barcelona",
       "venue": "RCDE Stadium"
+    },
+    {
+      "date": "2027-01-03",
+      "time_et": "08:00",
+      "home": "Villarreal",
+      "away": "Sevilla",
+      "venue": "Estadio de la Cerámica"
+    },
+    {
+      "date": "2027-01-03",
+      "time_et": "10:15",
+      "home": "Real Madrid",
+      "away": "Getafe",
+      "venue": "Santiago Bernabéu"
+    },
+    {
+      "date": "2027-01-03",
+      "time_et": "12:30",
+      "home": "Málaga",
+      "away": "Elche",
+      "venue": "La Rosaleda"
+    },
+    {
+      "date": "2027-01-03",
+      "time_et": "12:30",
+      "home": "Racing Santander",
+      "away": "Athletic Club",
+      "venue": "El Sardinero"
+    },
+    {
+      "date": "2027-01-03",
+      "time_et": "15:00",
+      "home": "Celta Vigo",
+      "away": "Deportivo La Coruña",
+      "venue": "Balaídos"
     }
   ],
   "highlights": [
+    {
+      "match": "Deportivo La Coruña 0–3 Real Madrid",
+      "title": "RC DEPORTIVO 0 - 3 REAL MADRID | RESUMEN LALIGA EA SPORTS",
+      "source": "LALIGA EA SPORTS (YouTube)",
+      "url": "https://www.youtube.com/watch?v=Y4707hCQ3as"
+    },
+    {
+      "match": "Celta Vigo 0–2 Atlético Madrid",
+      "title": "CELTA 0 - 2 ATLÉTICO DE MADRID | RESUMEN LALIGA EA SPORTS",
+      "source": "LALIGA EA SPORTS (YouTube)",
+      "url": "https://www.youtube.com/watch?v=4YJIo8-_ikU"
+    },
+    {
+      "match": "Rayo Vallecano 3–2 Málaga",
+      "title": "RAYO VALLECANO 3 - 2 MÁLAGA CF | RESUMEN LALIGA EA SPORTS",
+      "source": "LALIGA EA SPORTS (YouTube)",
+      "url": "https://www.youtube.com/watch?v=L1D_s0Cr0Pw"
+    },
+    {
+      "match": "Alavés 2–0 Elche",
+      "title": "Alavés vs Elche Highlights - December 20, 2026",
+      "source": "Hoofoot",
+      "url": "https://hoofoot.net/full-matches/la-liga/alav-s-vs-elche-highlights-december-20-2026/"
+    },
     {
       "match": "Barcelona 3–0 Real Sociedad",
       "title": "FC BARCELONA 3 - 0 REAL SOCIEDAD | RESUMEN LALIGA EA SPORTS",
       "source": "LALIGA EA SPORTS (YouTube)",
       "url": "https://www.youtube.com/watch?v=y4r-IIDVqWY"
-    },
-    {
-      "match": "Osasuna 1–3 Villarreal",
-      "title": "CA OSASUNA 1 - 3 VILLARREAL CF | RESUMEN LALIGA EA SPORTS",
-      "source": "LALIGA EA SPORTS (YouTube)",
-      "url": "https://www.youtube.com/watch?v=1cfSjBqnm5o"
-    },
-    {
-      "match": "Valencia 0–2 Espanyol",
-      "title": "VALENCIA CF 0 - 2 RCD ESPANYOL | RESUMEN LALIGA EA SPORTS",
-      "source": "LALIGA EA SPORTS (YouTube)",
-      "url": "https://www.youtube.com/watch?v=IpONJxvZPp4"
-    },
-    {
-      "match": "Sevilla 4–0 Racing Santander",
-      "title": "Sevilla vs Racing Santander Highlights - December 19, 2026",
-      "source": "Hoofoot",
-      "url": "https://hoofoot.net/full-matches/la-liga/sevilla-vs-racing-santander-highlights-december-19-2026/"
-    },
-    {
-      "match": "Espanyol 1–1 Celta Vigo",
-      "title": "RCD ESPANYOL 1 - 1 CELTA | RESUMEN LALIGA EA SPORTS",
-      "source": "LALIGA EA SPORTS (YouTube)",
-      "url": "https://www.youtube.com/watch?v=juKx5iKW-Hg"
     }
   ],
-  "sections_note": "Highlights: 4 verified from Dec 19 Matchday 17 (official LALIGA EA SPORTS YouTube for Barcelona-Real Sociedad, Osasuna-Villarreal, Valencia-Espanyol; Hoofoot registry page for Sevilla-Racing, no official YouTube link surfaced in search) plus the most recent prior verified highlight, Espanyol-Celta Dec 14. News: 5 items Dec 19-20. Fixtures: next 10 (rest of Matchday 17 + Jan 2 Matchday 18 openers)."
+  "sections_note": "Highlights: 4 verified from Dec 20 Matchday 17 (official LALIGA EA SPORTS YouTube for Deportivo-Real Madrid, Celta-Atlético, Rayo-Málaga; Hoofoot registry page for Alavés-Elche, no official YouTube/Getafe-Levante link surfaced) plus most recent prior verified highlight Barcelona-Real Sociedad Dec 19. News: 5 items Dec 19-20. Fixtures: next 10 (Dec 21 closer + Jan 2-3 Matchday 18)."
 }

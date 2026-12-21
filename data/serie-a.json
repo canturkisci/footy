@@ -2,13 +2,13 @@
   "league": "Serie A",
   "slug": "serie-a",
   "season": "2026-27",
-  "as_of": "2026-12-20",
+  "as_of": "2026-12-21",
   "sources": [
     "https://globalsportsarchive.com/en/soccer/competition/serie-a-enilive-2026-2027/80361",
-    "https://football-italia.net/serie-a-roma-0-3-juventus-giallorossi-crisis/?utm_source=bleacherreport&utm_medium=referral",
-    "https://football-italia.net/serie-a-milan-1-1-como-nico-paz-cancel-pulisic/",
-    "https://football-italia.net/serie-a-sassuolo-4-1-parma-relegation-battle/",
-    "https://www.topscorersfootball.com/serie-a"
+    "https://football-italia.net/serie-a-atalanta-2-2-napoli-thrilling-draw/",
+    "https://football-italia.net/serie-a-fiorentina-1-3-bologna-viola-collapse/",
+    "https://www.topscorersfootball.com/serie-a",
+    "https://statistico.pro/competitions/italian-serie-a/stats/assists"
   ],
   "standings": [
     {
@@ -98,86 +98,86 @@
     {
       "pos": 8,
       "team": "Bologna",
-      "played": 15,
-      "won": 6,
+      "played": 16,
+      "won": 7,
       "drawn": 4,
       "lost": 5,
-      "gf": 19,
-      "ga": 17,
-      "gd": 2,
-      "points": 22
+      "gf": 22,
+      "ga": 18,
+      "gd": 4,
+      "points": 25
     },
     {
       "pos": 9,
       "team": "Atalanta",
-      "played": 15,
+      "played": 16,
       "won": 6,
-      "drawn": 4,
+      "drawn": 5,
       "lost": 5,
-      "gf": 28,
-      "ga": 27,
+      "gf": 30,
+      "ga": 29,
       "gd": 1,
-      "points": 22
+      "points": 23
     },
     {
       "pos": 10,
       "team": "Napoli",
-      "played": 15,
+      "played": 16,
       "won": 5,
-      "drawn": 5,
+      "drawn": 6,
       "lost": 5,
-      "gf": 20,
-      "ga": 16,
+      "gf": 22,
+      "ga": 18,
       "gd": 4,
-      "points": 20
+      "points": 21
     },
     {
       "pos": 11,
-      "team": "Genoa",
-      "played": 15,
+      "team": "Torino",
+      "played": 16,
       "won": 5,
-      "drawn": 2,
-      "lost": 8,
-      "gf": 15,
+      "drawn": 4,
+      "lost": 7,
+      "gf": 22,
       "ga": 25,
-      "gd": -10,
-      "points": 17
+      "gd": -3,
+      "points": 19
     },
     {
       "pos": 12,
-      "team": "Cagliari",
-      "played": 15,
-      "won": 5,
-      "drawn": 2,
-      "lost": 8,
-      "gf": 11,
-      "ga": 21,
-      "gd": -10,
-      "points": 17
+      "team": "Monza",
+      "played": 16,
+      "won": 6,
+      "drawn": 1,
+      "lost": 9,
+      "gf": 26,
+      "ga": 31,
+      "gd": -5,
+      "points": 19
     },
     {
       "pos": 13,
-      "team": "Torino",
-      "played": 15,
-      "won": 4,
-      "drawn": 4,
-      "lost": 7,
-      "gf": 21,
-      "ga": 25,
-      "gd": -4,
-      "points": 16
+      "team": "Cagliari",
+      "played": 16,
+      "won": 5,
+      "drawn": 2,
+      "lost": 9,
+      "gf": 11,
+      "ga": 22,
+      "gd": -11,
+      "points": 17
     },
     {
       "pos": 14,
-      "team": "Monza",
-      "played": 15,
+      "team": "Genoa",
+      "played": 16,
       "won": 5,
-      "drawn": 1,
+      "drawn": 2,
       "lost": 9,
-      "gf": 24,
-      "ga": 30,
-      "gd": -6,
-      "points": 16
+      "gf": 15,
+      "ga": 27,
+      "gd": -12,
+      "points": 17
     },
     {
       "pos": 15,
@@ -206,29 +206,41 @@
     {
       "pos": 17,
       "team": "Fiorentina",
-      "played": 15,
+      "played": 16,
       "won": 3,
       "drawn": 3,
-      "lost": 9,
-      "gf": 20,
-      "ga": 31,
-      "gd": -11,
+      "lost": 10,
+      "gf": 21,
+      "ga": 34,
+      "gd": -13,
       "points": 12
     },
     {
       "pos": 18,
-      "team": "Venezia FC",
-      "played": 15,
+      "team": "Udinese",
+      "played": 16,
       "won": 3,
-      "drawn": 2,
+      "drawn": 3,
       "lost": 10,
-      "gf": 10,
-      "ga": 26,
-      "gd": -16,
-      "points": 11
+      "gf": 18,
+      "ga": 33,
+      "gd": -15,
+      "points": 12
     },
     {
       "pos": 19,
+      "team": "Venezia FC",
+      "played": 16,
+      "won": 3,
+      "drawn": 2,
+      "lost": 11,
+      "gf": 11,
+      "ga": 28,
+      "gd": -17,
+      "points": 11
+    },
+    {
+      "pos": 20,
       "team": "Parma",
       "played": 16,
       "won": 3,
@@ -238,18 +250,6 @@
       "ga": 30,
       "gd": -18,
       "points": 11
-    },
-    {
-      "pos": 20,
-      "team": "Udinese",
-      "played": 15,
-      "won": 2,
-      "drawn": 3,
-      "lost": 10,
-      "gf": 16,
-      "ga": 33,
-      "gd": -17,
-      "points": 9
     }
   ],
   "scorers": [
@@ -263,13 +263,13 @@
       "rank": 2,
       "player": "Gustavo Varela",
       "team": "Monza",
-      "goals": 12
+      "goals": 13
     },
     {
       "rank": 3,
       "player": "Nikola Krstović",
       "team": "Atalanta",
-      "goals": 10
+      "goals": 11
     },
     {
       "rank": 4,
@@ -303,8 +303,8 @@
     },
     {
       "rank": 9,
-      "player": "Christian Pulisic",
-      "team": "Milan",
+      "player": "Mateo Pellegrino",
+      "team": "Fiorentina",
       "goals": 7
     },
     {
@@ -319,7 +319,7 @@
       "rank": 1,
       "player": "Nicola Zalewski",
       "team": "Atalanta",
-      "assists": 7
+      "assists": 8
     },
     {
       "rank": 2,
@@ -376,108 +376,143 @@
       "assists": 5
     }
   ],
-  "notes": "Snapshot as of Sun Dec 20, 2026 04:00 America/New_York. Matchday 16 partially included: Fri Dec 18 (Frosinone 2-6 Lazio, Lecce 1-5 Inter) and Sat Dec 19 (Sassuolo 4-1 Parma, Milan 1-1 Como 1907, Roma 0-3 Juventus) are in; the five Sun Dec 20 fixtures are NOT included. Ten teams have played 16, ten have played 15. Lazio unbeaten on 42, five clear of Inter (37); Milan 35, Roma and Como 1907 33, Juventus sixth on 27 ahead of Frosinone on goal difference; Udinese bottom on 9. No points deductions. Standings, scorers and assists verified row-for-row Dec 20 against Global Sports Archive (registry cross-check, crawled Dec 20, showing Dec 18-19 results and Dec 20 fixtures as upcoming) and cross-checked vs Football Italia match reports and topscorersfootball (updated Sat Dec 19 22:38 CET; Malen 14, Zalewski/Zaccagni 7). Christian Pulisic's goal vs Como lifts him to 7 and into the scorers top 10, displacing Adrien Rabiot (6). PROVIDER DISAGREEMENTS: ordering among tied players differs by provider; Sportradar credits Andy Diouf and Wesley with 6 assists vs 5 on GSA — GSA followed. Further players on 5 assists and on 6 goals sit outside the top 10 shown.",
+  "notes": "Snapshot as of Mon Dec 21, 2026 04:00 America/New_York. Matchday 16 complete and fully included: Fri Dec 18 (Frosinone 2-6 Lazio, Lecce 1-5 Inter), Sat Dec 19 (Sassuolo 4-1 Parma, Milan 1-1 Como 1907, Roma 0-3 Juventus) and Sun Dec 20 (Fiorentina 1-3 Bologna, Torino 1-0 Cagliari, Venezia FC 1-2 Monza, Genoa 0-2 Udinese, Atalanta 2-2 Napoli). All 20 teams have played 16; this was the last league round of 2026 before the Christmas break (league returns Jan 2). The Supercoppa Italiana (Inter vs Lazio, Tue Dec 22) is not a league match and is not in the table. Lazio unbeaten on 42, five clear of Inter (37); Milan 35, Roma and Como 1907 33, Juventus sixth on 27 ahead of Frosinone on goal difference; Bologna eighth on 25, Atalanta ninth on 23, Napoli tenth on 21; Parma bottom on 11, Venezia FC 19th also on 11. No points deductions. Standings, scorers and assists verified row-for-row Dec 21 against Global Sports Archive (registry cross-check, crawled Dec 21 09:02 UTC, showing all Dec 18-20 results) and cross-checked vs Football Italia match reports, topscorersfootball (updated Sun Dec 20 22:38 CET; Malen 14, Zalewski 8) and Reuters. Varela's winner at Venezia lifts him to 13, Krstovic's equaliser vs Napoli to 11, Pellegrino's goal vs Bologna to 7 and into the scorers top 10 on GSA ordering; Zalewski assisted Krstovic to reach 8 assists. PROVIDER DISAGREEMENTS: ordering among tied players differs by provider (five players on 7 goals incl. Christian Pulisic, who sits outside the GSA top 10 shown; further players on 5 assists also outside); Statistico credits Juan Miranda with 7 assists and Andy Diouf with 6 vs 6 and 5 respectively on GSA, and Sportradar credits Diouf and Wesley with 6 — GSA followed throughout.",
   "news": [
     {
-      "date": "2026-12-19",
-      "headline": "Serie A | Roma 0-3 Juventus: Spalletti confirms full Giallorossi crisis",
+      "date": "2026-12-20",
+      "headline": "Serie A | Atalanta 2-2 Napoli: Partenopei twice pegged back in thrilling draw",
       "source": "Football Italia",
-      "url": "https://football-italia.net/serie-a-roma-0-3-juventus-giallorossi-crisis/?utm_source=bleacherreport&utm_medium=referral"
+      "url": "https://football-italia.net/serie-a-atalanta-2-2-napoli-thrilling-draw/"
     },
-    {
-      "date": "2026-12-19",
-      "headline": "Serie A | Milan 1-1 Como: Nico Paz cancels out Pulisic after Gila injury scare",
-      "source": "Football Italia",
-      "url": "https://football-italia.net/serie-a-milan-1-1-como-nico-paz-cancel-pulisic/"
-    },
-    {
-      "date": "2026-12-19",
-      "headline": "Serie A | Sassuolo 4-1 Parma: Late surge decides relegation battle",
-      "source": "Football Italia",
-      "url": "https://football-italia.net/serie-a-sassuolo-4-1-parma-relegation-battle/"
-    },
-    {
-      "date": "2026-12-19",
-      "headline": "Bremer: 'Juventus fight back to show we are still alive' with 3-0 victory at Roma",
-      "source": "Football Italia",
-      "url": "https://football-italia.net/bremer-juventus-fight-back-show-still-alive/"
-    },
-    {
-      "date": "2026-12-19",
-      "headline": "Spalletti: 'Juventus have peaks, but problem is keeping level consistently' after 3-0 win at Roma",
-      "source": "Football Italia",
-      "url": "https://football-italia.net/spalletti-juventus-have-peaks-consistently/amp/"
-    }
-  ],
-  "fixtures_note": "Remaining Matchday 16 fixtures, Sun Dec 20 (the Fri Dec 18 and Sat Dec 19 fixtures are already played and included in the table). Kick-offs ET, converted from CET (CET = ET + 6h in December). Headline fixture: Atalanta vs Napoli, Sun Dec 20 14:45 ET.",
-  "fixtures": [
     {
       "date": "2026-12-20",
+      "headline": "Bizarre Napoli scenes as President insults players, then calls in live to confirm Allegri",
+      "source": "Football Italia",
+      "url": "https://football-italia.net/napoli-president-insults-players-live-allegri/amp/"
+    },
+    {
+      "date": "2026-12-20",
+      "headline": "Official : Lecce and Di Francesco end contract by mutual consent after 57 games",
+      "source": "Football Italia",
+      "url": "https://football-italia.net/official-lecce-and-di-francesco-end-contract/"
+    },
+    {
+      "date": "2026-12-20",
+      "headline": "Serie A | Fiorentina 1-3 Bologna: Viola collapse after red card",
+      "source": "Football Italia",
+      "url": "https://football-italia.net/serie-a-fiorentina-1-3-bologna-viola-collapse/"
+    },
+    {
+      "date": "2026-12-20",
+      "headline": "Serie A | Venezia 1-2 Monza: Varela unstoppable with another victory",
+      "source": "Football Italia",
+      "url": "https://football-italia.net/serie-a-venezia-1-2-monza-varela-unstoppable/"
+    }
+  ],
+  "fixtures_note": "Matchday 17, Sat Jan 2 - Sun Jan 3, 2027 (league resumes after the Christmas break; Inter vs Lazio in the Supercoppa Italiana on Tue Dec 22 is not a league fixture). Kick-offs ET, converted from CET (CET = ET + 6h in January). Headline fixtures: Fiorentina vs leaders Lazio Sat Jan 2 09:00 ET and Bologna vs Juventus Sun Jan 3 14:45 ET.",
+  "fixtures": [
+    {
+      "date": "2027-01-02",
       "time_et": "06:30",
+      "home": "Cagliari",
+      "away": "Genoa",
+      "venue": "Unipol Domus"
+    },
+    {
+      "date": "2027-01-02",
+      "time_et": "09:00",
       "home": "Fiorentina",
-      "away": "Bologna",
+      "away": "Lazio",
       "venue": "Stadio Artemio Franchi"
     },
     {
-      "date": "2026-12-20",
+      "date": "2027-01-02",
       "time_et": "09:00",
       "home": "Torino",
-      "away": "Cagliari",
+      "away": "Venezia FC",
       "venue": "Olimpico Grande Torino"
     },
     {
-      "date": "2026-12-20",
-      "time_et": "09:00",
-      "home": "Venezia FC",
-      "away": "Monza",
-      "venue": "Stadio Pier Luigi Penzo"
-    },
-    {
-      "date": "2026-12-20",
+      "date": "2027-01-02",
       "time_et": "12:00",
-      "home": "Genoa",
-      "away": "Udinese",
-      "venue": "Stadio Luigi Ferraris"
+      "home": "Roma",
+      "away": "Frosinone",
+      "venue": "Stadio Olimpico"
     },
     {
-      "date": "2026-12-20",
+      "date": "2027-01-02",
       "time_et": "14:45",
-      "home": "Atalanta",
+      "home": "Monza",
+      "away": "Milan",
+      "venue": "Stadio Brianteo"
+    },
+    {
+      "date": "2027-01-03",
+      "time_et": "06:30",
+      "home": "Inter",
+      "away": "Sassuolo",
+      "venue": "Stadio Giuseppe Meazza"
+    },
+    {
+      "date": "2027-01-03",
+      "time_et": "09:00",
+      "home": "Como 1907",
+      "away": "Lecce",
+      "venue": "Stadio Giuseppe Sinigaglia"
+    },
+    {
+      "date": "2027-01-03",
+      "time_et": "09:00",
+      "home": "Udinese",
+      "away": "Atalanta",
+      "venue": "Bluenergy Stadium"
+    },
+    {
+      "date": "2027-01-03",
+      "time_et": "12:00",
+      "home": "Parma",
       "away": "Napoli",
-      "venue": "New Balance Arena"
+      "venue": "Ennio Tardini"
+    },
+    {
+      "date": "2027-01-03",
+      "time_et": "14:45",
+      "home": "Bologna",
+      "away": "Juventus",
+      "venue": "Renato Dall'Ara"
     }
   ],
   "highlights": [
     {
-      "match": "Roma 0-3 Juventus",
-      "title": "Juve Strikers Sink Roma | ROMA-JUVENTUS | HIGHLIGHTS | Serie A 2026/27",
+      "match": "Atalanta 2-2 Napoli",
+      "title": "Points Shared In Four-Goal Thriller | ATALANTA-NAPOLI | HIGHLIGHTS | Serie A 2026/27",
       "source": "Serie A (YouTube)",
-      "url": "https://www.youtube.com/watch?v=Ra8aiwdMw6A"
+      "url": "https://www.youtube.com/embed/GMQVzvfaQkw?si=szC30C24VgABi6ay"
     },
     {
-      "match": "Milan 1-1 Como 1907",
-      "title": "Pulisic And Paz On Target At San Siro | MILAN-COMO | HIGHLIGHTS | Serie A 2026/27",
+      "match": "Genoa 0-2 Udinese",
+      "title": "Udinese Claim First Away Win | GENOA-UDINESE | HIGHLIGHTS | Serie A 2026/27",
       "source": "Serie A (YouTube)",
-      "url": "https://www.youtube.com/watch?v=4Q19WexL1jM"
+      "url": "https://www.youtube.com/watch?v=B9amJp_SV7U"
     },
     {
-      "match": "Sassuolo 4-1 Parma",
-      "title": "Wild Turnaround In Emilian Derby! | SASSUOLO-PARMA | HIGHLIGHTS | Serie A 2026/27",
+      "match": "Venezia FC 1-2 Monza",
+      "title": "Varela The Hero AGAIN! | VENEZIA-MONZA | HIGHLIGHTS | Serie A 2026/27",
       "source": "Serie A (YouTube)",
-      "url": "https://www.youtube.com/watch?v=qHqI_EFffkY"
+      "url": "https://www.youtube.com/watch?v=Fr-ErhDB2Cw"
     },
     {
-      "match": "Lecce 1-5 Inter",
-      "title": "The Nerazzurri Strike Five in Lecce | LECCE-INTER | HIGHLIGHTS | Serie A 2026/27",
+      "match": "Torino 1-0 Cagliari",
+      "title": "Mandragora Does It For Toro! | TORINO-CAGLIARI | HIGHLIGHTS | Serie A 2026/27",
       "source": "Serie A (YouTube)",
-      "url": "https://www.youtube.com/watch?v=E3Wwx_HwXUk"
+      "url": "https://www.youtube.com/watch?v=jNS4rwrJ3MQ"
     },
     {
-      "match": "Frosinone 2-6 Lazio",
-      "title": "Game, Set and Match Lazio | FROSINONE-LAZIO | HIGHLIGHTS | Serie A 2026/27",
+      "match": "Fiorentina 1-3 Bologna",
+      "title": "Comeback Win For Bologna! | FIORENTINA-BOLOGNA | HIGHLIGHTS | Serie A 2026/27",
       "source": "Serie A (YouTube)",
-      "url": "https://www.youtube.com/watch?v=ZFhFniGKsMY"
+      "url": "https://www.youtube.com/watch?v=ApETvtHeOkw"
     }
   ],
-  "sections_note": "News, fixtures and highlights as of Sun Dec 20, 2026 04:00 ET. News: five Football Italia items from Sat Dec 19 (three match reports plus Bremer and Spalletti reactions). Highlights: the three Sat Dec 19 official Serie A YouTube highlights (Roma-Juventus, Milan-Como, Sassuolo-Parma, all verified in today's search) plus the two Fri Dec 18 official highlights. Fixtures: the 5 remaining Matchday 16 fixtures Sun Dec 20, re-verified Dec 20 against Global Sports Archive kick-off times (CET) and converted to ET."
+  "sections_note": "News, fixtures and highlights as of Mon Dec 21, 2026 04:00 ET. News: five Football Italia items from Sun Dec 20 (Atalanta-Napoli report, Napoli president/Allegri fallout, Lecce-Di Francesco parting, Fiorentina-Bologna and Venezia-Monza reports). Highlights: all five Sun Dec 20 official Serie A YouTube highlights, verified in today's search (Atalanta-Napoli via the verbatim YouTube embed link in the Football Italia report). Fixtures: full Matchday 17, Jan 2-3, 2027, kick-offs cross-checked in ET and CET listings and converted CET = ET + 6h."
 }

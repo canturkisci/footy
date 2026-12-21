@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-20",
+  "as_of": "2026-12-21",
   "assists": [
     {
       "assists": 8,
@@ -64,29 +64,89 @@
   ],
   "fixtures": [
     {
-      "away": "VfB Stuttgart",
-      "date": "2026-12-20",
-      "home": "SC Freiburg",
+      "away": "Mainz 05",
+      "date": "2027-01-08",
+      "home": "Borussia Dortmund",
+      "time_et": "14:30",
+      "venue": "SIGNAL IDUNA PARK, Dortmund"
+    },
+    {
+      "away": "RB Leipzig",
+      "date": "2027-01-09",
+      "home": "SC Paderborn 07",
       "time_et": "09:30",
-      "venue": "Europa-Park-Stadion, Freiburg"
+      "venue": "Home Deluxe Arena, Paderborn"
     },
     {
-      "away": "TSG Hoffenheim",
-      "date": "2026-12-20",
-      "home": "Union Berlin",
+      "away": "SC Freiburg",
+      "date": "2027-01-09",
+      "home": "1. FC Köln",
+      "time_et": "09:30",
+      "venue": "RheinEnergieSTADION, Cologne"
+    },
+    {
+      "away": "Schalke 04",
+      "date": "2027-01-09",
+      "home": "Eintracht Frankfurt",
+      "time_et": "09:30",
+      "venue": "Deutsche Bank Park, Frankfurt"
+    },
+    {
+      "away": "SV Elversberg",
+      "date": "2027-01-09",
+      "home": "TSG Hoffenheim",
+      "time_et": "09:30",
+      "venue": "SNP Arena, Sinsheim"
+    },
+    {
+      "away": "FC Augsburg",
+      "date": "2027-01-09",
+      "home": "VfB Stuttgart",
+      "time_et": "09:30",
+      "venue": "MHPArena, Stuttgart"
+    },
+    {
+      "away": "Bayern Munich",
+      "date": "2027-01-09",
+      "home": "Borussia Mönchengladbach",
+      "time_et": "12:30",
+      "venue": "ista-Borussia-Park, Mönchengladbach"
+    },
+    {
+      "away": "Union Berlin",
+      "date": "2027-01-10",
+      "home": "Werder Bremen",
+      "time_et": "09:30",
+      "venue": "Weserstadion, Bremen"
+    },
+    {
+      "away": "Bayer Leverkusen",
+      "date": "2027-01-10",
+      "home": "Hamburger SV",
       "time_et": "11:30",
-      "venue": "An der alten Forsterei, Berlin"
-    },
-    {
-      "away": "Borussia Mönchengladbach",
-      "date": "2026-12-20",
-      "home": "Schalke 04",
-      "time_et": "13:30",
-      "venue": "VELTINS-Arena, Gelsenkirchen"
+      "venue": "Volksparkstadion, Hamburg"
     }
   ],
-  "fixtures_note": "Remaining Matchday 14 fixtures, Sun 20 Dec 2026 (3 fixtures; Fri 18 and Sat 19 Dec matches already played and included in standings, then the winter break). Kick-offs converted to ET (CET = ET + 6h in December): Sun 15:30/17:30/19:30 CET, per bundesliga.com/GSA re-checked 2026-12-20.",
+  "fixtures_note": "Matchday 15, Fri 8-Sun 10 Jan 2027, after the winter break (9 fixtures). Kick-offs per bundesliga.com (listed in UTC: Fri 19:30, Sat/Sun 14:30, Sat 17:30, Sun 16:30 UTC = 20:30/15:30/18:30/17:30 CET) converted to ET (CET = ET + 6h in January).",
   "highlights": [
+    {
+      "match": "Schalke 04 2–1 Borussia Mönchengladbach",
+      "source": "Bundesliga (YouTube)",
+      "title": "AYHAN HEADS DRAMATIC LATE WINNER! | SCHALKE 04 - M'GLADBACH | Highlights | MD 14 – Bundesliga",
+      "url": "https://www.youtube.com/watch?v=8KUiQCximRs"
+    },
+    {
+      "match": "Union Berlin 1–5 TSG Hoffenheim",
+      "source": "Bundesliga (YouTube)",
+      "title": "DAGHIM Strikes Beautiful! | UNION BERLIN - HOFFENHEIM | Highlights | MD 14 – Bundesliga 2026/27",
+      "url": "https://www.youtube.com/watch?v=X64A8mBMd3M"
+    },
+    {
+      "match": "SC Freiburg 2–1 VfB Stuttgart",
+      "source": "Bundesliga (YouTube)",
+      "title": "LAST-MINUTE DERBY-DRAMA! | SC FREIBURG - VFB STUTTGART | Highlights | Matchday 14 – Bundesliga",
+      "url": "https://www.youtube.com/watch?v=T-6DUjyVg3A"
+    },
     {
       "match": "RB Leipzig 2–0 Borussia Dortmund",
       "source": "Bundesliga (YouTube)",
@@ -98,60 +158,42 @@
       "source": "Bundesliga (YouTube)",
       "title": "Leverkusen Run Riot! | BAYER 04 LEVERKUSEN - EINTRACHT FRANKFURT | Highlights | MD 14 – Bundesliga",
       "url": "https://www.youtube.com/watch?v=qqgTYCGf1Hk"
-    },
-    {
-      "match": "FC Augsburg 3–2 SC Paderborn 07",
-      "source": "beIN SPORTS (YouTube)",
-      "title": "FC Augsburg 3-2 SC Paderborn | Bundesliga 26/27 Match Highlights",
-      "url": "https://www.youtube.com/watch?v=EDSY2gHuwgc"
-    },
-    {
-      "match": "Mainz 05 2–2 1. FC Köln",
-      "source": "beIN SPORTS (YouTube)",
-      "title": "FSV Mainz 2-2 FC Köln | Bundesliga 26/27 Match Highlights",
-      "url": "https://www.youtube.com/watch?v=Or06iCkLs8o"
-    },
-    {
-      "match": "SV Elversberg 1–1 Hamburger SV",
-      "source": "beIN SPORTS (YouTube)",
-      "title": "SV Elversberg 1-1 Hamburg | Bundesliga 26/27 Match Highlights",
-      "url": "https://www.youtube.com/watch?v=RTxSmaq8gzo"
     }
   ],
   "league": "Bundesliga",
   "news": [
     {
-      "date": "2026-12-19",
+      "date": "2026-12-21",
       "headline": "Bundesliga Matchday 14 video highlights",
       "source": "Bundesliga",
       "url": "https://www.bundesliga.com/en/bundesliga/news/bundesliga-video-highlights-bayern-munich-borussia-dortmund-leverkusen-leipzig-937"
     },
     {
-      "date": "2026-12-19",
-      "headline": "Alexis Claude-Maurice inspires Augsburg to a stunning comeback over Paderborn",
-      "source": "Bundesliga",
-      "url": "https://www.bundesliga.com/en/bundesliga/news/augsburg-paderborn-match-report-highlights-matchday-14-40489"
+      "date": "2026-12-20",
+      "headline": "Last-gasp winner earns Schalke 2-1 victory over Gladbach",
+      "source": "FC Schalke 04",
+      "url": "https://schalke04.de/en/bundesliga-en/gladbach-report-home-2627/"
     },
     {
-      "date": "2026-12-19",
-      "headline": "Elversberg and Hamburg share the spoils",
+      "date": "2026-12-20",
+      "headline": "Freiburg seal last-gasp win over Stuttgart to go second at Christmas",
       "source": "Bundesliga",
-      "url": "https://www.bundesliga.com/en/bundesliga/news/elversberg-hamburg-match-report-highlights-matchday-14-40491"
+      "url": "https://www.bundesliga.com/en/bundesliga/news/sport-club-freiburg-vfb-stuttgart-match-report-highlights-matchday-14-40509"
+    },
+    {
+      "date": "2026-12-20",
+      "headline": "Hoffenheim thrash Union Berlin 5-1 in Bundesliga",
+      "source": "Flashscore",
+      "url": "https://www.flashscore.com.au/news/soccer-bundesliga-union-berlin-hoffenheim-report-20-12-2026/vL6bJLW7/"
     },
     {
       "date": "2026-12-19",
       "headline": "RB Leipzig blow nine-man Borussia Dortmund away in a dominant Christmas win",
       "source": "Bundesliga",
       "url": "https://www.bundesliga.com/en/bundesliga/news/rb-leipzig-borussia-dortmund-match-report-highlights-matchday-14-40498"
-    },
-    {
-      "date": "2026-12-19",
-      "headline": "Patrik Schick on target as Bayer Leverkusen go top with victory over Eintracht Frankfurt",
-      "source": "Bundesliga",
-      "url": "https://www.bundesliga.com/en/bundesliga/news/bayer-leverkusen-eintracht-frankfurt-match-report-highlights-matchday-14-moreira-schick-40492"
     }
   ],
-  "notes": "Snapshot as of 2026-12-20 04:00 ET: Matchday 14 in progress — Fri 18 Dec Bayern Munich 2-0 Werder Bremen and all five Sat 19 Dec results are included (Bayer Leverkusen 4-1 Eintracht Frankfurt, FC Augsburg 3-2 SC Paderborn 07, Mainz 05 2-2 1. FC Köln, SV Elversberg 1-1 Hamburger SV, RB Leipzig 2-0 Borussia Dortmund); the three Sun 20 Dec fixtures are NOT included. Twelve teams have played 14; Freiburg, Stuttgart, Hoffenheim, Schalke, Union Berlin and Borussia Mönchengladbach have played 13. Leverkusen lead on 31 points, Dortmund second on 30, Bayern third (29), Freiburg fourth (27), Leipzig fifth (25). Standings verified 2026-12-20 against bundesliga.com official table and Global Sports Archive (all 18 rows identical). Scorers/assists per GSA top 10 (live page re-read 2026-12-20), agreeing with bundesliga.com on scorer counts (Schick 14, Füllkrug 11, Tietz 9, four players on 8, three on 7; order among tied 8-goal players differs slightly). Assist counts differ by provider and GSA figures are used, as before: Kane GSA 8 vs bundesliga.com 7, Grüll GSA 7 vs bundesliga.com 6, Scherhant GSA 4 vs bundesliga.com 5; bundesliga.com lists Tom Bischof (4) in its top 10 where GSA lists Maximilian Beier (4), and Nusa is 8 on both (league-best per bundesliga.com after his assist vs Dortmund).",
+  "notes": "Snapshot as of 2026-12-21 04:00 ET: Matchday 14 complete — all nine fixtures Fri 18-Sun 20 Dec 2026 included (Bayern Munich 2-0 Werder Bremen; Bayer Leverkusen 4-1 Eintracht Frankfurt, FC Augsburg 3-2 SC Paderborn 07, Mainz 05 2-2 1. FC Köln, SV Elversberg 1-1 Hamburger SV, RB Leipzig 2-0 Borussia Dortmund; SC Freiburg 2-1 VfB Stuttgart, Union Berlin 1-5 TSG Hoffenheim, Schalke 04 2-1 Borussia Mönchengladbach). Winter break follows; next fixtures Matchday 15, 8-10 Jan 2027. All 18 teams played 14. Leverkusen lead on 31 points, Freiburg second (30, ahead of Dortmund on goal difference), Dortmund third (30), Bayern fourth (29), Leipzig fifth (25). Standings verified 2026-12-21 against bundesliga.com official table and Global Sports Archive (all 18 rows identical; bundesliga.com lists Werder Bremen and Hoffenheim both 9th on identical points/GF/GA, GSA order Werder 9th / Hoffenheim 10th used for sequential positions). Scorers/assists per GSA top 10 (re-read 2026-12-21), agreeing with bundesliga.com on scorer counts (Schick 14, Füllkrug 11, Tietz 9, four on 8, Suzuki's Sun goal lifts him to 7); bundesliga.com's top-10 includes Felix Nmecha (7) where GSA lists Saïd El Mala (7), order among tied players differs. Assist counts differ by provider and GSA figures are used, as before: Kane GSA 8 vs bundesliga.com 7 (Nusa 8 on both, sole leader per bundesliga.com), Grüll GSA 7 vs bundesliga.com 6, Scherhant GSA 4 vs bundesliga.com 5; bundesliga.com lists Tom Bischof (4) in its top 10 where GSA lists Maximilian Beier (4).",
   "scorers": [
     {
       "goals": 14,
@@ -173,21 +215,21 @@
     },
     {
       "goals": 8,
-      "player": "Christopher Nkunku",
-      "rank": 4,
-      "team": "RB Leipzig"
-    },
-    {
-      "goals": 8,
       "player": "Michael Gregoritsch",
-      "rank": 5,
+      "rank": 4,
       "team": "FC Augsburg"
     },
     {
       "goals": 8,
       "player": "Younes Ebnoutalib",
-      "rank": 6,
+      "rank": 5,
       "team": "Eintracht Frankfurt"
+    },
+    {
+      "goals": 8,
+      "player": "Christopher Nkunku",
+      "rank": 6,
+      "team": "RB Leipzig"
     },
     {
       "goals": 8,
@@ -203,9 +245,9 @@
     },
     {
       "goals": 7,
-      "player": "Felix Nmecha",
+      "player": "Yuito Suzuki",
       "rank": 9,
-      "team": "Borussia Dortmund"
+      "team": "SC Freiburg"
     },
     {
       "goals": 7,
@@ -215,14 +257,14 @@
     }
   ],
   "season": "2026-27",
-  "sections_note": "News are five bundesliga.com items dated 19 Dec 2026 from the news index at snapshot (Matchday 14 highlights round-up first, then Saturday match reports). Fixtures are the remaining 3 Matchday 14 fixtures (Sun 20 Dec), kick-offs CET converted to ET. Highlights are the five Sat 19 Dec Matchday 14 matches: official Bundesliga YouTube videos for Leipzig-Dortmund and Leverkusen-Frankfurt, beIN SPORTS YouTube match highlights for Augsburg-Paderborn, Mainz-Köln and Elversberg-Hamburg (official Bundesliga YouTube versions for those three were not surfaced in search at snapshot); all URLs copied verbatim from search results.",
+  "sections_note": "News are the Matchday 14 highlights round-up (published 21 Dec 2026 ET), the three Sun 20 Dec match reports (Schalke club site, bundesliga.com Freiburg report, Flashscore Hoffenheim report — bundesliga.com Schalke/Hoffenheim report URLs were not surfaced in search), and the Sat 19 Dec Leipzig-Dortmund report. Fixtures are the full Matchday 15 set after the winter break, kick-offs converted to ET. Highlights are official Bundesliga YouTube videos for the three Sun 20 Dec matches plus Leipzig-Dortmund and Leverkusen-Frankfurt from Sat 19 Dec; all URLs copied verbatim from search results.",
   "slug": "bundesliga",
   "sources": [
     "https://www.bundesliga.com/en/bundesliga/table",
     "https://www.bundesliga.com/en/bundesliga/stats/players",
-    "https://ar.globalsportsarchive.com/competition/soccer/bundesliga-2026-2027/regular-season/152189/",
+    "https://globalsportsarchive.com/en/soccer/competition/bundesliga-2026-2027/80261",
     "https://www.bundesliga.com/en/bundesliga/news",
-    "https://www.bundesliga.com/en/bundesliga/matchday"
+    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/15/"
   ],
   "standings": [
     {
@@ -239,13 +281,25 @@
     },
     {
       "drawn": 3,
+      "ga": 15,
+      "gd": 15,
+      "gf": 30,
+      "lost": 2,
+      "played": 14,
+      "points": 30,
+      "pos": 2,
+      "team": "SC Freiburg",
+      "won": 9
+    },
+    {
+      "drawn": 3,
       "ga": 13,
       "gd": 10,
       "gf": 23,
       "lost": 2,
       "played": 14,
       "points": 30,
-      "pos": 2,
+      "pos": 3,
       "team": "Borussia Dortmund",
       "won": 9
     },
@@ -257,20 +311,8 @@
       "lost": 1,
       "played": 14,
       "points": 29,
-      "pos": 3,
-      "team": "Bayern Munich",
-      "won": 8
-    },
-    {
-      "drawn": 3,
-      "ga": 14,
-      "gd": 14,
-      "gf": 28,
-      "lost": 2,
-      "played": 13,
-      "points": 27,
       "pos": 4,
-      "team": "SC Freiburg",
+      "team": "Bayern Munich",
       "won": 8
     },
     {
@@ -334,6 +376,18 @@
       "won": 5
     },
     {
+      "drawn": 1,
+      "ga": 25,
+      "gd": 0,
+      "gf": 25,
+      "lost": 7,
+      "played": 14,
+      "points": 19,
+      "pos": 10,
+      "team": "TSG Hoffenheim",
+      "won": 6
+    },
+    {
       "drawn": 5,
       "ga": 20,
       "gd": 2,
@@ -341,21 +395,9 @@
       "lost": 5,
       "played": 14,
       "points": 17,
-      "pos": 10,
+      "pos": 11,
       "team": "1. FC Köln",
       "won": 4
-    },
-    {
-      "drawn": 2,
-      "ga": 23,
-      "gd": -2,
-      "gf": 21,
-      "lost": 6,
-      "played": 13,
-      "points": 17,
-      "pos": 11,
-      "team": "VfB Stuttgart",
-      "won": 5
     },
     {
       "drawn": 2,
@@ -371,26 +413,26 @@
     },
     {
       "drawn": 2,
+      "ga": 25,
+      "gd": -3,
+      "gf": 22,
+      "lost": 7,
+      "played": 14,
+      "points": 17,
+      "pos": 13,
+      "team": "VfB Stuttgart",
+      "won": 5
+    },
+    {
+      "drawn": 2,
       "ga": 29,
       "gd": -15,
       "gf": 14,
       "lost": 7,
       "played": 14,
       "points": 17,
-      "pos": 13,
-      "team": "Hamburger SV",
-      "won": 5
-    },
-    {
-      "drawn": 1,
-      "ga": 24,
-      "gd": -4,
-      "gf": 20,
-      "lost": 7,
-      "played": 13,
-      "points": 16,
       "pos": 14,
-      "team": "TSG Hoffenheim",
+      "team": "Hamburger SV",
       "won": 5
     },
     {
@@ -407,23 +449,23 @@
     },
     {
       "drawn": 4,
-      "ga": 21,
-      "gd": -12,
-      "gf": 9,
+      "ga": 22,
+      "gd": -11,
+      "gf": 11,
       "lost": 7,
-      "played": 13,
-      "points": 10,
+      "played": 14,
+      "points": 13,
       "pos": 16,
       "team": "Schalke 04",
-      "won": 2
+      "won": 3
     },
     {
       "drawn": 4,
-      "ga": 32,
-      "gd": -21,
-      "gf": 11,
-      "lost": 8,
-      "played": 13,
+      "ga": 37,
+      "gd": -25,
+      "gf": 12,
+      "lost": 9,
+      "played": 14,
       "points": 7,
       "pos": 17,
       "team": "Union Berlin",
@@ -431,11 +473,11 @@
     },
     {
       "drawn": 3,
-      "ga": 34,
-      "gd": -16,
-      "gf": 18,
-      "lost": 9,
-      "played": 13,
+      "ga": 36,
+      "gd": -17,
+      "gf": 19,
+      "lost": 10,
+      "played": 14,
       "points": 6,
       "pos": 18,
       "team": "Borussia Mönchengladbach",

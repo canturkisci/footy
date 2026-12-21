@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T04:01:17-05:00",
+ "generatedAt": "2026-12-21T04:04:52-05:00",
  "season": "2026-27",
  "source": "ESPN public scoreboard endpoints (site.api.espn.com)",
  "competitions": {
@@ -15642,7 +15642,7 @@
    "kickoffUtc": "2026-12-20T10:30Z",
    "date": "2026-12-20",
    "tbd": false,
-   "status": "scheduled",
+   "status": "played",
    "round": null,
    "venue": "Eryaman Stadium"
   },
@@ -15658,7 +15658,7 @@
    "kickoffUtc": "2026-12-20T11:30Z",
    "date": "2026-12-20",
    "tbd": false,
-   "status": "scheduled",
+   "status": "played",
    "round": null,
    "venue": "Stadio Artemio Franchi"
   },
@@ -15674,7 +15674,7 @@
    "kickoffUtc": "2026-12-20T13:00Z",
    "date": "2026-12-20",
    "tbd": false,
-   "status": "scheduled",
+   "status": "played",
    "round": null,
    "venue": "Estadio de Vallecas"
   },
@@ -15690,7 +15690,7 @@
    "kickoffUtc": "2026-12-20T13:00Z",
    "date": "2026-12-20",
    "tbd": false,
-   "status": "scheduled",
+   "status": "played",
    "round": null,
    "venue": "Samsun 19 Mayis Stadium"
   },
@@ -15706,7 +15706,7 @@
    "kickoffUtc": "2026-12-20T14:00Z",
    "date": "2026-12-20",
    "tbd": false,
-   "status": "scheduled",
+   "status": "played",
    "round": null,
    "venue": "American Express Stadium"
   },
@@ -15722,7 +15722,7 @@
    "kickoffUtc": "2026-12-20T14:00Z",
    "date": "2026-12-20",
    "tbd": false,
-   "status": "scheduled",
+   "status": "played",
    "round": null,
    "venue": "The City Ground"
   },
@@ -15738,7 +15738,7 @@
    "kickoffUtc": "2026-12-20T14:00Z",
    "date": "2026-12-20",
    "tbd": false,
-   "status": "scheduled",
+   "status": "played",
    "round": null,
    "venue": "Stadium of Light"
   },
@@ -15754,7 +15754,7 @@
    "kickoffUtc": "2026-12-20T14:00Z",
    "date": "2026-12-20",
    "tbd": false,
-   "status": "scheduled",
+   "status": "played",
    "round": null,
    "venue": "Stadio Olimpico Grande Torino"
   },
@@ -15770,7 +15770,7 @@
    "kickoffUtc": "2026-12-20T14:00Z",
    "date": "2026-12-20",
    "tbd": false,
-   "status": "scheduled",
+   "status": "played",
    "round": null,
    "venue": "Stadio Pier Luigi Penzo"
   },
@@ -15786,7 +15786,7 @@
    "kickoffUtc": "2026-12-20T14:30Z",
    "date": "2026-12-20",
    "tbd": false,
-   "status": "scheduled",
+   "status": "played",
    "round": null,
    "venue": "Europa-Park Stadion"
   },
@@ -15802,7 +15802,7 @@
    "kickoffUtc": "2026-12-20T15:15Z",
    "date": "2026-12-20",
    "tbd": false,
-   "status": "scheduled",
+   "status": "played",
    "round": null,
    "venue": "Balaidos"
   },
@@ -15818,7 +15818,7 @@
    "kickoffUtc": "2026-12-20T16:00Z",
    "date": "2026-12-20",
    "tbd": false,
-   "status": "scheduled",
+   "status": "played",
    "round": null,
    "venue": "Vodafone Park"
   },
@@ -15834,7 +15834,7 @@
    "kickoffUtc": "2026-12-20T16:30Z",
    "date": "2026-12-20",
    "tbd": false,
-   "status": "scheduled",
+   "status": "played",
    "round": null,
    "venue": "Stadion An der Alten Försterei"
   },
@@ -15850,7 +15850,7 @@
    "kickoffUtc": "2026-12-20T16:30Z",
    "date": "2026-12-20",
    "tbd": false,
-   "status": "scheduled",
+   "status": "played",
    "round": null,
    "venue": "Emirates Stadium"
   },
@@ -15866,7 +15866,7 @@
    "kickoffUtc": "2026-12-20T17:00Z",
    "date": "2026-12-20",
    "tbd": false,
-   "status": "scheduled",
+   "status": "played",
    "round": null,
    "venue": "Stadio Luigi Ferraris"
   },
@@ -15882,7 +15882,7 @@
    "kickoffUtc": "2026-12-20T17:30Z",
    "date": "2026-12-20",
    "tbd": false,
-   "status": "scheduled",
+   "status": "played",
    "round": null,
    "venue": "Mendizorrotza"
   },
@@ -15898,7 +15898,7 @@
    "kickoffUtc": "2026-12-20T17:30Z",
    "date": "2026-12-20",
    "tbd": false,
-   "status": "scheduled",
+   "status": "played",
    "round": null,
    "venue": "Estadio Coliseum"
   },
@@ -15914,7 +15914,7 @@
    "kickoffUtc": "2026-12-20T18:30Z",
    "date": "2026-12-20",
    "tbd": false,
-   "status": "scheduled",
+   "status": "played",
    "round": null,
    "venue": "Veltins Arena"
   },
@@ -15930,7 +15930,7 @@
    "kickoffUtc": "2026-12-20T19:45Z",
    "date": "2026-12-20",
    "tbd": false,
-   "status": "scheduled",
+   "status": "played",
    "round": null,
    "venue": "New Balance Arena"
   },
@@ -15946,7 +15946,7 @@
    "kickoffUtc": "2026-12-20T20:00Z",
    "date": "2026-12-20",
    "tbd": false,
-   "status": "scheduled",
+   "status": "played",
    "round": null,
    "venue": "Riazor"
   },
