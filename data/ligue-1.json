@@ -2,18 +2,18 @@
   "league": "Ligue 1",
   "slug": "ligue-1",
   "season": "2026-27",
-  "as_of": "2026-12-21",
+  "as_of": "2026-12-22",
   "sources": [
-    "https://www.psg.fr/en/mens-football/standings/season/2026-10",
+    "https://sportradar.com/?q=1907454439988103919",
     "https://xgstats.com/leagues/ligue-1",
     "https://www.soccernews.com/soccer-stats/ligue-1/top-scorers-assists/",
     "https://www.vavel.com/en/data/ligue-1/fixtures/",
     "https://mytacticsite.com/stories/marseille-ligue-1-point-deduction-dncg-december-2026",
-    "https://www.flashscore.co.ke/news/marseille-and-lyon-advance-in-french-cup-paris-fc-dumped-out-by-sochaux/2Bgl51yH/",
-    "https://cms.thescore.com/fra_fed/news/3689019",
-    "https://www.yardbarker.com/soccer/articles/regraguis_first_outing_rennes_thrash_sabl_fc_6_0_in_the_coupe_de_france/s1_17790_44739028",
-    "https://parisfc.fr/en/pro-mens-team/french-cup-defeated-by-sochaux-our-team-is-out-of-the-competition-2-3/",
-    "https://www.abovethespread.com/articles/ligue-1-daily-report-2026-12-20-psg-cruise-past-milizac-as-idder-scores-on-2869",
+    "https://zttfjjfhgyyeizbu.global.ssl.fastly.net/en/sports/20261221-ligue-1-big-guns-face-lower-tier-opposition-in-last-32-of-coupe-de-france",
+    "https://www.uaetimes.news/news/psg-thrash-saint-pierre-milizac-to-progress-in-coupe-de-france202612211017110011/",
+    "https://terraworldnews.com/en/news/2026/12/21/sochaux-paris-fc-coupe-2026-12-21",
+    "https://lyontribune.com/en/sport/ol-nancy-2-2-tirs-au-but-4-1-coupe-de-france-16es/",
+    "https://onefootball.com/en/news/coupe-de-france-chambly-it-is-44001101",
     "https://www.youtube.com/watch?v=-LyQcUBYhvc",
     "https://www.youtube.com/watch?v=3L7fEGHbGzk",
     "https://www.youtube.com/watch?v=MMv5MwAqK80",
@@ -363,40 +363,40 @@
       "assists": 3
     }
   ],
-  "notes": "Snapshot Mon 2026-12-21 04:00 ET: Matchday 14 complete (Dec 11-13); no Ligue 1 matches Dec 14-20, none in progress — winter break until Matchday 15 Jan 2-3, 2027. Coupe de France round of 64 excluded from league table/stats: Sun Dec 20 Lens 2-0 Reipertswiller, Marseille 5-0 at Castanet, Lille 3-1 at Valenciennes, Lyon 2-2 Nancy (won on penalties), Rennes 6-0 at Sable in Walid Regragui's first match (Lepaul hat-trick, cup only), Monaco 6-0 at Riviera, Paris FC out 2-3 at home to Ligue 2 Sochaux; Sat Dec 19 PSG 6-0 at Saint-Pierre Milizac. POINTS DEDUCTION still applies: Thu Dec 17 DNCG deducted Olympique Marseille 1 point immediate for missing summer wage-reduction targets; no appeal, restrictions lifted. Marseille 2nd on 26 (9 behind PSG 35, 2 ahead Paris FC 24), not 27 on pitch — points_deduction=1. PSG.fr official standings crawled Dec 21 confirm Marseille 26 and full 18-team table unchanged; FLAG xGstats and several providers still show 27 (deduction not applied) and xGstats orders Lorient 7th/Lille 8th, while PSG.fr has Lille 7th ahead of Lorient 8th (both 22 pts, GD +3; Lille GF 16 vs Lorient 14) — following PSG.fr. All other rows agree. Scorers/assists xGstats primary cross-checked soccernews (updated Dec 21): Lepaul 12, Gouiri 11, Wahi/Sinayoko 9; Thauvin 9 assists, Casseres Jr. 6, Sinayoko/Nagida 5. FLAG tie ordering provider-defined at 6 goals (Sima/El Ouazzani/Tengstedt/Torres in top-10; Maja/Mafouta/Ajorque also 6) and 3 assists (Hakimi/Thomasson 9-10, many tied). FLAG assists: Sportradar/Vavel list Thauvin 10 — following xGstats/soccernews 9.",
+  "notes": "Snapshot Tue 2026-12-22 04:00 ET: Matchday 14 complete (Dec 11-13); no Ligue 1 matches Dec 14-21, none in progress — winter break until Matchday 15 Jan 2-3, 2027. Coupe de France round of 64 (Dec 19-20) and Dec 21 last-32 draw excluded from league table/stats. POINTS DEDUCTION still applies: Thu Dec 17 DNCG deducted Olympique Marseille 1 point immediate for missing summer wage-reduction targets; no appeal, restrictions lifted. Marseille 2nd on 26 (9 behind PSG 35, 2 ahead Paris FC 24), not 27 on pitch — points_deduction=1. Sportradar table (crawled Dec 22 run) explicitly notes '1 point deducted' and confirms full 18-team table, Lille 7th ahead of Lorient 8th (both 22, GD +3; Lille GF 16 vs Lorient 14). FLAG xGstats and several providers still show Marseille 27 (deduction not applied) and xGstats orders Lorient 7th/Lille 8th — following Sportradar/PSG.fr order from Dec 21. All other rows agree across Sportradar/xGstats. Scorers/assists xGstats primary cross-checked soccernews (last updated Dec 22): Lepaul 12, Gouiri 11, Wahi/Sinayoko 9; Thauvin 9 assists, Casseres Jr. 6, Sinayoko/Nagida 5. FLAG tie ordering provider-defined at 6 goals (Sima/El Ouazzani/Tengstedt/Torres in top-10; Maja/Mafouta/Ajorque also 6) and 3 assists (Hakimi/Thomasson 9-10, many tied). FLAG assists provider-defined: Sportradar/Vavel list Thauvin 10 and soccernews lists Sinayoko 4 (vs xGstats 5) — following xGstats (Thauvin 9, Sinayoko 5) as Dec 21.",
   "news": [
     {
-      "date": "2026-12-20",
-      "headline": "Holders Lens and Marseille advance in French Cup, Paris FC dumped out by Sochaux",
-      "source": "Flashscore",
-      "url": "https://www.flashscore.co.ke/news/marseille-and-lyon-advance-in-french-cup-paris-fc-dumped-out-by-sochaux/2Bgl51yH/"
+      "date": "2026-12-21",
+      "headline": "Ligue 1 big guns face lower tier opposition in last 32 of Coupe de France",
+      "source": "RFI",
+      "url": "https://zttfjjfhgyyeizbu.global.ssl.fastly.net/en/sports/20261221-ligue-1-big-guns-face-lower-tier-opposition-in-last-32-of-coupe-de-france"
     },
     {
-      "date": "2026-12-20",
-      "headline": "Marseille, Lille, Lyon advance in French Cup",
-      "source": "theScore",
-      "url": "https://cms.thescore.com/fra_fed/news/3689019"
+      "date": "2026-12-21",
+      "headline": "PSG thrash Saint-Pierre Milizac to progress in Coupe de France",
+      "source": "UAE Times",
+      "url": "https://www.uaetimes.news/news/psg-thrash-saint-pierre-milizac-to-progress-in-coupe-de-france202612211017110011/"
     },
     {
-      "date": "2026-12-20",
-      "headline": "Regragui's first outing: Rennes thrash Sable FC 6-0 in the Coupe de France",
-      "source": "Yardbarker",
-      "url": "https://www.yardbarker.com/soccer/articles/regraguis_first_outing_rennes_thrash_sabl_fc_6_0_in_the_coupe_de_france/s1_17790_44739028"
+      "date": "2026-12-21",
+      "headline": "French Cup: 2nd-division Sochaux knocks out Ligue 1's 3rd-place Paris FC",
+      "source": "Terra World News",
+      "url": "https://terraworldnews.com/en/news/2026/12/21/sochaux-paris-fc-coupe-2026-12-21"
     },
     {
-      "date": "2026-12-20",
-      "headline": "French Cup: Defeated by Sochaux, Paris FC are out of the competition (2-3)",
-      "source": "Paris FC",
-      "url": "https://parisfc.fr/en/pro-mens-team/french-cup-defeated-by-sochaux-our-team-is-out-of-the-competition-2-3/"
+      "date": "2026-12-21",
+      "headline": "Coupe de France: OL knock Nancy out on penalties (2-2, 4-1) and reach the last 32",
+      "source": "Lyon Tribune",
+      "url": "https://lyontribune.com/en/sport/ol-nancy-2-2-tirs-au-but-4-1-coupe-de-france-16es/"
     },
     {
-      "date": "2026-12-20",
-      "headline": "Ligue 1 Daily Report - 2026-12-20: PSG cruise past Milizac as Idder scores on senior debut",
-      "source": "Above The Spread",
-      "url": "https://www.abovethespread.com/articles/ligue-1-daily-report-2026-12-20-psg-cruise-past-milizac-as-idder-scores-on-2869"
+      "date": "2026-12-21",
+      "headline": "Coupe de France: Chambly it is",
+      "source": "OneFootball",
+      "url": "https://onefootball.com/en/news/coupe-de-france-chambly-it-is-44001101"
     }
   ],
-  "fixtures_note": "Next matchday in full: Matchday 15 after winter break, Sat Jan 2 (5) and Sun Jan 3, 2027 (4) — 9 fixtures. Kick-offs ET re-verified Dec 21 against GMT listings (Jan 2 16:00/20:00 GMT = 11:00/15:00 ET; Jan 3 14:00/16:15/19:45 GMT = 09:00/11:15/14:45 ET; CET = ET + 6h) and Vavel fixtures.",
+  "fixtures_note": "Next matchday in full: Matchday 15 after winter break, Sat Jan 2 (5) and Sun Jan 3, 2027 (4) — 9 fixtures. Kick-offs ET re-verified Dec 22 against GMT listings (Jan 2 16:00/20:00 GMT = 11:00/15:00 ET; Jan 3 14:00/16:15/19:45 GMT = 09:00/11:15/14:45 ET; CET = ET + 6h), Vavel fixtures and Sportradar venues.",
   "fixtures": [
     {
       "date": "2027-01-02",
@@ -494,5 +494,5 @@
       "url": "https://www.youtube.com/watch?v=4PriN7AocXk"
     }
   ],
-  "sections_note": "Highlights: 5 verified from registry channel beIN SPORTS USA (YouTube) — Best Goals Week 14 plus Lyon-Marseille, Rennes-Monaco, Lorient-Lille (Sun Dec 13) and PSG-Paris FC extended (Sat Dec 12); no newer Ligue 1 matches since (winter break; Dec 18-20 Coupe de France excluded). News: 5, all Dec 20 Coupe de France. Fixtures: full Matchday 15 (9, Jan 2-3), kick-offs re-verified Dec 21."
+  "sections_note": "Highlights: 5 verified from registry channel beIN SPORTS USA (YouTube) — Best Goals Week 14 plus Lyon-Marseille, Rennes-Monaco, Lorient-Lille (Sun Dec 13) and PSG-Paris FC extended (Sat Dec 12); Lyon-Marseille and Rennes-Monaco re-verified Dec 22 search; no newer Ligue 1 matches since (winter break; Dec 19-20 Coupe de France excluded). News: 5, all Dec 21 (Coupe de France last-32 draw / round-of-64 reports). Fixtures: full Matchday 15 (9, Jan 2-3), kick-offs re-verified Dec 22."
 }

@@ -2,22 +2,21 @@
   "league": "Süper Lig",
   "slug": "super-lig",
   "season": "2026-27",
-  "as_of": "2026-12-21",
+  "as_of": "2026-12-22",
   "sources": [
     "https://globalsportsarchive.com/en/soccer/competition/trendyol-super-lig-2026-2027/80283",
     "https://uniquescores.com/football/league/super-lig/",
     "https://sporteden.com/football/league/44/sueper-lig",
-    "https://www.internetspor.com/haber/super-lig-16-hafta-sonuclari-puan-durumu-besiktas-ikinci-galatasaray-4-puan-fark-gift-orban-vlahovic-trabzonspor-kocaelispor",
-    "https://dailyofturkey.com/besiktas-surge-to-2nd-with-3-0-super-lig-win-over-rizespor/",
-    "https://www.fanatik.com.tr/futbol/ozet-genclerbirligi-hasrete-son-verdi-corum-fk-dususu-durduramadi-genclerbirligi-arca-corum-fk-2648827",
-    "https://www.ntvspor.net/futbol/galeri-salih-ucan-atti-genclerbirliginde-cagdas-atan-siftah-yapti-corum-fk-kabustan-uyanamiyor-435127",
-    "https://www.oneerscore.live/2026/12/galatasaray-1-1-alanyaspor-super-lig.html",
-    "https://foot-africa.com/en/leagues/turkey/super-lig/fixtures/",
+    "https://theturkiyetimes.com/en/news/super-lig-first-stage-ends-galatasaray-on-top-besiktas-4-points-behind",
+    "https://turkeydailynews.com/super-lig-week-16-galatasaray-lead-winter-break-besiktas-second-kocaelispor-beat-trabzonspor/",
+    "https://www.ntvspor.net/amp/futbol/galeri-trendyol-super-ligde-2026-yilini-galatasaray-zirvede-bitirdi-puan-durumu-ve-ara-donusu-fikstur-435200",
+    "https://www.fanatik.com.tr/trabzonspor/live-ozet-trabzonspor-evinde-ilk-kez-kayip-gulliksenden-son-dakika-golu-trabzonspor-kocaelispor-mac-sonucu-0-1-2648935",
+    "https://foot-africa.com/en/news/mohamed-salah-silenced-as-kocaelispor-stun-trabzonspor-1-0-1456034/",
+    "https://www.youtube.com/watch?v=YzuaaAW0muE",
     "https://www.youtube-nocookie.com/embed/Y5VB2-m8JZA?rel=0",
     "https://www.youtube.com/watch?v=dO9mf428Yuc",
     "https://www.youtube.com/watch?v=XdwAm8WHItE",
-    "https://www.youtube-nocookie.com/embed/KbyMvUs7F-k?rel=0",
-    "https://www.youtube-nocookie.com/embed/WbJIVTeRXdU?rel=0"
+    "https://www.youtube-nocookie.com/embed/KbyMvUs7F-k?rel=0"
   ],
   "standings": [
     {
@@ -47,13 +46,13 @@
     {
       "pos": 3,
       "team": "Trabzonspor",
-      "played": 15,
+      "played": 16,
       "won": 11,
       "drawn": 1,
-      "lost": 3,
+      "lost": 4,
       "gf": 32,
-      "ga": 11,
-      "gd": 21,
+      "ga": 12,
+      "gd": 20,
       "points": 34
     },
     {
@@ -70,6 +69,18 @@
     },
     {
       "pos": 5,
+      "team": "Kocaelispor",
+      "played": 16,
+      "won": 9,
+      "drawn": 3,
+      "lost": 4,
+      "gf": 21,
+      "ga": 14,
+      "gd": 7,
+      "points": 30
+    },
+    {
+      "pos": 6,
       "team": "Fenerbahçe",
       "played": 16,
       "won": 8,
@@ -81,7 +92,7 @@
       "points": 28
     },
     {
-      "pos": 6,
+      "pos": 7,
       "team": "Kasımpaşa",
       "played": 16,
       "won": 7,
@@ -91,18 +102,6 @@
       "ga": 16,
       "gd": 7,
       "points": 28
-    },
-    {
-      "pos": 7,
-      "team": "Kocaelispor",
-      "played": 15,
-      "won": 8,
-      "drawn": 3,
-      "lost": 4,
-      "gf": 20,
-      "ga": 14,
-      "gd": 6,
-      "points": 27
     },
     {
       "pos": 8,
@@ -361,113 +360,112 @@
       "assists": 4
     }
   ],
-  "notes": "Snapshot as of 04:00 ET Mon Dec 21, 2026 (12:00 TRT), including Matchweek 16 matches through Sun Dec 20: Dec 18-19 results as in the Dec 20 edition, plus Dec 20 Gençlerbirliği 2-1 Çorum FK (Koita 19', Kyziridis 22', Salih Uçan 54'), Samsunspor 1-1 Gaziantep FK (Afonso Sousa 29', Myenty Abena 89') and Beşiktaş 3-0 Çaykur Rizespor (Černý 44', Olaitan 50', Vlahović 74'). The final Matchweek 16 match, Trabzonspor v Kocaelispor on Dec 21 (12:00 ET), is after the snapshot and NOT included; Trabzonspor and Kocaelispor have played 15, all others 16. Galatasaray lead on 39, Beşiktaş 2nd on 35, Trabzonspor 34, Amed SK 33; Eyüpspor bottom on 4. Totals: 143 matches, 428 goals. Standings/scorers/assists primary Global Sports Archive (registry), cross-checked UniqueScores full table (all 18 rows agree) and SportEden leaders (Orban 16, Vlahović 15, Sara 7). Provider disagreements: UniqueScores/Sportradar top-scorer snippets still show Vlahović 14 (stale, pre-Dec 20 goal) — GSA and SportEden show 15, followed. Assists are provider-defined; followed GSA (Orkun Kökçü's Dec 20 assist takes him to 5 and into the top 10; İrfan Kahveci drops out). GSA lists the 10th scorer as Diaa Sabi'a (7); rendered Dia Saba. The beIN description credits Samsunspor's equaliser to Drissa Camara 88' while most reports credit Myenty Abena 89' (assist Camara) — followed the majority. No points deductions mentioned. TFF site returned no directly readable current table page in search; GSA/UniqueScores used.",
+  "notes": "Snapshot as of 04:00 ET Tue Dec 22, 2026 (12:00 TRT), including all Matchweek 16 matches through Mon Dec 21: the closing match Trabzonspor 0-1 Kocaelispor on Dec 21 (Tobias Gulliksen 90+5', assist Berkan Kutlu), which ended Trabzonspor's perfect home record, left them 3rd on 34 and lifted Kocaelispor to 5th on 30. All 18 teams have played 16; the league is now on its winter break. Galatasaray lead on 39, Beşiktaş 2nd on 35, Trabzonspor 34, Amed SK 33; Eyüpspor bottom on 4. Totals: 144 matches, 429 goals. Standings/scorers/assists primary Global Sports Archive (registry), cross-checked against UniqueScores full table (all 18 rows agree) and SportEden (144 matches/429 goals, Orban 16, Vlahović 15, Sara 7). Scorers and assists unchanged by the Dec 21 match (Gulliksen/Berkan Kutlu outside both top 10s). Provider disagreements: assists are provider-defined — some providers (SportStats/Statistico) credit Orkun Kökçü and Mason Greenwood with 6 assists and SoccerNews credits Ivan Brnić with 7 and Gift Orban with 15 goals; followed GSA (Orkun 5, Greenwood 5, Brnić 6, Orban 16). GSA lists the 10th scorer as Diaa Sabi'a (7); rendered Dia Saba. No points deductions mentioned. TFF site returned no directly readable current table page in search; GSA/UniqueScores used.",
   "news": [
     {
-      "date": "2026-12-20",
-      "headline": "Beşiktaş surge to 2nd with 3-0 Süper Lig win over Rizespor",
-      "source": "Daily of Turkey",
-      "url": "https://dailyofturkey.com/besiktas-surge-to-2nd-with-3-0-super-lig-win-over-rizespor/"
+      "date": "2026-12-22",
+      "headline": "Süper Lig first stage ends: Galatasaray on top, Beşiktaş 4 points behind",
+      "source": "The Türkiye Times",
+      "url": "https://theturkiyetimes.com/en/news/super-lig-first-stage-ends-galatasaray-on-top-besiktas-4-points-behind"
     },
-    {
-      "date": "2026-12-20",
-      "headline": "Süper Lig 16. hafta sonuçları ve puan durumu, Beşiktaş ikinci",
-      "source": "İnternet Spor",
-      "url": "https://www.internetspor.com/haber/super-lig-16-hafta-sonuclari-puan-durumu-besiktas-ikinci-galatasaray-4-puan-fark-gift-orban-vlahovic-trabzonspor-kocaelispor"
-    },
-    {
-      "date": "2026-12-20",
-      "headline": "Gençlerbirliği hasrete son verdi, Çorum FK düşüşü durduramadı! Gençlerbirliği - Arca Çorum FK maç sonucu: 2-1",
-      "source": "Fanatik",
-      "url": "https://www.fanatik.com.tr/futbol/ozet-genclerbirligi-hasrete-son-verdi-corum-fk-dususu-durduramadi-genclerbirligi-arca-corum-fk-2648827"
-    },
-    {
-      "date": "2026-12-20",
-      "headline": "Salih Uçan attı, Gençlerbirliği'nde Çağdaş Atan siftah yaptı! Çorum FK kabustan uyanamıyor",
-      "source": "NTV Spor",
-      "url": "https://www.ntvspor.net/futbol/galeri-salih-ucan-atti-genclerbirliginde-cagdas-atan-siftah-yapti-corum-fk-kabustan-uyanamiyor-435127"
-    },
-    {
-      "date": "2026-12-19",
-      "headline": "Galatasaray 1-1 Alanyaspor: Super Lig match report",
-      "source": "OneerScore",
-      "url": "https://www.oneerscore.live/2026/12/galatasaray-1-1-alanyaspor-super-lig.html"
-    }
-  ],
-  "fixtures_note": "Next 10 fixtures in date order: the remaining Matchweek 16 match on Dec 21, then the full Matchweek 17 (9 matches) after the winter break, Jan 15-18, 2027. Kickoffs converted TRT-8h to ET. Note: some providers list Gaziantep FK v Galatasaray on Jan 17 instead of Jan 15; the Jan 15 20:00 TRT slot is the majority listing (Foot Africa, Transfermarkt, OddAlerts) and is followed here.",
-  "fixtures": [
     {
       "date": "2026-12-21",
-      "time_et": "12:00",
-      "home": "Trabzonspor",
-      "away": "Kocaelispor",
-      "venue": "Papara Park"
+      "headline": "Galatasaray top at Süper Lig winter break as Beşiktaş climb to second",
+      "source": "Turkey Daily News",
+      "url": "https://turkeydailynews.com/super-lig-week-16-galatasaray-lead-winter-break-besiktas-second-kocaelispor-beat-trabzonspor/"
     },
+    {
+      "date": "2026-12-21",
+      "headline": "Trendyol Süper Lig'de 2026 yılını Galatasaray zirvede bitirdi: Puan durumu ve ara dönüşü fikstür",
+      "source": "NTV Spor",
+      "url": "https://www.ntvspor.net/amp/futbol/galeri-trendyol-super-ligde-2026-yilini-galatasaray-zirvede-bitirdi-puan-durumu-ve-ara-donusu-fikstur-435200"
+    },
+    {
+      "date": "2026-12-21",
+      "headline": "(ÖZET) Trabzonspor evinde ilk kez kayıp! Gulliksen'den son dakika golü | Trabzonspor - Kocaelispor maç sonucu 0-1",
+      "source": "Fanatik",
+      "url": "https://www.fanatik.com.tr/trabzonspor/live-ozet-trabzonspor-evinde-ilk-kez-kayip-gulliksenden-son-dakika-golu-trabzonspor-kocaelispor-mac-sonucu-0-1-2648935"
+    },
+    {
+      "date": "2026-12-21",
+      "headline": "Mohamed Salah silenced as Kocaelispor stun Trabzonspor 1-0",
+      "source": "Foot Africa",
+      "url": "https://foot-africa.com/en/news/mohamed-salah-silenced-as-kocaelispor-stun-trabzonspor-1-0-1456034/"
+    }
+  ],
+  "fixtures_note": "Full next matchday: Matchweek 17 (9 matches) after the winter break, Jan 15-18, 2027, per NTV Spor's published programme; kickoffs converted TRT-8h to ET and venues as listed by NTV Spor. Note: some providers still list Gaziantep FK v Galatasaray on Jan 17 or with time TBD; the Jan 15 20:00 TRT slot is the majority/current listing (NTV Spor, Fotomaç, UniqueScores) and is followed here.",
+  "fixtures": [
     {
       "date": "2027-01-15",
       "time_et": "12:00",
       "home": "Gaziantep FK",
       "away": "Galatasaray",
-      "venue": "Gaziantep Stadium"
+      "venue": "Gaziantep"
     },
     {
       "date": "2027-01-16",
       "time_et": "05:30",
       "home": "Çaykur Rizespor",
       "away": "Gençlerbirliği",
-      "venue": "Çaykur Didi Stadium"
+      "venue": "Çaykur Didi"
     },
     {
       "date": "2027-01-16",
       "time_et": "08:00",
       "home": "Çorum FK",
       "away": "Konyaspor",
-      "venue": "Çorum Şehir Stadyumu"
+      "venue": "Çorum Şehir"
     },
     {
       "date": "2027-01-16",
       "time_et": "11:00",
       "home": "Fenerbahçe",
       "away": "Amed SK",
-      "venue": "Şükrü Saracoğlu Stadium"
+      "venue": "Chobani"
     },
     {
       "date": "2027-01-17",
       "time_et": "05:30",
       "home": "Kocaelispor",
       "away": "Kasımpaşa",
-      "venue": "Yıldız Entegre Kocaeli Stadyumu"
+      "venue": "Kocaeli"
     },
     {
       "date": "2027-01-17",
       "time_et": "08:00",
       "home": "Alanyaspor",
       "away": "İstanbul Başakşehir",
-      "venue": "Kırbıyık Holding Stadyumu"
+      "venue": "Alanya RGüzel"
     },
     {
       "date": "2027-01-17",
       "time_et": "08:00",
       "home": "Erzurumspor FK",
       "away": "Trabzonspor",
-      "venue": "Kazım Karabekir Stadyumu"
+      "venue": "Erzurum Kazım Karabekir"
     },
     {
       "date": "2027-01-17",
       "time_et": "11:00",
       "home": "Göztepe",
       "away": "Beşiktaş",
-      "venue": "Gürsel Aksel Stadyumu"
+      "venue": "Isonem Park Gürsel Aksel Spor ve Sağlıklı Yaşam Merkezi"
     },
     {
       "date": "2027-01-18",
       "time_et": "12:00",
       "home": "Eyüpspor",
       "away": "Samsunspor",
-      "venue": "Recep Tayyip Erdoğan Stadium"
+      "venue": "Esenyurt Necmi Kadıoğlu"
     }
   ],
   "highlights": [
+    {
+      "match": "Trabzonspor 0–1 Kocaelispor",
+      "title": "Gulliksen'den Son Dakika Golü! | Trabzonspor - Kocaelispor | Trendyol Süper Lig",
+      "source": "beIN SPORTS Türkiye (YouTube)",
+      "url": "https://www.youtube.com/watch?v=YzuaaAW0muE"
+    },
     {
       "match": "Beşiktaş 3–0 Çaykur Rizespor",
       "title": "Beşiktaş 3-0 Çaykur Rizespor Match Highlights",
@@ -491,13 +489,7 @@
       "title": "Galatasaray 1-1 Alanyaspor Match Highlights",
       "source": "beIN SPORTS Türkiye (YouTube)",
       "url": "https://www.youtube-nocookie.com/embed/KbyMvUs7F-k?rel=0"
-    },
-    {
-      "match": "İstanbul Başakşehir 1–1 Erzurumspor FK",
-      "title": "Başakşehir 1-1 Erzurumspor Match Highlights",
-      "source": "beIN SPORTS Türkiye (YouTube)",
-      "url": "https://www.youtube-nocookie.com/embed/WbJIVTeRXdU?rel=0"
     }
   ],
-  "sections_note": "News: four Dec 20 items plus one Dec 19 report, all before the snapshot. Fixtures: next 10 (remaining Matchweek 16 match Dec 21 + Matchweek 17 Jan 15-18 after the winter break), TRT kickoffs converted to ET; Gaziantep-Galatasaray date disagreement flagged in fixtures_note. Highlights: three new Dec 20 beIN SPORTS Türkiye videos plus two verified Dec 19 items; no unverified links."
+  "sections_note": "News: one Dec 22 item (published 01:24 ET, before the snapshot) plus four Dec 21 items. Fixtures: full Matchweek 17 (9 matches, Jan 15-18, 2027 after the winter break), TRT kickoffs converted to ET; Gaziantep-Galatasaray date disagreement flagged in fixtures_note. Highlights: new Dec 21 Trabzonspor-Kocaelispor beIN SPORTS Türkiye video plus four verified Dec 19-20 items; no unverified links."
 }

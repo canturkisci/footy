@@ -2,14 +2,15 @@
   "league": "Premier League",
   "slug": "premier-league",
   "season": "2026-27",
-  "as_of": "2026-12-21",
+  "as_of": "2026-12-22",
   "sources": [
-    "https://www.premierleague.com/en/news/4800032",
-    "https://www.Premierleague.com/stats?se=540&cl=44",
+    "https://www.premierleague.com/en/stats?se=76&cl=6",
+    "https://www.premierleague.com/en/matchweek/2026_16/blog?tab=reporting",
     "https://footi.team/tables/",
-    "https://www.sportsmole.co.uk/football/premier-league/",
-    "https://footi.team/top-scorers/",
-    "https://footi.team/top-assists/",
+    "https://xgstats.com/leagues/premier-league",
+    "https://www.topscorersfootball.com/premier-league",
+    "https://www.premierleaguefixtures.net/top-scorers",
+    "https://www.reuters.com/sports/soccer/alysson-brace-gives-emerys-10-man-villa-early-christmas-present-chelsea-2026-12-21/",
     "https://www.nbcsports.com/soccer/news/premier-league-schedule-for-2026-27-season-released"
   ],
   "standings": [
@@ -87,6 +88,18 @@
     },
     {
       "pos": 7,
+      "team": "Aston Villa",
+      "played": 16,
+      "won": 6,
+      "drawn": 7,
+      "lost": 3,
+      "gf": 29,
+      "ga": 23,
+      "gd": 6,
+      "points": 25
+    },
+    {
+      "pos": 8,
       "team": "Newcastle United",
       "played": 16,
       "won": 7,
@@ -98,7 +111,7 @@
       "points": 25
     },
     {
-      "pos": 8,
+      "pos": 9,
       "team": "Hull City",
       "played": 16,
       "won": 6,
@@ -110,19 +123,19 @@
       "points": 24
     },
     {
-      "pos": 9,
+      "pos": 10,
       "team": "Chelsea",
-      "played": 15,
+      "played": 16,
       "won": 7,
       "drawn": 2,
-      "lost": 6,
+      "lost": 7,
       "gf": 30,
-      "ga": 27,
-      "gd": 3,
+      "ga": 29,
+      "gd": 1,
       "points": 23
     },
     {
-      "pos": 10,
+      "pos": 11,
       "team": "AFC Bournemouth",
       "played": 16,
       "won": 6,
@@ -132,18 +145,6 @@
       "ga": 22,
       "gd": 0,
       "points": 23
-    },
-    {
-      "pos": 11,
-      "team": "Aston Villa",
-      "played": 15,
-      "won": 5,
-      "drawn": 7,
-      "lost": 3,
-      "gf": 27,
-      "ga": 23,
-      "gd": 4,
-      "points": 22
     },
     {
       "pos": 12,
@@ -275,53 +276,53 @@
     },
     {
       "rank": 4,
+      "player": "Alysson",
+      "team": "Aston Villa",
+      "goals": 8
+    },
+    {
+      "rank": 5,
       "player": "Harvey Barnes",
       "team": "Newcastle United",
       "goals": 8
     },
     {
-      "rank": 5,
-      "player": "Bruno Fernandes",
-      "team": "Manchester United",
-      "goals": 7
-    },
-    {
       "rank": 6,
-      "player": "Oliver McBurnie",
-      "team": "Hull City",
-      "goals": 7
-    },
-    {
-      "rank": 7,
-      "player": "Thierno Barry",
-      "team": "Everton",
-      "goals": 7
-    },
-    {
-      "rank": 8,
       "player": "Alexander Isak",
       "team": "Liverpool",
       "goals": 7
     },
     {
+      "rank": 7,
+      "player": "Bruno Fernandes",
+      "team": "Manchester United",
+      "goals": 7
+    },
+    {
+      "rank": 8,
+      "player": "Oliver McBurnie",
+      "team": "Hull City",
+      "goals": 7
+    },
+    {
       "rank": 9,
-      "player": "Evanilson",
-      "team": "AFC Bournemouth",
-      "goals": 6
+      "player": "Thierno Barry",
+      "team": "Everton",
+      "goals": 7
     },
     {
       "rank": 10,
-      "player": "Pascal Gross",
-      "team": "Brighton & Hove Albion",
+      "player": "Evanilson",
+      "team": "AFC Bournemouth",
       "goals": 6
     }
   ],
   "assists": [
     {
       "rank": 1,
-      "player": "Florian Wirtz",
-      "team": "Liverpool",
-      "assists": 6
+      "player": "Johan Manzambi",
+      "team": "Aston Villa",
+      "assists": 7
     },
     {
       "rank": 2,
@@ -331,20 +332,20 @@
     },
     {
       "rank": 3,
+      "player": "Florian Wirtz",
+      "team": "Liverpool",
+      "assists": 6
+    },
+    {
+      "rank": 4,
       "player": "Josko Gvardiol",
       "team": "Manchester City",
       "assists": 5
     },
     {
-      "rank": 4,
-      "player": "Johan Manzambi",
-      "team": "Aston Villa",
-      "assists": 5
-    },
-    {
       "rank": 5,
-      "player": "Maxim De Cuyper",
-      "team": "Brighton & Hove Albion",
+      "player": "Evanilson",
+      "team": "AFC Bournemouth",
       "assists": 5
     },
     {
@@ -355,14 +356,14 @@
     },
     {
       "rank": 7,
-      "player": "John McGinn",
-      "team": "Aston Villa",
+      "player": "Bradley Barcola",
+      "team": "Liverpool",
       "assists": 5
     },
     {
       "rank": 8,
-      "player": "Bradley Barcola",
-      "team": "Liverpool",
+      "player": "Maxim De Cuyper",
+      "team": "Brighton & Hove Albion",
       "assists": 5
     },
     {
@@ -373,53 +374,46 @@
     },
     {
       "rank": 10,
-      "player": "Evanilson",
-      "team": "AFC Bournemouth",
+      "player": "John McGinn",
+      "team": "Aston Villa",
       "assists": 5
     }
   ],
-  "notes": "Matchweek 16, snapshot Mon Dec 21, 2026 04:00 ET: 159 matches played; Sat Dec 19 and Sun Dec 20 results included (Sun: Brighton 4-0 Ipswich, Nottingham Forest 2-1 Everton, Sunderland 2-2 Crystal Palace, Arsenal 3-2 Manchester United), Mon Dec 21 Chelsea v Aston Villa (15:00 ET) NOT included, none in progress at snapshot. Arsenal 37 from 16, six clear of Man City 31; Brighton 3rd on 30; Man Utd bottom on 11, bottom at Christmas. Standings identical Footi (updated Dec 21 08:02) and Sports Mole full tables, consistent with official premierleague.com Sunday talking points. Scorers: Bruno Fernandes brace to 7, Pascal Gross to 6 enter top-10 display; Morgan Rogers, Kai Havertz, Marcus Tavernier and Alysson also on 6 outside display (Footi ordering within ties). Assists: Maxim De Cuyper two assists Dec 20 to 5, Ben White two assists Dec 20 to 5; Wirtz and Rice joint lead on 6. PROVIDER DISAGREEMENTS: (1) Calvert-Lewin 10 official premierleague.com/Footi vs 9 premierleaguefixtures.net/SoccerNews-style counts and 8 on Sports Mole (stale/FPL-style) - followed official 10. (2) Official premierleague.com stats crawl Dec 20 02:59 UTC predates Sunday matches (Wirtz 5, Barcola 4 there) - updated via Footi Dec 21 consistent with Dec 19-20 match events. (3) Assists provider-defined; FPL counts differ (e.g. Wirtz 8 in FPL) - followed Footi/official baseline. (4) McBurnie listed as Oli/Oliver across sources, same player.",
+  "notes": "Matchweek 16 complete, snapshot Tue Dec 22, 2026 04:00 ET: 160 matches played, all clubs on 16; Mon Dec 21 Chelsea 0-2 Aston Villa (Alysson 9', 37', both assisted by Johan Manzambi) included, no matches in progress at snapshot and no Dec 22 fixtures included. Arsenal 37, six clear of Man City 31 at Christmas; Villa up to 7th on 25 (level Brentford/Newcastle, ahead of Newcastle on GD), Chelsea 10th on 23; Man Utd bottom on 11. Standings identical Footi (updated Dec 22 08:02) and xGstats (updated Dec 21 23:30 UTC), consistent with official premierleague.com Matchweek 16 blog/table. Scorers: Alysson brace takes him 6 to 8, joint-4th with Barnes; Kai Havertz, Marcus Tavernier, Morgan Rogers and Pascal Gross also on 6 outside top-10 display (topscorersfootball ordering within ties). Assists: Manzambi two assists Dec 21 takes him 5 to 7, sole leader ahead of Rice/Wirtz on 6 (official premierleague.com live blog noted his 6th assist in-match). PROVIDER DISAGREEMENTS: (1) Calvert-Lewin 10 official premierleague.com/topscorersfootball vs 9 premierleaguefixtures.net/xGstats - followed official 10. (2) Haaland 15 official/topscorersfootball vs 14 SoccerNews - followed official 15. (3) Official premierleague.com stats crawl Dec 20 12:13 UTC predates Sun/Mon matches (Alysson 6, Manzambi 5 there) - updated via Dec 21 match events cross-checked topscorersfootball (updated Dec 21 22:52 CET) and xGstats. (4) Assists provider-defined; FPL counts differ - followed official baseline plus Dec 21 events.",
   "news": [
     {
-      "date": "2026-12-20",
-      "headline": "Key talking points from Sunday's matches",
-      "source": "Premier League",
-      "url": "https://www.premierleague.com/en/news/4800032"
+      "date": "2026-12-21",
+      "headline": "Alysson brace gives Emery's 10-man Villa early Christmas present at Chelsea",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/sports/soccer/alysson-brace-gives-emerys-10-man-villa-early-christmas-present-chelsea-2026-12-21/"
     },
     {
-      "date": "2026-12-20",
-      "headline": "Leaders Arsenal hang on for win over Man Utd to leave visitors bottom",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/sports/soccer/leaders-arsenal-hang-win-over-man-utd-leave-visitors-bottom-2026-12-20/"
+      "date": "2026-12-21",
+      "headline": "Chelsea 0-2 Aston Villa: 'Inconsistent' Chelsea once again pay the price for defensive 'immaturity' in home defeat",
+      "source": "Sky Sports",
+      "url": "https://www.skysports.com/football/news/13626649/chelsea-0-2-aston-villa-inconsistent-chelsea-once-again-pay-the-price-for-defensive-immaturity-in-home-defeat"
+    },
+    {
+      "date": "2026-12-21",
+      "headline": "Chelsea 0-2 Aston Villa",
+      "source": "Aston Villa FC",
+      "url": "https://www.avfc.co.uk/news/2026/december/21/report-chelsea-0-2-aston-villa"
+    },
+    {
+      "date": "2026-12-21",
+      "headline": "Man Utd in last place in EPL after losing 3-2 to Arsenal",
+      "source": "AP via Nagaland Post",
+      "url": "https://nagalandpost.com/man-utd-in-last-place-in-epl-after-losing-3-2-to-arsenal/"
     },
     {
       "date": "2026-12-20",
       "headline": "Ipswich sack manager O'Neil after heavy Brighton defeat",
       "source": "Reuters",
       "url": "https://www.reuters.com/sports/soccer/ipswich-sack-manager-oneil-after-heavy-brighton-defeat-2026-12-20/"
-    },
-    {
-      "date": "2026-12-20",
-      "headline": "Brighton 4-0 Ipswich: Seagulls run riot to end Gary O'Neil's tenure as Tractor Boys boss",
-      "source": "Sky Sports",
-      "url": "https://www.skysports.com/football/news/13623826/brighton-4-0-ipswich-seagulls-run-riot-to-end-gary-oneils-tenure-as-tractor-boys-boss"
-    },
-    {
-      "date": "2026-12-20",
-      "headline": "Report: Arsenal 3-2 Manchester United",
-      "source": "Arsenal FC",
-      "url": "https://www.arsenal.com/news/report-arsenal-3-2-manchester-united-aLYwk7K6HFnq"
     }
   ],
-  "fixtures_note": "Next 10 fixtures in date order: remaining Matchweek 16 fixture Mon Dec 21 (Chelsea v Aston Villa), all seven Matchweek 17 Boxing Day fixtures Sat Dec 26, and first two Sun Dec 27 fixtures. Kickoffs ET verified vs NBC Sports schedule (ET). None included in standings at Dec 21 04:00 ET snapshot.",
+  "fixtures_note": "Matchweek 17 in full (10 fixtures): seven Boxing Day fixtures Sat Dec 26 and three Sun Dec 27. Kickoffs ET verified vs NBC Sports schedule (ET).",
   "fixtures": [
-    {
-      "date": "2026-12-21",
-      "time_et": "15:00",
-      "home": "Chelsea",
-      "away": "Aston Villa",
-      "venue": "Stamford Bridge"
-    },
     {
       "date": "2026-12-26",
       "time_et": "07:30",
@@ -482,9 +476,22 @@
       "home": "Manchester United",
       "away": "Nottingham Forest",
       "venue": "Old Trafford"
+    },
+    {
+      "date": "2026-12-27",
+      "time_et": "14:00",
+      "home": "Crystal Palace",
+      "away": "Arsenal",
+      "venue": "Selhurst Park"
     }
   ],
   "highlights": [
+    {
+      "match": "Chelsea 0-2 Aston Villa",
+      "title": "Extended HLs: Chelsea v. Aston Villa Matchweek 16",
+      "source": "NBC Sports",
+      "url": "https://www.nbcsports.com/watch/watch/premier-league/extended-highlights-chelsea-0-aston-villa-2-matchweek-16"
+    },
     {
       "match": "Arsenal 3-2 Manchester United",
       "title": "Extended HLs: Arsenal v. Man United Matchweek 16",
@@ -508,13 +515,7 @@
       "title": "Extended HLs: Sunderland v. Crystal Palace MWK 16",
       "source": "NBC Sports",
       "url": "https://www.nbcsports.com/watch/watch/premier-league/extended-highlights-sunderland-2-crystal-palace-2-matchweek-16"
-    },
-    {
-      "match": "Liverpool 2-1 Tottenham Hotspur",
-      "title": "Extended HLs: Liverpool v. Spurs Matchweek 16",
-      "source": "NBC Sports",
-      "url": "https://www.nbcsports.com/watch/watch/premier-league/extended-highlights-liverpool-2-tottenham-hotspur-1-matchweek-16"
     }
   ],
-  "sections_note": "News (5, all Dec 20), fixtures (next 10: rest of Matchweek 16 + Matchweek 17 Boxing Day seven + first two Dec 27) and highlights (5 NBC Sports registry extended highlights: four Sun Dec 20 matches plus Liverpool-Spurs Dec 19) as of Dec 21, 2026 04:00 ET."
+  "sections_note": "News (5, Dec 20-21), fixtures (Matchweek 17 in full, Dec 26-27) and highlights (5 NBC Sports registry extended highlights: Mon Dec 21 Chelsea-Villa plus four Sun Dec 20 matches) as of Dec 22, 2026 04:00 ET."
 }

@@ -2,13 +2,14 @@
   "league": "La Liga",
   "slug": "la-liga",
   "season": "2026-27",
-  "as_of": "2026-12-21",
+  "as_of": "2026-12-22",
   "sources": [
     "https://www.laliga.com/en-ES/laliga-easports/standing",
     "https://uniquescores.com/football/league/laliga/",
+    "https://globalsportsarchive.com/en/soccer/competition/la-liga-ea-sports-2026-2027/80342",
     "https://www.topscorersfootball.com/la-liga",
+    "https://neonodds.com/football/la-liga/top-scorers",
     "https://www.soccernews.com/soccer-stats/la-liga/top-scorers-assists/",
-    "https://www.thescore.com/news/3688163/spanish-la-liga-results-collated",
     "https://www.vavel.com/en/data/laliga/fixtures/"
   ],
   "standings": [
@@ -51,13 +52,13 @@
     {
       "pos": 4,
       "team": "Real Betis",
-      "played": 16,
+      "played": 17,
       "won": 9,
       "drawn": 4,
-      "lost": 3,
-      "gf": 28,
-      "ga": 23,
-      "gd": 5,
+      "lost": 4,
+      "gf": 29,
+      "ga": 25,
+      "gd": 4,
       "points": 31
     },
     {
@@ -74,6 +75,18 @@
     },
     {
       "pos": 6,
+      "team": "Athletic Club",
+      "played": 17,
+      "won": 7,
+      "drawn": 6,
+      "lost": 4,
+      "gf": 28,
+      "ga": 18,
+      "gd": 10,
+      "points": 27
+    },
+    {
+      "pos": 7,
       "team": "Villarreal",
       "played": 17,
       "won": 8,
@@ -85,7 +98,7 @@
       "points": 27
     },
     {
-      "pos": 7,
+      "pos": 8,
       "team": "Real Sociedad",
       "played": 18,
       "won": 8,
@@ -95,18 +108,6 @@
       "ga": 37,
       "gd": -9,
       "points": 25
-    },
-    {
-      "pos": 8,
-      "team": "Athletic Club",
-      "played": 16,
-      "won": 6,
-      "drawn": 6,
-      "lost": 4,
-      "gf": 26,
-      "ga": 17,
-      "gd": 9,
-      "points": 24
     },
     {
       "pos": 9,
@@ -377,48 +378,41 @@
       "assists": 5
     }
   ],
-  "notes": "Snapshot as of Mon Dec 21, 2026 04:00 ET. Includes all Sat Dec 19 Matchday 17 results plus the five Sun Dec 20 results completed before snapshot: Rayo Vallecano 3-2 Málaga, Celta Vigo 0-2 Atlético Madrid, Alavés 2-0 Elche, Getafe 1-0 Levante, Deportivo La Coruña 0-3 Real Madrid. Athletic Club v Real Betis Mon Dec 21 15:00 ET is NOT included (listed under fixtures); no matches in progress at snapshot. Barcelona lead on 51 from 18, 8 clear of Real Madrid (43 from 18), Atlético Madrid third on 38; Real Betis fourth on 31 with game pending, Sevilla fifth, Villarreal sixth; drop zone Levante/Elche/Málaga, Getafe climb to 16th on 16. Standings cross-checked UniqueScores (updated Dec 21) against Dec 20 baseline plus Dec 20 results and other tables; official laliga.com is primary registry source but its table was not directly readable in search crawl, so rows follow the cross-checked tables. sum(GF)=sum(GA)=521 (171 matches). Scorers/assists from topscorersfootball updated Sun Dec 20 22:50 CET, cross-checked SoccerNews (Raphinha 24, Mbappé 17 after Dec 20 brace, Yamal 11 assists, Güler 8 after assisting Mbappé). Provider disagreements: UniqueScores top-scorer widget still stale at Mbappé 15; SoccerNews previously listed Budimir 11 vs 10 here; assists are provider-defined (Vavel previously Bellingham 7 vs 6; Moleiro/Berenguer conflicts noted Dec 20). Scorer cutoff: Lucas Boyé also on 8 goals (11th row) — Mikautadze kept 10th per topscorersfootball order; assists cutoff is a multi-way tie on 5, ordering within ties provider-defined. Played counts uneven (16-18) due to brought-forward fixtures. No points deductions.",
+  "notes": "Snapshot as of Tue Dec 22, 2026 04:00 ET. Includes final Matchday 17 game Mon Dec 21: Athletic Club 2-1 Real Betis (Deossa 10'; Navarro 49', Nico Williams 66'; Iñaki Williams red 44'), the last La Liga match of 2026; no Dec 22 matches, none in progress, winter break until Jan 2. Barcelona lead on 51 from 18, 8 clear of Real Madrid (43 from 18), Atlético Madrid third on 38, Real Betis fourth on 31, Sevilla fifth on 29, Athletic Club climb to sixth on 27 (level Villarreal, ahead on GD), Villarreal seventh, Real Sociedad eighth; drop zone Levante/Elche/Málaga. Standings cross-checked UniqueScores (updated Dec 22 05:38 UTC), Global Sports Archive, Xinhua after Monday's match and StandingsNow; official laliga.com is primary registry source but its table was not directly readable in search crawl, so rows follow the cross-checked tables (Wikipedia table citing LaLiga EA Sports agrees). sum(GF)=sum(GA)=524 (172 matches). Scorers/assists from topscorersfootball updated Mon Dec 21 22:38 CET, cross-checked NeonOdds updated Dec 22 01:15 and SoccerNews (Raphinha 24, Mbappé 17, Yamal 11 assists, Güler 8); Dec 21 scorers/assist providers (Navarro, Nico Williams, Deossa, Sancet, Ruibal) do not enter either top 10. Provider disagreements: Road2Sushi erroneously shows Athletic 18 played/30 pts and Rayo 18 played (173 matches) vs 172 everywhere else — rejected; stale Vavel/Sportradar widgets still show Raphinha 22/Mbappé 15 and Güler 7 assists; assists are provider-defined. Scorer cutoff: Lucas Boyé also on 8 goals (11th row) — Mikautadze kept 10th per topscorersfootball order; assists cutoff is a multi-way tie on 5, ordering within ties provider-defined. Played counts uneven (17-18) due to brought-forward fixtures. No points deductions.",
   "news": [
+    {
+      "date": "2026-12-21",
+      "headline": "Nine-man Bilbao cling on for win over Real Betis",
+      "source": "theScore",
+      "url": "https://www.thescore.com/news/3690384"
+    },
+    {
+      "date": "2026-12-21",
+      "headline": "Athletic Bilbao beat Real Betis 2-1 with nine men in La Liga",
+      "source": "New Kerala",
+      "url": "https://www.newkerala.com/news/a/athletic-fights-back-nine-men-beat-betis-la-677.htm"
+    },
+    {
+      "date": "2026-12-21",
+      "headline": "2026/27 La Liga Roundup, Matchday 17: 10-man Bilbao triumph Betis at San Mames",
+      "source": "GWF Media",
+      "url": "https://gwf-media.com/2026-27-la-liga-roundup-matchday-17/"
+    },
+    {
+      "date": "2026-12-21",
+      "headline": "Barcelona lead La Liga by eight points after Matchday 17",
+      "source": "New Kerala",
+      "url": "https://www.newkerala.com/news/a/la-liga-202627-four-things-we-learned-spains-490.htm"
+    },
     {
       "date": "2026-12-20",
       "headline": "Mbappe double helps Real Madrid close out 2026 with win over Deportivo",
       "source": "Reuters",
       "url": "https://www.reuters.com/sports/soccer/mbappe-double-helps-real-madrid-close-out-2026-with-win-over-deportivo-2026-12-20/"
-    },
-    {
-      "date": "2026-12-20",
-      "headline": "LaLiga Results December 20, 2026: Real Madrid Beat Deportivo 3–0",
-      "source": "Laliga Update",
-      "url": "https://laligaupdate.com/match-updates/laliga-results-december-20-2026-real-madrid-deportivo/"
-    },
-    {
-      "date": "2026-12-20",
-      "headline": "La Liga: Alaves and Getafe secure wins in Round 17",
-      "source": "The Goal Storm",
-      "url": "https://thegoalstorm.com/en/news/la-liga-alaves-beat-elche-getafe-edge-past-levante"
-    },
-    {
-      "date": "2026-12-20",
-      "headline": "Athletic Club vs Real Betis Prediction, Team News & Line-ups",
-      "source": "Bueon",
-      "url": "https://bueon.com/en/ai-predictions/2026-12-21/athletic-club-vs-real-betis"
-    },
-    {
-      "date": "2026-12-19",
-      "headline": "Raphinha double helps 10-man Liga leaders Barca beat Real Sociedad",
-      "source": "theScore",
-      "url": "https://cms.thescore.com/topsn/news/3688407"
     }
   ],
-  "fixtures_note": "Next 10 fixtures in date order: last Matchday 17 game Athletic Club v Real Betis Mon Dec 21, then Matchday 18 after winter break Jan 2-3, 2027 (9 games; Betis v Alavés Jan 4 is 11th and excluded). Kickoffs converted CET=ET+6 (14:00 CET=08:00 ET, 16:15=10:15, 18:30=12:30, 21:00=15:00).",
+  "fixtures_note": "Matchday 18 in full (10 fixtures) after winter break, Jan 2-4, 2027. Kickoffs converted CET=ET+6 (14:00 CET=08:00 ET, 16:15=10:15, 18:30=12:30, 21:00=15:00). Betis venue listed as Estadio La Cartuja by MainEventTimes (one source says Benito Villamarín).",
   "fixtures": [
-    {
-      "date": "2026-12-21",
-      "time_et": "15:00",
-      "home": "Athletic Club",
-      "away": "Real Betis",
-      "venue": "San Mamés"
-    },
     {
       "date": "2027-01-02",
       "time_et": "08:00",
@@ -481,9 +475,22 @@
       "home": "Celta Vigo",
       "away": "Deportivo La Coruña",
       "venue": "Balaídos"
+    },
+    {
+      "date": "2027-01-04",
+      "time_et": "15:00",
+      "home": "Real Betis",
+      "away": "Alavés",
+      "venue": "Estadio La Cartuja"
     }
   ],
   "highlights": [
+    {
+      "match": "Athletic Club 2–1 Real Betis",
+      "title": "ATHLETIC CLUB 2 - 1 REAL BETIS | RESUMEN LALIGA EA SPORTS",
+      "source": "LALIGA EA SPORTS (YouTube)",
+      "url": "https://www.youtube.com/watch?v=4Xh2J4SzQk8"
+    },
     {
       "match": "Deportivo La Coruña 0–3 Real Madrid",
       "title": "RC DEPORTIVO 0 - 3 REAL MADRID | RESUMEN LALIGA EA SPORTS",
@@ -507,13 +514,7 @@
       "title": "Alavés vs Elche Highlights - December 20, 2026",
       "source": "Hoofoot",
       "url": "https://hoofoot.net/full-matches/la-liga/alav-s-vs-elche-highlights-december-20-2026/"
-    },
-    {
-      "match": "Barcelona 3–0 Real Sociedad",
-      "title": "FC BARCELONA 3 - 0 REAL SOCIEDAD | RESUMEN LALIGA EA SPORTS",
-      "source": "LALIGA EA SPORTS (YouTube)",
-      "url": "https://www.youtube.com/watch?v=y4r-IIDVqWY"
     }
   ],
-  "sections_note": "Highlights: 4 verified from Dec 20 Matchday 17 (official LALIGA EA SPORTS YouTube for Deportivo-Real Madrid, Celta-Atlético, Rayo-Málaga; Hoofoot registry page for Alavés-Elche, no official YouTube/Getafe-Levante link surfaced) plus most recent prior verified highlight Barcelona-Real Sociedad Dec 19. News: 5 items Dec 19-20. Fixtures: next 10 (Dec 21 closer + Jan 2-3 Matchday 18)."
+  "sections_note": "Highlights: 5 verified — Dec 21 Athletic-Betis official LALIGA EA SPORTS YouTube (Hoofoot registry page also verified: https://hoofoot.net/full-matches/la-liga/athletic-club-vs-real-betis-highlights-december-21-2026/) plus 4 from Dec 20 Matchday 17 carried from prior verified edition. News: 5 items Dec 20-21. Fixtures: full Matchday 18, Jan 2-4."
 }
