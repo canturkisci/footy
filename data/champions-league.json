@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-22",
+  "as_of": "2026-12-23",
   "assists": [
     {
       "assists": 5,
@@ -134,7 +134,7 @@
       "venue": "Şükrü Saracoğlu Stadium"
     }
   ],
-  "fixtures_note": "Matchday 7 (league phase), Tue 19 - Wed 20 Jan 2027: the competition resumes after the winter break with 18 matches over two nights; the next 10 fixtures in date order are listed (the 9 Tuesday matches plus the first Wednesday match, Fenerbahçe vs Villarreal; Sabah vs Napoli also kicks off at the same early Wednesday time). Kick-off times re-verified 22 Dec against Sportradar/Paramount+ listings (12:45 ET and 15:00 ET). Matchday 8, the final league-phase round, follows Wed 27 Jan 2027.",
+  "fixtures_note": "Matchday 7 (league phase), Tue 19 - Wed 20 Jan 2027: the competition resumes after the winter break with 18 matches over two nights; the next 10 fixtures in date order are listed (the 9 Tuesday matches plus the first Wednesday match, Fenerbahçe vs Villarreal; Sabah vs Napoli also kicks off at the same early Wednesday time). Kick-off times re-verified 23 Dec against UEFA's fixture list (18:45/21:00 CET = 12:45/15:00 ET) and Sportradar listings. Matchday 8, the final league-phase round, follows Wed 27 Jan 2027.",
   "highlights": [
     {
       "match": "Matchday 6 - Arsenal 2-4 Real Madrid",
@@ -163,23 +163,29 @@
     {
       "match": "Matchday 6 - Liverpool 1-2 Porto",
       "source": "LiverpoolFC.com",
-      "title": "Match report: Liverpool beaten by Porto in Champions League clash at Anfield",
-      "url": "https://www.liverpoolfc.com/news/champions-league-match-report-porto-anfield"
+      "title": "Liverpool 1-2 Porto: Watch Champions League action and full match",
+      "url": "https://www.liverpoolfc.com/news/liverpool-porto-champions-league-highlights-full-match"
     }
   ],
   "league": "UEFA Champions League",
   "news": [
     {
-      "date": "2026-12-21",
-      "headline": "Liverpool Open Away Ticket Registration for Champions League Trip to Inter",
-      "source": "EpicBet",
-      "url": "https://epicbet.com/en/news/liverpool-open-away-ticket-registration-for-champions-league-trip-to-inter"
+      "date": "2026-12-22",
+      "headline": "Champions League top-eight race: why Como, Betis and Arsenal still have work to do",
+      "source": "BetLogic",
+      "url": "https://www.betlogic.eu/news-hub/champions-league-2026-27-league-phase-top-eight-race-como-betis-22-december"
     },
     {
-      "date": "2026-12-20",
-      "headline": "Bayern Munich's problems pile up after 5-3 home defeat by Slavia Prague",
-      "source": "The Express Gazette",
-      "url": "https://www.express-gazette.com/sports/bayern-munich-s-problems-pile-up-after-5-3-home-defeat-by-slavia-prague-301650"
+      "date": "2026-12-22",
+      "headline": "Liverpool Away Tickets: Registration for Inter Milan Closes on 22 December",
+      "source": "OddsFinds",
+      "url": "https://oddsfinds.com/articles/liverpool-away-tickets-registration-for-inter-milan-closes-on-22-december"
+    },
+    {
+      "date": "2026-12-22",
+      "headline": "Bodø/Glimt accidentally list Atlético tickets at 3,500 kroner, ten times the real price",
+      "source": "Football Wire",
+      "url": "https://wire-media.net/en/football/articles/a654c6e4-5057-4cae-b799-82155f7c1518"
     },
     {
       "date": "2026-12-20",
@@ -189,18 +195,12 @@
     },
     {
       "date": "2026-12-19",
-      "headline": "Mourinho: Door 'even more closed' on Endrick leaving Madrid",
+      "headline": "Door closed to Endrick exit from Real Madrid: Mourinho",
       "source": "theScore",
-      "url": "https://www.thescore.com/liga/news/3687976"
-    },
-    {
-      "date": "2026-12-17",
-      "headline": "Champions League Matchday 6: Mbappé Stuns Arsenal, Slavia Shock Bayern",
-      "source": "FuryScore",
-      "url": "https://furyscore.com/news/champions-league-matchday-6-review-madrid-arsenal-slavia-bayern"
+      "url": "https://www.thescore.com/news/3687918"
     }
   ],
-  "notes": "Snapshot as of 04:00 ET Tue 22 Dec 2026. No men's Champions League matches were played Thu 10 - Mon 21 Dec (Matchday 6 completed Tue 8-Wed 9 Dec; competition on winter break until Matchday 7, 19-20 Jan 2027; no fixtures on Tue 22 Dec are included, and Women's/CAF Champions League matches in that window do not affect this table), so standings, scorers and assists are unchanged from the 21 Dec edition, re-verified today: full 36-team order/points/GF/GA cross-checked against ESPN-sourced standings dated 22 Dec 2026 3:59 AM ET (Real Madrid 18 pts, 6 wins; Barcelona 15; Paris Saint-Germain 14; Arsenal 9th on 11; Slovan Bratislava 36th on 0); scorers/assists against UEFA.com statistics and its official top-scorer article (Mbappé 8; Douvikas, Haaland, Suárez, Tresoldi 6; Guirassy, Malen, Raphinha 5; ranks 9-10 a subset of the 4-goal tie group) and SoccerNews updated 21-22 Dec (Mbappé 8, Nico Paz 5 assists). Assists per UEFA: Nico Paz and Arda Güler 5; Brahim Díaz, Carlos Forbs, Zlatko Tripić, Lamine Yamal 4; ranks 7-10 a subset of the large 3-assist group. CONFLICT FLAGS: (1) Some providers count qualifying rounds and list Sabah's Veljko Simić on 7 goals and Tymoteusz Puchacz on 6 assists; UEFA's league-phase-only list is used here, consistent with prior editions. (2) Assists are provider-defined: some FotMob/Sofascore/SoccerNews-derived lists credit Güler with 4 assists (and Malen with 2), not UEFA's 5 (Malen 3); UEFA figures followed as primary. No match was in progress at snapshot time.",
+  "notes": "Snapshot as of 04:00 ET Wed 23 Dec 2026. No men's Champions League matches were played Thu 10 - Tue 22 Dec (Matchday 6 completed Tue 8-Wed 9 Dec; competition on winter break until Matchday 7, 19-20 Jan 2027; no fixtures on Tue 22 or Wed 23 Dec are included, and Women's/CAF Champions League matches in that window do not affect this table), so standings, scorers and assists are unchanged from the 22 Dec edition, re-verified today: full 36-team order/points/GF/GA cross-checked against football-data.org-sourced standings retrieved 23 Dec 2026 03:37 UTC (Real Madrid 18 pts, 6 wins; Barcelona 15; Paris Saint-Germain 14; Arsenal 9th on 11; Slovan Bratislava 36th on 0); scorers/assists against UEFA.com statistics (crawled 23 Dec) and its official top-scorer article (Mbappé 8; Douvikas, Haaland, Suárez, Tresoldi 6; Guirassy, Malen, Raphinha 5; ranks 9-10 a subset of the 4-goal tie group) and SoccerNews updated 21-23 Dec (Mbappé 8, Nico Paz 5 assists). Assists per UEFA: Nico Paz and Arda Güler 5; Brahim Díaz, Carlos Forbs, Zlatko Tripić, Lamine Yamal 4; ranks 7-10 a subset of the large 3-assist group (Malen, Dembélé, Kane, João Neves all on 3). CONFLICT FLAGS: (1) Some providers count qualifying rounds and list Sabah's Veljko Simić on 7 goals and Tymoteusz Puchacz on 6 assists; UEFA's league-phase-only list is used here, consistent with prior editions. (2) Assists are provider-defined: some FotMob/Sofascore/SoccerNews-derived lists credit Güler with 4 assists (and Malen with 2), not UEFA's 5 (Malen 3); UEFA figures followed as primary. No match was in progress at snapshot time.",
   "scorers": [
     {
       "goals": 8,
@@ -264,24 +264,25 @@
     }
   ],
   "season": "2026-27",
-  "sections_note": "News refreshed 2026-12-22 (5 items dated 17-21 Dec: EpicBet on Liverpool's Inter away-ticket registration, Express Gazette/DW on Bayern's problems after the Slavia defeat, OddsFinds on UEFA's €20,000 Slavia flare fine, theScore/AP on Mourinho ruling out Endrick's exit, FuryScore Matchday 6 review; men's news is thin during the winter break and Women's/CAF items were excluded). Fixtures: next 10 in date order, Matchday 7 Tue 19-Wed 20 Jan 2027, re-verified 22 Dec; times ET. Highlights: 5 verified Matchday 6 links (no men's matches since), all re-confirmed verbatim via search 22 Dec: three CBS Sports Golazo extended highlights (Arsenal-Real Madrid, Liverpool-Porto, Dortmund-Inter) plus Arsenal.com highlights and LiverpoolFC.com match report with extended action.",
+  "sections_note": "News refreshed 2026-12-23 (5 items dated 19-22 Dec: BetLogic on the top-eight race, OddsFinds on Liverpool's Inter away-ticket registration closing, Football Wire on Bodø/Glimt's Atlético ticket pricing error, OddsFinds on UEFA's €20,000 Slavia flare fine, theScore on Mourinho ruling out Endrick's exit; men's news is thin during the winter break and Women's/CAF items were excluded; no 23 Dec item used, as none was clearly published before 04:00 ET). Fixtures: next 10 in date order, Matchday 7 Tue 19-Wed 20 Jan 2027, re-verified 23 Dec; times ET. Highlights: 5 verified Matchday 6 links (no men's matches since), all re-confirmed verbatim via search 23 Dec: three CBS Sports Golazo extended highlights (Arsenal-Real Madrid, Liverpool-Porto, Dortmund-Inter) plus Arsenal.com highlights and LiverpoolFC.com extended action/full match.",
   "slug": "champions-league",
   "sources": [
     "https://www.uefa.com/uefachampionsleague/statistics/",
     "https://www.uefa.com/uefachampionsleague/news/02a9-218f8e669a0a-debba167a199-1000--champions-league-top-scorer-nicolo-tresoldi/",
-    "https://www.sporterie.co/soccer/ucl/standings",
+    "https://www.uefa.com/uefachampionsleague/news/02a8-2174c9e9019d-f909a77bd77a-1000--2026-27-champions-league-all-/",
+    "https://wire-media.net/en/football/leagues/champions-league",
     "https://www.soccernews.com/soccer-stats/uefa-champions-league/top-scorers-assists/",
-    "https://www.paramountplus.com/sneak-peak/uefa-champions-league-schedule",
-    "https://epicbet.com/en/news/liverpool-open-away-ticket-registration-for-champions-league-trip-to-inter",
-    "https://www.express-gazette.com/sports/bayern-munich-s-problems-pile-up-after-5-3-home-defeat-by-slavia-prague-301650",
+    "https://sportradar.com/?q=6804642120119600896",
+    "https://www.betlogic.eu/news-hub/champions-league-2026-27-league-phase-top-eight-race-como-betis-22-december",
+    "https://oddsfinds.com/articles/liverpool-away-tickets-registration-for-inter-milan-closes-on-22-december",
+    "https://wire-media.net/en/football/articles/a654c6e4-5057-4cae-b799-82155f7c1518",
     "https://oddsfinds.com/articles/slavia-prague-uefa-issues-20000-fine-over-flares-at-bayern-munich",
-    "https://www.thescore.com/liga/news/3687976",
-    "https://furyscore.com/news/champions-league-matchday-6-review-madrid-arsenal-slavia-bayern",
+    "https://www.thescore.com/news/3687918",
     "https://www.youtube.com/watch?v=Gf1AXEbhacc",
     "https://www.youtube.com/watch?v=raauoWTuzy8",
     "https://www.youtube.com/watch?v=l4JkXMj9YjQ",
     "https://www.arsenal.com/news/highlights-arsenal-2-4-real-madrid-a3e4k1R55KwN",
-    "https://www.liverpoolfc.com/news/champions-league-match-report-porto-anfield"
+    "https://www.liverpoolfc.com/news/liverpool-porto-champions-league-highlights-full-match"
   ],
   "standings": [
     {

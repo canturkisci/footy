@@ -2,16 +2,16 @@
   "league": "Premier League",
   "slug": "premier-league",
   "season": "2026-27",
-  "as_of": "2026-12-22",
+  "as_of": "2026-12-23",
   "sources": [
-    "https://www.premierleague.com/en/stats?se=76&cl=6",
-    "https://www.premierleague.com/en/matchweek/2026_16/blog?tab=reporting",
+    "https://www.premierleague.com/en/stats?se=591&cl=1%2C351",
+    "https://www.premierleague.com/en/matchweek/2026_16/blog/monday",
     "https://footi.team/tables/",
-    "https://xgstats.com/leagues/premier-league",
+    "https://www.transfermarkt.co.uk/premier-league/tabelle/wettbewerb/GB1",
     "https://www.topscorersfootball.com/premier-league",
-    "https://www.premierleaguefixtures.net/top-scorers",
-    "https://www.reuters.com/sports/soccer/alysson-brace-gives-emerys-10-man-villa-early-christmas-present-chelsea-2026-12-21/",
-    "https://www.nbcsports.com/soccer/news/premier-league-schedule-for-2026-27-season-released"
+    "https://xgstats.com/leagues/premier-league",
+    "https://www.nbcsports.com/soccer/news/premier-league-schedule-for-2026-27-season-released",
+    "https://talksport.com/football/4782287/england-assistant-anthony-barry-next-ipswich-manager/"
   ],
   "standings": [
     {
@@ -379,37 +379,37 @@
       "assists": 5
     }
   ],
-  "notes": "Matchweek 16 complete, snapshot Tue Dec 22, 2026 04:00 ET: 160 matches played, all clubs on 16; Mon Dec 21 Chelsea 0-2 Aston Villa (Alysson 9', 37', both assisted by Johan Manzambi) included, no matches in progress at snapshot and no Dec 22 fixtures included. Arsenal 37, six clear of Man City 31 at Christmas; Villa up to 7th on 25 (level Brentford/Newcastle, ahead of Newcastle on GD), Chelsea 10th on 23; Man Utd bottom on 11. Standings identical Footi (updated Dec 22 08:02) and xGstats (updated Dec 21 23:30 UTC), consistent with official premierleague.com Matchweek 16 blog/table. Scorers: Alysson brace takes him 6 to 8, joint-4th with Barnes; Kai Havertz, Marcus Tavernier, Morgan Rogers and Pascal Gross also on 6 outside top-10 display (topscorersfootball ordering within ties). Assists: Manzambi two assists Dec 21 takes him 5 to 7, sole leader ahead of Rice/Wirtz on 6 (official premierleague.com live blog noted his 6th assist in-match). PROVIDER DISAGREEMENTS: (1) Calvert-Lewin 10 official premierleague.com/topscorersfootball vs 9 premierleaguefixtures.net/xGstats - followed official 10. (2) Haaland 15 official/topscorersfootball vs 14 SoccerNews - followed official 15. (3) Official premierleague.com stats crawl Dec 20 12:13 UTC predates Sun/Mon matches (Alysson 6, Manzambi 5 there) - updated via Dec 21 match events cross-checked topscorersfootball (updated Dec 21 22:52 CET) and xGstats. (4) Assists provider-defined; FPL counts differ - followed official baseline plus Dec 21 events.",
+  "notes": "Matchweek 16 complete, snapshot Wed Dec 23, 2026 04:00 ET: 160 matches played, all clubs on 16; NO Premier League match was played Tue Dec 22 (MW16 ran Dec 19-21, ending Mon Dec 21 Chelsea 0-2 Aston Villa; official premierleague.com MW16 blog: back Boxing Day Dec 26 for seven matches), so standings/scorers/assists are unchanged from Dec 22 and no Dec 23 fixtures are included; nothing in progress at snapshot. Arsenal 37, six clear of Man City 31 at Christmas; Man Utd bottom on 11. Standings identical Footi (updated Dec 23 08:02) and Transfermarkt cross-check. Scorers/assists: official premierleague.com stats (Haaland 15, Manzambi 7) match topscorersfootball (updated Dec 21 22:52 CET) and xGstats top-10s exactly; Kai Havertz, Marcus Tavernier, Morgan Rogers and Pascal Gross also on 6 goals outside top-10 display. PROVIDER DISAGREEMENTS: (1) Calvert-Lewin 10 official/topscorersfootball vs 9 Footyntel/premierleaguefixtures.net - followed official 10. (2) Haaland 15 official/topscorersfootball vs 14 SoccerNews - followed official 15. (3) Assists provider-defined; FPL counts differ - followed official premierleague.com/topscorersfootball (Manzambi 7, Rice/Wirtz 6).",
   "news": [
+    {
+      "date": "2026-12-22",
+      "headline": "Ipswich close in on England assistant Anthony Barry for first-ever senior head coach job",
+      "source": "talkSPORT",
+      "url": "https://talksport.com/football/4782287/england-assistant-anthony-barry-next-ipswich-manager/"
+    },
+    {
+      "date": "2026-12-22",
+      "headline": "Bottom at Christmas, but did Manchester United show they are capable of a great escape against relegation?",
+      "source": "NBC Sports",
+      "url": "https://www.nbcsports.com/soccer/news/bottom-at-christmas-but-did-manchester-united-show-they-are-capable-of-a-great-escape-against-relegation"
+    },
+    {
+      "date": "2026-12-22",
+      "headline": "Man City Appeal Has Finished - Decision Expected Within Weeks",
+      "source": "This Is Anfield",
+      "url": "https://www.thisisanfield.com/2026/12/man-city-appeal-finished-decisions-expected-within-weeks/"
+    },
+    {
+      "date": "2026-12-22",
+      "headline": "2026-27 Premier League: Week 16 Roundup",
+      "source": "Sport Grill",
+      "url": "https://sportgrill.co.uk/2026/12/22/2026-27-premier-league-week-16-roundup/"
+    },
     {
       "date": "2026-12-21",
       "headline": "Alysson brace gives Emery's 10-man Villa early Christmas present at Chelsea",
       "source": "Reuters",
       "url": "https://www.reuters.com/sports/soccer/alysson-brace-gives-emerys-10-man-villa-early-christmas-present-chelsea-2026-12-21/"
-    },
-    {
-      "date": "2026-12-21",
-      "headline": "Chelsea 0-2 Aston Villa: 'Inconsistent' Chelsea once again pay the price for defensive 'immaturity' in home defeat",
-      "source": "Sky Sports",
-      "url": "https://www.skysports.com/football/news/13626649/chelsea-0-2-aston-villa-inconsistent-chelsea-once-again-pay-the-price-for-defensive-immaturity-in-home-defeat"
-    },
-    {
-      "date": "2026-12-21",
-      "headline": "Chelsea 0-2 Aston Villa",
-      "source": "Aston Villa FC",
-      "url": "https://www.avfc.co.uk/news/2026/december/21/report-chelsea-0-2-aston-villa"
-    },
-    {
-      "date": "2026-12-21",
-      "headline": "Man Utd in last place in EPL after losing 3-2 to Arsenal",
-      "source": "AP via Nagaland Post",
-      "url": "https://nagalandpost.com/man-utd-in-last-place-in-epl-after-losing-3-2-to-arsenal/"
-    },
-    {
-      "date": "2026-12-20",
-      "headline": "Ipswich sack manager O'Neil after heavy Brighton defeat",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/sports/soccer/ipswich-sack-manager-oneil-after-heavy-brighton-defeat-2026-12-20/"
     }
   ],
   "fixtures_note": "Matchweek 17 in full (10 fixtures): seven Boxing Day fixtures Sat Dec 26 and three Sun Dec 27. Kickoffs ET verified vs NBC Sports schedule (ET).",
@@ -517,5 +517,5 @@
       "url": "https://www.nbcsports.com/watch/watch/premier-league/extended-highlights-sunderland-2-crystal-palace-2-matchweek-16"
     }
   ],
-  "sections_note": "News (5, Dec 20-21), fixtures (Matchweek 17 in full, Dec 26-27) and highlights (5 NBC Sports registry extended highlights: Mon Dec 21 Chelsea-Villa plus four Sun Dec 20 matches) as of Dec 22, 2026 04:00 ET."
+  "sections_note": "News (5, Dec 21-22; no Dec 23 items used), fixtures (Matchweek 17 in full, Dec 26-27) and highlights (5 NBC Sports registry extended highlights from MW16, still most recent as no matches since Dec 21) as of Dec 23, 2026 04:00 ET."
 }

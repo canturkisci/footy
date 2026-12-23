@@ -2,15 +2,15 @@
   "league": "La Liga",
   "slug": "la-liga",
   "season": "2026-27",
-  "as_of": "2026-12-22",
+  "as_of": "2026-12-23",
   "sources": [
-    "https://www.laliga.com/en-ES/laliga-easports/standing",
-    "https://uniquescores.com/football/league/laliga/",
-    "https://globalsportsarchive.com/en/soccer/competition/la-liga-ea-sports-2026-2027/80342",
-    "https://www.topscorersfootball.com/la-liga",
+    "https://www.laliga.com/en-SI/laliga-easports/standing",
+    "https://linewisesports.com/football/la-liga/2026-27/",
     "https://neonodds.com/football/la-liga/top-scorers",
-    "https://www.soccernews.com/soccer-stats/la-liga/top-scorers-assists/",
-    "https://www.vavel.com/en/data/laliga/fixtures/"
+    "https://www.thescore.com/liga/leaders",
+    "https://laligaupdate.com/match-updates/laliga-results-yesterday/",
+    "https://www.vavel.com/en/data/laliga/fixtures/",
+    "https://maineventtimes.com/laliga/matchday-18/"
   ],
   "standings": [
     {
@@ -281,38 +281,38 @@
     },
     {
       "rank": 5,
-      "player": "Ante Budimir",
-      "team": "Osasuna",
-      "goals": 10
-    },
-    {
-      "rank": 6,
       "player": "Fermín López",
       "team": "Barcelona",
       "goals": 10
     },
     {
-      "rank": 7,
-      "player": "Adrián Niño",
-      "team": "Málaga",
-      "goals": 9
+      "rank": 6,
+      "player": "Ante Budimir",
+      "team": "Osasuna",
+      "goals": 10
     },
     {
-      "rank": 8,
+      "rank": 7,
       "player": "Roberto Fernández",
       "team": "Espanyol",
       "goals": 9
     },
     {
+      "rank": 8,
+      "player": "Adrián Niño",
+      "team": "Málaga",
+      "goals": 9
+    },
+    {
       "rank": 9,
-      "player": "Álex Grimaldo",
-      "team": "Atlético Madrid",
+      "player": "Georges Mikautadze",
+      "team": "Villarreal",
       "goals": 8
     },
     {
       "rank": 10,
-      "player": "Georges Mikautadze",
-      "team": "Villarreal",
+      "player": "Lucas Boyé",
+      "team": "Alavés",
       "goals": 8
     }
   ],
@@ -331,84 +331,84 @@
     },
     {
       "rank": 3,
-      "player": "Javi Hernández",
-      "team": "Espanyol",
-      "assists": 7
-    },
-    {
-      "rank": 4,
       "player": "Alberto Moleiro",
       "team": "Villarreal",
       "assists": 7
     },
     {
+      "rank": 4,
+      "player": "Javi Hernández",
+      "team": "Espanyol",
+      "assists": 7
+    },
+    {
       "rank": 5,
-      "player": "Ángel Pérez",
-      "team": "Alavés",
-      "assists": 6
-    },
-    {
-      "rank": 6,
-      "player": "Julián Álvarez",
-      "team": "Atlético Madrid",
-      "assists": 6
-    },
-    {
-      "rank": 7,
       "player": "Fermín López",
       "team": "Barcelona",
       "assists": 6
     },
     {
-      "rank": 8,
+      "rank": 6,
       "player": "Jude Bellingham",
       "team": "Real Madrid",
       "assists": 6
     },
     {
+      "rank": 7,
+      "player": "Ángel Pérez",
+      "team": "Alavés",
+      "assists": 6
+    },
+    {
+      "rank": 8,
+      "player": "Julián Álvarez",
+      "team": "Atlético Madrid",
+      "assists": 6
+    },
+    {
       "rank": 9,
-      "player": "Anthony Gordon",
+      "player": "Raphinha",
       "team": "Barcelona",
       "assists": 5
     },
     {
       "rank": 10,
-      "player": "Alex Berenguer",
+      "player": "Álex Berenguer",
       "team": "Athletic Club",
       "assists": 5
     }
   ],
-  "notes": "Snapshot as of Tue Dec 22, 2026 04:00 ET. Includes final Matchday 17 game Mon Dec 21: Athletic Club 2-1 Real Betis (Deossa 10'; Navarro 49', Nico Williams 66'; Iñaki Williams red 44'), the last La Liga match of 2026; no Dec 22 matches, none in progress, winter break until Jan 2. Barcelona lead on 51 from 18, 8 clear of Real Madrid (43 from 18), Atlético Madrid third on 38, Real Betis fourth on 31, Sevilla fifth on 29, Athletic Club climb to sixth on 27 (level Villarreal, ahead on GD), Villarreal seventh, Real Sociedad eighth; drop zone Levante/Elche/Málaga. Standings cross-checked UniqueScores (updated Dec 22 05:38 UTC), Global Sports Archive, Xinhua after Monday's match and StandingsNow; official laliga.com is primary registry source but its table was not directly readable in search crawl, so rows follow the cross-checked tables (Wikipedia table citing LaLiga EA Sports agrees). sum(GF)=sum(GA)=524 (172 matches). Scorers/assists from topscorersfootball updated Mon Dec 21 22:38 CET, cross-checked NeonOdds updated Dec 22 01:15 and SoccerNews (Raphinha 24, Mbappé 17, Yamal 11 assists, Güler 8); Dec 21 scorers/assist providers (Navarro, Nico Williams, Deossa, Sancet, Ruibal) do not enter either top 10. Provider disagreements: Road2Sushi erroneously shows Athletic 18 played/30 pts and Rayo 18 played (173 matches) vs 172 everywhere else — rejected; stale Vavel/Sportradar widgets still show Raphinha 22/Mbappé 15 and Güler 7 assists; assists are provider-defined. Scorer cutoff: Lucas Boyé also on 8 goals (11th row) — Mikautadze kept 10th per topscorersfootball order; assists cutoff is a multi-way tie on 5, ordering within ties provider-defined. Played counts uneven (17-18) due to brought-forward fixtures. No points deductions.",
+  "notes": "Snapshot as of Wed Dec 23, 2026 04:00 ET. No La Liga matches on Tue Dec 22 and none in progress; Matchday 17 completed Mon Dec 21 (Athletic Club 2-1 Real Betis, last match of 2026), winter break until Matchday 18 Jan 2-4, 2027. Standings unchanged from Dec 22 edition: Barcelona 51 from 18, 8 clear of Real Madrid 43 from 18, Atlético Madrid 38, Real Betis 31, Sevilla 29, Athletic Club 27 (level Villarreal, ahead on GD); drop zone Levante/Elche/Málaga. Official laliga.com standing page confirms Barcelona/Real Madrid/Atlético/Real Betis top four, Sevilla/Athletic European spots and Levante/Elche/Málaga drop zone (full numeric table not readable in crawl); full 20 rows cross-checked Linewise (data updated Wed Dec 23 08:00 UK) and Xinhua Dec 21 standings. sum(GF)=sum(GA)=524, 172 matches. Scorers/assists follow NeonOdds 'top 20 from official league statistics' updated Dec 23 01:25, cross-checked theScore leaders (Raphinha 24, Mbappé 17, Zabiri 13, Yamal 12; Yamal 11 assists, Güler 8, Moleiro/Hernández 7). Provider disagreements flagged: SoccerNews page rejected as stale/corrupt (shows Budimir 11 goals, Moleiro 6 and Berenguer 6 assists, Barcelona 68 team goals vs 71 everywhere else); Raphinha assists 5 per NeonOdds/official-stats vs 4 per SoccerNews/football-data — assists are provider-defined, followed NeonOdds. Tie cutoffs: Álex Grimaldo also on 8 goals is 11th row in NeonOdds order (Mikautadze/Boyé kept 9-10; prior edition had Grimaldo/Mikautadze per a different provider order — ordering within 8-goal tie is provider-defined); assists cutoff is a multi-way tie on 5 (Raphinha/Berenguer kept 9-10 per NeonOdds; Anthony Gordon, Mikel Oyarzabal, Javi Guerra, Iñigo Vicente, M. Díaz also on 5). Played counts uneven (17-18) due to brought-forward fixtures. No points deductions.",
   "news": [
     {
-      "date": "2026-12-21",
-      "headline": "Nine-man Bilbao cling on for win over Real Betis",
-      "source": "theScore",
-      "url": "https://www.thescore.com/news/3690384"
+      "date": "2026-12-22",
+      "headline": "Leading the league at the winter break bodes well",
+      "source": "FC Barcelona",
+      "url": "https://www.fcbarcelona.com/en/football/first-team/news/4627338/leading-the-league-at-the-winter-break-bodes-well"
+    },
+    {
+      "date": "2026-12-22",
+      "headline": "Ten-man Barcelona end 2026 with 12th straight win, eight points clear of Real Madrid",
+      "source": "LiveScore",
+      "url": "https://www.livescore.com/en/news/football/laliga/ten-man-barcelona-end-2026-with-12th-straight-win-eight-points-clear-of-real-madrid-football-espana/"
+    },
+    {
+      "date": "2026-12-22",
+      "headline": "La Liga table at winter break: Barcelona lead",
+      "source": "SportsRivo",
+      "url": "https://sportsrivo.com/football/news/barcelona-top-la-liga-at-winter-break-as-raphinha-hits-24-goals/"
     },
     {
       "date": "2026-12-21",
-      "headline": "Athletic Bilbao beat Real Betis 2-1 with nine men in La Liga",
-      "source": "New Kerala",
-      "url": "https://www.newkerala.com/news/a/athletic-fights-back-nine-men-beat-betis-la-677.htm"
-    },
-    {
-      "date": "2026-12-21",
-      "headline": "2026/27 La Liga Roundup, Matchday 17: 10-man Bilbao triumph Betis at San Mames",
-      "source": "GWF Media",
-      "url": "https://gwf-media.com/2026-27-la-liga-roundup-matchday-17/"
-    },
-    {
-      "date": "2026-12-21",
-      "headline": "Barcelona lead La Liga by eight points after Matchday 17",
-      "source": "New Kerala",
-      "url": "https://www.newkerala.com/news/a/la-liga-202627-four-things-we-learned-spains-490.htm"
+      "headline": "10-man Athletic Club mount second-half comeback to claim thrilling win over Betis",
+      "source": "Flashscore",
+      "url": "https://www.flashscore.com/news/athletic-club-betis-laliga-report-december-21-2026/OCEMFzX1/"
     },
     {
       "date": "2026-12-20",
-      "headline": "Mbappe double helps Real Madrid close out 2026 with win over Deportivo",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/sports/soccer/mbappe-double-helps-real-madrid-close-out-2026-with-win-over-deportivo-2026-12-20/"
+      "headline": "Madrid ends the year with a victory and a brace from Mbappé",
+      "source": "Real Madrid",
+      "url": "https://www.realmadrid.com/en-US/news/football/first-team/reports/cronica-deportivo-rm-j17-liga-20-12-2026"
     }
   ],
   "fixtures_note": "Matchday 18 in full (10 fixtures) after winter break, Jan 2-4, 2027. Kickoffs converted CET=ET+6 (14:00 CET=08:00 ET, 16:15=10:15, 18:30=12:30, 21:00=15:00). Betis venue listed as Estadio La Cartuja by MainEventTimes (one source says Benito Villamarín).",
@@ -493,9 +493,9 @@
     },
     {
       "match": "Deportivo La Coruña 0–3 Real Madrid",
-      "title": "RC DEPORTIVO 0 - 3 REAL MADRID | RESUMEN LALIGA EA SPORTS",
-      "source": "LALIGA EA SPORTS (YouTube)",
-      "url": "https://www.youtube.com/watch?v=Y4707hCQ3as"
+      "title": "HIGHLIGHTS | Deportivo 0-3 Real Madrid | LaLiga",
+      "source": "Real Madrid (YouTube)",
+      "url": "https://www.youtube.com/watch?v=md9r57AJI7g"
     },
     {
       "match": "Celta Vigo 0–2 Atlético Madrid",
@@ -505,16 +505,16 @@
     },
     {
       "match": "Rayo Vallecano 3–2 Málaga",
-      "title": "RAYO VALLECANO 3 - 2 MÁLAGA CF | RESUMEN LALIGA EA SPORTS",
-      "source": "LALIGA EA SPORTS (YouTube)",
-      "url": "https://www.youtube.com/watch?v=L1D_s0Cr0Pw"
+      "title": "Rayo Vallecano vs Málaga Highlights - December 20, 2026",
+      "source": "Hoofoot",
+      "url": "https://hoofoot.net/full-matches/la-liga/rayo-vallecano-vs-m-laga-highlights-december-20-2026/"
     },
     {
-      "match": "Alavés 2–0 Elche",
-      "title": "Alavés vs Elche Highlights - December 20, 2026",
-      "source": "Hoofoot",
-      "url": "https://hoofoot.net/full-matches/la-liga/alav-s-vs-elche-highlights-december-20-2026/"
+      "match": "Barcelona 3–0 Real Sociedad",
+      "title": "FC BARCELONA 3 - 0 REAL SOCIEDAD | RESUMEN LALIGA EA SPORTS",
+      "source": "LALIGA EA SPORTS (YouTube)",
+      "url": "https://www.youtube.com/watch?v=y4r-IIDVqWY"
     }
   ],
-  "sections_note": "Highlights: 5 verified — Dec 21 Athletic-Betis official LALIGA EA SPORTS YouTube (Hoofoot registry page also verified: https://hoofoot.net/full-matches/la-liga/athletic-club-vs-real-betis-highlights-december-21-2026/) plus 4 from Dec 20 Matchday 17 carried from prior verified edition. News: 5 items Dec 20-21. Fixtures: full Matchday 18, Jan 2-4."
+  "sections_note": "Highlights: 5 verified Dec 19-21 Matchday 17 (official LALIGA EA SPORTS YouTube x3, Real Madrid YouTube, Hoofoot registry). News: 5 items Dec 20-22, none dated Dec 23 (snapshot 04:00 ET). Fixtures: full Matchday 18, Jan 2-4, 2027, re-verified Dec 23 against Vavel/MainEventTimes (CET=ET+6)."
 }
