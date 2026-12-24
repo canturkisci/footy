@@ -2,21 +2,20 @@
   "league": "Ligue 1",
   "slug": "ligue-1",
   "season": "2026-27",
-  "as_of": "2026-12-23",
+  "as_of": "2026-12-24",
   "sources": [
     "https://www.psg.fr/en/mens-football/standings/season/2026-10",
     "https://sportradar.com/?q=1907454439988103919",
     "https://globalsportsarchive.com/en/soccer/competition/ligue-1-mcdonalds-2026-2027/80398",
     "https://xgstats.com/leagues/ligue-1",
-    "https://fbref.com/en/comps/13/Ligue-1-Stats",
     "https://www.soccernews.com/soccer-stats/ligue-1/top-scorers-assists/",
     "https://www.vavel.com/en/data/ligue-1/fixtures/",
     "https://mytacticsite.com/stories/marseille-ligue-1-point-deduction-dncg-december-2026",
-    "https://www.archysport.com/2026/12/coupe-france-thaon-host-marseille-nancy-concarneau-venue-undecided/",
-    "https://www.abovethespread.com/articles/ligue-1-daily-report-2026-12-22-monaco-reportedly-open-to-january-offers-for-2884",
-    "https://sportxg.com/news/external-492e13934040cde74ad1c25f330ad32a14f05a400ae3b4a8ffcbc6c2eec617ff?tab=news&league=ligue-1&category=transfer&from=listing",
-    "https://zttfjjfhgyyeizbu.global.ssl.fastly.net/en/sports/20261221-ligue-1-big-guns-face-lower-tier-opposition-in-last-32-of-coupe-de-france",
-    "https://www.psg.fr/en/content/les-parisiens-to-take-on-us-concarneau-in-coupe-de-france-last-32-2026-2027",
+    "https://xbs0.com/news/maghnes-akliouche-scores-twice-as-paris-saint-germain-beat-saint-pierre-milizac-ffde43e8-0cb8-45e8-98cf-2112ea5a03f5",
+    "https://football.toyoong.com/ligue-1/luis-enrique-rules-out-psg-panic-signing-after-doue-and-kvaratskhelia-injuries/",
+    "https://allmatchball.com/en/story/100103590",
+    "https://headlinesxtra.com/2026/12/23/three-ligue-1-clubs-track-le-mans-lucas-calodat/",
+    "https://football-live-score.com/en/article/lyon-eye-a-no-9-on-loan-as-marseille-open-contract-talks-with-de-lange",
     "https://www.youtube.com/watch?v=-LyQcUBYhvc",
     "https://www.youtube.com/watch?v=3L7fEGHbGzk",
     "https://www.youtube.com/watch?v=MMv5MwAqK80",
@@ -366,40 +365,40 @@
       "assists": 3
     }
   ],
-  "notes": "Snapshot Wed 2026-12-23 04:00 ET: Matchday 14 complete (Dec 11-13); no Ligue 1 matches Dec 14-22, none in progress — winter break until Matchday 15 Jan 2-3, 2027. Coupe de France round of 64 (Dec 19-20) and last-32 draw excluded from league table/stats. POINTS DEDUCTION still applies, re-verified Dec 23: Thu Dec 17 DNCG deducted Olympique Marseille 1 point immediate for missing summer wage-reduction targets; no appeal, restrictions lifted. PSG.fr standings, Sportradar (explicit '1 point deducted') and Global Sports Archive all show Marseille 2nd on 26 (9 behind PSG 35, 2 ahead Paris FC 24), not 27 on pitch — points_deduction=1. FLAG many providers (FBref, xGstats and others) still show Marseille 27 (deduction not applied). FLAG 7th/8th ordering: PSG.fr/ESPN-derived tables put Lille 7th ahead of Lorient 8th (both 22, GD +3; Lille GF 16 vs Lorient 14) — followed here; GSA/FBref/xGstats reverse them (Lorient 7th). Scorers/assists xGstats primary (data updated Dec 13) cross-checked GSA/soccernews (last updated Dec 23): Lepaul 12, Gouiri 11, Wahi/Sinayoko 9; Thauvin 9 assists, Casseres Jr. 6, Sinayoko/Nagida 5. FLAG tie ordering provider-defined at 6 goals (Sima/El Ouazzani/Tengstedt/Torres in top-10 per xGstats; Maja/Mafouta/Ajorque also 6 — GSA top-10 instead lists Ajorque/Torres/Mafouta/Tengstedt; FBref lists El Ouazzani on 5) and 3 assists (Hakimi/Thomasson 9-10 per xGstats, many tied; GSA lists Faivre/Sulc). FLAG assists provider-defined: Sportradar/Vavel list Thauvin 10 — following xGstats/GSA/soccernews (Thauvin 9). ligue1.com official table not retrieved in search Dec 23; PSG.fr used as club-official cross-check.",
+  "notes": "Snapshot Thu 2026-12-24 04:00 ET: Matchday 14 complete (Dec 11-13); no Ligue 1 matches Dec 14-23, none in progress — winter break until Matchday 15 Jan 2-3, 2027. Coupe de France ties excluded from league table/stats. POINTS DEDUCTION still applies, re-verified Dec 24: Thu Dec 17 DNCG deducted Olympique Marseille 1 point immediate for missing summer wage-reduction targets; no appeal, restrictions lifted. PSG.fr standings, Sportradar (explicit '1 point deducted') and Global Sports Archive (crawled Dec 24) all show Marseille 2nd on 26 (9 behind PSG 35, 2 ahead Paris FC 24), not 27 on pitch — points_deduction=1. FLAG many providers (FBref, xGstats and others) still show Marseille 27 (deduction not applied). FLAG 7th/8th ordering: PSG.fr-derived tables put Lille 7th ahead of Lorient 8th (both 22, GD +3; Lille GF 16 vs Lorient 14) — followed here; GSA/xGstats reverse them (Lorient 7th). Scorers/assists xGstats primary (data updated Dec 13) cross-checked GSA/soccernews (last updated Dec 24): Lepaul 12, Gouiri 11, Wahi/Sinayoko 9; Thauvin 9 assists, Casseres Jr. 6, Sinayoko/Nagida 5. FLAG tie ordering provider-defined at 6 goals (Sima/El Ouazzani/Tengstedt/Torres in top-10 per xGstats; Maja/Mafouta/Ajorque also 6 — GSA top-10 instead lists Ajorque/Torres/Mafouta/Tengstedt) and 3 assists (Hakimi/Thomasson 9-10 per xGstats, many tied; GSA lists Faivre/Sulc). FLAG assists provider-defined: Sportradar/Vavel list Thauvin 10 — following xGstats/GSA/soccernews (Thauvin 9). ligue1.com official table not retrieved in search Dec 24; PSG.fr used as club-official cross-check.",
   "news": [
     {
-      "date": "2026-12-22",
-      "headline": "Coupe de France: Thaon host Marseille in Nancy; Concarneau venue undecided for PSG tie",
-      "source": "Archysport",
-      "url": "https://www.archysport.com/2026/12/coupe-france-thaon-host-marseille-nancy-concarneau-venue-undecided/"
+      "date": "2026-12-23",
+      "headline": "Maghnes Akliouche scores twice as Paris Saint-Germain beat Saint-Pierre-Milizac 6-0",
+      "source": "xBS0",
+      "url": "https://xbs0.com/news/maghnes-akliouche-scores-twice-as-paris-saint-germain-beat-saint-pierre-milizac-ffde43e8-0cb8-45e8-98cf-2112ea5a03f5"
     },
     {
-      "date": "2026-12-22",
-      "headline": "Ligue 1 Daily Report - 2026-12-22: Monaco reportedly open to January offers for Lamine Camara",
-      "source": "Above The Spread",
-      "url": "https://www.abovethespread.com/articles/ligue-1-daily-report-2026-12-22-monaco-reportedly-open-to-january-offers-for-2884"
+      "date": "2026-12-23",
+      "headline": "Luis Enrique rules out PSG panic signing after Doué and Kvaratskhelia injuries",
+      "source": "Toyoong Football",
+      "url": "https://football.toyoong.com/ligue-1/luis-enrique-rules-out-psg-panic-signing-after-doue-and-kvaratskhelia-injuries/"
     },
     {
-      "date": "2026-12-22",
-      "headline": "Monaco weigh January forward-line changes as Balogun attracts interest",
-      "source": "SportXG / Get French Football News",
-      "url": "https://sportxg.com/news/external-492e13934040cde74ad1c25f330ad32a14f05a400ae3b4a8ffcbc6c2eec617ff?tab=news&league=ligue-1&category=transfer&from=listing"
+      "date": "2026-12-23",
+      "headline": "Lille celebrate Ayase Ueda's four-game scoring streak with five goals in seven since return",
+      "source": "ALL Match",
+      "url": "https://allmatchball.com/en/story/100103590"
     },
     {
-      "date": "2026-12-21",
-      "headline": "Ligue 1 big guns face lower tier opposition in last 32 of Coupe de France",
-      "source": "RFI",
-      "url": "https://zttfjjfhgyyeizbu.global.ssl.fastly.net/en/sports/20261221-ligue-1-big-guns-face-lower-tier-opposition-in-last-32-of-coupe-de-france"
+      "date": "2026-12-23",
+      "headline": "Three Ligue 1 Clubs Track Le Mans Breakout Talent Lucas Calodat",
+      "source": "HeadlinesXtra / Get French Football News",
+      "url": "https://headlinesxtra.com/2026/12/23/three-ligue-1-clubs-track-le-mans-lucas-calodat/"
     },
     {
-      "date": "2026-12-21",
-      "headline": "Les Parisiens to take on US Concarneau in Coupe de France last 32",
-      "source": "PSG.fr",
-      "url": "https://www.psg.fr/en/content/les-parisiens-to-take-on-us-concarneau-in-coupe-de-france-last-32-2026-2027"
+      "date": "2026-12-23",
+      "headline": "Lyon eye a No. 9 on loan as Marseille open contract talks with De Lange",
+      "source": "Football Live Score / L'Équipe",
+      "url": "https://football-live-score.com/en/article/lyon-eye-a-no-9-on-loan-as-marseille-open-contract-talks-with-de-lange"
     }
   ],
-  "fixtures_note": "Next matchday in full: Matchday 15 after winter break, Sat Jan 2 (5) and Sun Jan 3, 2027 (4) — 9 fixtures. Kick-offs ET re-verified Dec 23 against GMT listings (Jan 2 16:00/20:00 GMT = 11:00/15:00 ET; Jan 3 14:00/16:15/19:45 GMT = 09:00/11:15/14:45 ET; CET = ET + 6h), Vavel fixtures (ET) and Sportradar venues. FLAG PSG.fr media schedule lists Lens-PSG Sun Jan 3 at 21:00 CET (=15:00 ET); majority listings (Vavel/Sky/FBref) give 20:45 CET / 19:45 GMT = 14:45 ET — following majority.",
+  "fixtures_note": "Next matchday in full: Matchday 15 after winter break, Sat Jan 2 (5) and Sun Jan 3, 2027 (4) — 9 fixtures. Kick-offs ET re-verified Dec 24 against GMT listings (Jan 2 16:00/20:00 GMT = 11:00/15:00 ET; Jan 3 14:00/16:15/19:45 GMT = 09:00/11:15/14:45 ET; CET = ET + 6h) and Vavel fixtures (ET). FLAG PSG.fr media schedule lists Lens-PSG Sun Jan 3 at 21:00 CET (=15:00 ET); majority listings (Vavel/Sky/FBref) give 20:45 CET / 19:45 GMT = 14:45 ET — following majority.",
   "fixtures": [
     {
       "date": "2027-01-02",
@@ -497,5 +496,5 @@
       "url": "https://www.youtube.com/watch?v=4PriN7AocXk"
     }
   ],
-  "sections_note": "Highlights: 5 verified from registry channel beIN SPORTS USA (YouTube) — Best Goals Week 14, Lyon-Marseille and Rennes-Monaco re-verified Dec 23 search, plus Lorient-Lille (Sun Dec 13) and PSG-Paris FC extended (Sat Dec 12) carried from Dec 22 verification; no newer Ligue 1 matches since (winter break; Dec 19-20 Coupe de France excluded). News: 5 (Dec 22 x3, Dec 21 x2; none dated Dec 23 before 04:00 ET used). Fixtures: full Matchday 15 (9, Jan 2-3), kick-offs re-verified Dec 23."
+  "sections_note": "Highlights: 5 verified Dec 24 from registry channel beIN SPORTS USA (YouTube) — Best Goals Week 14, Lyon-Marseille, Rennes-Monaco, Lorient-Lille (Sun Dec 13) and PSG-Paris FC extended (Sat Dec 12); no newer Ligue 1 matches since (winter break; Coupe de France excluded). News: 5, all dated Dec 23, 2026 (before 04:00 ET Dec 24 snapshot). Fixtures: full Matchday 15 (9, Jan 2-3), kick-offs re-verified Dec 24."
 }

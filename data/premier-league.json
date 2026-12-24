@@ -2,16 +2,15 @@
   "league": "Premier League",
   "slug": "premier-league",
   "season": "2026-27",
-  "as_of": "2026-12-23",
+  "as_of": "2026-12-24",
   "sources": [
     "https://www.premierleague.com/en/stats?se=591&cl=1%2C351",
-    "https://www.premierleague.com/en/matchweek/2026_16/blog/monday",
     "https://footi.team/tables/",
-    "https://www.transfermarkt.co.uk/premier-league/tabelle/wettbewerb/GB1",
+    "https://globalsportsarchive.com/en/soccer/competition/premier-league-2026-2027/80278",
     "https://www.topscorersfootball.com/premier-league",
     "https://xgstats.com/leagues/premier-league",
-    "https://www.nbcsports.com/soccer/news/premier-league-schedule-for-2026-27-season-released",
-    "https://talksport.com/football/4782287/england-assistant-anthony-barry-next-ipswich-manager/"
+    "https://talksport.com/football/4685107/premier-league-christmas-fixture-schedule-dates-times-radio-tv-boxing-day/",
+    "https://www.arsenal.com/news/piero-hincapie-signs-new-long-term-contract-akmD26i3Kefy"
   ],
   "standings": [
     {
@@ -379,40 +378,40 @@
       "assists": 5
     }
   ],
-  "notes": "Matchweek 16 complete, snapshot Wed Dec 23, 2026 04:00 ET: 160 matches played, all clubs on 16; NO Premier League match was played Tue Dec 22 (MW16 ran Dec 19-21, ending Mon Dec 21 Chelsea 0-2 Aston Villa; official premierleague.com MW16 blog: back Boxing Day Dec 26 for seven matches), so standings/scorers/assists are unchanged from Dec 22 and no Dec 23 fixtures are included; nothing in progress at snapshot. Arsenal 37, six clear of Man City 31 at Christmas; Man Utd bottom on 11. Standings identical Footi (updated Dec 23 08:02) and Transfermarkt cross-check. Scorers/assists: official premierleague.com stats (Haaland 15, Manzambi 7) match topscorersfootball (updated Dec 21 22:52 CET) and xGstats top-10s exactly; Kai Havertz, Marcus Tavernier, Morgan Rogers and Pascal Gross also on 6 goals outside top-10 display. PROVIDER DISAGREEMENTS: (1) Calvert-Lewin 10 official/topscorersfootball vs 9 Footyntel/premierleaguefixtures.net - followed official 10. (2) Haaland 15 official/topscorersfootball vs 14 SoccerNews - followed official 15. (3) Assists provider-defined; FPL counts differ - followed official premierleague.com/topscorersfootball (Manzambi 7, Rice/Wirtz 6).",
+  "notes": "Matchweek 16 complete, snapshot Thu Dec 24, 2026 04:00 ET: 160 matches played, all clubs on 16; NO Premier League match was played Tue Dec 22 or Wed Dec 23 (MW16 ran Dec 19-21, ending Mon Dec 21 Chelsea 0-2 Aston Villa; next fixtures Boxing Day Dec 26), so standings/scorers/assists are unchanged from Dec 23 and no Dec 24 fixtures are included; nothing in progress at snapshot. Arsenal 37, six clear of Man City 31 at Christmas; Man Utd bottom on 11. No points deductions. Standings identical Footi (updated Dec 24 08:02) and Global Sports Archive (registry) cross-check. Scorers/assists: official premierleague.com stats search crawl (Haaland 15, Manzambi 7) match topscorersfootball and xGstats top-10s; Kai Havertz, Marcus Tavernier, Morgan Rogers and Pascal Gross also on 6 goals outside top-10 display. PROVIDER DISAGREEMENTS: (1) Global Sports Archive lists Joao Pedro on 6 goals at No.10 vs 5 in topscorersfootball/Footi/premierleaguefixtures.net (Evanilson 6 at No.10) - followed the latter/official-aligned 5, Evanilson stays 10th. (2) Calvert-Lewin 10 / Haaland 15 official-aligned vs lower counts on some stale providers - followed official. (3) Assists provider-defined; FPL counts differ and tie ordering at 5 varies by provider - followed official premierleague.com/topscorersfootball (Manzambi 7, Rice/Wirtz 6).",
   "news": [
     {
-      "date": "2026-12-22",
-      "headline": "Ipswich close in on England assistant Anthony Barry for first-ever senior head coach job",
-      "source": "talkSPORT",
-      "url": "https://talksport.com/football/4782287/england-assistant-anthony-barry-next-ipswich-manager/"
+      "date": "2026-12-23",
+      "headline": "Piero Hincapie signs new long-term contract",
+      "source": "Arsenal.com",
+      "url": "https://www.arsenal.com/news/piero-hincapie-signs-new-long-term-contract-akmD26i3Kefy"
     },
     {
-      "date": "2026-12-22",
-      "headline": "Bottom at Christmas, but did Manchester United show they are capable of a great escape against relegation?",
-      "source": "NBC Sports",
-      "url": "https://www.nbcsports.com/soccer/news/bottom-at-christmas-but-did-manchester-united-show-they-are-capable-of-a-great-escape-against-relegation"
-    },
-    {
-      "date": "2026-12-22",
-      "headline": "Man City Appeal Has Finished - Decision Expected Within Weeks",
-      "source": "This Is Anfield",
-      "url": "https://www.thisisanfield.com/2026/12/man-city-appeal-finished-decisions-expected-within-weeks/"
-    },
-    {
-      "date": "2026-12-22",
-      "headline": "2026-27 Premier League: Week 16 Roundup",
-      "source": "Sport Grill",
-      "url": "https://sportgrill.co.uk/2026/12/22/2026-27-premier-league-week-16-roundup/"
-    },
-    {
-      "date": "2026-12-21",
-      "headline": "Alysson brace gives Emery's 10-man Villa early Christmas present at Chelsea",
+      "date": "2026-12-23",
+      "headline": "Saka closing in on festive return for Arsenal",
       "source": "Reuters",
-      "url": "https://www.reuters.com/sports/soccer/alysson-brace-gives-emerys-10-man-villa-early-christmas-present-chelsea-2026-12-21/"
+      "url": "https://www.reuters.com/sports/soccer/saka-closing-festive-return-arsenal-2026-12-23/"
+    },
+    {
+      "date": "2026-12-23",
+      "headline": "Liverpool's Van Dijk doubtful for Hull clash amid defensive absences",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/sports/soccer/liverpools-van-dijk-doubtful-hull-clash-amid-defensive-absences-2026-12-23/"
+    },
+    {
+      "date": "2026-12-23",
+      "headline": "Premier League News Today: Chelsea slammed after Villa defeat, Arsenal lead at Christmas and Man Utd survival fight",
+      "source": "Dave Sport",
+      "url": "https://dave.sport/news/premier-league-news-today-23-december-2026/"
+    },
+    {
+      "date": "2026-12-23",
+      "headline": "Man Utd Talking Points (23 Dec): Amass, £302m Wages & Toney",
+      "source": "Dave Sport",
+      "url": "https://dave.sport/daily-talking-points/man-utd-talking-points-23-december-2026/"
     }
   ],
-  "fixtures_note": "Matchweek 17 in full (10 fixtures): seven Boxing Day fixtures Sat Dec 26 and three Sun Dec 27. Kickoffs ET verified vs NBC Sports schedule (ET).",
+  "fixtures_note": "Matchweek 17 in full (10 fixtures): seven Boxing Day fixtures Sat Dec 26 and three Sun Dec 27. Kickoffs ET verified vs talkSPORT/Sportradar (GMT = ET+5).",
   "fixtures": [
     {
       "date": "2026-12-26",
@@ -494,9 +493,9 @@
     },
     {
       "match": "Arsenal 3-2 Manchester United",
-      "title": "Extended HLs: Arsenal v. Man United Matchweek 16",
-      "source": "NBC Sports",
-      "url": "https://www.nbcsports.com/watch/watch/premier-league/extended-highlights-arsenal-3-manchester-united-2-matchweek-16"
+      "title": "Highlights: Arsenal 3-2 Manchester United",
+      "source": "Arsenal.com",
+      "url": "https://arsenal.com/news/highlights-arsenal-3-2-manchester-united-aOX8i5s2lJc7"
     },
     {
       "match": "Brighton & Hove Albion 4-0 Ipswich Town",
@@ -511,11 +510,11 @@
       "url": "https://www.nbcsports.com/watch/watch/premier-league/extended-highlights-nottingham-forest-2-everton-1-matchweek-16"
     },
     {
-      "match": "Sunderland 2-2 Crystal Palace",
-      "title": "Extended HLs: Sunderland v. Crystal Palace MWK 16",
+      "match": "Matchweek 16",
+      "title": "Top Premier League highlights from Matchweek 16",
       "source": "NBC Sports",
-      "url": "https://www.nbcsports.com/watch/watch/premier-league/extended-highlights-sunderland-2-crystal-palace-2-matchweek-16"
+      "url": "https://www.nbcsports.com/watch/watch/premier-league/top-premier-league-highlights-from-matchweek-16-2026-27"
     }
   ],
-  "sections_note": "News (5, Dec 21-22; no Dec 23 items used), fixtures (Matchweek 17 in full, Dec 26-27) and highlights (5 NBC Sports registry extended highlights from MW16, still most recent as no matches since Dec 21) as of Dec 23, 2026 04:00 ET."
+  "sections_note": "News (5, all Dec 23), fixtures (Matchweek 17 in full, Dec 26-27) and highlights (5 verified, MW16 - still most recent as no matches since Dec 21; NBC Sports registry + Arsenal official) as of Dec 24, 2026 04:00 ET."
 }
