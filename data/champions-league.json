@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-24",
+  "as_of": "2026-12-25",
   "assists": [
     {
       "assists": 5,
@@ -134,7 +134,7 @@
       "venue": "Şükrü Saracoğlu Stadium"
     }
   ],
-  "fixtures_note": "Matchday 7 (league phase), Tue 19 - Wed 20 Jan 2027: the competition resumes after the winter break with 18 matches over two nights; the next 10 fixtures in date order are listed (the 9 Tuesday matches plus the first Wednesday match, Fenerbahçe vs Villarreal; Sabah vs Napoli also kicks off at the same early Wednesday time). Kick-off times re-verified 24 Dec against UEFA's fixture list (18:45/21:00 CET = 12:45/15:00 ET) and Sportradar listings. Matchday 8, the final league-phase round, follows Wed 27 Jan 2027.",
+  "fixtures_note": "Matchday 7 (league phase), Tue 19 - Wed 20 Jan 2027: the competition resumes after the winter break with 18 matches over two nights; the next 10 fixtures in date order are listed (the 9 Tuesday matches plus the first Wednesday match, Fenerbahçe vs Villarreal; Sabah vs Napoli also kicks off at the same early Wednesday time). Kick-off times re-verified 25 Dec against UEFA's fixture list (18:45/21:00 CET = 12:45/15:00 ET) and fixture listings. Matchday 8, the final league-phase round, follows Wed 27 Jan 2027.",
   "highlights": [
     {
       "match": "Matchday 6 - Arsenal 2-4 Real Madrid",
@@ -170,16 +170,22 @@
   "league": "UEFA Champions League",
   "news": [
     {
-      "date": "2026-12-23",
-      "headline": "Luis Enrique: PSG Boss Hopes to Avoid Barcelona in Champions League Knockouts",
+      "date": "2026-12-24",
+      "headline": "Federico Dimarco Injury: Inter Await Tests Ahead of Liverpool Champions League Clash",
       "source": "OddsFinds",
-      "url": "https://oddsfinds.com/articles/luis-enrique-psg-boss-hopes-to-avoid-barcelona-in-champions-league-knockouts"
+      "url": "https://oddsfinds.com/articles/federico-dimarco-injury-inter-await-tests-ahead-of-liverpool-champions-league-clash"
     },
     {
-      "date": "2026-12-23",
-      "headline": "The truth behind claims Barcelona could be excluded from the Champions League",
+      "date": "2026-12-24",
+      "headline": "PSG boss Luis Enrique hails 'role model' Jose Mourinho and admits he would 'love to face' Real Madrid in Champions League",
       "source": "Yardbarker",
-      "url": "https://www.yardbarker.com/soccer/articles/the_truth_behind_claims_barcelona_could_be_excluded_from_the_champions_league/s1_17790_44751815"
+      "url": "https://www.yardbarker.com/soccer/articles/psg_boss_luis_enrique_hails_role_model_jose_mourinho_and_admits_he_would_love_to_face_real_madrid_in_champions_league/s1_17790_44755436"
+    },
+    {
+      "date": "2026-12-24",
+      "headline": "Miguel Galán Denies Barcelona Is Close to Being Banned from the Champions League",
+      "source": "Kora W Goal",
+      "url": "https://korawgoal.com/en/news/miguel-galan-denies-barcelona-close-to-champions-league-ban-6679"
     },
     {
       "date": "2026-12-22",
@@ -189,18 +195,12 @@
     },
     {
       "date": "2026-12-22",
-      "headline": "Liverpool Away Tickets: Registration for Inter Milan Closes on 22 December",
-      "source": "OddsFinds",
-      "url": "https://oddsfinds.com/articles/liverpool-away-tickets-registration-for-inter-milan-closes-on-22-december"
-    },
-    {
-      "date": "2026-12-22",
       "headline": "Bodø/Glimt accidentally list Atlético tickets at 3,500 kroner, ten times the real price",
       "source": "Football Wire",
       "url": "https://wire-media.net/en/football/articles/a654c6e4-5057-4cae-b799-82155f7c1518"
     }
   ],
-  "notes": "Snapshot as of 04:00 ET Thu 24 Dec 2026. No men's Champions League matches were played Thu 10 - Wed 23 Dec (Matchday 6 completed Tue 8-Wed 9 Dec; competition on winter break until Matchday 7, 19-20 Jan 2027; no fixtures on Wed 23 or Thu 24 Dec are included, and Women's/CAF Champions League matches in that window do not affect this table), so standings, scorers and assists are unchanged from the 23 Dec edition, re-verified today: full 36-team order/points/W-D-L/GF/GA cross-checked against the football-uefa.com standings page updated 24 Dec 2026 and NBC Sports/OneFootball Matchday 6 tables (Real Madrid 18 pts, 6 wins; Barcelona 15; Paris Saint-Germain 14; Arsenal 9th on 11; Slovan Bratislava 36th on 0); scorers/assists against UEFA.com's official top-scorer article (Mbappé 8; Douvikas, Haaland, Suárez, Tresoldi 6; Guirassy, Malen, Raphinha 5; ranks 9-10 a subset of the 4-goal tie group) and SoccerNews updated 24 Dec (Mbappé 8, Nico Paz 5 assists). Assists per UEFA: Nico Paz and Arda Güler 5; Brahim Díaz, Carlos Forbs, Zlatko Tripić, Lamine Yamal 4; ranks 7-10 a subset of the large 3-assist group (Malen, Dembélé, Kane, João Neves all on 3). CONFLICT FLAGS: (1) Some providers count qualifying rounds and list Sabah's Veljko Simić on 7 goals and Tymoteusz Puchacz on 6 assists; UEFA's league-phase-only list is used here, consistent with prior editions. (2) Assists are provider-defined: some FotMob/Sofascore/SoccerNews-derived lists credit Güler with 4 assists (and Malen with 2), not UEFA's 5 (Malen 3); UEFA figures followed as primary. No points deductions apply. No match was in progress at snapshot time.",
+  "notes": "Snapshot as of 04:00 ET Fri 25 Dec 2026. No men's Champions League matches were played Thu 10 - Thu 24 Dec (Matchday 6 completed Tue 8-Wed 9 Dec; competition on winter break until Matchday 7, 19-20 Jan 2027; no fixtures on Thu 24 or Fri 25 Dec are included, and Women's/CAF Champions League matches in that window do not affect this table), so standings, scorers and assists are unchanged from the 24 Dec edition, re-verified today: full 36-team order/points/W-D-L/GF/GA cross-checked against Football Wire's standings page retrieved 25 Dec 2026 (football-data.org source; Real Madrid 18 pts, 6 wins; Barcelona 15; Paris Saint-Germain 14; Arsenal 9th on 11; Slovan Bratislava 36th on 0) and NBC Sports/OneFootball Matchday 6 tables; scorers/assists against UEFA.com's official statistics page (Mbappé 8; Tresoldi, Suárez, Douvikas, Haaland 6; Raphinha 5, with Guirassy and Malen also on 5 per UEFA's league-phase list; ranks 9-10 a subset of the 4-goal tie group) and SoccerNews updated 25 Dec (Mbappé 8, Nico Paz 5 assists). Assists per UEFA: Arda Güler and Nico Paz 5; Lamine Yamal, Carlos Forbs, Brahim Díaz, Zlatko Tripić 4; ranks 7-10 a subset of the large 3-assist group (Malen, Dembélé, Kane, João Neves all on 3). CONFLICT FLAGS: (1) Some providers count qualifying rounds and list Sabah's Veljko Simić on 7 goals, Tymoteusz Puchacz on 6 assists, and Guirassy on 6 goals in 8 appearances; UEFA's league-phase-only list is used here, consistent with prior editions. (2) Assists are provider-defined: SoccerNews/FotMob/Sofascore-derived lists credit Güler with 4 assists, Forbs with 3 and Malen with 2, not UEFA's 5/4/3; UEFA figures followed as primary. No points deductions apply. No match was in progress at snapshot time.",
   "scorers": [
     {
       "goals": 8,
@@ -264,19 +264,19 @@
     }
   ],
   "season": "2026-27",
-  "sections_note": "News refreshed 2026-12-24 (5 items dated 22-23 Dec: OddsFinds on Luis Enrique preferring Mourinho's Real Madrid to Barcelona in the knockouts, Yardbarker on Galán denying reports Barcelona could be excluded over the Negreira case, BetLogic on the top-eight race, OddsFinds on Liverpool's Inter away-ticket registration closing, Football Wire on Bodø/Glimt's Atlético ticket pricing error; men's news is thin during the winter break and Women's/CAF items were excluded; no 24 Dec item used, as none was clearly published before 04:00 ET). Fixtures: next 10 in date order, Matchday 7 Tue 19-Wed 20 Jan 2027, re-verified 24 Dec; times ET. Highlights: 5 verified Matchday 6 links (no men's matches since), all re-confirmed verbatim via search 24 Dec: three CBS Sports Golazo extended highlights (Arsenal-Real Madrid, Liverpool-Porto, Dortmund-Inter) plus Arsenal.com highlights and LiverpoolFC.com extended action/full match.",
+  "sections_note": "News refreshed 2026-12-25 (5 items dated 22-24 Dec: OddsFinds on Dimarco's thigh injury and tests on 28 Dec ahead of Inter-Liverpool, Yardbarker on Luis Enrique welcoming a Real Madrid meeting while hoping to avoid Barcelona, Kora W Goal on Galán denying reports Barcelona could be excluded over the Negreira case, BetLogic on the top-eight race, Football Wire on Bodø/Glimt's Atlético ticket pricing error; men's news is thin during the winter break and Women's/CAF items were excluded; no 25 Dec item used, as none was clearly published before 04:00 ET). Fixtures: next 10 in date order, Matchday 7 Tue 19-Wed 20 Jan 2027, re-verified 25 Dec; times ET. Highlights: 5 verified Matchday 6 links (no men's matches since), all re-confirmed verbatim via search 25 Dec: three CBS Sports Golazo extended highlights (Arsenal-Real Madrid, Liverpool-Porto, Dortmund-Inter) plus Arsenal.com highlights and LiverpoolFC.com extended action/full match.",
   "slug": "champions-league",
   "sources": [
-    "https://www.uefa.com/uefachampionsleague/news/02a9-218f8e669a0a-debba167a199-1000--champions-league-top-scorer-nicolo-tresoldi/",
+    "https://www.uefa.com/uefachampionsleague/statistics/",
     "https://www.uefa.com/uefachampionsleague/news/02a8-2174c9e9019d-f909a77bd77a-1000--2026-27-champions-league-all-/",
-    "https://www.football-uefa.com/uefa-champions-league-standings-2026-current-table/",
+    "https://wire-media.net/en/football/leagues/champions-league",
     "https://www.nbcsports.com/soccer/news/uefa-champions-league-2026-27-league-phase-table-latest-standings",
-    "https://www.soccernews.com/soccer-stats/uefa-champions-league/top-scorers-assists/",
-    "https://sportradar.com/?q=6804642120119600896",
-    "https://oddsfinds.com/articles/luis-enrique-psg-boss-hopes-to-avoid-barcelona-in-champions-league-knockouts",
-    "https://www.yardbarker.com/soccer/articles/the_truth_behind_claims_barcelona_could_be_excluded_from_the_champions_league/s1_17790_44751815",
+    "https://www.soccernews.com/soccer-stats/uefa-champions-league/top-scorers-assists/2026-27/",
+    "https://datescal.com/champions-league-schedule/",
+    "https://oddsfinds.com/articles/federico-dimarco-injury-inter-await-tests-ahead-of-liverpool-champions-league-clash",
+    "https://www.yardbarker.com/soccer/articles/psg_boss_luis_enrique_hails_role_model_jose_mourinho_and_admits_he_would_love_to_face_real_madrid_in_champions_league/s1_17790_44755436",
+    "https://korawgoal.com/en/news/miguel-galan-denies-barcelona-close-to-champions-league-ban-6679",
     "https://www.betlogic.eu/news-hub/champions-league-2026-27-league-phase-top-eight-race-como-betis-22-december",
-    "https://oddsfinds.com/articles/liverpool-away-tickets-registration-for-inter-milan-closes-on-22-december",
     "https://wire-media.net/en/football/articles/a654c6e4-5057-4cae-b799-82155f7c1518",
     "https://www.youtube.com/watch?v=Gf1AXEbhacc",
     "https://www.youtube.com/watch?v=raauoWTuzy8",

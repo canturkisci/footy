@@ -2,12 +2,11 @@
   "league": "Serie A",
   "slug": "serie-a",
   "season": "2026-27",
-  "as_of": "2026-12-24",
+  "as_of": "2026-12-25",
   "sources": [
     "https://globalsportsarchive.com/en/soccer/competition/serie-a-enilive-2026-2027/80361",
     "https://football-italia.net",
-    "https://football-italia.net/report-rrahmani-besiktas-milan-inter-offers/",
-    "https://www.espn.ph/football/story/_/id/50862172/gattuso-first-trophy-lazio-inter-milan-super-cup",
+    "https://football-italia.net/tottenham-linked-varela-2-serie-a-lead-race/",
     "https://sportnewsafrica.com/en/fixtures/serie-a/"
   ],
   "standings": [
@@ -376,37 +375,37 @@
       "assists": 5
     }
   ],
-  "notes": "Snapshot as of Thu Dec 24, 2026 04:00 America/New_York. No Serie A league matches were played Wed Dec 23; Matchday 16 (Fri Dec 18-Sun Dec 20) remains the last completed league round and is fully included, so standings, scorers and assists are unchanged from Dec 23. All 20 teams have played 16; league is on Christmas break until Matchday 17 on Jan 2-3, 2027. Supercoppa Italiana (not a league match, excluded from standings/scorers/assists): Inter 1-2 Lazio at San Siro Tue Dec 22 (Isaksen 29, 56; Spence 76) — Lazio's first Supercoppa since 2019. Lazio unbeaten on 42, five clear of Inter (37); Milan 35, Roma and Como 1907 33, Juventus sixth on 27 ahead of Frosinone on goal difference; Bologna eighth on 25, Atalanta ninth on 23, Napoli tenth on 21; Parma bottom on 11, Venezia FC 19th also on 11. No points deductions. Standings, scorers and assists re-verified row-for-row Dec 24 against Global Sports Archive (registry cross-check, crawled Dec 24 08:59 UTC, latest league results Dec 18-20, no later league matches) and cross-checked vs ESPN/Football Italia Supercoppa coverage (Lazio 42 after 16, Inter five behind). PROVIDER DISAGREEMENTS: ordering among tied players differs by provider (five players on 7 goals incl. Christian Pulisic, who sits outside the GSA top 10 shown; further players on 5 assists also outside); Sportradar credits Gustavo Varela 12 goals and Nikola Krstovic 10 vs 13/11 on GSA, and Zalewski/Zaccagni tied on 7 assists with Diouf/Wesley/Miranda on 6 vs 8/7 and 5/5/6 respectively on GSA — GSA followed throughout.",
+  "notes": "Snapshot as of Fri Dec 25, 2026 04:00 America/New_York. No Serie A league matches were played Wed Dec 23 or Thu Dec 24; Matchday 16 (Fri Dec 18-Sun Dec 20) remains the last completed league round and is fully included, so standings, scorers and assists are unchanged from Dec 24. All 20 teams have played 16; league is on Christmas break until Matchday 17 on Jan 2-3, 2027. Supercoppa Italiana (not a league match, excluded from standings/scorers/assists): Inter 1-2 Lazio at San Siro Tue Dec 22 (Isaksen 29, 56; Spence 76) — Lazio's first Supercoppa since 2019. Lazio unbeaten on 42, five clear of Inter (37); Milan 35, Roma and Como 1907 33, Juventus sixth on 27 ahead of Frosinone on goal difference; Bologna eighth on 25, Atalanta ninth on 23, Napoli tenth on 21; Parma bottom on 11, Venezia FC 19th also on 11. No points deductions. Standings, scorers and assists re-verified row-for-row Dec 25 against Global Sports Archive (registry cross-check, crawled Dec 25 08:59 UTC, latest league results Dec 18-20, no later league matches) and cross-checked vs Football Italia Dec 24 coverage (Lazio 42 after 16, Inter five behind, Varela 13 Serie A goals). PROVIDER DISAGREEMENTS: ordering among tied players differs by provider (five players on 7 goals incl. Christian Pulisic, who sits outside the GSA top 10 shown; further players on 5 assists also outside); Sportradar credits Gustavo Varela 12 goals and Nikola Krstovic 10 vs 13/11 on GSA, and Zalewski/Zaccagni tied on 7 assists with Diouf/Wesley/Miranda on 6 vs 8/7 and 5/5/6 respectively on GSA — GSA followed throughout.",
   "news": [
     {
-      "date": "2026-12-23",
-      "headline": "Report Rrahmani keeps Besiktas waiting, hope for Milan and Inter offers",
+      "date": "2026-12-24",
+      "headline": "Tottenham linked with Varela, but two Serie A clubs lead race",
       "source": "Football Italia",
-      "url": "https://football-italia.net/report-rrahmani-besiktas-milan-inter-offers/"
+      "url": "https://football-italia.net/tottenham-linked-varela-2-serie-a-lead-race/"
     },
     {
-      "date": "2026-12-23",
-      "headline": "De Roon eager to extend Roma contract beyond 2027",
+      "date": "2026-12-24",
+      "headline": "Atalanta set asking price for Juventus target Bernasconi",
       "source": "Football Italia",
-      "url": "https://football-italia.net/de-roon-eager-to-extend-roma-contract-2027/"
+      "url": "https://football-italia.net/atalanta-ask-price-juventus-target-bernasconi/"
     },
     {
-      "date": "2026-12-23",
-      "headline": "Tchatchoua Wolverhampton situation a problem for Udinese",
+      "date": "2026-12-24",
+      "headline": "Mancini’s Italy assistant Bonucci offered Lecce job",
       "source": "Football Italia",
-      "url": "https://football-italia.net/tchatchoua-wolverhampton-situation-udinese/"
+      "url": "https://football-italia.net/mancinis-italy-assistant-bonucci-offered-lecce/"
     },
     {
-      "date": "2026-12-23",
-      "headline": "Mastantuono frustration not reflected in Fiorentina playing time",
+      "date": "2026-12-24",
+      "headline": "Tassotti warns Milan’s next signing about competition with Tomori",
       "source": "Football Italia",
-      "url": "https://football-italia.net/mastantuono-frustration-fiorentina-time/"
+      "url": "https://football-italia.net/tassotti-warns-milan-next-signing-tomori/"
     },
     {
-      "date": "2026-12-23",
-      "headline": "Mastantuono worry sees Fiorentina and Real Madrid have crisis meeting",
+      "date": "2026-12-24",
+      "headline": "Inter target Simakan as Atletico Madrid open door to Le Normand exit",
       "source": "Football Italia",
-      "url": "https://football-italia.net/mastantuono-worry-fiorentina-real-madrid/"
+      "url": "https://football-italia.net/inter-simakan-atletico-madrid-le-normand-2027/"
     }
   ],
   "fixtures_note": "Matchday 17, Sat Jan 2 - Sun Jan 3, 2027 (league resumes after the Christmas break). Kick-offs ET, converted from CET/GMT (CET = ET + 6h in January; 11:30 GMT = 06:30 ET). Headline fixtures: Fiorentina vs leaders Lazio Sat Jan 2 09:00 ET and Bologna vs Juventus Sun Jan 3 14:45 ET.",
@@ -514,5 +513,5 @@
       "url": "https://www.youtube.com/watch?v=jNS4rwrJ3MQ"
     }
   ],
-  "sections_note": "News, fixtures and highlights as of Thu Dec 24, 2026 04:00 ET. News: five latest Football Italia Serie A items from Wed Dec 23 evening (Rrahmani, De Roon, Tchatchoua, two Mastantuono items), all before snapshot; a Dec 24-dated homepage item was excluded to avoid timezone ambiguity. Highlights: no new matches since Tue Dec 22 Supercoppa, so Supercoppa Inter 1-2 Lazio via the verbatim YouTube embed link in the Football Italia liveblog, clearly labeled Supercoppa, plus the four most recent Sun Dec 20 official Serie A YouTube league highlights (links re-verified Dec 24). Fixtures: full Matchday 17, Jan 2-3, 2027, kick-offs cross-checked in GMT/PST listings and converted to ET."
+  "sections_note": "News, fixtures and highlights as of Fri Dec 25, 2026 04:00 ET. News: five latest Football Italia Serie A items from Thu Dec 24 (Varela, Bernasconi, Bonucci/Lecce, Tassotti, Simakan), all before snapshot; the Dec 24 18:00 'Merry Christmas' greeting excluded as non-Serie A. Highlights: no new matches since Tue Dec 22 Supercoppa, so Supercoppa Inter 1-2 Lazio via the verbatim YouTube embed link in the Football Italia liveblog, clearly labeled Supercoppa, plus the four most recent Sun Dec 20 official Serie A YouTube league highlights (links carried from Dec 24 verification). Fixtures: full Matchday 17, Jan 2-3, 2027, kick-offs cross-checked in GMT listings Dec 25 and converted to ET (11:30 GMT = 06:30 ET)."
 }
