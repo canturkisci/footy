@@ -2,20 +2,19 @@
   "league": "Süper Lig",
   "slug": "super-lig",
   "season": "2026-27",
-  "as_of": "2026-12-25",
+  "as_of": "2026-12-26",
   "sources": [
     "https://globalsportsarchive.com/en/soccer/competition/trendyol-super-lig-2026-2027/80283",
-    "https://texttv.nu/341",
     "https://uniquescores.com/football/league/super-lig/",
-    "https://www.fotmob.com/teams/8637/overview/galatasaray",
-    "https://ajansspor.com/haber/trabzonspor-richarlison-transferini-resmen-acikladi-iste-maliyeti-741890",
-    "https://www.fotomac.com.tr/galatasaray/2026/12/24/galatasaraydan-victor-osimhen-ve-rafael-leao-hakkinda-sakatlik-aciklamasi/amp",
-    "https://ajansspor.com/haber/super-ligin-en-genci-17-en-tecrubelisi-39-yasinda-741865",
-    "https://arsiv.mackolik.com/Haber/272658/Besiktas-Eskisehirsporu-5-golle-gecti",
-    "https://www.fotospor.com.tr/trabzonspor/trabzonspor-sebat-genclikspor-kupa-maci-saat-kacta-hangi-kanalda-720057",
-    "https://www.fanatik.com.tr/futbol/live-turkiye-kupasinda-kupada-kura-gunu-ziraat-turkiye-kupasi-son-16-kura-cekimi-ne-zaman-saat-kacta-nerede-hangi-kanalda-canli-yayinlanacak-2649542",
+    "https://www.fotmob.com/teams/4678/overview/alanyaspor",
+    "https://sportstats.ru/en/tournaments/super-lig/table",
+    "https://ajansspor.com/haber/galatasaray-savunmaya-dort-yildiz-belirledi-742051",
+    "https://www.fanatik.com.tr/galatasaray/galeri-galatasarayda-kislyak-operasyonu-fenerbahce-ve-besiktas-ile-de-anilmisti-2649612",
+    "https://ajansspor.com/haber/2-gunde-2-mac-galatasarayi-gaziantepte-ilginc-fikstur-bekliyor-742024",
+    "https://www.trtspor.com.tr/haber/futbol/ziraat-turkiye-kupasinda-son-16-turu-eslesmeleri-34695052",
+    "https://ajansspor.com/haber/pfdkden-4-super-lig-kulubune-para-cezasi-742001",
     "https://klasspor.tv/super-lig-17-hafta-fiksturu-2026-27/",
-    "https://www.ntvspor.net/amp/futbol/galeri-trendyol-super-ligde-2026-yilini-galatasaray-zirvede-bitirdi-puan-durumu-ve-ara-donusu-fikstur-435200",
+    "https://www.24saatgazetesi.com/super-ligde-bu-hafta-neden-mac-yok-galatasaray-fenerbahce-ve-besiktasin-maclari-ne-zaman",
     "https://www.youtube.com/watch?v=YzuaaAW0muE",
     "https://www.youtube-nocookie.com/embed/Y5VB2-m8JZA?rel=0",
     "https://www.youtube.com/watch?v=dO9mf428Yuc",
@@ -364,40 +363,40 @@
       "assists": 4
     }
   ],
-  "notes": "Snapshot as of 04:00 ET Fri Dec 25, 2026 (12:00 TRT). No Süper Lig matches Tue Dec 22-Thu Dec 24 (winter break Dec 22-Jan 14; Turkish Cup matches excluded) — latest league result remains Trabzonspor 0-1 Kocaelispor on Mon Dec 21, closing Matchweek 16. All 18 teams have played 16; Galatasaray lead on 39, Beşiktaş 2nd on 35, Trabzonspor 34, Amed SK 33; Eyüpspor bottom on 4. Totals: 144 matches, 429 goals (sum GF = sum GA = 429). Standings/scorers/assists primary Global Sports Archive (registry), cross-checked Dec 25 against SVT Text TV Fri Dec 25 full 18-team table (all rows agree W-D-L/GF-GA/points), UniqueScores (updated Dec 25 01:13 UTC, Galatasaray 39 after 16, Orban 16) and FotMob (Galatasaray 1st, 39 from 16). Provider disagreements carried from MW16: Sportradar lists Vlahović 14 goals vs GSA 15; some providers credit Orkun Kökçü and Mason Greenwood with 6 assists, Ivan Brnić with 7, and Gift Orban with 15 goals — followed GSA (Vlahović 15, Orkun 5, Greenwood 5, Brnić 6, Orban 16). Assists are provider-defined. GSA lists 10th scorer as Diaa Sabi'a (7); rendered Dia Saba. Alanyaspor 15th / Samsunspor 16th on goal difference at 14 points. No points deductions. TFF site returned no directly readable current table in search; GSA/SVT/UniqueScores used. Turkish Cup last-16 draw is Fri Dec 25 15:00 TRT (07:00 ET), after this snapshot, so any resulting MW17 programme change is NOT included.",
+  "notes": "Snapshot as of 04:00 ET Sat Dec 26, 2026 (12:00 TRT). No Süper Lig matches Tue Dec 22-Fri Dec 25 (winter break; Turkish Cup matches excluded) and none scheduled Sat Dec 26 — latest league result remains Trabzonspor 0-1 Kocaelispor on Mon Dec 21, closing Matchweek 16. All 18 teams have played 16; Galatasaray lead on 39, Beşiktaş 2nd on 35, Trabzonspor 34, Amed SK 33; Eyüpspor bottom on 4. Totals: 144 matches, 429 goals (sum GF = sum GA = 429). Standings/scorers/assists primary Global Sports Archive (registry, re-read Dec 26), cross-checked Dec 26 against UniqueScores (updated Dec 26 05:21 UTC, Galatasaray 39 after 16, Orban 16), SportStats (table as of Dec 26, after MW16) and FotMob. Provider disagreements: GSA lists Samsunspor 15th / Alanyaspor 16th at 14 points, but FotMob, UniqueScores, SportStats and Sports Mole all list Alanyaspor 15th on goal difference (-12 vs -17) — followed the majority/GD order. SportStats credits Mason Greenwood and Orkun Kökçü with 6 assists vs GSA 5 each; some providers list Vlahović 14 goals / Orban 15 — followed GSA (Orban 16, Vlahović 15, Greenwood 5, Orkun 5, Brnić 6). Assists are provider-defined. GSA lists 10th scorer as Diaa Sabi'a (7); rendered Dia Saba. No points deductions. TFF site returned no directly readable current table in search; GSA/UniqueScores/FotMob used. Turkish Cup last-16 draw was held Fri Dec 25 (after yesterday's snapshot, before this one): Gaziantep FK-Galatasaray, Fenerbahçe-Kocaelispor, Kasımpaşa-Beşiktaş, Çorum FK-Trabzonspor among the ties, Jan 12-14, 2027; no MW17 programme change had been announced by this snapshot.",
   "news": [
     {
-      "date": "2026-12-24",
-      "headline": "Trabzonspor, Richarlison transferini resmen açıkladı: İşte maliyeti!",
+      "date": "2026-12-25",
+      "headline": "Galatasaray savunmaya dört yıldız belirledi!",
       "source": "Ajansspor",
-      "url": "https://ajansspor.com/haber/trabzonspor-richarlison-transferini-resmen-acikladi-iste-maliyeti-741890"
+      "url": "https://ajansspor.com/haber/galatasaray-savunmaya-dort-yildiz-belirledi-742051"
     },
     {
-      "date": "2026-12-24",
-      "headline": "Galatasaray’dan iki yıldız oyuncu hakkında sakatlık açıklaması!",
-      "source": "Fotomaç",
-      "url": "https://www.fotomac.com.tr/galatasaray/2026/12/24/galatasaraydan-victor-osimhen-ve-rafael-leao-hakkinda-sakatlik-aciklamasi/amp"
+      "date": "2026-12-25",
+      "headline": "Galatasaray'da Kislyak operasyonu! Fenerbahçe ve Beşiktaş ile de anılmıştı",
+      "source": "Fanatik",
+      "url": "https://www.fanatik.com.tr/galatasaray/galeri-galatasarayda-kislyak-operasyonu-fenerbahce-ve-besiktas-ile-de-anilmisti-2649612"
     },
     {
-      "date": "2026-12-24",
-      "headline": "Süper Lig’in en genci 17, en tecrübelisi 39 yaşında",
+      "date": "2026-12-25",
+      "headline": "2 günde 2 maç! Galatasaray’ı Gaziantep’te ilginç fikstür bekliyor",
       "source": "Ajansspor",
-      "url": "https://ajansspor.com/haber/super-ligin-en-genci-17-en-tecrubelisi-39-yasinda-741865"
+      "url": "https://ajansspor.com/haber/2-gunde-2-mac-galatasarayi-gaziantepte-ilginc-fikstur-bekliyor-742024"
     },
     {
-      "date": "2026-12-24",
-      "headline": "Beşiktaş, Eskişehirspor'u 5 golle geçti",
-      "source": "Mackolik",
-      "url": "https://arsiv.mackolik.com/Haber/272658/Besiktas-Eskisehirsporu-5-golle-gecti"
+      "date": "2026-12-25",
+      "headline": "Ziraat Türkiye Kupası'nda son 16 turu eşleşmeleri",
+      "source": "TRT Spor",
+      "url": "https://www.trtspor.com.tr/haber/futbol/ziraat-turkiye-kupasinda-son-16-turu-eslesmeleri-34695052"
     },
     {
-      "date": "2026-12-24",
-      "headline": "Trabzonspor - Sebat Gençlikspor: 4-1 (MAÇ SONUCU)",
-      "source": "Fotospor",
-      "url": "https://www.fotospor.com.tr/trabzonspor/trabzonspor-sebat-genclikspor-kupa-maci-saat-kacta-hangi-kanalda-720057"
+      "date": "2026-12-25",
+      "headline": "PFDK’den 4 Süper Lig kulübüne para cezası",
+      "source": "Ajansspor",
+      "url": "https://ajansspor.com/haber/pfdkden-4-super-lig-kulubune-para-cezasi-742001"
     }
   ],
-  "fixtures_note": "Full next matchday: Matchweek 17 (9 matches) after the winter break, Jan 15-18, 2027, per TFF programme reported by NTV Spor/Klas Spor; kickoffs converted TRT-8h to ET, venues as listed by NTV Spor. No Süper Lig matches Dec 22, 2026-Jan 14, 2027. TFF has said the MW17 programme may still change depending on the Turkish Cup last-16 draw on Dec 25 at 15:00 TRT (07:00 ET) — after the 04:00 ET snapshot, so no post-draw change is included.",
+  "fixtures_note": "Full next matchday: Matchweek 17 (9 matches) after the winter break, Jan 15-18, 2027, per TFF programme reported by Klas Spor/24 Saat Gazetesi (re-checked Dec 26, unchanged); kickoffs converted TRT-8h to ET, venues as listed by NTV Spor. No Süper Lig matches Dec 22, 2026-Jan 14, 2027. The Turkish Cup last-16 draw was held Dec 25 (ties Jan 12-14, 2027, incl. Gaziantep FK-Galatasaray — potentially two days before the same league fixture on Jan 15); TFF has said the MW17 programme may still change depending on the cup schedule, but no change had been announced by the Dec 26 04:00 ET snapshot.",
   "fixtures": [
     {
       "date": "2027-01-15",
@@ -495,5 +494,5 @@
       "url": "https://www.youtube-nocookie.com/embed/KbyMvUs7F-k?rel=0"
     }
   ],
-  "sections_note": "News: five Dec 24 winter-break items (Richarlison to Trabzonspor confirmed, Galatasaray Osimhen/Leão injury update, league age-profile analysis, and Beşiktaş/Trabzonspor Turkish Cup wins). Fixtures: full Matchweek 17 (9 matches, Jan 15-18, 2027), TRT kickoffs converted to ET; cup draw later Dec 25 (15:00 TRT) is after snapshot, possible programme changes flagged in fixtures_note. Highlights: no new league matches since Dec 21, so the five verified beIN SPORTS Türkiye videos from Matchweek 16 stand (Trabzonspor-Kocaelispor link re-verified in Dec 25 search); no unverified links."
+  "sections_note": "News: five latest Dec 25 winter-break items (Galatasaray defensive targets and Kislyak pursuit, Galatasaray's possible back-to-back Gaziantep cup/league trips, Turkish Cup last-16 draw, PFDK fines for four Süper Lig clubs). Fixtures: full Matchweek 17 (9 matches, Jan 15-18, 2027), TRT kickoffs converted to ET; cup draw now held, possible programme changes flagged in fixtures_note. Highlights: no new league matches since Dec 21, so the five verified beIN SPORTS Türkiye videos from Matchweek 16 stand (Trabzonspor-Kocaelispor link re-verified in Dec 26 search); no unverified links."
 }

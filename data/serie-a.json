@@ -2,11 +2,12 @@
   "league": "Serie A",
   "slug": "serie-a",
   "season": "2026-27",
-  "as_of": "2026-12-25",
+  "as_of": "2026-12-26",
   "sources": [
     "https://globalsportsarchive.com/en/soccer/competition/serie-a-enilive-2026-2027/80361",
+    "https://www.mykhel.com/football/serie-a-table-lg21/",
+    "https://statistico.pro/competitions/italian-serie-a/stats",
     "https://football-italia.net",
-    "https://football-italia.net/tottenham-linked-varela-2-serie-a-lead-race/",
     "https://sportnewsafrica.com/en/fixtures/serie-a/"
   ],
   "standings": [
@@ -375,37 +376,37 @@
       "assists": 5
     }
   ],
-  "notes": "Snapshot as of Fri Dec 25, 2026 04:00 America/New_York. No Serie A league matches were played Wed Dec 23 or Thu Dec 24; Matchday 16 (Fri Dec 18-Sun Dec 20) remains the last completed league round and is fully included, so standings, scorers and assists are unchanged from Dec 24. All 20 teams have played 16; league is on Christmas break until Matchday 17 on Jan 2-3, 2027. Supercoppa Italiana (not a league match, excluded from standings/scorers/assists): Inter 1-2 Lazio at San Siro Tue Dec 22 (Isaksen 29, 56; Spence 76) — Lazio's first Supercoppa since 2019. Lazio unbeaten on 42, five clear of Inter (37); Milan 35, Roma and Como 1907 33, Juventus sixth on 27 ahead of Frosinone on goal difference; Bologna eighth on 25, Atalanta ninth on 23, Napoli tenth on 21; Parma bottom on 11, Venezia FC 19th also on 11. No points deductions. Standings, scorers and assists re-verified row-for-row Dec 25 against Global Sports Archive (registry cross-check, crawled Dec 25 08:59 UTC, latest league results Dec 18-20, no later league matches) and cross-checked vs Football Italia Dec 24 coverage (Lazio 42 after 16, Inter five behind, Varela 13 Serie A goals). PROVIDER DISAGREEMENTS: ordering among tied players differs by provider (five players on 7 goals incl. Christian Pulisic, who sits outside the GSA top 10 shown; further players on 5 assists also outside); Sportradar credits Gustavo Varela 12 goals and Nikola Krstovic 10 vs 13/11 on GSA, and Zalewski/Zaccagni tied on 7 assists with Diouf/Wesley/Miranda on 6 vs 8/7 and 5/5/6 respectively on GSA — GSA followed throughout.",
+  "notes": "Snapshot as of Sat Dec 26, 2026 04:00 America/New_York. No Serie A league matches were played Thu Dec 24 or Fri Dec 25 and none are scheduled Sat Dec 26; Matchday 16 (Fri Dec 18-Sun Dec 20) remains the last completed league round and is fully included, so standings, scorers and assists are unchanged from Dec 25. All 20 teams have played 16; league is on Christmas break until Matchday 17 on Jan 2-3, 2027. Supercoppa Italiana (not a league match, excluded from standings/scorers/assists): Inter 1-2 Lazio at San Siro Tue Dec 22 (Isaksen 29, 56; Spence 76) — Lazio's first Supercoppa since 2019. Lazio unbeaten on 42, five clear of Inter (37); Milan 35, Roma and Como 1907 33, Juventus sixth on 27 ahead of Frosinone on goal difference; Bologna eighth on 25, Atalanta ninth on 23, Napoli tenth on 21; Parma bottom on 11, Venezia FC 19th also on 11. No points deductions. Standings re-verified row-for-row Dec 26 against Global Sports Archive (registry cross-check, crawled Dec 26 09:00 UTC, latest league results Dec 18-20, no later league matches) and myKhel's full table (updated Dec 26); scorers/assists re-verified against GSA and cross-checked vs Statistico (updated Dec 26). PROVIDER DISAGREEMENTS: ordering among tied players differs by provider (five players on 7 goals incl. Christian Pulisic, who sits outside the GSA top 10 shown, with Mateo Pellegrino in; further players on 5 assists also outside); Statistico credits Juan Miranda 7 assists and Andy Diouf 6 vs 6 and 5 respectively on GSA, and ranks Pulisic above Pellegrino among the 7-goal group — GSA followed throughout. Earlier Sportradar disagreement (Varela 12, Krstovic 10) not reproduced by GSA/Statistico/myKhel coverage Dec 26.",
   "news": [
     {
-      "date": "2026-12-24",
-      "headline": "Tottenham linked with Varela, but two Serie A clubs lead race",
+      "date": "2026-12-25",
+      "headline": "Serie A stars out of contract in 2027: From Çalhanoğlu to De Bruyne",
       "source": "Football Italia",
-      "url": "https://football-italia.net/tottenham-linked-varela-2-serie-a-lead-race/"
+      "url": "https://football-italia.net/serie-a-stars-out-of-contract-in-2027/"
     },
     {
-      "date": "2026-12-24",
-      "headline": "Atalanta set asking price for Juventus target Bernasconi",
+      "date": "2026-12-25",
+      "headline": "Serie A as Christmas films: From Lazio’s Wonderful Life to Inter’s Die Hard",
       "source": "Football Italia",
-      "url": "https://football-italia.net/atalanta-ask-price-juventus-target-bernasconi/"
+      "url": "https://football-italia.net/serie-a-as-christmas-films/"
     },
     {
-      "date": "2026-12-24",
-      "headline": "Mancini’s Italy assistant Bonucci offered Lecce job",
+      "date": "2026-12-25",
+      "headline": "Enjoy your Panettone: The Serie A coaches still under pressure",
       "source": "Football Italia",
-      "url": "https://football-italia.net/mancinis-italy-assistant-bonucci-offered-lecce/"
+      "url": "https://football-italia.net/enjoy-panettone-serie-a-coaches-pressure/"
     },
     {
-      "date": "2026-12-24",
-      "headline": "Tassotti warns Milan’s next signing about competition with Tomori",
+      "date": "2026-12-25",
+      "headline": "Serie A’s wildest scorelines of 2026: Six-goal routs and 4-4 thrillers",
       "source": "Football Italia",
-      "url": "https://football-italia.net/tassotti-warns-milan-next-signing-tomori/"
+      "url": "https://football-italia.net/six-goal-routs-and-4-4-thrillers-serie-a/"
     },
     {
-      "date": "2026-12-24",
-      "headline": "Inter target Simakan as Atletico Madrid open door to Le Normand exit",
+      "date": "2026-12-25",
+      "headline": "What every Serie A club wants for Christmas",
       "source": "Football Italia",
-      "url": "https://football-italia.net/inter-simakan-atletico-madrid-le-normand-2027/"
+      "url": "https://football-italia.net/serie-as-christmas-wishlist-one-gift/"
     }
   ],
   "fixtures_note": "Matchday 17, Sat Jan 2 - Sun Jan 3, 2027 (league resumes after the Christmas break). Kick-offs ET, converted from CET/GMT (CET = ET + 6h in January; 11:30 GMT = 06:30 ET). Headline fixtures: Fiorentina vs leaders Lazio Sat Jan 2 09:00 ET and Bologna vs Juventus Sun Jan 3 14:45 ET.",
@@ -513,5 +514,5 @@
       "url": "https://www.youtube.com/watch?v=jNS4rwrJ3MQ"
     }
   ],
-  "sections_note": "News, fixtures and highlights as of Fri Dec 25, 2026 04:00 ET. News: five latest Football Italia Serie A items from Thu Dec 24 (Varela, Bernasconi, Bonucci/Lecce, Tassotti, Simakan), all before snapshot; the Dec 24 18:00 'Merry Christmas' greeting excluded as non-Serie A. Highlights: no new matches since Tue Dec 22 Supercoppa, so Supercoppa Inter 1-2 Lazio via the verbatim YouTube embed link in the Football Italia liveblog, clearly labeled Supercoppa, plus the four most recent Sun Dec 20 official Serie A YouTube league highlights (links carried from Dec 24 verification). Fixtures: full Matchday 17, Jan 2-3, 2027, kick-offs cross-checked in GMT listings Dec 25 and converted to ET (11:30 GMT = 06:30 ET)."
+  "sections_note": "News, fixtures and highlights as of Sat Dec 26, 2026 04:00 ET. News: five latest Football Italia Serie A items from Fri Dec 25 (out-of-contract stars 19:00 GMT, Christmas films 18:00, Panettone coaches 17:00, wildest scorelines 16:00, Christmas wishlist 15:00), all before snapshot; the Dec 26 09:00 GMT calendar-year standings piece (=04:00 ET) excluded as not before snapshot. Highlights: no new matches since Tue Dec 22 Supercoppa, so Supercoppa Inter 1-2 Lazio via the verbatim YouTube embed link in the Football Italia liveblog, clearly labeled Supercoppa, plus the four most recent Sun Dec 20 official Serie A YouTube league highlights (Atalanta-Napoli link re-verified Dec 26; others carried from Dec 24 verification). Fixtures: full Matchday 17, Jan 2-3, 2027, kick-offs re-checked Dec 26 in GMT listings (11:30/14:00/17:00/19:45 GMT) and converted to ET (06:30/09:00/12:00/14:45)."
 }

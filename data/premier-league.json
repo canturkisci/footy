@@ -2,14 +2,15 @@
   "league": "Premier League",
   "slug": "premier-league",
   "season": "2026-27",
-  "as_of": "2026-12-25",
+  "as_of": "2026-12-26",
   "sources": [
-    "https://www.premierleague.com/en/stats",
-    "https://www.premierleague.com/en/news/4803768/ten-key-questions-for-matchweek-17-fixtures-in-premier-league",
+    "https://footi.team/tables/",
+    "https://statsniper.com/blog/epl/premier-league-table-2026-27-arsenal-six-clear-christmas/",
     "https://theprecedentmedia.com/epl-leaders/",
-    "https://www.reuters.com/sports/soccer/chasing-trophies-fearing-drop-man-utd-face-mental-battle-2026-12-24/",
-    "https://www.manchesternews.net/news/279522657/preview-title-race-relegation-battles-headline-premier-league-boxing-day-fixtures",
-    "https://www.usatoday.com/story/sports/soccer/epl/2026/12/24/premier-league-boxing-day-2026-schedule-tv-how-to-watch/93362431007/"
+    "https://www.si.com/soccer/sports-illustrated-2026-27-premier-league-team-of-the-season-so-far",
+    "https://plstats.uk/news/aston-villa-contract-news-emiliano-buendia-signs-new-deal/",
+    "https://plstats.uk/news/ipswich-manager-search-anthony-barry-talks-end/",
+    "https://ukwire.uk/2026/12/26/boxing-day-premier-league-2026/"
   ],
   "standings": [
     {
@@ -377,8 +378,26 @@
       "assists": 5
     }
   ],
-  "notes": "Matchweek 16 complete, snapshot Fri Dec 25, 2026 04:00 ET: 160 matches played, all clubs on 16; NO Premier League match was played Tue Dec 22, Wed Dec 23 or Thu Dec 24 (MW16 ran Dec 19-21, ending Mon Dec 21 Chelsea 0-2 Aston Villa; no Christmas Eve/Day fixtures, next Boxing Day Dec 26), so standings/scorers/assists are unchanged from Dec 24 and no Dec 25 fixtures are included; nothing in progress at snapshot. Arsenal 37, six clear of Man City 31 at Christmas; Man Utd bottom on 11. No points deductions. Standings: official premierleague.com MW17 blog table (16 played, GD/pts per club) matches yesterday's verified full W/D/L/GF/GA and cross-checks (Sportradar/ESPN-derived tables Dec 24-25). Scorers/assists: official premierleague.com stats (Haaland 15, Calvert-Lewin 10, Jackson 9; Manzambi 7, Rice/Wirtz 6) match The Precedent leaders through Dec 21; Kai Havertz, Marcus Tavernier, Morgan Rogers and Pascal Gross also on 6 goals outside top-10 display (Evanilson shown 10th among the 6-goal tie, as Dec 24). PROVIDER DISAGREEMENTS: (1) premierleaguefixtures.net lists Calvert-Lewin on 9 vs official 10 - followed official. (2) Some providers list Joao Pedro on 6 goals vs 5 official-aligned - followed 5, Evanilson stays 10th. (3) Assists provider-defined; tie ordering among the seven players on 5 assists varies by provider (minutes vs alphabetical) - kept Dec 24 official-aligned ordering; Ben White 5 confirmed in official MW17 preview.",
+  "notes": "Matchweek 16 complete, snapshot Sat Dec 26, 2026 04:00 ET: 160 matches played, all clubs on 16; NO Premier League match was played Dec 22-25 (MW16 ran Dec 19-21, ending Mon Dec 21 Chelsea 0-2 Aston Villa), so standings/scorers/assists unchanged from Dec 25; Boxing Day MW17 fixtures later Dec 26 (and Dec 27) are NOT included, nothing in progress at snapshot. Arsenal 37, six clear of Man City 31; Man Utd bottom on 11. No points deductions. Standings full W/D/L/GF/GA re-verified Dec 26 vs Footi table (updated Dec 26) and StatSniper/BBC-ESPN table Dec 25 - identical to Dec 25 edition. Scorers/assists re-verified vs The Precedent leaders through Dec 21 (updated Dec 25) and SI Dec 25 (Haaland 15, Calvert-Lewin 10, Jackson 9; Manzambi 7, Rice/Wirtz 6); Kai Havertz, Marcus Tavernier, Morgan Rogers and Pascal Gross also on 6 goals outside top-10 display (Evanilson shown 10th among 6-goal tie, as Dec 25). PROVIDER DISAGREEMENTS: (1) SoccerNews/Footyntel/SamSports list Calvert-Lewin on 9 vs official-aligned 10 (Precedent/SI/topscorersfootball) - followed 10. (2) Some providers list Joao Pedro on 6 vs 5 official-aligned - followed 5. (3) Assists provider-defined; ordering among seven players on 5 assists varies by provider - kept Dec 25 official-aligned ordering.",
   "news": [
+    {
+      "date": "2026-12-25",
+      "headline": "Aston Villa contract news: Emiliano Buendia signs new deal",
+      "source": "PLStats.uk",
+      "url": "https://plstats.uk/news/aston-villa-contract-news-emiliano-buendia-signs-new-deal/"
+    },
+    {
+      "date": "2026-12-25",
+      "headline": "Ipswich manager search: Anthony Barry talks end",
+      "source": "PLStats.uk",
+      "url": "https://plstats.uk/news/ipswich-manager-search-anthony-barry-talks-end/"
+    },
+    {
+      "date": "2026-12-25",
+      "headline": "Sports Illustrated's 2026-27 Premier League Team of the Season So Far",
+      "source": "Sports Illustrated",
+      "url": "https://www.si.com/soccer/sports-illustrated-2026-27-premier-league-team-of-the-season-so-far"
+    },
     {
       "date": "2026-12-24",
       "headline": "From chasing trophies to fearing the drop, Man Utd face mental battle",
@@ -390,27 +409,9 @@
       "headline": "Spurs' Richarlison joins Trabzonspor, links up with Salah, Fabinho",
       "source": "Reuters",
       "url": "https://www.reuters.com/sports/soccer/spurs-richarlison-joins-trabzonspor-links-up-with-salah-fabinho-2026-12-24/"
-    },
-    {
-      "date": "2026-12-24",
-      "headline": "Everton striker Barry fine after private chat, says Moyes",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/sports/soccer/everton-striker-barry-fine-after-private-chat-says-moyes-2026-12-24/"
-    },
-    {
-      "date": "2026-12-24",
-      "headline": "Preview: Title race, relegation battles headline Premier League's Boxing Day fixtures",
-      "source": "Xinhua",
-      "url": "https://www.manchesternews.net/news/279522657/preview-title-race-relegation-battles-headline-premier-league-boxing-day-fixtures"
-    },
-    {
-      "date": "2026-12-24",
-      "headline": "Premier League Boxing Day schedule: How to watch every 2026 game",
-      "source": "USA Today",
-      "url": "https://www.usatoday.com/story/sports/soccer/epl/2026/12/24/premier-league-boxing-day-2026-schedule-tv-how-to-watch/93362431007/"
     }
   ],
-  "fixtures_note": "Matchweek 17 in full (10 fixtures): seven Boxing Day fixtures Sat Dec 26 and three Sun Dec 27. Kickoffs ET re-verified Dec 24 vs Xinhua/USA Today (GMT = ET+5); no Dec 25 fixtures.",
+  "fixtures_note": "Matchweek 17 in full (10 fixtures): seven Boxing Day fixtures Sat Dec 26 and three Sun Dec 27. Kickoffs ET re-verified Dec 26 vs UK fixture lists (GMT = ET+5: 12:30/15:00/17:30/20:00 GMT Sat; 14:00/16:30/19:00 GMT Sun).",
   "fixtures": [
     {
       "date": "2026-12-26",
@@ -515,5 +516,5 @@
       "url": "https://www.nbcsports.com/watch/watch/premier-league/top-premier-league-highlights-from-matchweek-16-2026-27"
     }
   ],
-  "sections_note": "News (5, all Dec 24), fixtures (Matchweek 17 in full, Dec 26-27) and highlights (5 verified, MW16 - still most recent as no matches since Dec 21; NBC Sports registry + Arsenal official) as of Dec 25, 2026 04:00 ET."
+  "sections_note": "News (5, Dec 24-25), fixtures (Matchweek 17 in full, Dec 26-27) and highlights (5 verified, MW16 - still most recent as no matches since Dec 21; NBC Sports registry + Arsenal official) as of Dec 26, 2026 04:00 ET."
 }
