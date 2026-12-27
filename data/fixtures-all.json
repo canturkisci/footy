@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T04:07:32-05:00",
+ "generatedAt": "2026-12-27T04:05:53-05:00",
  "season": "2026-27",
  "source": "ESPN public scoreboard endpoints (site.api.espn.com)",
  "competitions": {
@@ -16010,7 +16010,7 @@
    "kickoffUtc": "2026-12-26T12:30Z",
    "date": "2026-12-26",
    "tbd": false,
-   "status": "scheduled",
+   "status": "played",
    "round": null,
    "venue": "Villa Park"
   },
@@ -16026,7 +16026,7 @@
    "kickoffUtc": "2026-12-26T15:00Z",
    "date": "2026-12-26",
    "tbd": false,
-   "status": "scheduled",
+   "status": "played",
    "round": null,
    "venue": "Hill Dickinson Stadium"
   },
@@ -16042,7 +16042,7 @@
    "kickoffUtc": "2026-12-26T15:00Z",
    "date": "2026-12-26",
    "tbd": false,
-   "status": "scheduled",
+   "status": "played",
    "round": null,
    "venue": "Craven Cottage"
   },
@@ -16058,7 +16058,7 @@
    "kickoffUtc": "2026-12-26T15:00Z",
    "date": "2026-12-26",
    "tbd": false,
-   "status": "scheduled",
+   "status": "played",
    "round": null,
    "venue": "Portman Road"
   },
@@ -16074,7 +16074,7 @@
    "kickoffUtc": "2026-12-26T15:00Z",
    "date": "2026-12-26",
    "tbd": false,
-   "status": "scheduled",
+   "status": "played",
    "round": null,
    "venue": "Tottenham Hotspur Stadium"
   },
@@ -16090,7 +16090,7 @@
    "kickoffUtc": "2026-12-26T17:30Z",
    "date": "2026-12-26",
    "tbd": false,
-   "status": "scheduled",
+   "status": "played",
    "round": null,
    "venue": "The MKM Stadium"
   },
@@ -16106,7 +16106,7 @@
    "kickoffUtc": "2026-12-26T20:00Z",
    "date": "2026-12-26",
    "tbd": false,
-   "status": "scheduled",
+   "status": "played",
    "round": null,
    "venue": "St. James' Park"
   },
