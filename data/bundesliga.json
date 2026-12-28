@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-27",
+  "as_of": "2026-12-28",
   "assists": [
     {
       "assists": 8,
@@ -163,7 +163,13 @@
   "league": "Bundesliga",
   "news": [
     {
-      "date": "2026-12-25",
+      "date": "2026-12-27",
+      "headline": "Bayern Munich loan watch: 5 stars shining in the Bundesliga and beyond",
+      "source": "Bundesliga",
+      "url": "https://www.bundesliga.com/en/bundesliga/news/bayern-munich-loan-watch-find-out-who-s-shining-away-from-germany-s-record-champions-40563"
+    },
+    {
+      "date": "2026-12-27",
       "headline": "How the Bundesliga stars are spending their 2026/27 winter holidays",
       "source": "Bundesliga",
       "url": "https://www.bundesliga.com/en/bundesliga/news/winter-holidays-vacation-stars-2026-2027-olise-davies-raum-40560"
@@ -185,15 +191,9 @@
       "headline": "Goals, pressing, substitutes: The tactical trends of the 2026/27 Bundesliga season so far",
       "source": "Bundesliga",
       "url": "https://www.bundesliga.com/en/bundesliga/news/tactical-trends-2026-27-goals-pressing-substitutes-40543"
-    },
-    {
-      "date": "2026-12-22",
-      "headline": "Manuel Neuer returns to individual training as Bayern Munich injury crisis starts to ease",
-      "source": "Bundesliga",
-      "url": "https://www.bundesliga.com/en/bundesliga/news/manuel-neuer-returns-training-bayern-munich-injury-crisis-gnabry-kane-40542"
     }
   ],
-  "notes": "Snapshot as of 2026-12-27 04:00 ET: Matchday 14 complete — all nine fixtures Fri 18-Sun 20 Dec 2026 included (Bayern Munich 2-0 Werder Bremen; Bayer Leverkusen 4-1 Eintracht Frankfurt, FC Augsburg 3-2 SC Paderborn 07, Mainz 05 2-2 1. FC Köln, SV Elversberg 1-1 Hamburger SV, RB Leipzig 2-0 Borussia Dortmund; SC Freiburg 2-1 VfB Stuttgart, Union Berlin 1-5 TSG Hoffenheim, Schalke 04 2-1 Borussia Mönchengladbach). No league matches Mon 21-Sat 26 Dec; winter break, next fixtures Matchday 15, 8-10 Jan 2027. All 18 teams played 14. Leverkusen lead on 31 points, Freiburg second (30, ahead of Dortmund on goal difference), Dortmund third (30), Bayern fourth (29), Leipzig fifth (25). Standings re-verified 2026-12-27 against bundesliga.com official table/stats and GSA cross-check (full 18-team GSA table identical, GSA latest results 18-20 Dec); GSA order Werder Bremen 9th / TSG Hoffenheim 10th (both 25:25, 19 pts) used for sequential positions. Scorers/assists per GSA top 10 (re-read 2026-12-27), agreeing with bundesliga.com on scorer counts (Schick 14, Füllkrug 11, Tietz 9, four on 8); bundesliga.com's top-10 includes Felix Nmecha (7) where GSA lists Saïd El Mala (7), order among tied players differs. Assist counts differ by provider and GSA figures are used, as before: Kane GSA 8 vs bundesliga.com 7 (Nusa 8 on both, sole leader per bundesliga.com), Grüll GSA 7 vs bundesliga.com 6, Scherhant GSA 4 vs bundesliga.com 5; bundesliga.com lists Tom Bischof (4) in its top 10 where GSA lists Maximilian Beier (4).",
+  "notes": "Snapshot as of 2026-12-28 04:00 ET: Matchday 14 complete — all nine fixtures Fri 18-Sun 20 Dec 2026 included (Bayern Munich 2-0 Werder Bremen; Bayer Leverkusen 4-1 Eintracht Frankfurt, FC Augsburg 3-2 SC Paderborn 07, Mainz 05 2-2 1. FC Köln, SV Elversberg 1-1 Hamburger SV, RB Leipzig 2-0 Borussia Dortmund; SC Freiburg 2-1 VfB Stuttgart, Union Berlin 1-5 TSG Hoffenheim, Schalke 04 2-1 Borussia Mönchengladbach). No league matches Mon 21-Sun 27 Dec; winter break, next fixtures Matchday 15, 8-10 Jan 2027. All 18 teams played 14. Leverkusen lead on 31 points, Freiburg second (30, ahead of Dortmund on goal difference), Dortmund third (30), Bayern fourth (29), Leipzig fifth (25). Standings re-verified 2026-12-28 against bundesliga.com official table (all 18 rows identical to 2026-12-27) and GSA cross-check; bundesliga.com lists Werder Bremen and TSG Hoffenheim both 9th (both 25:25, 19 pts), sequential positions 9/10 used as before. Scorers/assists per GSA top 10 (re-read 2026-12-28, unchanged), agreeing with bundesliga.com on scorer counts (Schick 14, Füllkrug 11, Tietz 9, four on 8); bundesliga.com's top-10 includes Felix Nmecha (7) where GSA lists Saïd El Mala (7), order among tied players differs. Assist counts differ by provider and GSA figures are used, as before: Kane GSA 8 vs bundesliga.com 7 (Nusa 8 on both, sole leader per bundesliga.com), Grüll GSA 7 vs bundesliga.com 6, Scherhant GSA 4 vs bundesliga.com 5; bundesliga.com lists Tom Bischof (4) in its top 10 where GSA lists Maximilian Beier (4).",
   "scorers": [
     {
       "goals": 14,
@@ -257,7 +257,7 @@
     }
   ],
   "season": "2026-27",
-  "sections_note": "News are the five latest bundesliga.com items as of the snapshot (no new items 26 Dec; latest 25 Dec winter holidays, then 24 Dec Fantasy Team, 23 Dec Laimer, plus two 22 Dec items). Fixtures are the full Matchday 15 set after the winter break, kick-offs per bundesliga.com converted to ET. Highlights are official Bundesliga YouTube videos for the three Sun 20 Dec matches plus Leipzig-Dortmund and Leverkusen-Frankfurt from Sat 19 Dec; URLs re-verified verbatim from search results 2026-12-27 (Leipzig-Dortmund uses the official variant surfaced in today's search).",
+  "sections_note": "News are the five latest bundesliga.com items as of the snapshot (two 27 Dec items: Bayern loan watch, then winter holidays; 24 Dec Fantasy Team; 23 Dec Laimer; 22 Dec tactical trends). Fixtures are the full Matchday 15 set after the winter break, kick-offs per bundesliga.com converted to ET. Highlights are official Bundesliga YouTube videos for the three Sun 20 Dec matches plus Leipzig-Dortmund and Leverkusen-Frankfurt from Sat 19 Dec; URLs re-verified verbatim from search results 2026-12-28.",
   "slug": "bundesliga",
   "sources": [
     "https://www.bundesliga.com/en/bundesliga/table",

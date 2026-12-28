@@ -2,12 +2,13 @@
   "league": "Serie A",
   "slug": "serie-a",
   "season": "2026-27",
-  "as_of": "2026-12-27",
+  "as_of": "2026-12-28",
   "sources": [
     "https://en.legaseriea.it/serie-a/news/serie-a-s-top-ten-strengths-and-ambitions",
     "https://globalsportsarchive.com/en/soccer/competition/serie-a-enilive-2026-2027/80361",
-    "https://www.mykhel.com/football/serie-a-table-lg21/",
+    "https://sportnewsafrica.com/en/fixtures/serie-a/table/",
     "https://statistico.pro/competitions/italian-serie-a/stats",
+    "https://sports.sammx.com/competition/italy/serie-a/?tab=player-stats",
     "https://football-italia.net",
     "https://sportnewsafrica.com/en/fixtures/serie-a/"
   ],
@@ -377,37 +378,37 @@
       "assists": 5
     }
   ],
-  "notes": "Snapshot as of Sun Dec 27, 2026 04:00 America/New_York. No Serie A league matches were played Sat Dec 26 and none before the snapshot on Sun Dec 27; Football Italia (Dec 26) confirms no Boxing Day fixtures, Matchday 16 (Fri Dec 18-Sun Dec 20) remains the last completed league round and is fully included, so standings, scorers and assists are unchanged from Dec 26. All 20 teams have played 16; league is on Christmas break until Matchday 17 on Jan 2-3, 2027. Supercoppa Italiana (not a league match, excluded from standings/scorers/assists): Inter 1-2 Lazio at San Siro Tue Dec 22. Lazio unbeaten on 42, five clear of Inter (37); Milan 35, Roma and Como 1907 33, Juventus sixth on 27 ahead of Frosinone on goal difference; Bologna eighth on 25, Atalanta ninth on 23, Napoli tenth on 21; Parma bottom on 11, Venezia FC 19th also on 11. No points deductions. Standings re-verified Dec 27 against Lega Serie A official top-ten review (Lazio 42, Inter 37, Milan 35, Roma/Como 33, Juventus/Frosinone 27, Bologna 25) and myKhel full table (updated Dec 27, all 20 rows matching baseline); scorers/assists re-verified against Statistico/Statsniper (Malen 14, Varela 13, Krstovic 11; Zalewski 8, Zaccagni 7). PROVIDER DISAGREEMENTS: ordering among tied players differs by provider (five players on 7 goals incl. Christian Pulisic, who sits outside the GSA top 10 shown, with Mateo Pellegrino in; further players on 5 assists incl. Fares Ghedjemis also outside, and Gineitis inclusion/order varies); Statistico previously credited Juan Miranda 7 assists and Andy Diouf 6 vs 6 and 5 on GSA, and Sportradar credits Varela 12, Krstovic 10, Zalewski 7 — GSA baseline followed throughout.",
+  "notes": "Snapshot as of Mon Dec 28, 2026 04:00 America/New_York. No Serie A league matches were played Sun Dec 27 (Christmas break; weekend roundup and ESPN-derived schedule confirm no Serie A games Dec 26-27), so Matchday 16 (Fri Dec 18-Sun Dec 20) remains the last completed league round and is fully included; standings, scorers and assists are unchanged from Dec 27. All 20 teams have played 16; league resumes Matchday 17 Jan 2-3, 2027. Supercoppa Italiana (not a league match, excluded from standings/scorers/assists): Inter 1-2 Lazio Tue Dec 22. Lazio unbeaten on 42, five clear of Inter (37); Milan 35, Roma and Como 1907 33, Juventus sixth on 27 ahead of Frosinone on goal difference; Bologna eighth on 25, Atalanta ninth on 23, Napoli tenth on 21; Parma bottom on 11, Venezia FC 19th also on 11. No points deductions. Standings re-verified Dec 28 against Lega Serie A official top-ten review (Lazio 42, Inter 37, Milan 35, Roma/Como 33, Juventus/Frosinone 27, Bologna 25) and SportNewsAfrica full 20-team table (all rows matching); scorers/assists leaders re-verified against Statistico and Samm Sports (Malen 14, Varela 13, Krstovic 11; Zalewski 8, Zaccagni 7). PROVIDER DISAGREEMENTS: ordering/inclusion among tied players differs by provider (five players on 7 goals incl. Christian Pulisic and Lautaro Martinez, with Mateo Pellegrino in the GSA top 10 shown and Pulisic outside; several players on 5 assists incl. Fares Ghedjemis and Alessio Zerbin outside, Gineitis inclusion/order varies); Statistico credits Juan Miranda 7 assists and Andy Diouf 6 vs 6 and 5 in the GSA baseline followed here, and Sportradar credits Diouf/Wesley/Miranda 6. GSA baseline followed throughout for consistency.",
   "news": [
     {
-      "date": "2026-12-26",
-      "headline": "Serie A’s top assist providers of 2026: Inter star out in front",
+      "date": "2026-12-27",
+      "headline": "Chiellini backs Scaroni: ‘Time to stop looking at the past’",
       "source": "Football Italia",
-      "url": "https://football-italia.net/serie-as-top-assist-providers-of-2026/"
+      "url": "https://football-italia.net/chiellini-backs-scaroni-time-to-stop-looking/"
     },
     {
-      "date": "2026-12-26",
-      "headline": "Serie A’s five best comebacks of 2026",
+      "date": "2026-12-27",
+      "headline": "Ex Milan winger Leao hails impact of Pioli and Ibrahimović on his career",
       "source": "Football Italia",
-      "url": "https://football-italia.net/serie-as-five-best-comebacks-of-2026/"
+      "url": "https://football-italia.net/ex-milan-winger-leao-hails-impact-of-pioli/"
     },
     {
-      "date": "2026-12-26",
-      "headline": "Serie A’s best goals of 2026: From Conceição’s volley to Rowe’s late stunner",
+      "date": "2026-12-27",
+      "headline": "Roma injury news: Wesley and Pellegrini in partial training as recovery continues",
       "source": "Football Italia",
-      "url": "https://football-italia.net/serie-as-best-goals-of-2026-from-conceicao/"
+      "url": "https://football-italia.net/roma-injury-news-wesley-and-pellegrini-recover/"
     },
     {
-      "date": "2026-12-26",
-      "headline": "Why the 2027 Serie A winter transfer window opens earlier than usual",
+      "date": "2026-12-27",
+      "headline": "Inter midfielder Stanković eyed by Bologna after Ferguson injury",
       "source": "Football Italia",
-      "url": "https://football-italia.net/why-the-2027-serie-a-winter-transfer-window/"
+      "url": "https://football-italia.net/inter-midfielder-stankovic-eyed-by-bologna/"
     },
     {
-      "date": "2026-12-26",
-      "headline": "From World Cup heartbreak to Serie A summit: How Gattuso rebuilt himself and Lazio",
+      "date": "2026-12-27",
+      "headline": "PSV close in on Napoli’s De Bruyne with improved offer",
       "source": "Football Italia",
-      "url": "https://football-italia.net/world-cup-heartbreak-to-serie-a-gattuso-lazio/"
+      "url": "https://football-italia.net/psv-close-in-on-napolis-de-bruyne/"
     }
   ],
   "fixtures_note": "Matchday 17, Sat Jan 2 - Sun Jan 3, 2027 (league resumes after the Christmas break). Kick-offs ET, converted from CET/GMT (CET = ET + 6h in January; 11:30 GMT = 06:30 ET). Headline fixtures: Fiorentina vs leaders Lazio Sat Jan 2 09:00 ET and Bologna vs Juventus Sun Jan 3 14:45 ET.",
@@ -515,5 +516,5 @@
       "url": "https://www.youtube.com/watch?v=jNS4rwrJ3MQ"
     }
   ],
-  "sections_note": "News, fixtures and highlights as of Sun Dec 27, 2026 04:00 ET. News: five latest Football Italia Serie A items from Sat Dec 26 (top assist providers 18:00 GMT, five best comebacks 17:00, best goals 16:00, winter transfer window 15:00, Gattuso/Lazio 14:00), all before snapshot; Dec 27 items excluded. Highlights: no new matches since Tue Dec 22 Supercoppa, so Supercoppa Inter 1-2 Lazio via verbatim YouTube embed, clearly labeled Supercoppa, plus four most recent Dec 20 official Serie A YouTube league highlights carried from prior verification. Fixtures: full Matchday 17, Jan 2-3, 2027, re-checked Dec 27 (11:30/14:00/17:00/19:45 GMT) converted to ET (06:30/09:00/12:00/14:45)."
+  "sections_note": "News, fixtures and highlights as of Mon Dec 28, 2026 04:00 ET. News: five latest Football Italia Serie A-section items from Sun Dec 27 (Chiellini/Scaroni 18:45 GMT, Leao 18:20, Roma injuries 17:35, Stankovic/Bologna 16:40, PSV/De Bruyne 15:25), all before snapshot; Dec 28 items excluded. Highlights: no new matches since Tue Dec 22 Supercoppa, so Supercoppa Inter 1-2 Lazio via verbatim YouTube embed, clearly labeled Supercoppa, plus four most recent Dec 20 official Serie A YouTube league highlights carried from prior verification (Atalanta-Napoli re-verified Dec 28). Fixtures: full Matchday 17, Jan 2-3, 2027, re-checked Dec 28 (11:30/14:00/17:00/19:45 GMT) converted to ET (06:30/09:00/12:00/14:45; CET = ET + 6h)."
 }

@@ -2,27 +2,27 @@
   "league": "Premier League",
   "slug": "premier-league",
   "season": "2026-27",
-  "as_of": "2026-12-27",
+  "as_of": "2026-12-28",
   "sources": [
     "https://footi.team/tables/",
-    "https://www.premierleague.com/en/news/4803781/key-talking-points-from-saturdays-matches",
+    "https://eplnews.com/premier-league-table/",
+    "https://www.premierleague.com/en/news/4805003/key-talking-points-from-sunday-27-december-matches-in-premier-league",
     "https://theprecedentmedia.com/epl-leaders/",
-    "https://www.topscorersfootball.com/premier-league",
-    "https://www.reuters.com/sports/soccer/brighton-go-second-with-thrashing-fulham-2026-12-26/",
-    "https://talksport.com/football/4685107/premier-league-christmas-fixture-schedule-dates-times-radio-tv-boxing-day/"
+    "https://www.nbcsports.com/soccer/news/premier-league-2026-27-scoring-leaders-the-race-for-the-golden-boot-begins",
+    "https://www.espn.ph/football/story/_/id/50851408/premier-league-live-updates-man-united-chelsea-arsenal"
   ],
   "standings": [
     {
       "pos": 1,
       "team": "Arsenal",
-      "played": 16,
+      "played": 17,
       "won": 11,
-      "drawn": 4,
+      "drawn": 5,
       "lost": 1,
-      "gf": 28,
-      "ga": 14,
+      "gf": 29,
+      "ga": 15,
       "gd": 14,
-      "points": 37
+      "points": 38
     },
     {
       "pos": 2,
@@ -98,6 +98,18 @@
     },
     {
       "pos": 8,
+      "team": "Chelsea",
+      "played": 17,
+      "won": 8,
+      "drawn": 2,
+      "lost": 7,
+      "gf": 33,
+      "ga": 30,
+      "gd": 3,
+      "points": 26
+    },
+    {
+      "pos": 9,
       "team": "Hull City",
       "played": 17,
       "won": 6,
@@ -109,7 +121,7 @@
       "points": 25
     },
     {
-      "pos": 9,
+      "pos": 10,
       "team": "Newcastle United",
       "played": 17,
       "won": 7,
@@ -119,18 +131,6 @@
       "ga": 23,
       "gd": 3,
       "points": 25
-    },
-    {
-      "pos": 10,
-      "team": "Chelsea",
-      "played": 16,
-      "won": 7,
-      "drawn": 2,
-      "lost": 7,
-      "gf": 30,
-      "ga": 29,
-      "gd": 1,
-      "points": 23
     },
     {
       "pos": 11,
@@ -159,13 +159,13 @@
     {
       "pos": 13,
       "team": "Nottingham Forest",
-      "played": 16,
+      "played": 17,
       "won": 4,
       "drawn": 6,
-      "lost": 6,
+      "lost": 7,
       "gf": 17,
-      "ga": 21,
-      "gd": -4,
+      "ga": 23,
+      "gd": -6,
       "points": 18
     },
     {
@@ -195,17 +195,29 @@
     {
       "pos": 16,
       "team": "Coventry City",
-      "played": 16,
+      "played": 17,
       "won": 5,
       "drawn": 1,
-      "lost": 10,
-      "gf": 17,
-      "ga": 34,
-      "gd": -17,
+      "lost": 11,
+      "gf": 18,
+      "ga": 37,
+      "gd": -19,
       "points": 16
     },
     {
       "pos": 17,
+      "team": "Manchester United",
+      "played": 17,
+      "won": 3,
+      "drawn": 5,
+      "lost": 9,
+      "gf": 23,
+      "ga": 35,
+      "gd": -12,
+      "points": 14
+    },
+    {
+      "pos": 18,
       "team": "Fulham",
       "played": 17,
       "won": 2,
@@ -217,7 +229,19 @@
       "points": 13
     },
     {
-      "pos": 18,
+      "pos": 19,
+      "team": "Crystal Palace",
+      "played": 17,
+      "won": 3,
+      "drawn": 4,
+      "lost": 10,
+      "gf": 23,
+      "ga": 39,
+      "gd": -16,
+      "points": 13
+    },
+    {
+      "pos": 20,
       "team": "Ipswich Town",
       "played": 17,
       "won": 3,
@@ -227,30 +251,6 @@
       "ga": 35,
       "gd": -17,
       "points": 13
-    },
-    {
-      "pos": 19,
-      "team": "Crystal Palace",
-      "played": 16,
-      "won": 3,
-      "drawn": 3,
-      "lost": 10,
-      "gf": 22,
-      "ga": 38,
-      "gd": -16,
-      "points": 12
-    },
-    {
-      "pos": 20,
-      "team": "Manchester United",
-      "played": 16,
-      "won": 2,
-      "drawn": 5,
-      "lost": 9,
-      "gf": 21,
-      "ga": 35,
-      "gd": -14,
-      "points": 11
     }
   ],
   "scorers": [
@@ -262,57 +262,57 @@
     },
     {
       "rank": 2,
-      "player": "Dominic Calvert-Lewin",
-      "team": "Leeds United",
-      "goals": 10
-    },
-    {
-      "rank": 3,
       "player": "Nicolas Jackson",
       "team": "Aston Villa",
       "goals": 10
     },
     {
+      "rank": 3,
+      "player": "Dominic Calvert-Lewin",
+      "team": "Leeds United",
+      "goals": 10
+    },
+    {
       "rank": 4,
+      "player": "João Pedro",
+      "team": "Chelsea",
+      "goals": 8
+    },
+    {
+      "rank": 5,
       "player": "Alysson",
       "team": "Aston Villa",
       "goals": 8
     },
     {
-      "rank": 5,
+      "rank": 6,
       "player": "Harvey Barnes",
       "team": "Newcastle United",
       "goals": 8
     },
     {
-      "rank": 6,
-      "player": "Alexander Isak",
-      "team": "Liverpool",
-      "goals": 7
-    },
-    {
       "rank": 7,
-      "player": "Bruno Fernandes",
-      "team": "Manchester United",
-      "goals": 7
-    },
-    {
-      "rank": 8,
       "player": "Oliver McBurnie",
       "team": "Hull City",
       "goals": 7
     },
     {
+      "rank": 8,
+      "player": "Kai Havertz",
+      "team": "Arsenal",
+      "goals": 7
+    },
+    {
       "rank": 9,
-      "player": "Thierno Barry",
-      "team": "Everton",
+      "player": "Alexander Isak",
+      "team": "Liverpool",
       "goals": 7
     },
     {
       "rank": 10,
-      "player": "Evanilson",
-      "team": "AFC Bournemouth",
-      "goals": 6
+      "player": "Thierno Barry",
+      "team": "Everton",
+      "goals": 7
     }
   ],
   "assists": [
@@ -324,20 +324,20 @@
     },
     {
       "rank": 2,
+      "player": "Josko Gvardiol",
+      "team": "Manchester City",
+      "assists": 6
+    },
+    {
+      "rank": 3,
       "player": "Declan Rice",
       "team": "Arsenal",
       "assists": 6
     },
     {
-      "rank": 3,
+      "rank": 4,
       "player": "Florian Wirtz",
       "team": "Liverpool",
-      "assists": 6
-    },
-    {
-      "rank": 4,
-      "player": "Josko Gvardiol",
-      "team": "Manchester City",
       "assists": 6
     },
     {
@@ -348,91 +348,70 @@
     },
     {
       "rank": 6,
-      "player": "Evanilson",
-      "team": "AFC Bournemouth",
-      "assists": 5
-    },
-    {
-      "rank": 7,
-      "player": "Pedro Neto",
-      "team": "Chelsea",
-      "assists": 5
-    },
-    {
-      "rank": 8,
-      "player": "Bradley Barcola",
-      "team": "Liverpool",
-      "assists": 5
-    },
-    {
-      "rank": 9,
       "player": "Ben White",
       "team": "Arsenal",
       "assists": 5
     },
     {
-      "rank": 10,
+      "rank": 7,
+      "player": "Bradley Barcola",
+      "team": "Liverpool",
+      "assists": 5
+    },
+    {
+      "rank": 8,
+      "player": "Pedro Neto",
+      "team": "Chelsea",
+      "assists": 5
+    },
+    {
+      "rank": 9,
       "player": "John McGinn",
       "team": "Aston Villa",
       "assists": 5
+    },
+    {
+      "rank": 10,
+      "player": "Evanilson",
+      "team": "AFC Bournemouth",
+      "assists": 5
     }
   ],
-  "notes": "Matchweek 17 in progress, snapshot Sun Dec 27, 2026 04:00 ET: seven Boxing Day matches Sat Dec 26 INCLUDED - Aston Villa 2-0 Leeds United, Everton 0-2 Sunderland, Fulham 0-4 Brighton & Hove Albion, Ipswich Town 0-0 Brentford, Tottenham Hotspur 1-0 AFC Bournemouth, Hull City 1-1 Liverpool, Newcastle United 1-2 Manchester City. Three MW17 matches Sun Dec 27 NOT included (Coventry City v Chelsea, Manchester United v Nottingham Forest, Crystal Palace v Arsenal - later today, in fixtures). 167 matches played; 14 clubs on 17 played, the six Sunday clubs (Arsenal, Chelsea, Coventry City, Crystal Palace, Manchester United, Nottingham Forest) still on 16. Nothing in progress at snapshot. Arsenal 37 lead cut to three by Man City 34; Brighton third 33; Man Utd bottom 11. No points deductions. Standings re-verified vs Footi table updated Dec 27 and AFP/Xinhua table after Saturday's matches; delta vs Dec 26 edition matches the seven scores exactly. Scorers/assists through Dec 26 vs The Precedent leaders and TopScorersFootball (updated Dec 26 22:52 CET), corroborated by premierleague.com talking points (Haaland 16th, Manzambi 8 assists, Gvardiol 6): Haaland 16; Calvert-Lewin and Jackson (scored Dec 26) 10; Manzambi (assist Dec 26) 8; Rice/Wirtz/Gvardiol (assist Dec 26)/De Cuyper (assist Dec 26) 6. Kai Havertz, Marcus Tavernier, Morgan Rogers and Pascal Gross also on 6 goals outside top-10 display (Evanilson shown 10th among 6-goal tie, as Dec 26). PROVIDER DISAGREEMENTS: (1) Footyntel/SportsBetScout list Calvert-Lewin on 9 vs official-aligned 10 (premierleague.com stats snippet, Precedent, TopScorersFootball) - followed 10. (2) premierleague.com stats page crawl was partially stale (Haaland shown 15) while its Dec 26 talking-points article and other providers give 16 - followed 16. (3) Assists provider-defined; ordering among players tied on 6 and on 5 varies by provider - kept Dec 26 relative ordering for ties. (4) Reuters' early Boxing Day report called Brighton provisional second before Man City's later win - final Saturday table has City second, Brighton third.",
+  "notes": "Matchweek 17 complete, snapshot Mon Dec 28, 2026 04:00 ET: all ten MW17 matches INCLUDED, including Sun Dec 27 Coventry City 1-3 Chelsea (João Pedro hat-trick), Manchester United 2-0 Nottingham Forest, Crystal Palace 1-1 Arsenal. No matches Mon Dec 28; MW18 Dec 29-30 not included. 170 matches played, all 20 clubs on 17. Nothing in progress at snapshot. Arsenal 38 lead Man City 34 by four; Brighton third 33; Chelsea eighth 26; Man Utd climbed 20th to 17th on 14; Fulham, Crystal Palace and Ipswich Town bottom three on 13 (Ipswich 20th on GD). No points deductions. Standings cross-verified Footi (updated Dec 28) vs EPLNews/FPL-API table (updated Dec 28, checked vs Sky) vs AFP/Xinhua Dec 27 table; delta vs Dec 27 edition matches the three Sunday scores exactly. Scorers/assists through Dec 27 vs The Precedent leaders (minutes break ties; ordering within ties follows it) corroborated by premierleague.com stats snippet (Haaland 16, Manzambi 8, four on 6 assists) and NBC Golden Boot list: João Pedro hat-trick takes him to 8, Havertz goal to 7. Bruno Fernandes also on 7 goals and also on 5 assists, outside both top-10 displays on minutes tiebreak; Evanilson/Tavernier/Gross/Rogers on 6 goals. PROVIDER DISAGREEMENTS: (1) Some providers (xGstats, SoccerNews, PremierLeagueFixtures) list Calvert-Lewin on 9 vs official-aligned 10 (premierleague.com, NBC, Precedent, TNT) - followed 10. (2) FPL-definition assists list Wirtz on 8 vs PL-definition 6 - followed PL 6; assists are provider-defined, ordering among ties varies. (3) NBC Golden Boot page contains stale/duplicated lower entries (e.g. Evanilson 5 vs Precedent 6) - not followed below the top group.",
   "news": [
     {
-      "date": "2026-12-26",
-      "headline": "Key talking points from Saturday's matches",
+      "date": "2026-12-27",
+      "headline": "Top talking points from Sunday's matches",
       "source": "Premier League",
-      "url": "https://www.premierleague.com/en/news/4803781/key-talking-points-from-saturdays-matches"
+      "url": "https://www.premierleague.com/en/news/4805003/key-talking-points-from-sunday-27-december-matches-in-premier-league"
     },
     {
-      "date": "2026-12-26",
-      "headline": "Brighton go second with thrashing of Fulham",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/sports/soccer/brighton-go-second-with-thrashing-fulham-2026-12-26/"
+      "date": "2026-12-27",
+      "headline": "Premier League recap: Arsenal draw Palace, United beat Forest",
+      "source": "ESPN",
+      "url": "https://www.espn.ph/football/story/_/id/50851408/premier-league-live-updates-man-united-chelsea-arsenal"
     },
     {
-      "date": "2026-12-26",
-      "headline": "Newcastle 1-2 Manchester City: Final score, goals, highlights, reaction",
+      "date": "2026-12-27",
+      "headline": "Coventry City 1-3 Chelsea: Final score, goals, highlights, reaction",
       "source": "NBC Sports",
-      "url": "https://www.nbcsports.com/soccer/live/newcastle-vs-manchester-city-live-updates-score-goals-highlights-stats-2026-december-26"
+      "url": "https://www.nbcsports.com/soccer/live/coventry-city-vs-chelsea-live-updates-score-goals-highlights-stats-2026-december-27"
     },
     {
-      "date": "2026-12-26",
-      "headline": "Preview: Crystal Palace v Arsenal",
-      "source": "Arsenal.com",
-      "url": "https://www.arsenal.com/news/preview-crystal-palace-v-arsenal-aCR755K7hsl8"
+      "date": "2026-12-27",
+      "headline": "Manchester United 2-0 Nottingham Forest: Final score, goals, highlights, reaction",
+      "source": "NBC Sports",
+      "url": "https://www.nbcsports.com/soccer/live/manchester-united-vs-nottingham-forest-live-updates-score-goals-highlights-stats-2026-december-27"
     },
     {
-      "date": "2026-12-26",
-      "headline": "Man City beat Newcastle despite Donnarumma gaff, Brighton flying",
+      "date": "2026-12-27",
+      "headline": "Arsenal held at Palace, Rashford helps fire Man United out of drop zone",
       "source": "Reuters (via Fastbreak)",
-      "url": "https://fastbreak.com.ph/man-city-beat-newcastle-despite-donnarumma-gaff-brighton-flying/sports-galore/"
+      "url": "https://fastbreak.com.ph/arsenal-held-at-palace-rashford-helps-fire-man-united-out-of-drop-zone/sports-galore/"
     }
   ],
-  "fixtures_note": "Next 10 fixtures in date order: remaining Matchweek 17 (three Sun Dec 27) then first seven of Matchweek 18 (Tue Dec 29-Wed Dec 30). Kickoffs ET (GMT = ET+5 in winter; MW18 19:30/20:15 GMT = 14:30/15:15 ET). Remaining MW18 Wed Dec 30 beyond next 10: Newcastle United v Nottingham Forest 14:30 ET, Aston Villa v Liverpool 15:15 ET, Ipswich Town v Chelsea 15:15 ET.",
+  "fixtures_note": "Full Matchweek 18 (10 fixtures), Tue Dec 29-Wed Dec 30. Kickoffs ET (GMT = ET+5 in winter; 19:30/20:15 GMT = 14:30/15:15 ET). No Premier League matches Mon Dec 28.",
   "fixtures": [
-    {
-      "date": "2026-12-27",
-      "time_et": "09:00",
-      "home": "Coventry City",
-      "away": "Chelsea",
-      "venue": "Coventry Building Society Arena"
-    },
-    {
-      "date": "2026-12-27",
-      "time_et": "11:30",
-      "home": "Manchester United",
-      "away": "Nottingham Forest",
-      "venue": "Old Trafford"
-    },
-    {
-      "date": "2026-12-27",
-      "time_et": "14:00",
-      "home": "Crystal Palace",
-      "away": "Arsenal",
-      "venue": "Selhurst Park"
-    },
     {
       "date": "2026-12-29",
       "time_et": "14:30",
@@ -481,9 +460,48 @@
       "home": "Manchester United",
       "away": "Sunderland",
       "venue": "Old Trafford"
+    },
+    {
+      "date": "2026-12-30",
+      "time_et": "14:30",
+      "home": "Newcastle United",
+      "away": "Nottingham Forest",
+      "venue": "St James' Park"
+    },
+    {
+      "date": "2026-12-30",
+      "time_et": "15:15",
+      "home": "Aston Villa",
+      "away": "Liverpool",
+      "venue": "Villa Park"
+    },
+    {
+      "date": "2026-12-30",
+      "time_et": "15:15",
+      "home": "Ipswich Town",
+      "away": "Chelsea",
+      "venue": "Portman Road"
     }
   ],
   "highlights": [
+    {
+      "match": "Crystal Palace 1-1 Arsenal",
+      "title": "Extended HLs: Crystal Palace v. Arsenal MWK 17",
+      "source": "NBC Sports",
+      "url": "https://www.nbcsports.com/watch/watch/premier-league/premier-league-extended-highlights-matchweek-17-crystal-palace-v-arsenal"
+    },
+    {
+      "match": "Manchester United 2-0 Nottingham Forest",
+      "title": "Highlights: Manchester United v. Nottingham Forest",
+      "source": "NBC Sports",
+      "url": "https://www.nbcsports.com/watch/watch/premier-league/premier-league-highlights-mwk-17-manchester-united-v-nottingham-forest"
+    },
+    {
+      "match": "Coventry City 1-3 Chelsea",
+      "title": "Extended HLs: Coventry City v. Chelsea MWK 17",
+      "source": "NBC Sports",
+      "url": "https://www.nbcsports.com/watch/watch/premier-league/premier-league-extended-highlights-matchweek-17-coventry-city-v-chelsea"
+    },
     {
       "match": "Newcastle United 1-2 Manchester City",
       "title": "Extended HLs: Newcastle v. Man City Matchweek 17",
@@ -491,29 +509,11 @@
       "url": "https://www.nbcsports.com/watch/watch/premier-league/extended-highlights-newcastle-united-1-manchester-city-2-matchweek-17"
     },
     {
-      "match": "Hull City 1-1 Liverpool",
-      "title": "Extended HLs: Hull City v. Liverpool Matchweek 17",
-      "source": "NBC Sports",
-      "url": "https://www.nbcsports.com/watch/watch/premier-league/extended-highlights-hull-city-1-liverpool-1-matchweek-17"
-    },
-    {
       "match": "Fulham 0-4 Brighton & Hove Albion",
-      "title": "Highlights | Fulham v Brighton | Premier League",
-      "source": "Brighton & Hove Albion (official)",
-      "url": "https://api2.bhaseagulls.com/news/highlights-fulham-v-brighton-premier-league"
-    },
-    {
-      "match": "Aston Villa 2-0 Leeds United",
-      "title": "Extended HLs: Aston Villa v. Leeds Matchweek 17",
+      "title": "Extended HLs: Fulham v. Brighton Matchweek 17",
       "source": "NBC Sports",
-      "url": "https://www.nbcsports.com/watch/watch/premier-league/extended-highlights-aston-villa-2-leeds-united-0-matchweek-17"
-    },
-    {
-      "match": "Tottenham Hotspur 1-0 AFC Bournemouth",
-      "title": "Extended HLs: Spurs v. Bournemouth Matchweek 17",
-      "source": "NBC Sports",
-      "url": "https://www.nbcsports.com/watch/watch/premier-league/extended-highlights-tottenham-hotspur-1-bournemouth-0-matchweek-17"
+      "url": "https://www.nbcsports.com/watch/watch/premier-league/extended-highlights-fulham-0-brighton-4-matchweek-17"
     }
   ],
-  "sections_note": "News (5, all Dec 26), fixtures (next 10: remaining MW17 Dec 27 + first seven MW18 Dec 29-30) and highlights (5 verified Boxing Day MW17, NBC Sports registry + Brighton official) as of Dec 27, 2026 04:00 ET."
+  "sections_note": "News (5, all Dec 27), fixtures (full MW18, 10, Dec 29-30) and highlights (5 verified MW17, NBC Sports registry: three Sun Dec 27 + two Sat Dec 26) as of Dec 28, 2026 04:00 ET."
 }
