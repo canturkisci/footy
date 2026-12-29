@@ -2,11 +2,10 @@
   "league": "La Liga",
   "slug": "la-liga",
   "season": "2026-27",
-  "as_of": "2026-12-28",
+  "as_of": "2026-12-29",
   "sources": [
     "https://www.laliga.com/en-SI/laliga-easports/standing",
     "https://globalsportsarchive.com/en/soccer/competition/la-liga-ea-sports-2026-2027/80342",
-    "https://fbref.com/en/comps/12/La-Liga-Stats",
     "https://www.vavel.com/en-us/data/laliga/stats/",
     "https://laligaupdate.com/match-updates/laliga-schedule/",
     "https://hoofoot.net/full-matches/la-liga/athletic-club-vs-real-betis-highlights-december-21-2026/"
@@ -377,40 +376,40 @@
       "assists": 5
     }
   ],
-  "notes": "Snapshot as of Mon Dec 28, 2026 04:00 ET. Winter break: no La Liga matches Dec 22-27 and none in progress; Matchday 17 completed Mon Dec 21 (Athletic Club 2-1 Real Betis, last match of 2026), league resumes Matchday 18 Jan 2-4, 2027. Standings unchanged from Dec 27 edition: Barcelona 51 from 18, 8 clear of Real Madrid 43 from 18, Atlético Madrid 38, Real Betis 31, Sevilla 29, Athletic Club 27 (level Villarreal, ahead on GD); drop zone Levante/Elche/Málaga. Official laliga.com standing page (crawled Dec 27) confirms Barcelona/Real Madrid/Atlético/Real Betis top four, Sevilla/Athletic European spots and Levante/Elche/Málaga drop zone (full numeric table not readable in crawl); full 20 rows re-verified Dec 28 Global Sports Archive and FBref (both registry, crawled Dec 28) — identical; scorers/assists re-verified GSA Dec 28 — identical to Dec 27. sum(GF)=sum(GA)=524, 172 matches. Provider disagreements flagged (assists provider-defined): Vavel/SportMonks lists Bellingham 7 assists (GSA 6) and Álex Berenguer 6 (outside GSA top 10), some providers list Raphinha 4 assists vs GSA/Vavel 5, and Vavel orders 8-goal scorers Grimaldo 9th/Mikautadze 10th/Boyé 11th vs GSA Mikautadze 9th/Boyé 10th (Grimaldo also 8, tie at cutoff); followed GSA. Assists cutoff is a multi-way tie on 5 (Raphinha/Gordon kept 9-10 per GSA). Played counts uneven (17-18) due to brought-forward fixtures. No points deductions.",
+  "notes": "Snapshot as of Tue Dec 29, 2026 04:00 ET. Winter break: no La Liga matches Dec 22-28 and none in progress; Matchday 17 completed Mon Dec 21 (Athletic Club 2-1 Real Betis, last match of 2026), league resumes Matchday 18 Jan 2-4, 2027. Standings unchanged from Dec 28 edition: Barcelona 51 from 18, 8 clear of Real Madrid 43 from 18, Atlético Madrid 38, Real Betis 31, Sevilla 29, Athletic Club 27 (level Villarreal, ahead on GD); drop zone Levante/Elche/Málaga. Official laliga.com standing page (crawled Dec 29) confirms Barcelona/Real Madrid/Atlético/Real Betis top four, Sevilla/Athletic European spots and Levante/Elche/Málaga drop zone (full numeric table not readable in crawl); full 20 rows, scorers and assists re-verified Dec 29 Global Sports Archive (registry) — identical to Dec 28; scorers/assists cross-checked Vavel/SportMonks Dec 29. sum(GF)=sum(GA)=524, 172 matches. Provider disagreements flagged (assists provider-defined): Vavel/SportMonks lists Bellingham 7 assists (GSA 6) and Álex Berenguer 6 (outside GSA top 10), some providers list Raphinha 4 assists vs GSA/Vavel 5, and Vavel orders 8-goal scorers Grimaldo 9th/Mikautadze 10th/Boyé 11th vs GSA Mikautadze 9th/Boyé 10th (Grimaldo also 8, tie at cutoff); followed GSA. Assists cutoff is a multi-way tie on 5 (Raphinha/Gordon kept 9-10 per GSA). Played counts uneven (17-18) due to brought-forward fixtures. No points deductions.",
   "news": [
+    {
+      "date": "2026-12-28",
+      "headline": "La Liga Daily Report - 2026-12-28: Yamal and Flick lead Barcelona’s LaLiga awards haul",
+      "source": "Above The Spread",
+      "url": "https://www.abovethespread.com/articles/la-liga-daily-report-2026-12-28-yamal-and-flick-lead-barcelonas-laliga-awards-2932"
+    },
+    {
+      "date": "2026-12-28",
+      "headline": "Barcelona vs. Real Madrid even in Dubai! Full list of La Liga winners at the 2026 Globe Soccer Awards revealed",
+      "source": "Dailysports",
+      "url": "https://dailysports.net/news/barcelona-vs-real-madrid-even-in-dubai-full-list-of-la-liga-winners-at-the-2026-globe-soccer-awards-revealed/"
+    },
+    {
+      "date": "2026-12-28",
+      "headline": "Barcelona are already eight points clear of Real Madrid, and four players are about to return",
+      "source": "Nogomania",
+      "url": "https://en.nogomania.com/read/Barcelona-are-already-eight-points-clear-of-Real-Madrid-and-four-players-are-about-to-return"
+    },
+    {
+      "date": "2026-12-28",
+      "headline": "La Liga Title Race at Winter Break: Barcelona Lead Real Madrid by Eight Points",
+      "source": "GlobeNow",
+      "url": "https://globenowdaily.com/article/la-liga-title-race-at-winter-break-barcelona-lead-real-madrid-by-eight-points/"
+    },
     {
       "date": "2026-12-27",
       "headline": "La Liga Daily Report - 2026-12-27: Athletic Club fight back to beat Betis with nine men",
       "source": "Above The Spread",
       "url": "https://www.abovethespread.com/articles/la-liga-daily-report-2026-12-27-athletic-club-fight-back-to-beat-betis-with-2926"
-    },
-    {
-      "date": "2026-12-27",
-      "headline": "Today’s La Liga News Roundup (December 27)",
-      "source": "Game Day Tourist",
-      "url": "https://gamedaytourist.com/en/league-news/todays-la-liga-news-roundup-december-27/"
-    },
-    {
-      "date": "2026-12-26",
-      "headline": "La Liga Daily Report - 2026-12-26: Barcelona take eight-point lead into La Liga winter break",
-      "source": "Above The Spread",
-      "url": "https://www.abovethespread.com/articles/la-liga-daily-report-2026-12-26-barcelona-take-eight-point-lead-into-la-liga-2915"
-    },
-    {
-      "date": "2026-12-26",
-      "headline": "Today’s La Liga News Roundup (December 26)",
-      "source": "Game Day Tourist",
-      "url": "https://gamedaytourist.com/en/league-news/todays-la-liga-news-roundup-december-26/"
-    },
-    {
-      "date": "2026-12-25",
-      "headline": "Barça hit the winter break eight points clear, with a club milestone in reach at Espanyol",
-      "source": "LiveScore",
-      "url": "https://www.livescore.com/en/news/football/laliga/bara-hit-the-winter-break-eight-points-clear-with-a-club-milestone-in-reach-at-espanyol-sempre-bara/"
     }
   ],
-  "fixtures_note": "Matchday 18 in full (10 fixtures) after winter break, Jan 2-4, 2027. Kickoffs converted CET=ET+6 (14:00 CET=08:00 ET, 16:15=10:15, 18:30=12:30, 21:00=15:00), re-verified Dec 28. Betis venue Estadio La Cartuja.",
+  "fixtures_note": "Matchday 18 in full (10 fixtures) after winter break, Jan 2-4, 2027. Kickoffs converted CET=ET+6 (14:00 CET=08:00 ET, 16:15=10:15, 18:30=12:30, 21:00=15:00), re-verified Dec 29 (GSA + LaLiga schedule). Betis venue Estadio La Cartuja.",
   "fixtures": [
     {
       "date": "2027-01-02",
@@ -515,5 +514,5 @@
       "url": "https://hoofoot.net/full-matches/la-liga/getafe-vs-levante-highlights-december-20-2026/"
     }
   ],
-  "sections_note": "Highlights: 5 verified Dec 20-21 Matchday 17, all Hoofoot (registry); no newer matches in winter break. News: 5 items Dec 25-27. Fixtures: full Matchday 18, Jan 2-4, 2027 (CET=ET+6)."
+  "sections_note": "Highlights: 5 verified Dec 20-21 Matchday 17, all Hoofoot (registry); no newer matches in winter break. News: 5 items Dec 27-28. Fixtures: full Matchday 18, Jan 2-4, 2027 (CET=ET+6)."
 }

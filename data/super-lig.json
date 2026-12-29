@@ -2,20 +2,20 @@
   "league": "Süper Lig",
   "slug": "super-lig",
   "season": "2026-27",
-  "as_of": "2026-12-28",
+  "as_of": "2026-12-29",
   "sources": [
     "https://globalsportsarchive.com/en/soccer/competition/trendyol-super-lig-2026-2027/80283",
     "https://fbref.com/en/comps/26/",
+    "https://www.uefa.com/nationalassociations/tur/domestic/league/1056/",
     "https://uniquescores.com/football/league/super-lig/",
     "https://sportstats.ru/en/tournaments/super-lig/table",
-    "https://www.ilkhaber-gazetesi.com/spor/27-aralik-pazar-super-lig-galatasaray-fenerbahce-besiktas-maci-var-mi-477006",
-    "https://www.fanatik.com.tr/fenerbahce/galeri-ozel-fenerbahceden-berkan-kutlu-hamlesi-mert-hakan-yandas-gitti-yeni-plan-belli-oldu-2649811",
-    "https://www.fanatik.com.tr/son-dakika/son-dakika-fenerbahcede-mert-hakan-yandasin-sozlesmesi-feshedildi-2649781",
-    "https://www.ntvspor.net/amp/futbol/galeri-tolgay-arslan-bambaska-bir-gorevle-futbola-geri-dondu-117-yillik-kulup-imzayi-acikladi-435442",
-    "https://www.fotomac.com.tr/fenerbahce/2026/12/27/fenerbahcede-buyuk-operasyon-8-futbolcu-veda-edecek/amp",
-    "https://www.fanatik.com.tr/galatasaray/galeri-galatasarayda-yerli-harekati-yusuf-akcicek-ve-mert-muldur-2649713",
-    "https://www.fotomac.com.tr/superlig/2026/12/10/trendyol-super-ligde-17-18-ve-19-hafta-programlari-aciklandi/amp",
-    "https://klasspor.tv/super-lig-17-hafta-fiksturu-2026-27/",
+    "https://www.fanatik.com.tr/futbol/super-ligde-17-hafta-programi-degisti-2649885",
+    "https://ajansspor.com/haber/galatasaraya-kotu-haber-transfer-olmama-ihtimali-yuzde-95-742333",
+    "https://www.fotomac.com.tr/besiktas/2026/12/28/hadj-moussa-besiktasa-gelecek-mi-transferde-son-durum",
+    "https://www.fanatik.com.tr/galatasaray/galeri-batrakovun-menajerinden-kislyak-icin-transfer-aciklamasi-bildigim-kadariyla-galatasaray-2649876",
+    "https://www.ntvspor.net/futbol/galeri-fenerbahceden-forvete-gol-makinesi-istatistikleri-inanilmaz-transfer-hatti-435484",
+    "https://ajansspor.com/haber/trendyol-super-ligin-17-hafta-programinda-degisiklik-742332",
+    "https://ajansspor.com/haber/super-ligde-4-macin-gunu-degisti-kupa-takvimi-netlesti-742324",
     "https://www.youtube.com/watch?v=YzuaaAW0muE",
     "https://www.youtube-nocookie.com/embed/Y5VB2-m8JZA?rel=0",
     "https://www.youtube.com/watch?v=dO9mf428Yuc",
@@ -364,40 +364,40 @@
       "assists": 4
     }
   ],
-  "notes": "Snapshot as of 04:00 ET Mon Dec 28, 2026 (12:00 TRT). No Süper Lig matches Sun Dec 27 (winter break confirmed Dec 27 reporting: no league match that day; second half resumes Fri Jan 15, 2027; Turkish Cup/Süper Kupa excluded) — latest league result remains Trabzonspor 0-1 Kocaelispor on Mon Dec 21, closing Matchweek 16. All 18 teams have played 16; Galatasaray lead on 39, Beşiktaş 2nd on 35, Trabzonspor 34, Amed SK 33; Eyüpspor bottom on 4. Totals: 144 matches, 429 goals (sum GF = sum GA = 429). Standings/scorers/assists primary Global Sports Archive (registry, re-read Dec 28: Orban 16, Vlahović 15, Sara 7, full top-10s unchanged), cross-checked against FBref (table crawled Dec 27-28, Galatasaray 39 after 16, Vlahović 15, Salah 11, Greenwood 10), UniqueScores (updated Dec 28 07:08 UTC, Galatasaray 39 after 16) and SportStats (after MW16, updated Dec 28). Provider disagreements carried: SportRadar lists Vlahović 14 goals vs GSA/FBref 15 — followed GSA. Statistico/SportStats credit Orkun Kökçü (and SportStats Mason Greenwood) with 6 assists vs GSA 5 each — followed GSA (Greenwood 5, Orkun 5, Brnić 6). GSA lists 10th scorer as Diaa Sabi'a (7); rendered Dia Saba. Alanyaspor 15th / Samsunspor 16th at 14 points on goal difference (-12 vs -17), per majority tables. Assists are provider-defined. No points deductions. TFF site returned no directly readable current table in search; GSA/FBref/UniqueScores/SportStats used.",
+  "notes": "Snapshot as of 04:00 ET Tue Dec 29, 2026 (12:00 TRT). Winter break: no Süper Lig matches Mon Dec 28 (Dec 28 reporting confirms no league match that day / break until second half resumes Fri Jan 15, 2027; Turkish Cup/Süper Kupa excluded) — latest league result remains Trabzonspor 0-1 Kocaelispor on Mon Dec 21, closing Matchweek 16. All 18 teams have played 16; Galatasaray lead on 39, Beşiktaş 2nd on 35, Trabzonspor 34, Amed SK 33; Eyüpspor bottom on 4. Totals: 144 matches, 429 goals (sum GF = sum GA = 429). Standings/scorers/assists primary Global Sports Archive (registry, re-read Dec 29: Orban 16, Vlahović 15, Sara 7, full top-10s unchanged), cross-checked against FBref (Galatasaray 39 after 16, Vlahović 15, Salah 11, Greenwood 10), UEFA.com domestic table (full 18, Galatasaray 39) and UniqueScores/SportStats (after MW16, Galatasaray 39). Provider disagreements carried: GSA/FBref order Samsunspor 15th / Alanyaspor 16th (both 14 pts; Samsunspor won the head-to-head 2-1 on Dec 12) while UEFA and majority tables order Alanyaspor 15th on goal difference (-12 vs -17) — followed UEFA/majority as in prior editions. GoalGPT credits Gabriel Sara with 8 assists vs GSA 7 — followed GSA. Earlier flags stand: SportRadar Vlahović 14 goals vs GSA/FBref 15; Statistico/SportStats Orkun Kökçü (and SportStats Greenwood) 6 assists vs GSA 5 each — followed GSA. GSA lists 10th scorer as Diaa Sabi'a (7); rendered Dia Saba. Assists are provider-defined. No points deductions. TFF site returned no directly readable current table in search; GSA/FBref/UEFA/UniqueScores/SportStats used.",
   "news": [
     {
-      "date": "2026-12-27",
-      "headline": "ÖZEL | Fenerbahçe'den Berkan Kutlu hamlesi! Mert Hakan Yandaş gitti, yeni plan belli oldu",
+      "date": "2026-12-28",
+      "headline": "Süper Lig'de 17. hafta programı değişti",
       "source": "Fanatik",
-      "url": "https://www.fanatik.com.tr/fenerbahce/galeri-ozel-fenerbahceden-berkan-kutlu-hamlesi-mert-hakan-yandas-gitti-yeni-plan-belli-oldu-2649811"
+      "url": "https://www.fanatik.com.tr/futbol/super-ligde-17-hafta-programi-degisti-2649885"
     },
     {
-      "date": "2026-12-27",
-      "headline": "Fenerbahçe'de Mert Hakan Yandaş'ın sözleşmesi feshedildi! Büyük sürpriz, açıklama geldi..",
-      "source": "Fanatik",
-      "url": "https://www.fanatik.com.tr/son-dakika/son-dakika-fenerbahcede-mert-hakan-yandasin-sozlesmesi-feshedildi-2649781"
+      "date": "2026-12-28",
+      "headline": "Galatasaray’a kötü haber: Transfer olmama ihtimali yüzde 95",
+      "source": "Ajansspor",
+      "url": "https://ajansspor.com/haber/galatasaraya-kotu-haber-transfer-olmama-ihtimali-yuzde-95-742333"
     },
     {
-      "date": "2026-12-27",
-      "headline": "Tolgay Arslan bambaşka bir görevle futbola geri döndü! 117 yıllık kulüp imzayı açıkladı",
-      "source": "NTV Spor",
-      "url": "https://www.ntvspor.net/amp/futbol/galeri-tolgay-arslan-bambaska-bir-gorevle-futbola-geri-dondu-117-yillik-kulup-imzayi-acikladi-435442"
-    },
-    {
-      "date": "2026-12-27",
-      "headline": "Fenerbahçe’de transfer operasyonu! 8 veda birden olacak",
+      "date": "2026-12-28",
+      "headline": "Beşiktaş’ta transfer hareketliliği! Hadj Moussa ile anlaştı mı?",
       "source": "Fotomaç",
-      "url": "https://www.fotomac.com.tr/fenerbahce/2026/12/27/fenerbahcede-buyuk-operasyon-8-futbolcu-veda-edecek/amp"
+      "url": "https://www.fotomac.com.tr/besiktas/2026/12/28/hadj-moussa-besiktasa-gelecek-mi-transferde-son-durum"
     },
     {
-      "date": "2026-12-27",
-      "headline": "Galatasaray'da yerli harekatı! Yusuf Akçiçek ve Mert Müldür…",
+      "date": "2026-12-28",
+      "headline": "Batrakov’un menajerinden Kislyak için transfer açıklaması ‘Bildiğim kadarıyla Galatasaray…’",
       "source": "Fanatik",
-      "url": "https://www.fanatik.com.tr/galatasaray/galeri-galatasarayda-yerli-harekati-yusuf-akcicek-ve-mert-muldur-2649713"
+      "url": "https://www.fanatik.com.tr/galatasaray/galeri-batrakovun-menajerinden-kislyak-icin-transfer-aciklamasi-bildigim-kadariyla-galatasaray-2649876"
+    },
+    {
+      "date": "2026-12-28",
+      "headline": "Fenerbahçe'den forvete gol makinesi! İstatistikleri inanılmaz | Transfer Hattı",
+      "source": "NTV Spor",
+      "url": "https://www.ntvspor.net/futbol/galeri-fenerbahceden-forvete-gol-makinesi-istatistikleri-inanilmaz-transfer-hatti-435484"
     }
   ],
-  "fixtures_note": "Full next matchday: Matchweek 17 (9 matches) after the winter break, Jan 15-18, 2027, per TFF programme re-checked Dec 28 (Fotomaç/Klas Spor, unchanged); kickoffs converted TRT-8h to ET, venues as previously listed. No Süper Lig matches Dec 22, 2026-Jan 14, 2027 (Süper Kupa Jan 4-5 and Turkish Cup last-16 Jan 12-14 excluded). TFF has said the MW17 programme may still change depending on the Turkish Cup schedule; no change had been announced by the Dec 28 04:00 ET snapshot.",
+  "fixtures_note": "Full next matchday: Matchweek 17 (9 matches) after the winter break, Jan 15-18, 2027 — CHANGED Dec 28: TFF reshuffled four fixtures because of the Turkish Cup last-16 (Jan 12-14), per Fanatik/Ajansspor Dec 28 reporting of the TFF announcement. Rizespor-Gençlerbirliği moved Sat Jan 16 to Sun Jan 17 13:30 TRT; Eyüpspor-Samsunspor moved Mon Jan 18 to Sun Jan 17 16:00 TRT; Kocaelispor-Kasımpaşa and Alanyaspor-Başakşehir moved Sun Jan 17 to Mon Jan 18 20:00 TRT. Kickoffs converted TRT-8h to ET, venues per Ajansspor's updated programme. No Süper Lig matches Dec 22, 2026-Jan 14, 2027 (Süper Kupa Jan 4-5 and Turkish Cup last-16 Jan 12-14 excluded).",
   "fixtures": [
     {
       "date": "2027-01-15",
@@ -405,13 +405,6 @@
       "home": "Gaziantep FK",
       "away": "Galatasaray",
       "venue": "Gaziantep"
-    },
-    {
-      "date": "2027-01-16",
-      "time_et": "05:30",
-      "home": "Çaykur Rizespor",
-      "away": "Gençlerbirliği",
-      "venue": "Çaykur Didi"
     },
     {
       "date": "2027-01-16",
@@ -430,16 +423,9 @@
     {
       "date": "2027-01-17",
       "time_et": "05:30",
-      "home": "Kocaelispor",
-      "away": "Kasımpaşa",
-      "venue": "Kocaeli"
-    },
-    {
-      "date": "2027-01-17",
-      "time_et": "08:00",
-      "home": "Alanyaspor",
-      "away": "İstanbul Başakşehir",
-      "venue": "Alanya RGüzel"
+      "home": "Çaykur Rizespor",
+      "away": "Gençlerbirliği",
+      "venue": "Çaykur Didi"
     },
     {
       "date": "2027-01-17",
@@ -447,6 +433,13 @@
       "home": "Erzurumspor FK",
       "away": "Trabzonspor",
       "venue": "Erzurum Kazım Karabekir"
+    },
+    {
+      "date": "2027-01-17",
+      "time_et": "08:00",
+      "home": "Eyüpspor",
+      "away": "Samsunspor",
+      "venue": "Esenyurt Necmi Kadıoğlu"
     },
     {
       "date": "2027-01-17",
@@ -458,9 +451,16 @@
     {
       "date": "2027-01-18",
       "time_et": "12:00",
-      "home": "Eyüpspor",
-      "away": "Samsunspor",
-      "venue": "Esenyurt Necmi Kadıoğlu"
+      "home": "Kocaelispor",
+      "away": "Kasımpaşa",
+      "venue": "Turka Araç Muayene Kocaeli"
+    },
+    {
+      "date": "2027-01-18",
+      "time_et": "12:00",
+      "home": "Alanyaspor",
+      "away": "İstanbul Başakşehir",
+      "venue": "Alanya RGüzel"
     }
   ],
   "highlights": [
@@ -495,5 +495,5 @@
       "url": "https://www.youtube-nocookie.com/embed/KbyMvUs7F-k?rel=0"
     }
   ],
-  "sections_note": "News: five latest Dec 27 winter-break items (Fenerbahçe's Berkan Kutlu link after Mert Hakan Yandaş's departure, Mert Hakan's contract termination, Tolgay Arslan's Waldhof Mannheim sporting-director role, Fenerbahçe's reported eight-man exit list, Galatasaray's domestic-target operation for Yusuf Akçiçek and Mert Müldür). Fixtures: full Matchweek 17 (9 matches, Jan 15-18, 2027), TRT kickoffs converted to ET; possible cup-related programme changes flagged in fixtures_note. Highlights: no new league matches since Dec 21, so the five verified beIN SPORTS Türkiye videos from Matchweek 16 stand; no unverified links."
+  "sections_note": "News: five latest Dec 28 winter-break items (TFF's Matchweek 17 programme change, Kislyak-to-Galatasaray rated 95% unlikely this winter, Beşiktaş's Hadj Moussa/Milenković double move, Batrakov's agent on the Kislyak link, NTV Spor's Dec 28 Transfer Hattı round-up). Fixtures: full Matchweek 17 (9 matches, Jan 15-18, 2027) in the revised Dec 28 TFF order, TRT kickoffs converted to ET. Highlights: no new league matches since Dec 21, so the five verified beIN SPORTS Türkiye videos from Matchweek 16 stand; no unverified links."
 }

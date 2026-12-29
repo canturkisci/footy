@@ -2,14 +2,15 @@
   "league": "Premier League",
   "slug": "premier-league",
   "season": "2026-27",
-  "as_of": "2026-12-28",
+  "as_of": "2026-12-29",
   "sources": [
     "https://footi.team/tables/",
-    "https://eplnews.com/premier-league-table/",
-    "https://www.premierleague.com/en/news/4805003/key-talking-points-from-sunday-27-december-matches-in-premier-league",
-    "https://theprecedentmedia.com/epl-leaders/",
-    "https://www.nbcsports.com/soccer/news/premier-league-2026-27-scoring-leaders-the-race-for-the-golden-boot-begins",
-    "https://www.espn.ph/football/story/_/id/50851408/premier-league-live-updates-man-united-chelsea-arsenal"
+    "https://www.grabblestats.com/en/standings/premier-league",
+    "https://eplnews.com/top-scorers/",
+    "https://plstats.uk/stats/",
+    "https://www.premierleague.com/en/stats",
+    "https://www.tntsports.co.uk/football/premier-league/2026-2027/talking-points-gameweek-18-arsenal-fulham-clean-sheet-david-moyes-everton-pressure-aston-villa-lethal-attack-joao-pedro-chelsea-mauricio-pochettino-manchester-united-false-dawn_sto23368143/story.shtml",
+    "https://www.skysports.com/football/news/13628095/premier-league-watch-every-game-of-midweek-matchweek-18-festive-fixtures-on-sky-sports-and-stream-with-no-contract-on-now"
   ],
   "standings": [
     {
@@ -377,40 +378,40 @@
       "assists": 5
     }
   ],
-  "notes": "Matchweek 17 complete, snapshot Mon Dec 28, 2026 04:00 ET: all ten MW17 matches INCLUDED, including Sun Dec 27 Coventry City 1-3 Chelsea (João Pedro hat-trick), Manchester United 2-0 Nottingham Forest, Crystal Palace 1-1 Arsenal. No matches Mon Dec 28; MW18 Dec 29-30 not included. 170 matches played, all 20 clubs on 17. Nothing in progress at snapshot. Arsenal 38 lead Man City 34 by four; Brighton third 33; Chelsea eighth 26; Man Utd climbed 20th to 17th on 14; Fulham, Crystal Palace and Ipswich Town bottom three on 13 (Ipswich 20th on GD). No points deductions. Standings cross-verified Footi (updated Dec 28) vs EPLNews/FPL-API table (updated Dec 28, checked vs Sky) vs AFP/Xinhua Dec 27 table; delta vs Dec 27 edition matches the three Sunday scores exactly. Scorers/assists through Dec 27 vs The Precedent leaders (minutes break ties; ordering within ties follows it) corroborated by premierleague.com stats snippet (Haaland 16, Manzambi 8, four on 6 assists) and NBC Golden Boot list: João Pedro hat-trick takes him to 8, Havertz goal to 7. Bruno Fernandes also on 7 goals and also on 5 assists, outside both top-10 displays on minutes tiebreak; Evanilson/Tavernier/Gross/Rogers on 6 goals. PROVIDER DISAGREEMENTS: (1) Some providers (xGstats, SoccerNews, PremierLeagueFixtures) list Calvert-Lewin on 9 vs official-aligned 10 (premierleague.com, NBC, Precedent, TNT) - followed 10. (2) FPL-definition assists list Wirtz on 8 vs PL-definition 6 - followed PL 6; assists are provider-defined, ordering among ties varies. (3) NBC Golden Boot page contains stale/duplicated lower entries (e.g. Evanilson 5 vs Precedent 6) - not followed below the top group.",
+  "notes": "Matchweek 17 complete, snapshot Tue Dec 29, 2026 04:00 ET: all ten MW17 matches INCLUDED (Sat Dec 26-Sun Dec 27, incl. Crystal Palace 1-1 Arsenal, Manchester United 2-0 Nottingham Forest, Coventry City 1-3 Chelsea). No Premier League matches Mon Dec 28; MW18 Tue Dec 29-Wed Dec 30 NOT included. 170 matches played, all 20 clubs on 17. Nothing in progress at snapshot. Table unchanged from Dec 28 edition, re-verified not assumed: Footi (updated 29 Dec 2026) and GrabbleStats (29 Dec 2026) agree row-for-row on all 20 clubs. Arsenal 38 lead Man City 34 by four; Brighton third 33; Fulham, Crystal Palace and Ipswich Town bottom three on 13 (Ipswich 20th on GD). No points deductions. Scorers/assists through Dec 27 unchanged: EPLNews (last updated 28 Dec, after MW17, ESPN-sourced) cross-checked vs premierleague.com stats search snippet (Haaland 16, Calvert-Lewin 10, Manzambi 8, four on 6 assists) and plstats.uk (Haaland 16, Jackson/Calvert-Lewin 10, Manzambi 8, Gvardiol/Rice/Wirtz/De Cuyper 6). Tie groups at the top-10 cut: five players on 7 goals (Barry, Havertz, Bruno Fernandes, Isak, McBurnie) and six on 5 assists (incl. Bruno Fernandes); display keeps Dec 28 edition's minutes-tiebreak selection/order, so Bruno Fernandes (7 goals, 5 assists) sits just outside both top-10s. PROVIDER DISAGREEMENTS: (1) Some providers (SoccerNews, Stadily; ESPN per EPLNews note) list Calvert-Lewin on 9 vs official-aligned 10 (premierleague.com, EPLNews/Sky/FotMob, plstats) - followed 10. (2) FPL-definition assists differ (e.g. De Cuyper 7 FPL vs 6 PL-definition; Wirtz 8 FPL in earlier checks vs 6 PL) - followed PL-definition 6; assists are provider-defined, ordering among ties varies.",
   "news": [
+    {
+      "date": "2026-12-28",
+      "headline": "Premier League Gameweek 18 talking points: Arsenal look for elusive clean sheet at Fulham, Mauricio Pochettino out to prove no false dawn at Man Utd",
+      "source": "TNT Sports",
+      "url": "https://www.tntsports.co.uk/football/premier-league/2026-2027/talking-points-gameweek-18-arsenal-fulham-clean-sheet-david-moyes-everton-pressure-aston-villa-lethal-attack-joao-pedro-chelsea-mauricio-pochettino-manchester-united-false-dawn_sto23368143/story.shtml"
+    },
+    {
+      "date": "2026-12-28",
+      "headline": "Ten KEY questions for Matchweek 18's fixtures",
+      "source": "Premier League",
+      "url": "https://www.premierleague.com/en/news/4809284"
+    },
+    {
+      "date": "2026-12-28",
+      "headline": "Premier League: Watch every game of midweek Matchweek 18 festive fixtures on Sky Sports",
+      "source": "Sky Sports",
+      "url": "https://www.skysports.com/football/news/13628095/premier-league-watch-every-game-of-midweek-matchweek-18-festive-fixtures-on-sky-sports-and-stream-with-no-contract-on-now"
+    },
+    {
+      "date": "2026-12-28",
+      "headline": "Scout Selection: Best Fantasy team for Gameweek 18",
+      "source": "Premier League",
+      "url": "https://www.premierleague.com/en/news/4809268/scout-selection-best-fantasy-team-for-gameweek-18"
+    },
     {
       "date": "2026-12-27",
       "headline": "Top talking points from Sunday's matches",
       "source": "Premier League",
       "url": "https://www.premierleague.com/en/news/4805003/key-talking-points-from-sunday-27-december-matches-in-premier-league"
-    },
-    {
-      "date": "2026-12-27",
-      "headline": "Premier League recap: Arsenal draw Palace, United beat Forest",
-      "source": "ESPN",
-      "url": "https://www.espn.ph/football/story/_/id/50851408/premier-league-live-updates-man-united-chelsea-arsenal"
-    },
-    {
-      "date": "2026-12-27",
-      "headline": "Coventry City 1-3 Chelsea: Final score, goals, highlights, reaction",
-      "source": "NBC Sports",
-      "url": "https://www.nbcsports.com/soccer/live/coventry-city-vs-chelsea-live-updates-score-goals-highlights-stats-2026-december-27"
-    },
-    {
-      "date": "2026-12-27",
-      "headline": "Manchester United 2-0 Nottingham Forest: Final score, goals, highlights, reaction",
-      "source": "NBC Sports",
-      "url": "https://www.nbcsports.com/soccer/live/manchester-united-vs-nottingham-forest-live-updates-score-goals-highlights-stats-2026-december-27"
-    },
-    {
-      "date": "2026-12-27",
-      "headline": "Arsenal held at Palace, Rashford helps fire Man United out of drop zone",
-      "source": "Reuters (via Fastbreak)",
-      "url": "https://fastbreak.com.ph/arsenal-held-at-palace-rashford-helps-fire-man-united-out-of-drop-zone/sports-galore/"
     }
   ],
-  "fixtures_note": "Full Matchweek 18 (10 fixtures), Tue Dec 29-Wed Dec 30. Kickoffs ET (GMT = ET+5 in winter; 19:30/20:15 GMT = 14:30/15:15 ET). No Premier League matches Mon Dec 28.",
+  "fixtures_note": "Full Matchweek 18 (10 fixtures), Tue Dec 29-Wed Dec 30. Kickoffs ET (GMT = ET+5 in winter; 19:30/20:15 GMT = 14:30/15:15 ET), confirmed Sky Sports/TNT/NBC. No Premier League matches Mon Dec 28.",
   "fixtures": [
     {
       "date": "2026-12-29",
@@ -486,9 +487,9 @@
   "highlights": [
     {
       "match": "Crystal Palace 1-1 Arsenal",
-      "title": "Extended HLs: Crystal Palace v. Arsenal MWK 17",
-      "source": "NBC Sports",
-      "url": "https://www.nbcsports.com/watch/watch/premier-league/premier-league-extended-highlights-matchweek-17-crystal-palace-v-arsenal"
+      "title": "Crystal Palace v. Arsenal | PREMIER LEAGUE HIGHLIGHTS | 12/27/2026",
+      "source": "NBC Sports (YouTube)",
+      "url": "https://www.youtube.com/watch?v=gyW141g9MkI"
     },
     {
       "match": "Manchester United 2-0 Nottingham Forest",
@@ -509,11 +510,11 @@
       "url": "https://www.nbcsports.com/watch/watch/premier-league/extended-highlights-newcastle-united-1-manchester-city-2-matchweek-17"
     },
     {
-      "match": "Fulham 0-4 Brighton & Hove Albion",
-      "title": "Extended HLs: Fulham v. Brighton Matchweek 17",
+      "match": "Hull City 1-1 Liverpool",
+      "title": "Extended HLs: Hull City v. Liverpool Matchweek 17",
       "source": "NBC Sports",
-      "url": "https://www.nbcsports.com/watch/watch/premier-league/extended-highlights-fulham-0-brighton-4-matchweek-17"
+      "url": "https://www.nbcsports.com/watch/watch/premier-league/extended-highlights-hull-city-1-liverpool-1-matchweek-17"
     }
   ],
-  "sections_note": "News (5, all Dec 27), fixtures (full MW18, 10, Dec 29-30) and highlights (5 verified MW17, NBC Sports registry: three Sun Dec 27 + two Sat Dec 26) as of Dec 28, 2026 04:00 ET."
+  "sections_note": "News (5: four Dec 28 MW18 previews + Dec 27 PL talking points), fixtures (full MW18, 10, Dec 29-30) and highlights (5 verified MW17, NBC Sports registry: three Sun Dec 27 + two Sat Dec 26) as of Dec 29, 2026 04:00 ET."
 }

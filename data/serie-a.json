@@ -2,13 +2,12 @@
   "league": "Serie A",
   "slug": "serie-a",
   "season": "2026-27",
-  "as_of": "2026-12-28",
+  "as_of": "2026-12-29",
   "sources": [
     "https://en.legaseriea.it/serie-a/news/serie-a-s-top-ten-strengths-and-ambitions",
     "https://globalsportsarchive.com/en/soccer/competition/serie-a-enilive-2026-2027/80361",
     "https://sportnewsafrica.com/en/fixtures/serie-a/table/",
     "https://statistico.pro/competitions/italian-serie-a/stats",
-    "https://sports.sammx.com/competition/italy/serie-a/?tab=player-stats",
     "https://football-italia.net",
     "https://sportnewsafrica.com/en/fixtures/serie-a/"
   ],
@@ -378,37 +377,37 @@
       "assists": 5
     }
   ],
-  "notes": "Snapshot as of Mon Dec 28, 2026 04:00 America/New_York. No Serie A league matches were played Sun Dec 27 (Christmas break; weekend roundup and ESPN-derived schedule confirm no Serie A games Dec 26-27), so Matchday 16 (Fri Dec 18-Sun Dec 20) remains the last completed league round and is fully included; standings, scorers and assists are unchanged from Dec 27. All 20 teams have played 16; league resumes Matchday 17 Jan 2-3, 2027. Supercoppa Italiana (not a league match, excluded from standings/scorers/assists): Inter 1-2 Lazio Tue Dec 22. Lazio unbeaten on 42, five clear of Inter (37); Milan 35, Roma and Como 1907 33, Juventus sixth on 27 ahead of Frosinone on goal difference; Bologna eighth on 25, Atalanta ninth on 23, Napoli tenth on 21; Parma bottom on 11, Venezia FC 19th also on 11. No points deductions. Standings re-verified Dec 28 against Lega Serie A official top-ten review (Lazio 42, Inter 37, Milan 35, Roma/Como 33, Juventus/Frosinone 27, Bologna 25) and SportNewsAfrica full 20-team table (all rows matching); scorers/assists leaders re-verified against Statistico and Samm Sports (Malen 14, Varela 13, Krstovic 11; Zalewski 8, Zaccagni 7). PROVIDER DISAGREEMENTS: ordering/inclusion among tied players differs by provider (five players on 7 goals incl. Christian Pulisic and Lautaro Martinez, with Mateo Pellegrino in the GSA top 10 shown and Pulisic outside; several players on 5 assists incl. Fares Ghedjemis and Alessio Zerbin outside, Gineitis inclusion/order varies); Statistico credits Juan Miranda 7 assists and Andy Diouf 6 vs 6 and 5 in the GSA baseline followed here, and Sportradar credits Diouf/Wesley/Miranda 6. GSA baseline followed throughout for consistency.",
+  "notes": "Snapshot as of Tue Dec 29, 2026 04:00 America/New_York. No Serie A league matches were played Mon Dec 28 (Christmas break; Football Italia Dec 28 reports clubs resumed training, league resumes Matchday 17 Jan 2-3, 2027), so Matchday 16 (Fri Dec 18-Sun Dec 20) remains the last completed league round and is fully included; standings, scorers and assists are unchanged from Dec 28. All 20 teams have played 16. Supercoppa Italiana (not a league match, excluded from standings/scorers/assists): Inter 1-2 Lazio Tue Dec 22. Lazio unbeaten on 42, five clear of Inter (37); Milan 35, Roma and Como 1907 33, Juventus sixth on 27 ahead of Frosinone on goal difference; Bologna eighth on 25, Atalanta ninth on 23, Napoli tenth on 21; Parma bottom on 11, Venezia FC 19th also on 11. No points deductions. Standings re-verified Dec 29 against Lega Serie A official top-ten review (Lazio 42, Inter 37, Milan 35, Roma/Como 33, Juventus/Frosinone 27, Bologna 25), Global Sports Archive full 20-team table with GF/GA, and SportNewsAfrica full table (all rows matching); scorers/assists re-verified against GSA full top-10 lists and Statistico/SoccerNews leaders (Malen 14, Varela 13, Krstovic 11; Zalewski 8, Zaccagni 7). PROVIDER DISAGREEMENTS: ordering/inclusion among tied players differs by provider (five players on 7 goals incl. Christian Pulisic and Lautaro Martinez, with Mateo Pellegrino in the GSA top 10 shown and Pulisic outside; several players on 5 assists incl. Fares Ghedjemis and Alessio Zerbin outside, Gineitis inclusion/order varies); Statistico/Vavel credit Juan Miranda 7 assists and Andy Diouf 6 vs 6 and 5 in the GSA baseline followed here, Sportradar credits Diouf/Wesley/Miranda 6, and SoccerNews lists Zaccagni (7) as assist leader ahead of Zalewski. GSA baseline followed throughout for consistency.",
   "news": [
     {
-      "date": "2026-12-27",
-      "headline": "Chiellini backs Scaroni: ‘Time to stop looking at the past’",
+      "date": "2026-12-28",
+      "headline": "Rabiot not ready for Milan comeback on January 2",
       "source": "Football Italia",
-      "url": "https://football-italia.net/chiellini-backs-scaroni-time-to-stop-looking/"
+      "url": "https://football-italia.net/rabiot-not-ready-for-milan-comeback-jan-2/"
     },
     {
-      "date": "2026-12-27",
-      "headline": "Ex Milan winger Leao hails impact of Pioli and Ibrahimović on his career",
+      "date": "2026-12-28",
+      "headline": "Dovbyk targeted by Valencia on free loan with option to buy for €17m",
       "source": "Football Italia",
-      "url": "https://football-italia.net/ex-milan-winger-leao-hails-impact-of-pioli/"
+      "url": "https://football-italia.net/dovbyk-targeted-by-valencia-on-free-loan-17m/"
     },
     {
-      "date": "2026-12-27",
-      "headline": "Roma injury news: Wesley and Pellegrini in partial training as recovery continues",
+      "date": "2026-12-28",
+      "headline": "Report Amad Diallo targeted by Milan after Manchester United snub",
       "source": "Football Italia",
-      "url": "https://football-italia.net/roma-injury-news-wesley-and-pellegrini-recover/"
+      "url": "https://football-italia.net/report-amad-diallo-targeted-milan-man-utd/"
     },
     {
-      "date": "2026-12-27",
-      "headline": "Inter midfielder Stanković eyed by Bologna after Ferguson injury",
+      "date": "2026-12-28",
+      "headline": "Kenan Yildiz given €120m price tag amid PSG and Arsenal interest",
       "source": "Football Italia",
-      "url": "https://football-italia.net/inter-midfielder-stankovic-eyed-by-bologna/"
+      "url": "https://football-italia.net/kenan-yildiz-given-e120m-price-tag-psg-arsenal/"
     },
     {
-      "date": "2026-12-27",
-      "headline": "PSV close in on Napoli’s De Bruyne with improved offer",
+      "date": "2026-12-28",
+      "headline": "Report David Neres receives €12m Palmeiras offer, while Inter want Anguissa",
       "source": "Football Italia",
-      "url": "https://football-italia.net/psv-close-in-on-napolis-de-bruyne/"
+      "url": "https://football-italia.net/david-neres-12m-palmeiras-inter-want-anguissa/"
     }
   ],
   "fixtures_note": "Matchday 17, Sat Jan 2 - Sun Jan 3, 2027 (league resumes after the Christmas break). Kick-offs ET, converted from CET/GMT (CET = ET + 6h in January; 11:30 GMT = 06:30 ET). Headline fixtures: Fiorentina vs leaders Lazio Sat Jan 2 09:00 ET and Bologna vs Juventus Sun Jan 3 14:45 ET.",
@@ -516,5 +515,5 @@
       "url": "https://www.youtube.com/watch?v=jNS4rwrJ3MQ"
     }
   ],
-  "sections_note": "News, fixtures and highlights as of Mon Dec 28, 2026 04:00 ET. News: five latest Football Italia Serie A-section items from Sun Dec 27 (Chiellini/Scaroni 18:45 GMT, Leao 18:20, Roma injuries 17:35, Stankovic/Bologna 16:40, PSV/De Bruyne 15:25), all before snapshot; Dec 28 items excluded. Highlights: no new matches since Tue Dec 22 Supercoppa, so Supercoppa Inter 1-2 Lazio via verbatim YouTube embed, clearly labeled Supercoppa, plus four most recent Dec 20 official Serie A YouTube league highlights carried from prior verification (Atalanta-Napoli re-verified Dec 28). Fixtures: full Matchday 17, Jan 2-3, 2027, re-checked Dec 28 (11:30/14:00/17:00/19:45 GMT) converted to ET (06:30/09:00/12:00/14:45; CET = ET + 6h)."
+  "sections_note": "News, fixtures and highlights as of Tue Dec 29, 2026 04:00 ET. News: five latest Football Italia Serie A-section items from Mon Dec 28 (Rabiot 19:41 GMT, Dovbyk 18:47, Amad Diallo 17:53, Yildiz 16:22, Neres/Anguissa 15:53), all before snapshot; Dec 29 items excluded. Highlights: no new matches since Tue Dec 22 Supercoppa, so Supercoppa Inter 1-2 Lazio via verbatim YouTube embed, clearly labeled Supercoppa, plus four most recent Dec 20 official Serie A YouTube league highlights carried from prior verification (Atalanta-Napoli title/video re-verified Dec 29). Fixtures: full Matchday 17, Jan 2-3, 2027, re-checked Dec 29 against GSA (12:30/15:00/18:00/20:45 CET) and Sportradar EST listings, converted to ET (06:30/09:00/12:00/14:45; CET = ET + 6h)."
 }

@@ -2,18 +2,17 @@
   "league": "Ligue 1",
   "slug": "ligue-1",
   "season": "2026-27",
-  "as_of": "2026-12-28",
+  "as_of": "2026-12-29",
   "sources": [
-    "https://leaguesmap.com/league/ligue-1/",
+    "https://sportradar.com/?q=1907454439988103919",
     "https://xgstats.com/leagues/ligue-1",
     "https://www.soccernews.com/soccer-stats/ligue-1/top-scorers-assists/",
-    "https://www.livescore.com/en/news/football/ligue-1/marseille-receive-points-deduction-by-ligue-1s-financial-watchdog-the-independent/",
     "https://www.vavel.com/en/data/ligue-1/fixtures/",
+    "https://www.abovethespread.com/articles/ligue-1-daily-report-2026-12-28-psg-claim-five-globe-soccer-awards-after-trophy-2935",
+    "https://football-italia.net/report-luis-henrique-targeted-paris-fc-roma/",
     "https://www.abovethespread.com/articles/ligue-1-daily-report-2026-12-27-psg-weigh-80m-opening-offer-for-juventus-winger-2929",
     "https://www.abovethespread.com/articles/ligue-1-daily-report-2026-12-26-marseille-docked-point-and-face-uefa-sanctions-2918",
     "https://sportnews365.info/en/news/articles/2026-12-26-psg-eleven-wins-marseille-point-deduction/",
-    "https://africasoccer.com/stade-rennais-tie-abdelhamid-ait-boudlal-to-2030-in-new-contract/",
-    "https://onefootball.com.br/en/news/four-major-ligue-1-clubs-request-a-review-of-the-leagues-300m-per-year-bein-sports-contract-44019072",
     "https://www.youtube.com/watch?v=-LyQcUBYhvc",
     "https://www.youtube.com/watch?v=3L7fEGHbGzk",
     "https://www.youtube.com/watch?v=MMv5MwAqK80",
@@ -363,8 +362,20 @@
       "assists": 3
     }
   ],
-  "notes": "Snapshot Mon 2026-12-28 04:00 ET: Matchday 14 complete (Dec 11-13); no Ligue 1 matches Dec 14-27, none in progress — winter break until Matchday 15 Jan 2-3, 2027. Coupe de France ties excluded from league table/stats. POINTS DEDUCTION still applies, re-verified for Dec 28: Thu Dec 17 DNCG deducted Olympique Marseille 1 point immediate for missing summer wage-reduction targets; no appeal, restrictions lifted. LeaguesMap table checked Dec 27 23:19 UTC shows Marseille 2nd on 26 (9 behind PSG 35, 2 ahead Paris FC 24), not 27 on pitch — points_deduction=1, points=3W+D-1, exactly as builder expects. FLAG many providers (xGstats, ESPN-derived tables, Transfermarkt and others) still show Marseille 27 (deduction not applied). FLAG 7th/8th ordering: LeaguesMap/official-derived table puts Lille 7th ahead of Lorient 8th (both 22, GD +3; Lille GF 16 vs Lorient 14) — followed here; xGstats/FBref reverse them (Lorient 7th). Scorers/assists xGstats primary (data updated Dec 13) cross-checked soccernews: Lepaul 12, Gouiri 11, Wahi/Sinayoko 9; Thauvin 9 assists per xGstats, Casseres Jr. 6, Sinayoko/Nagida 5. FLAG tie ordering provider-defined at 6 goals (Sima/El Ouazzani/Tengstedt/Torres in top-10 per xGstats; Maja/Mafouta/Ajorque also 6) and 3 assists (Hakimi/Thomasson 9-10 per xGstats, many tied). FLAG assists provider-defined: soccernews/Vavel/Sportradar list Thauvin 10 (xGstats 9) — following xGstats (Thauvin 9), as yesterday.",
+  "notes": "Snapshot Tue 2026-12-29 04:00 ET: Matchday 14 complete (Dec 11-13); no Ligue 1 matches Dec 14-28, none in progress — winter break until Matchday 15 Jan 2-3, 2027. Coupe de France ties excluded from league table/stats. POINTS DEDUCTION still applies, re-verified for Dec 29: Thu Dec 17 DNCG deducted Olympique Marseille 1 point immediate for missing summer wage-reduction targets; no appeal, restrictions lifted. Sportradar table (crawled ~1 day ago) and xGstats (crawled Dec 29) both now show Marseille 2nd on 26 with deduction note, not 27 on pitch — points_deduction=1, points=3W+D-1, exactly as builder expects. FLAG some providers (e.g. Stadily Dec 28, theScore, globalscorex) still show Marseille 27 (deduction not applied). FLAG tie ordering: Sportradar/official-derived table followed here — Monaco 5th ahead of Rennes 6th (both 23, GD +3 vs +2), Lille 7th ahead of Lorient 8th (both 22, GD +3, GF 16 vs 14), Lens 10th ahead of Nice 11th (both 20, GD +5 vs +3); xGstats reverses 5/6 and 10/11 despite GD. Scorers/assists xGstats primary (data updated Dec 13) cross-checked soccernews/Sportradar: Lepaul 12, Gouiri 11, Wahi/Sinayoko 9; Thauvin 9 assists per xGstats, Casseres Jr. 6, Sinayoko/Nagida 5. FLAG tie ordering provider-defined at 6 goals (Sima/El Ouazzani/Tengstedt/Torres in top-10 per xGstats; Maja/Mafouta/Ajorque also 6) and 3 assists (Hakimi/Thomasson 9-10 per xGstats, many tied). FLAG assists provider-defined: soccernews/Vavel/Sportradar list Thauvin 10 (xGstats 9) — following xGstats (Thauvin 9), as yesterday.",
   "news": [
+    {
+      "date": "2026-12-28",
+      "headline": "Ligue 1 Daily Report - 2026-12-28: PSG claim five Globe Soccer Awards after trophy-laden 2026",
+      "source": "Above The Spread",
+      "url": "https://www.abovethespread.com/articles/ligue-1-daily-report-2026-12-28-psg-claim-five-globe-soccer-awards-after-trophy-2935"
+    },
+    {
+      "date": "2026-12-28",
+      "headline": "Report Luis Henrique targeted by Paris FC and Roma for January 2027 after Inter struggle",
+      "source": "Football Italia",
+      "url": "https://football-italia.net/report-luis-henrique-targeted-paris-fc-roma/"
+    },
     {
       "date": "2026-12-27",
       "headline": "Ligue 1 Daily Report - 2026-12-27: PSG weigh €80m opening offer for Juventus winger Yildiz",
@@ -382,21 +393,9 @@
       "headline": "PSG's 11 straight wins and Marseille's lost point: Ligue 1 at the break",
       "source": "SportNews365",
       "url": "https://sportnews365.info/en/news/articles/2026-12-26-psg-eleven-wins-marseille-point-deduction/"
-    },
-    {
-      "date": "2026-12-25",
-      "headline": "Stade Rennais tie Abdelhamid Ait Boudlal to 2030 in new contract",
-      "source": "Africa Soccer",
-      "url": "https://africasoccer.com/stade-rennais-tie-abdelhamid-ait-boudlal-to-2030-in-new-contract/"
-    },
-    {
-      "date": "2026-12-24",
-      "headline": "Four major Ligue 1 clubs request a review of the league's €300m per year beIN Sports contract",
-      "source": "OneFootball / RMC Sport",
-      "url": "https://onefootball.com.br/en/news/four-major-ligue-1-clubs-request-a-review-of-the-leagues-300m-per-year-bein-sports-contract-44019072"
     }
   ],
-  "fixtures_note": "Next matchday in full: Matchday 15 after winter break, Sat Jan 2 (5) and Sun Jan 3, 2027 (4) — 9 fixtures. Kick-offs ET re-verified for Dec 28 against Vavel GMT/ET listings (Jan 2 16:00/20:00 GMT = 11:00/15:00 ET; Jan 3 14:00/16:15/19:45 GMT = 09:00/11:15/14:45 ET; CET = ET + 6h). FLAG one listing (SpotMatch) puts Paris FC-Le Havre Sat Jan 2 21:00 CET; majority (Vavel, TheStatsAPI, Transfermarkt) put it Sun Jan 3 17:15 CET = 11:15 ET — followed here, as yesterday. FLAG some listings still show Marseille on 27 pts (deduction not applied) in fixture previews; table here uses 26.",
+  "fixtures_note": "Next matchday in full: Matchday 15 after winter break, Sat Jan 2 (5) and Sun Jan 3, 2027 (4) — 9 fixtures. Kick-offs ET re-verified for Dec 29 against Vavel/Sportradar (Jan 2 16:00/20:00 GMT = 11:00/15:00 ET; Jan 3 14:00/16:15/19:45 GMT = 09:00/11:15/14:45 ET; CET = ET + 6h). FLAG one listing (SpotMatch) still puts Paris FC-Le Havre Sat Jan 2 21:00 CET; majority (Vavel, Sportradar, Sofascore, Flashscore) put it Sun Jan 3 17:15 CET = 11:15 ET — followed here, as yesterday. FLAG some listings still show Marseille on 27 pts (deduction not applied) in fixture previews; table here uses 26.",
   "fixtures": [
     {
       "date": "2027-01-02",
@@ -494,5 +493,5 @@
       "url": "https://www.youtube.com/watch?v=4PriN7AocXk"
     }
   ],
-  "sections_note": "Highlights: 5 verified from registry channel beIN SPORTS USA (YouTube), re-verified for Dec 28 — Best Goals Week 14, Lyon-Marseille, Rennes-Monaco, Lorient-Lille (Sun Dec 13) and PSG-Paris FC extended (Sat Dec 12); no newer Ligue 1 matches since (winter break; Coupe de France excluded). News: 5, dated Dec 24-27, 2026 (before 04:00 ET Dec 28 snapshot). Fixtures: full Matchday 15 (9, Jan 2-3), kick-offs re-verified for Dec 28."
+  "sections_note": "Highlights: 5 verified from registry channel beIN SPORTS USA (YouTube), re-verified for Dec 29 — Best Goals Week 14, Lyon-Marseille, Rennes-Monaco, Lorient-Lille (Sun Dec 13) and PSG-Paris FC extended (Sat Dec 12); no newer Ligue 1 matches since (winter break; Coupe de France excluded). News: 5, dated Dec 26-28, 2026 (before 04:00 ET Dec 29 snapshot). Fixtures: full Matchday 15 (9, Jan 2-3), kick-offs re-verified for Dec 29."
 }

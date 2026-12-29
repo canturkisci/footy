@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-28T04:38:25-05:00",
+ "generatedAt": "2026-12-29T04:01:02-05:00",
  "season": "2026-27",
  "source": "ESPN public scoreboard endpoints (site.api.espn.com)",
  "competitions": {
@@ -17951,22 +17951,6 @@
    "venue": "New Balance Arena"
   },
   {
-   "id": "espn:401888210",
-   "provider": "espn",
-   "providerId": "401888210",
-   "competition": "super-lig",
-   "home": "Çaykur Rizespor",
-   "away": "Gençlerbirliği",
-   "homeAbbr": "CAY",
-   "awayAbbr": "GEN",
-   "kickoffUtc": "2027-01-16T10:30Z",
-   "date": "2027-01-16",
-   "tbd": false,
-   "status": "scheduled",
-   "round": null,
-   "venue": "Estadio Caykur Didi"
-  },
-  {
    "id": "espn:401878724",
    "provider": "espn",
    "providerId": "401878724",
@@ -18335,20 +18319,20 @@
    "venue": "Stadio Diego Armando Maradona"
   },
   {
-   "id": "espn:401888208",
+   "id": "espn:401888210",
    "provider": "espn",
-   "providerId": "401888208",
+   "providerId": "401888210",
    "competition": "super-lig",
-   "home": "Kocaelispor",
-   "away": "Kasımpaşa",
-   "homeAbbr": "KOC",
-   "awayAbbr": "KAS",
+   "home": "Çaykur Rizespor",
+   "away": "Gençlerbirliği",
+   "homeAbbr": "CAY",
+   "awayAbbr": "GEN",
    "kickoffUtc": "2027-01-17T10:30Z",
    "date": "2027-01-17",
    "tbd": false,
    "status": "scheduled",
    "round": null,
-   "venue": "Yildiz Entegre Kocaeli Stadyumu"
+   "venue": "Estadio Caykur Didi"
   },
   {
    "id": "espn:401875048",
@@ -18367,22 +18351,6 @@
    "venue": "Via Del Mare"
   },
   {
-   "id": "espn:401888211",
-   "provider": "espn",
-   "providerId": "401888211",
-   "competition": "super-lig",
-   "home": "Alanyaspor",
-   "away": "İstanbul Başakşehir",
-   "homeAbbr": "ALA",
-   "awayAbbr": "IBFK",
-   "kickoffUtc": "2027-01-17T13:00Z",
-   "date": "2027-01-17",
-   "tbd": false,
-   "status": "scheduled",
-   "round": null,
-   "venue": "Kirbiyik Holding Stadyumu"
-  },
-  {
    "id": "espn:401888207",
    "provider": "espn",
    "providerId": "401888207",
@@ -18397,6 +18365,22 @@
    "status": "scheduled",
    "round": null,
    "venue": "Erzurum Kazim Karabekir"
+  },
+  {
+   "id": "espn:401888212",
+   "provider": "espn",
+   "providerId": "401888212",
+   "competition": "super-lig",
+   "home": "Eyüpspor",
+   "away": "Samsunspor",
+   "homeAbbr": "EYU",
+   "awayAbbr": "SAM",
+   "kickoffUtc": "2027-01-17T13:00Z",
+   "date": "2027-01-17",
+   "tbd": false,
+   "status": "scheduled",
+   "round": null,
+   "venue": "Esenyurt Necmi Kadioglu Stadi"
   },
   {
    "id": "espn:401876352",
@@ -18735,20 +18719,36 @@
    "venue": "Estadio de la Cerámica"
   },
   {
-   "id": "espn:401888212",
+   "id": "espn:401888211",
    "provider": "espn",
-   "providerId": "401888212",
+   "providerId": "401888211",
    "competition": "super-lig",
-   "home": "Eyüpspor",
-   "away": "Samsunspor",
-   "homeAbbr": "EYU",
-   "awayAbbr": "SAM",
+   "home": "Alanyaspor",
+   "away": "İstanbul Başakşehir",
+   "homeAbbr": "ALA",
+   "awayAbbr": "IBFK",
    "kickoffUtc": "2027-01-18T17:00Z",
    "date": "2027-01-18",
    "tbd": false,
    "status": "scheduled",
    "round": null,
-   "venue": "Esenyurt Necmi Kadioglu Stadi"
+   "venue": "Kirbiyik Holding Stadyumu"
+  },
+  {
+   "id": "espn:401888208",
+   "provider": "espn",
+   "providerId": "401888208",
+   "competition": "super-lig",
+   "home": "Kocaelispor",
+   "away": "Kasımpaşa",
+   "homeAbbr": "KOC",
+   "awayAbbr": "KAS",
+   "kickoffUtc": "2027-01-18T17:00Z",
+   "date": "2027-01-18",
+   "tbd": false,
+   "status": "scheduled",
+   "round": null,
+   "venue": "Yildiz Entegre Kocaeli Stadyumu"
   },
   {
    "id": "espn:401875132",
