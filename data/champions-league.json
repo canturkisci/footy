@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-29",
+  "as_of": "2026-12-30",
   "assists": [
     {
       "assists": 5,
@@ -134,7 +134,7 @@
       "venue": "Şükrü Saracoğlu Stadium"
     }
   ],
-  "fixtures_note": "Matchday 7 (league phase), Tue 19 - Wed 20 Jan 2027: the competition resumes after the winter break with 18 matches over two nights; the next 10 fixtures in date order are listed (the 9 Tuesday matches plus the first Wednesday match, Fenerbahçe vs Villarreal; Sabah vs Napoli also kicks off at the same early Wednesday time). Kick-off times re-verified for the 29 Dec edition against fixture listings read 29 Dec 2026 (18:45/21:00 CET = 12:45/15:00 ET). Matchday 8, the final league-phase round, follows Wed 27 Jan 2027.",
+  "fixtures_note": "Matchday 7 (league phase), Tue 19 - Wed 20 Jan 2027: the competition resumes after the winter break with 18 matches over two nights; the next 10 fixtures in date order are listed (the 9 Tuesday matches plus the first Wednesday match, Fenerbahçe vs Villarreal; Sabah vs Napoli also kicks off at the same early Wednesday time). Kick-off times re-verified for the 30 Dec edition against fixture listings read 30 Dec 2026 (18:45/21:00 CET = 12:45/15:00 ET). Matchday 8, the final league-phase round, follows Wed 27 Jan 2027.",
   "highlights": [
     {
       "match": "Matchday 6 - Arsenal 2-4 Real Madrid",
@@ -170,16 +170,22 @@
   "league": "UEFA Champions League",
   "news": [
     {
+      "date": "2026-12-29",
+      "headline": "Bayern Munich Overlooked as Lothar Matthäus Backs Real Madrid to Win the Champions League",
+      "source": "RealMadrid.dk",
+      "url": "https://realmadrid.dk/news/bayern-munich-overlooked-as-lothar-matthaus-backs-real-madrid-to-win-the-champions-league"
+    },
+    {
+      "date": "2026-12-29",
+      "headline": "Latest Champions League Injuries & Suspensions – Club by Club",
+      "source": "SoccerNews",
+      "url": "https://www.soccernews.com/soccer-stats/uefa-champions-league/injuries-suspensions/"
+    },
+    {
       "date": "2026-12-28",
       "headline": "Como and Real Betis face four giants in race for Champions League last 16",
       "source": "My Tactic",
       "url": "https://mytacticsite.com/stories/como-real-betis-champions-league-top-eight-january-2026-12-28-0800"
-    },
-    {
-      "date": "2026-12-28",
-      "headline": "Latest Champions League Injuries & Suspensions – Club by Club",
-      "source": "SoccerNews",
-      "url": "https://www.soccernews.com/soccer-stats/uefa-champions-league/injuries-suspensions/"
     },
     {
       "date": "2026-12-28",
@@ -189,18 +195,12 @@
     },
     {
       "date": "2026-12-27",
-      "headline": "PSG given 13.99% chance of a third straight European title, Opta prefers Barcelona and Real Madrid",
-      "source": "Jour2Foot",
-      "url": "https://jour2foot.com/en/news-psg-opta-champions-league-third-title-barcelona-real-madrid/"
-    },
-    {
-      "date": "2026-12-27",
-      "headline": "Win over Manchester City voted best moment of December",
-      "source": "FCBarcelona.com",
-      "url": "https://www.fcbarcelona.com/en/news/4627583/win-over-manchester-city-voted-best-moment-of-december"
+      "headline": "Champions League in January 2027: fixtures, table and prize money",
+      "source": "MarketBrief Network",
+      "url": "https://marketbriefnetwork.com/champions-league-january-2027-fixtures-money/"
     }
   ],
-  "notes": "Snapshot as of 04:00 ET Tue 29 Dec 2026. No men's Champions League matches were played Thu 10 - Mon 28 Dec (Matchday 6 completed Tue 8-Wed 9 Dec; competition on winter break until Matchday 7, 19-20 Jan 2027; no fixtures on Mon 28 or Tue 29 Dec are included, and Women's/CAF/AFC Champions League matches in that window do not affect this table), so standings, scorers and assists are unchanged from the 28 Dec edition, re-verified today: full 36-team order/points/W-D-L/GF/GA cross-checked row-by-row against FBref's league-phase table crawled 29 Dec 2026 (Real Madrid 18 pts, 6 wins; Barcelona 15; Paris Saint-Germain 14; Arsenal 9th on 11; Slovan Bratislava 36th on 0), agreeing exactly with yesterday's UEFA-checked table; scorers/assists against UEFA.com's official statistics page crawled 29 Dec and its top-scorer article (Mbappé 8; Tresoldi, Suárez, Douvikas, Haaland 6; Guirassy, Malen, Raphinha 5; ranks 9-10 a subset of the six-player 4-goal tie group, Batrakov and Bruno Fernandes both on 4). Assists per UEFA: Arda Güler and Nico Paz 5; Lamine Yamal, Carlos Forbs, Brahim Díaz, Zlatko Tripić 4; ranks 7-10 a subset of the large 3-assist group (Malen, Dembélé, Kane, João Neves all on 3, carried from UEFA's list as no matches have been played since). CONFLICT FLAGS: (1) Some providers count qualifying rounds and list Sabah's Veljko Simić on 7 goals, Tymoteusz Puchacz on 6 assists, and Guirassy on 6 goals in 8 appearances; UEFA's league-phase-only list is used here, consistent with prior editions. (2) Assists are provider-defined: Sofascore-derived lists credit Güler and Brahim Díaz with 4 assists and Paz alone on 5, not UEFA's 5/5/4; UEFA figures followed as primary. No points deductions apply. No match was in progress at snapshot time.",
+  "notes": "Snapshot as of 04:00 ET Wed 30 Dec 2026. No men's Champions League matches were played Thu 10 - Tue 29 Dec (Matchday 6 completed Tue 8-Wed 9 Dec; competition on winter break until Matchday 7, 19-20 Jan 2027; no fixtures on Tue 29 or Wed 30 Dec are included, and Women's/CAF/AFC Champions League matches in that window do not affect this table), so standings, scorers and assists are unchanged from the 29 Dec edition, re-verified today: full 36-team order/points/W-D-L/GF/GA cross-checked row-by-row against FBref's league-phase table crawled 30 Dec 2026 (Real Madrid 18 pts, 6 wins; Barcelona 15; Paris Saint-Germain 14; Arsenal 9th on 11; Slovan Bratislava 36th on 0), agreeing exactly with yesterday's UEFA-checked table; scorers/assists against UEFA.com's official statistics page crawled 30 Dec and its top-scorer article (Mbappé 8; Tresoldi, Suárez, Douvikas, Haaland 6; Guirassy, Malen, Raphinha 5; ranks 9-10 a subset of the six-player 4-goal tie group, Batrakov and Bruno Fernandes both on 4). Assists per UEFA: Arda Güler and Nico Paz 5; Lamine Yamal, Carlos Forbs, Brahim Díaz, Zlatko Tripić 4; ranks 7-10 a subset of the large 3-assist group (Malen, Dembélé, Kane, João Neves all on 3). CONFLICT FLAGS: (1) Some providers count qualifying rounds and list Sabah's Veljko Simić on 7 goals, Tymoteusz Puchacz on 6 assists, and Guirassy on 6 goals in 8 appearances; UEFA's league-phase-only list is used here, consistent with prior editions. (2) Assists are provider-defined: Sofascore-derived lists credit Güler and Brahim Díaz with 4 assists and Paz alone on 5 (and Forbs/Malen/João Neves lower), not UEFA's 5/5/4; UEFA figures followed as primary. No points deductions apply. No match was in progress at snapshot time.",
   "scorers": [
     {
       "goals": 8,
@@ -264,18 +264,18 @@
     }
   ],
   "season": "2026-27",
-  "sections_note": "News refreshed 2026-12-29 (5 items dated 27-28 Dec and published before 04:00 ET 29 Dec: My Tactic on Como and Real Betis facing four giants in the January top-eight race, SoccerNews' injuries/suspensions list updated 28 Dec, The Grey Column on Rashford being ineligible for Bayern at Old Trafford on 20 Jan under UEFA Article 30, Jour2Foot on Opta giving PSG a 13.99% chance of a third straight title behind Barcelona and Real Madrid, FCBarcelona.com on the UCL win over Manchester City voted Barça's best moment of December; men's news is thin during the winter break and Women's/CAF/AFC items were excluded). Fixtures: next 10 in date order, Matchday 7 Tue 19-Wed 20 Jan 2027, re-verified 29 Dec; times ET. Highlights: 5 verified Matchday 6 links (no men's matches since), carried from the 28 Dec edition with all five links re-confirmed verbatim via search 29 Dec: three CBS Sports Golazo extended highlights (Arsenal-Real Madrid, Liverpool-Porto, Dortmund-Inter) plus Arsenal.com highlights and LiverpoolFC.com extended action/full match.",
+  "sections_note": "News refreshed 2026-12-30 (5 items dated 27-29 Dec and published before 04:00 ET 30 Dec: RealMadrid.dk on Lothar Matthäus backing Real Madrid over Bayern Munich for the title, SoccerNews' injuries/suspensions list updated 29 Dec ET, My Tactic on Como and Real Betis facing four giants in the January top-eight race, The Grey Column on Rashford being ineligible for Bayern at Old Trafford on 20 Jan under UEFA Article 30, MarketBrief Network on the January 2027 fixtures/table/prize money; men's news is thin during the winter break and Women's/CAF/AFC items were excluded). Fixtures: next 10 in date order, Matchday 7 Tue 19-Wed 20 Jan 2027, re-verified 30 Dec; times ET. Highlights: 5 verified Matchday 6 links (no men's matches since), carried from the 29 Dec edition with all five links re-confirmed verbatim via search 30 Dec: three CBS Sports Golazo extended highlights (Arsenal-Real Madrid, Liverpool-Porto, Dortmund-Inter) plus Arsenal.com highlights and LiverpoolFC.com extended action/full match.",
   "slug": "champions-league",
   "sources": [
-    "https://www.uefa.com/uefachampionsleague/statistics/",
+    "https://www.uefa.com/uefachampionsleague/statistics",
     "https://www.uefa.com/uefachampionsleague/news/02a9-218f8e669a0a-debba167a199-1000--champions-league-top-scorer-nicolo-tresoldi/",
     "https://fbref.com/en/comps/8/",
     "https://thesoccerexpert.com/blog/champions-league-matchday-7-fixtures-2027-01-19",
-    "https://mytacticsite.com/stories/como-real-betis-champions-league-top-eight-january-2026-12-28-0800",
+    "https://realmadrid.dk/news/bayern-munich-overlooked-as-lothar-matthaus-backs-real-madrid-to-win-the-champions-league",
     "https://www.soccernews.com/soccer-stats/uefa-champions-league/injuries-suspensions/",
+    "https://mytacticsite.com/stories/como-real-betis-champions-league-top-eight-january-2026-12-28-0800",
     "https://thegreycolumn.com/transfers/rashford-cannot-play-for-bayern-at-old-trafford-on-20-january",
-    "https://jour2foot.com/en/news-psg-opta-champions-league-third-title-barcelona-real-madrid/",
-    "https://www.fcbarcelona.com/en/news/4627583/win-over-manchester-city-voted-best-moment-of-december",
+    "https://marketbriefnetwork.com/champions-league-january-2027-fixtures-money/",
     "https://www.youtube.com/watch?v=Gf1AXEbhacc",
     "https://www.youtube.com/watch?v=raauoWTuzy8",
     "https://www.youtube.com/watch?v=l4JkXMj9YjQ",
