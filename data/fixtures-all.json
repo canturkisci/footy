@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T04:01:11-05:00",
+ "generatedAt": "2026-12-31T04:00:57-05:00",
  "season": "2026-27",
  "source": "ESPN public scoreboard endpoints (site.api.espn.com)",
  "competitions": {
@@ -16218,7 +16218,7 @@
    "kickoffUtc": "2026-12-30T19:30Z",
    "date": "2026-12-30",
    "tbd": false,
-   "status": "scheduled",
+   "status": "played",
    "round": null,
    "venue": "Coventry Building Society Arena"
   },
@@ -16234,7 +16234,7 @@
    "kickoffUtc": "2026-12-30T19:30Z",
    "date": "2026-12-30",
    "tbd": false,
-   "status": "scheduled",
+   "status": "played",
    "round": null,
    "venue": "Selhurst Park"
   },
@@ -16250,7 +16250,7 @@
    "kickoffUtc": "2026-12-30T19:30Z",
    "date": "2026-12-30",
    "tbd": false,
-   "status": "scheduled",
+   "status": "played",
    "round": null,
    "venue": "Craven Cottage"
   },
@@ -16266,7 +16266,7 @@
    "kickoffUtc": "2026-12-30T19:30Z",
    "date": "2026-12-30",
    "tbd": false,
-   "status": "scheduled",
+   "status": "played",
    "round": null,
    "venue": "Old Trafford"
   },
@@ -16282,7 +16282,7 @@
    "kickoffUtc": "2026-12-30T19:30Z",
    "date": "2026-12-30",
    "tbd": false,
-   "status": "scheduled",
+   "status": "played",
    "round": null,
    "venue": "St. James' Park"
   },
@@ -16298,7 +16298,7 @@
    "kickoffUtc": "2026-12-30T20:15Z",
    "date": "2026-12-30",
    "tbd": false,
-   "status": "scheduled",
+   "status": "played",
    "round": null,
    "venue": "Villa Park"
   },
@@ -16314,7 +16314,7 @@
    "kickoffUtc": "2026-12-30T20:15Z",
    "date": "2026-12-30",
    "tbd": false,
-   "status": "scheduled",
+   "status": "played",
    "round": null,
    "venue": "Portman Road"
   },

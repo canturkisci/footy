@@ -2,7 +2,7 @@
   "league": "Serie A",
   "slug": "serie-a",
   "season": "2026-27",
-  "as_of": "2026-12-30",
+  "as_of": "2026-12-31",
   "sources": [
     "https://en.legaseriea.it/serie-a/news/serie-a-s-top-ten-strengths-and-ambitions",
     "https://en.legaseriea.it/serie-a/news/the-referees-for-the-17th-round-x1074",
@@ -378,37 +378,37 @@
       "assists": 5
     }
   ],
-  "notes": "Snapshot as of Wed Dec 30, 2026 04:00 America/New_York. No Serie A league matches were played Tue Dec 29 (Christmas break; Football Italia Dec 29 confirms league returns Jan 2, Lega Serie A published Matchday 17 referees), so Matchday 16 (Fri Dec 18-Sun Dec 20) remains the last completed league round and is fully included; standings, scorers and assists are unchanged from Dec 29. All 20 teams have played 16. Supercoppa Italiana (not a league match, excluded from standings/scorers/assists): Inter 1-2 Lazio Tue Dec 22. Lazio unbeaten on 42, five clear of Inter (37); Milan 35, Roma and Como 1907 33, Juventus sixth on 27 ahead of Frosinone on goal difference; Bologna eighth on 25, Atalanta ninth on 23, Napoli tenth on 21; Parma bottom on 11, Venezia FC 19th also on 11. No points deductions. Standings re-verified Dec 30 against Lega Serie A official top-ten review (Lazio 42, Inter 37, Milan 35, Roma/Como 33, Juventus/Frosinone 27, Bologna 25, Napoli 21), Global Sports Archive full 20-team table with GF/GA and full top-10 scorers/assists, and SportNewsAfrica full table (all rows matching); scorer/assist leaders cross-checked Statistico/Sportradar (Malen 14, Varela 13, Krstovic 11; Zalewski 8, Zaccagni 7). PROVIDER DISAGREEMENTS: ordering/inclusion among tied players differs by provider (five players on 7 goals incl. Christian Pulisic and Lautaro Martinez, with Mateo Pellegrino in the GSA top 10 shown and Pulisic outside; several players on 5 assists incl. Fares Ghedjemis and Alessio Zerbin outside, Gineitis inclusion/order varies); Sportradar credits Andy Diouf and Wesley 6 assists (tied 3rd with Juan Miranda 6) vs 5 and 5 in the GSA baseline followed here, and Statistico/Vavel previously credited Miranda 7. GSA baseline followed throughout for consistency.",
+  "notes": "Snapshot as of Thu Dec 31, 2026 04:00 America/New_York. No Serie A league matches were played Wed Dec 30 (Christmas break; league returns Jan 2 with Matchday 17, Lega Serie A referees announcement confirms Jan 2-3 fixtures), so Matchday 16 (Fri Dec 18-Sun Dec 20) remains the last completed league round and is fully included; standings, scorers and assists are unchanged from Dec 30. All 20 teams have played 16 (no postponement imbalance). Supercoppa Italiana (not a league match, excluded from standings/scorers/assists): Inter 1-2 Lazio Tue Dec 22. Lazio unbeaten on 42, five clear of Inter (37); Milan 35, Roma and Como 1907 33, Juventus sixth on 27 ahead of Frosinone on goal difference; Bologna eighth on 25, Atalanta ninth on 23, Napoli tenth on 21; Parma bottom on 11, Venezia FC 19th also on 11. No points deductions. Standings re-verified Dec 31 against Lega Serie A official top-ten review (Lazio 42, Inter 37, Milan 35, Roma/Como 33, Juventus/Frosinone 27, Bologna 25, Napoli 21), Global Sports Archive full 20-team table with GF/GA and full top-10 scorers/assists (crawled Dec 31), and SportNewsAfrica full table (latest results Matchday 16, next Matchday 17 Jan 2); scorer/assist leaders cross-checked Statistico/Sportradar (Malen 14, Varela 13, Krstovic 11; Zalewski 8, Zaccagni 7). PROVIDER DISAGREEMENTS: ordering/inclusion among tied players differs by provider (five players on 7 goals incl. Christian Pulisic and Lautaro Martinez, with Mateo Pellegrino in the GSA top 10 shown and Pulisic outside; several players on 5 assists incl. Fares Ghedjemis and Alessio Zerbin outside, Gineitis inclusion/order varies); Sportradar credits Andy Diouf and Wesley 6 assists (tied 3rd with Juan Miranda 6) vs 5 and 5 in the GSA baseline followed here, and Statistico/Vavel previously credited Miranda 7. GSA baseline followed throughout for consistency.",
   "news": [
     {
-      "date": "2026-12-29",
-      "headline": "Hibernian striker Elding on Bologna wish list after Atalanta report",
+      "date": "2026-12-31",
+      "headline": "Today's Papers – Esposito talks, Pjanic calls for 'Juve DNA'",
       "source": "Football Italia",
-      "url": "https://football-italia.net/hibernian-striker-elding-on-bologna-wish-list/"
+      "url": "https://football-italia.net/todays-papers-esposito-talks-pjanic-calls/"
     },
     {
-      "date": "2026-12-29",
-      "headline": "Le Normand intriguing Inter idea or Coppola swap with Paris FC",
+      "date": "2026-12-30",
+      "headline": "Como chief: 'Big clubs chased Fabregas but he chose to stay'",
       "source": "Football Italia",
-      "url": "https://football-italia.net/le-normand-inter-idea-coppola-swap-paris-fc/"
+      "url": "https://football-italia.net/como-chief-big-clubs-chased-fabregas/"
     },
     {
-      "date": "2026-12-29",
-      "headline": "Official: Frosinone buy Abraham from Hammarby for circa €4m",
+      "date": "2026-12-30",
+      "headline": "Official: Genoa sign Lucca from Napoli",
       "source": "Football Italia",
-      "url": "https://football-italia.net/official-frosinone-buy-abraham-from-hammarby/"
+      "url": "https://football-italia.net/official-genoa-sign-lucca-from-napoli/"
     },
     {
-      "date": "2026-12-29",
-      "headline": "Official: Fiorentina hire Antonello as new CEO from January 4",
+      "date": "2026-12-30",
+      "headline": "Former Napoli midfielder defends Allegri: 'Betrayed by his key players'",
       "source": "Football Italia",
-      "url": "https://football-italia.net/official-fiorentina-hire-antonello-as-new-ceo/"
+      "url": "https://football-italia.net/former-napoli-midfielder-defends-allegri/"
     },
     {
-      "date": "2026-12-29",
-      "headline": "Official Serie A Week 17 referees including Roma-Frosinone and Bologna-Juventus",
+      "date": "2026-12-30",
+      "headline": "Official: Hermoso signs new Roma deal until 2028",
       "source": "Football Italia",
-      "url": "https://football-italia.net/official-serie-a-week-17-referees-including/"
+      "url": "https://football-italia.net/official-hermoso-signs-new-roma-deal/"
     }
   ],
   "fixtures_note": "Matchday 17, Sat Jan 2 - Sun Jan 3, 2027 (league resumes after the Christmas break). Kick-offs ET, converted from CET/GMT (CET = ET + 6h in January; 11:30 GMT = 06:30 ET). Headline fixtures: Fiorentina vs leaders Lazio Sat Jan 2 09:00 ET and Bologna vs Juventus Sun Jan 3 14:45 ET.",
@@ -516,5 +516,5 @@
       "url": "https://www.youtube.com/watch?v=jNS4rwrJ3MQ"
     }
   ],
-  "sections_note": "News, fixtures and highlights as of Wed Dec 30, 2026 04:00 ET. News: five latest Football Italia Serie A-section items from Tue Dec 29 (Elding/Bologna 19:59 GMT, Le Normand/Inter 19:46, Abraham/Frosinone 17:34, Antonello/Fiorentina 17:06, Week 17 referees 16:51), all before snapshot; Dec 30 items excluded. Highlights: no new matches since Tue Dec 22 Supercoppa, so Supercoppa Inter 1-2 Lazio via verbatim YouTube embed, clearly labeled Supercoppa, plus four most recent Dec 20 official Serie A YouTube league highlights carried from prior verification. Fixtures: full Matchday 17, Jan 2-3, 2027, re-checked Dec 30 against Lega Serie A referees announcement and GSA (12:30/15:00/18:00/20:45 CET) and Football Italia GMT listings, converted to ET (06:30/09:00/12:00/14:45; CET = ET + 6h)."
+  "sections_note": "News, fixtures and highlights as of Thu Dec 31, 2026 04:00 ET. News: five latest Football Italia Serie A-section items before snapshot (Today's Papers Dec 31 08:57 GMT = 03:57 ET, then Como chief Dec 30 19:53 GMT, Lucca/Genoa 19:10, Allegri defence 18:39, Hermoso/Roma 18:05); later Dec 31 items excluded. Highlights: no new matches since Tue Dec 22 Supercoppa, so Supercoppa Inter 1-2 Lazio via verbatim YouTube embed, clearly labeled Supercoppa, plus four most recent Dec 20 official Serie A YouTube league highlights carried from prior verification. Fixtures: full Matchday 17, Jan 2-3, 2027, re-checked Dec 31 against Lega Serie A referees announcement and GSA (12:30/15:00/18:00/20:45 CET) and Football Italia/GMT listings, converted to ET (06:30/09:00/12:00/14:45; CET = ET + 6h)."
 }
