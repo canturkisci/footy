@@ -2,17 +2,18 @@
   "league": "Ligue 1",
   "slug": "ligue-1",
   "season": "2026-27",
-  "as_of": "2026-12-31",
+  "as_of": "2027-01-01",
   "sources": [
-    "https://sportradar.com/?q=1907454439988103919",
+    "https://ligue1.com/en/competitions/ligue1mcdonalds/standings",
     "https://globalsportsarchive.com/en/soccer/competition/ligue-1-mcdonalds-2026-2027/80398",
+    "https://sportradar.com/?q=1907454439988103919",
+    "https://www.vavel.com/en/data/ligue-1/stats/",
     "https://www.soccernews.com/soccer-stats/ligue-1/top-scorers-assists/",
-    "https://www.vavel.com/en/data/ligue-1/fixtures/",
-    "https://www.abovethespread.com/articles/ligue-1-daily-report-2026-12-30-liverpool-prepare-formal-offer-for-monacos-2965",
-    "https://www.sportsmole.co.uk/football/psg/transfer-talk/feature/psgs-next-blockbuster-signing-kenan-yildiz-for-gbp85m-in-january_612065.html",
-    "https://sportxg.com/news/external-f5e7b36aa165a7ee22162122fcbf98651717674a5e688fbc56670b75c798ff45?from=related",
-    "https://www.soyfutbol.com/en/news/paris-fc-enters-race-to-sign-kevin-de-bruyne-amid-stalled-psv-talks-20261230-0033.html",
-    "https://93minuto.live/en/news/2026-12-30/ligue-1-title-race",
+    "https://www.abovethespread.com/articles/ligue-1-daily-report-2026-12-31-monaco-expect-camara-to-stay-despite-liverpool-2971",
+    "https://www.soyfutbol.com/en/news/fenerbahce-open-talks-to-sign-monaco-striker-folarin-balogun-20261231-0013.html",
+    "https://www.football.london/arsenal-fc/transfer-news/arsenal-transfer-news-folarin-balogun-35122183",
+    "https://fansweek.com/story/2026-12-31-arsenal-join-psg-in-race-for-juventus-starboy-kenan-yildiz",
+    "https://en.parisfans.fr/transfer-news-yildiz-is-a-priority-for-psg-but-not-the-only-option.html",
     "https://www.youtube.com/watch?v=-LyQcUBYhvc",
     "https://www.youtube.com/watch?v=3L7fEGHbGzk",
     "https://www.youtube.com/watch?v=MMv5MwAqK80",
@@ -362,40 +363,40 @@
       "assists": 3
     }
   ],
-  "notes": "Snapshot Thu 2026-12-31 04:00 ET: Matchday 14 complete (Dec 11-13); no Ligue 1 matches Dec 14-30, none in progress — winter break until Matchday 15 Jan 2-3, 2027. Coupe de France ties excluded from league table/stats. POINTS DEDUCTION still applies, re-verified for Dec 31: Thu Dec 17 DNCG deducted Olympique Marseille 1 point immediate for missing summer wage-reduction targets; club chose not to appeal, restrictions lifted, no appeal change found. Sportradar table (explicit '1 point deducted' note) and Global Sports Archive (crawled Dec 31) both show Marseille 2nd on 26, not 27 on pitch — points_deduction=1, points=3W+D-1, exactly as builder expects. FLAG some providers (VIVASPORT, PaceScore, theScore and other football-data.org-derived tables, checked Dec 31) still show Marseille 27 (deduction not applied). FLAG tie ordering: Sportradar table followed here — Monaco 5th ahead of Rennes 6th (both 23, GD +3 vs +2), Lille 7th ahead of Lorient 8th (both 22, GD +3, GF 16 vs 14), Lens 10th ahead of Nice 11th (both 20, GD +5 vs +3). Scorers/assists unchanged in winter break, cross-checked Sportradar/soccernews: Lepaul 12, Gouiri 11, Wahi/Sinayoko 9; Thauvin assists leader, Casseres Jr. 6, Sinayoko/Nagida 5. FLAG assists provider-defined: Sportradar/soccernews/Vavel list Thauvin 10, xGstats/ESPN-derived lists 9 — following xGstats (Thauvin 9) as in prior editions for consistency; soccernews omits Casseres Jr. (6) and Nagida (5) from its top-10. FLAG tie ordering provider-defined at 6 goals (Sima/El Ouazzani/Tengstedt/Torres in top-10; others also 6) and 3 assists (Hakimi/Thomasson 9-10, many tied).",
+  "notes": "Snapshot Fri 2027-01-01 04:00 ET: Matchday 14 complete (Dec 11-13); no Ligue 1 matches Dec 14-31, none in progress — winter break until Matchday 15 Jan 2-3, 2027. Coupe de France ties excluded from league table/stats. POINTS DEDUCTION still applies, re-verified Jan 1: official ligue1.com standings (crawled Dec 31) and Global Sports Archive (crawled Jan 1) both show Olympique Marseille 2nd on 26 from 14 (9-0-5, 29-18), not 27 on pitch — Thu Dec 17 DNCG deducted 1 point immediate for missing summer wage-reduction targets; club chose not to appeal. points_deduction=1, points=3W+D-1. FLAG some providers (VIVASPORT, TuringStats, Golden Predictions and other football-data.org-derived tables, checked Jan 1) still show Marseille 27 (deduction not applied). FLAG tie ordering: official ligue1.com order followed — Lille 7th ahead of Lorient 8th (both 22, GD +3, GF 16 vs 14; GSA reverses them), Monaco 5th ahead of Rennes 6th (both 23, GD +3 vs +2), Lens 10th ahead of Nice 11th (both 20, GD +5 vs +3). Scorers/assists unchanged in winter break, cross-checked ligue1.com/GSA/Sportradar/Vavel: Lepaul 12, Gouiri 11, Wahi/Sinayoko 9; Thauvin assists leader, Casseres Jr. 6, Sinayoko/Nagida 5. FLAG assists provider-defined: ligue1.com/Sportradar/soccernews/Vavel list Thauvin 10, GSA/xGstats/ESPN-derived lists 9 — following GSA (Thauvin 9) as in prior editions for consistency; Vavel/GSA also differ on 4-assist tie members (Godts/Golovin vs Faivre/Sulc at 3 in GSA top-10). FLAG tie ordering provider-defined at 6 goals (Sima/El Ouazzani/Tengstedt/Torres in top-10 here; Ajorque/Mafouta/Maja also 6 per other providers, Vavel lists El Ouazzani 5 vs 6 elsewhere) and 3 assists (Hakimi/Thomasson 9-10, many tied).",
   "news": [
     {
-      "date": "2026-12-30",
-      "headline": "Ligue 1 Daily Report - 2026-12-30: Liverpool prepare formal offer for Monaco's Lamine Camara",
+      "date": "2026-12-31",
+      "headline": "Ligue 1 Daily Report - 2026-12-31: Monaco expect Camara to stay despite Liverpool interest",
       "source": "Above The Spread",
-      "url": "https://www.abovethespread.com/articles/ligue-1-daily-report-2026-12-30-liverpool-prepare-formal-offer-for-monacos-2965"
+      "url": "https://www.abovethespread.com/articles/ligue-1-daily-report-2026-12-31-monaco-expect-camara-to-stay-despite-liverpool-2971"
     },
     {
-      "date": "2026-12-30",
-      "headline": "Manchester United in talks for Paris FC defender Mohamed Sylla",
-      "source": "SportXG / Get French Football News",
-      "url": "https://sportxg.com/news/external-f5e7b36aa165a7ee22162122fcbf98651717674a5e688fbc56670b75c798ff45?from=related"
-    },
-    {
-      "date": "2026-12-30",
-      "headline": "Paris FC Enters Race to Sign Kevin De Bruyne Amid Stalled PSV Talks",
+      "date": "2026-12-31",
+      "headline": "Fenerbahçe Open Talks to Sign Monaco Striker Folarin Balogun",
       "source": "Soy Futbol",
-      "url": "https://www.soyfutbol.com/en/news/paris-fc-enters-race-to-sign-kevin-de-bruyne-amid-stalled-psv-talks-20261230-0033.html"
+      "url": "https://www.soyfutbol.com/en/news/fenerbahce-open-talks-to-sign-monaco-striker-folarin-balogun-20261231-0013.html"
     },
     {
-      "date": "2026-12-30",
-      "headline": "PSG transfer news: Kenan Yildiz for £85m in January, the club's new blockbuster move?",
-      "source": "Sports Mole",
-      "url": "https://www.sportsmole.co.uk/football/psg/transfer-talk/feature/psgs-next-blockbuster-signing-kenan-yildiz-for-gbp85m-in-january_612065.html"
+      "date": "2026-12-31",
+      "headline": "Arsenal finally in line for January transfer cash boost as Man Utd offered striker",
+      "source": "football.london",
+      "url": "https://www.football.london/arsenal-fc/transfer-news/arsenal-transfer-news-folarin-balogun-35122183"
     },
     {
-      "date": "2026-12-30",
-      "headline": "Ligue 1: how the title race stands",
-      "source": "93° Minuto",
-      "url": "https://93minuto.live/en/news/2026-12-30/ligue-1-title-race"
+      "date": "2026-12-31",
+      "headline": "Arsenal join PSG in race for Juventus starboy Kenan Yildiz",
+      "source": "Fansweek",
+      "url": "https://fansweek.com/story/2026-12-31-arsenal-join-psg-in-race-for-juventus-starboy-kenan-yildiz"
+    },
+    {
+      "date": "2026-12-31",
+      "headline": "Transfer News - Yildiz is a priority for PSG, but not the only option",
+      "source": "Paris Fans",
+      "url": "https://en.parisfans.fr/transfer-news-yildiz-is-a-priority-for-psg-but-not-the-only-option.html"
     }
   ],
-  "fixtures_note": "Next matchday in full: Matchday 15 after winter break, Sat Jan 2 (5) and Sun Jan 3, 2027 (4) — 9 fixtures. Kick-offs ET re-verified for Dec 31 against Vavel/Global Sports Archive (Jan 2 17:00/21:00 CET = 11:00/15:00 ET; Jan 3 15:00/17:15/20:45 CET = 09:00/11:15/14:45 ET; CET = ET + 6h). Paris FC-Le Havre Sun Jan 3 17:15 CET = 11:15 ET per majority listings. FLAG some listings still show Marseille on 27 pts (deduction not applied) in fixture previews; table here uses 26.",
+  "fixtures_note": "Next matchday in full: Matchday 15 after winter break, Sat Jan 2 (5) and Sun Jan 3, 2027 (4) — 9 fixtures. Kick-offs ET re-verified Jan 1 against Sportradar (EST listings) and Global Sports Archive (Jan 2 17:00/21:00 CET = 11:00/15:00 ET; Jan 3 15:00/17:15/20:45 CET = 09:00/11:15/14:45 ET; CET = ET + 6h). FLAG some listings still show Marseille on 27 pts (deduction not applied) in fixture previews; table here uses 26.",
   "fixtures": [
     {
       "date": "2027-01-02",
@@ -493,5 +494,5 @@
       "url": "https://www.youtube.com/watch?v=4PriN7AocXk"
     }
   ],
-  "sections_note": "Highlights: 5 verified from registry channel beIN SPORTS USA (YouTube), Lyon-Marseille re-verified Dec 31 — Best Goals Week 14, Lyon-Marseille, Rennes-Monaco, Lorient-Lille (Sun Dec 13) and PSG-Paris FC extended (Sat Dec 12); no newer Ligue 1 matches since (winter break; Coupe de France excluded). News: 5, dated Dec 30, 2026 (before 04:00 ET Dec 31 snapshot). Fixtures: full Matchday 15 (9, Jan 2-3), kick-offs re-verified for Dec 31."
+  "sections_note": "Highlights: 5 verified from registry channel beIN SPORTS USA (YouTube), Lyon-Marseille re-verified Jan 1 — Best Goals Week 14, Lyon-Marseille, Rennes-Monaco, Lorient-Lille (Sun Dec 13) and PSG-Paris FC extended (Sat Dec 12); no newer Ligue 1 matches since (winter break; Coupe de France excluded). News: 5, dated Dec 31, 2026 (before 04:00 ET Jan 1 snapshot). Fixtures: full Matchday 15 (9, Jan 2-3), kick-offs re-verified Jan 1."
 }

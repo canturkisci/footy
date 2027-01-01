@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T04:00:57-05:00",
+ "generatedAt": "2027-01-01T04:03:41-05:00",
  "season": "2026-27",
  "source": "ESPN public scoreboard endpoints (site.api.espn.com)",
  "competitions": {
@@ -22343,9 +22343,9 @@
    "away": "RC Strasbourg",
    "homeAbbr": "AUX",
    "awayAbbr": "STR",
-   "kickoffUtc": null,
+   "kickoffUtc": "2027-02-13T19:45Z",
    "date": "2027-02-13",
-   "tbd": true,
+   "tbd": false,
    "status": "scheduled",
    "round": null,
    "venue": "Stade de l'Abbé-Deschamps"
@@ -22359,12 +22359,28 @@
    "away": "Le Havre AC",
    "homeAbbr": "LOR",
    "awayAbbr": "HAC",
-   "kickoffUtc": null,
+   "kickoffUtc": "2027-02-13T19:45Z",
    "date": "2027-02-13",
-   "tbd": true,
+   "tbd": false,
    "status": "scheduled",
    "round": null,
    "venue": "Stade du Moustoir - Yves Allainmat"
+  },
+  {
+   "id": "espn:401876315",
+   "provider": "espn",
+   "providerId": "401876315",
+   "competition": "ligue-1",
+   "home": "Paris FC",
+   "away": "ESTAC Troyes",
+   "homeAbbr": "PAR",
+   "awayAbbr": "TRY",
+   "kickoffUtc": "2027-02-13T19:45Z",
+   "date": "2027-02-13",
+   "tbd": false,
+   "status": "scheduled",
+   "round": null,
+   "venue": "Stade Jean Bouin"
   },
   {
    "id": "espn:401876320",
@@ -22431,22 +22447,6 @@
    "venue": "Stade Vélodrome"
   },
   {
-   "id": "espn:401876315",
-   "provider": "espn",
-   "providerId": "401876315",
-   "competition": "ligue-1",
-   "home": "Paris FC",
-   "away": "ESTAC Troyes",
-   "homeAbbr": "PAR",
-   "awayAbbr": "TRY",
-   "kickoffUtc": null,
-   "date": "2027-02-13",
-   "tbd": true,
-   "status": "scheduled",
-   "round": null,
-   "venue": "Stade Jean Bouin"
-  },
-  {
    "id": "espn:401876321",
    "provider": "espn",
    "providerId": "401876321",
@@ -22471,9 +22471,9 @@
    "away": "AS Monaco",
    "homeAbbr": "TOU",
    "awayAbbr": "MON",
-   "kickoffUtc": null,
-   "date": "2027-02-13",
-   "tbd": true,
+   "kickoffUtc": "2027-02-14T14:00Z",
+   "date": "2027-02-14",
+   "tbd": false,
    "status": "scheduled",
    "round": null,
    "venue": "Stadium Municipal de Toulouse"
