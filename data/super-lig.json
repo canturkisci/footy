@@ -2,18 +2,19 @@
   "league": "Süper Lig",
   "slug": "super-lig",
   "season": "2026-27",
-  "as_of": "2027-01-01",
+  "as_of": "2027-01-02",
   "sources": [
     "https://sportstats.ru/en/tournaments/super-lig/table",
     "https://statistico.pro/competitions/turkish-super-lig/stats",
     "https://www.soccernews.com/soccer-stats/turkish-super-lig/top-scorers-assists/",
     "https://globalsportsarchive.com/en/soccer/competition/trendyol-super-lig-2026-2027/80283",
-    "https://www.fotomac.com.tr/superlig/2026/12/29/super-ligde-17-hafta",
-    "https://www.fanatik.com.tr/transfer/live-fenerbahce-golcusunu-buldu-super-lige-geri-donuyor-lukaku-sonrasi-derin-bir-nefes-alacak-2650352",
-    "https://ajansspor.com/haber/transfer-or-fenerbahcede-teklif-hazirligi-balogun-hazir-742696",
-    "https://www.ntvspor.net/futbol/galeri-fenerbahcede-4-kisilik-bomba-liste-ikisine-teklif-yapildi-transfer-hatti-435718",
-    "https://ajansspor.com/haber/galatasarayda-hedef-genc-golcu-iste-transferin-formulu-742692",
-    "https://www.ntvspor.net/futbol/galeri-galatasaray-isi-bitirdi-anlasma-tamam-3-imza-pes-pese-atilacak-sporun-mansetleri-435717",
+    "https://fbref.com/en/comps/26/Super-Lig-Stats",
+    "https://www.fanatik.com.tr/futbol/super-ligde-17-hafta-programi-degisti-2649885",
+    "https://www.fanatik.com.tr/transfer/live-transfer-haberleri-fenerbahce-ile-besiktas-italyayi-karistirdi-transfer-savasi-basladi-2650483",
+    "https://www.ntvspor.net/futbol/galeri-rashica-super-ligde-oynamak-istedigi-takimi-secti-transfer-hatti-435756",
+    "https://www.fotomac.com.tr/fenerbahce/2027/01/02/fenerbahcede-folarin-balogun-transferi-imzaya-kaldi-iste-sozlesme-detaylari/amp",
+    "https://www.fotomac.com.tr/galatasaray/2027/01/02/galatasaraya-ilenikhena-mujdesi-idolunun-yanina-gelmek-istiyor",
+    "https://www.fotomac.com.tr/galatasaray/2027/01/02/galatasaraya-buuuk-mujde-3-anlasma-birden?utm_source=canliskormac&utm_medium=canliskormac&utm_campaign=canliskormac",
     "https://www.youtube.com/watch?v=YzuaaAW0muE",
     "https://www.youtube-nocookie.com/embed/Y5VB2-m8JZA?rel=0",
     "https://www.youtube.com/watch?v=dO9mf428Yuc",
@@ -362,40 +363,40 @@
       "assists": 4
     }
   ],
-  "notes": "Snapshot as of 04:00 ET Fri Jan 1, 2027 (12:00 TRT). Winter break: no Süper Lig matches since Trabzonspor 0-1 Kocaelispor on Mon Dec 21, closing Matchweek 16; no league matches Dec 22, 2026-Jan 14, 2027, league resumes Fri Jan 15, 2027 (Turkish Cup/Süper Kupa excluded from league stats). All 18 teams have played 16; Galatasaray lead on 39, Beşiktaş 2nd on 35, Trabzonspor 34, Amed SK 33; Eyüpspor bottom on 4. Totals: 144 matches, 429 goals (sum GF = sum GA = 429). Standings re-read Jan 1 on SportStats (after Matchday 16, table data as of Jan 1, 2027; full 18 unchanged) and cross-checked against Transfermarkt/kicker search extracts (Galatasaray 39, Beşiktaş 35, Trabzonspor 34 after 16) — TFF site returned no directly readable current table in search Jan 1, as in prior editions. Scorers re-verified Jan 1 on Statistico (updated Jan 1): Orban 16, Vlahović 15, Salah 11, Greenwood 10, four on 9, Muriqi 8, Dia Saba 7 — unchanged; note Statistico orders the four 9-goal players Osimhen/Juan/Benedyczak/Shomurodov, prior order retained. Assists: followed prior GSA-based top-10 (Sara 7; Muçi/Oğuz Aydın/Brnić 6; Orkun/Kerem/Greenwood/Trossard/Deniz Türüç 5; Orban 4). Provider disagreements carried: Statistico (Jan 1) credits Orkun Kökçü and Mason Greenwood with 6 assists vs 5 here and lists Lucas Torreira (4) as 10th among many tied on 4, and GoalGPT credits Gabriel Sara with 8 vs 7 — followed GSA/prior edition. Alanyaspor 15th / Samsunspor 16th (both 14 pts) on goal difference (-12 vs -17) as in prior editions; some providers order Samsunspor 15th on head-to-head. Assists are provider-defined. No points deductions.",
+  "notes": "Snapshot as of 04:00 ET Sat Jan 2, 2027 (12:00 TRT). Winter break: no Süper Lig matches since Trabzonspor 0-1 Kocaelispor on Mon Dec 21, closing Matchweek 16; no league matches Dec 22, 2026-Jan 14, 2027, league resumes Fri Jan 15, 2027 (Turkish Cup/Süper Kupa excluded from league stats); nothing later on Jan 2 included. All 18 teams have played 16; Galatasaray lead on 39, Beşiktaş 2nd on 35, Trabzonspor 34, Amed SK 33; Eyüpspor bottom on 4. Totals: 144 matches, 429 goals (sum GF = sum GA = 429). Standings re-read Jan 2 on SportStats (after Matchday 16, table data as of Jan 2, 2027; full 18 unchanged) and cross-checked against FBref/SoccerNews search extracts (Galatasaray 39, Beşiktaş 35, Trabzonspor 34 after 16) — TFF site returned no directly readable current table in search Jan 2, as in prior editions. Scorers re-verified Jan 2 on Statistico (updated Jan 2) and SoccerNews (last updated Jan 2): Orban 16, Vlahović 15, Salah 11, Greenwood 10, four on 9, Muriqi 8, Dia Saba 7 — unchanged; note Statistico orders the four 9-goal players Osimhen/Juan/Benedyczak/Shomurodov, prior order retained. Assists: followed prior GSA-based top-10 (Sara 7; Muçi/Oğuz Aydın/Brnić 6; Orkun/Kerem/Greenwood/Trossard/Deniz Türüç 5; Orban 4). Provider disagreements carried: Statistico/SportStats (Jan 2) credit Orkun Kökçü and Mason Greenwood with 6 assists vs 5 here and list Lucas Torreira (4) as 10th among many tied on 4; SoccerNews credits Greenwood 6 and omits Brnić/Kerem/Deniz Türüç from its top 10; GoalGPT credits Gabriel Sara with 8 vs 7 — followed GSA/prior edition. Alanyaspor 15th / Samsunspor 16th (both 14 pts) on goal difference (-12 vs -17) as in prior editions; some providers order Samsunspor 15th on head-to-head. Assists are provider-defined. No points deductions.",
   "news": [
     {
-      "date": "2027-01-01",
-      "headline": "🚨 SON DAKİKA | FENERBAHÇE GOLCÜSÜNÜ BULDU! Lukaku'nun yerine sürpriz isim",
+      "date": "2027-01-02",
+      "headline": "🚨 SON DAKİKA | BEŞİKTAŞ VE FENERBAHÇE, NAPOLİ'NİN YILDIZINI İSTİYOR!",
       "source": "Fanatik",
-      "url": "https://www.fanatik.com.tr/transfer/live-fenerbahce-golcusunu-buldu-super-lige-geri-donuyor-lukaku-sonrasi-derin-bir-nefes-alacak-2650352"
+      "url": "https://www.fanatik.com.tr/transfer/live-transfer-haberleri-fenerbahce-ile-besiktas-italyayi-karistirdi-transfer-savasi-basladi-2650483"
     },
     {
-      "date": "2027-01-01",
-      "headline": "Transfer | Fenerbahçe’de teklif hazırlığı! Balogun hazır...",
-      "source": "Ajansspor",
-      "url": "https://ajansspor.com/haber/transfer-or-fenerbahcede-teklif-hazirligi-balogun-hazir-742696"
-    },
-    {
-      "date": "2027-01-01",
-      "headline": "Fenerbahçe'de 4 kişilik bomba liste, ikisine teklif yapıldı | Transfer hattı",
+      "date": "2027-01-02",
+      "headline": "Rashica Süper Lig'de oynamak istediği takımı seçti | Transfer hattı",
       "source": "NTV Spor",
-      "url": "https://www.ntvspor.net/futbol/galeri-fenerbahcede-4-kisilik-bomba-liste-ikisine-teklif-yapildi-transfer-hatti-435718"
+      "url": "https://www.ntvspor.net/futbol/galeri-rashica-super-ligde-oynamak-istedigi-takimi-secti-transfer-hatti-435756"
     },
     {
-      "date": "2027-01-01",
-      "headline": "Galatasaray’da hedef genç golcü! İşte transferin formülü",
-      "source": "Ajansspor",
-      "url": "https://ajansspor.com/haber/galatasarayda-hedef-genc-golcu-iste-transferin-formulu-742692"
+      "date": "2027-01-02",
+      "headline": "Balogun adım adım Fenerbahçe’ye! Sözleşme detayları belli oldu",
+      "source": "Fotomaç",
+      "url": "https://www.fotomac.com.tr/fenerbahce/2027/01/02/fenerbahcede-folarin-balogun-transferi-imzaya-kaldi-iste-sozlesme-detaylari/amp"
     },
     {
-      "date": "2027-01-01",
-      "headline": "Galatasaray işi bitirdi, anlaşma tamam! 3 imza peş peşe atılacak | Sporun manşetleri",
-      "source": "NTV Spor",
-      "url": "https://www.ntvspor.net/futbol/galeri-galatasaray-isi-bitirdi-anlasma-tamam-3-imza-pes-pese-atilacak-sporun-mansetleri-435717"
+      "date": "2027-01-02",
+      "headline": "İdolünün yanına Galatasaray’a geliyor! Cimbom’da transfer harekatı başladı",
+      "source": "Fotomaç",
+      "url": "https://www.fotomac.com.tr/galatasaray/2027/01/02/galatasaraya-ilenikhena-mujdesi-idolunun-yanina-gelmek-istiyor"
+    },
+    {
+      "date": "2027-01-02",
+      "headline": "Galatasaray’a büyük müjde! 3 anlaşma birden yapıldı",
+      "source": "Fotomaç",
+      "url": "https://www.fotomac.com.tr/galatasaray/2027/01/02/galatasaraya-buuuk-mujde-3-anlasma-birden?utm_source=canliskormac&utm_medium=canliskormac&utm_campaign=canliskormac"
     }
   ],
-  "fixtures_note": "Full next matchday: Matchweek 17 (9 matches) after the winter break, Jan 15-18, 2027 — CHANGED Dec 28: TFF reshuffled four fixtures because of the Turkish Cup last-16 (Jan 12-14), per Fanatik/Ajansspor Dec 28 reporting of the TFF announcement. Rizespor-Gençlerbirliği moved Sat Jan 16 to Sun Jan 17 13:30 TRT; Eyüpspor-Samsunspor moved Mon Jan 18 to Sun Jan 17 16:00 TRT; Kocaelispor-Kasımpaşa and Alanyaspor-Başakşehir moved Sun Jan 17 to Mon Jan 18 20:00 TRT. Kickoffs converted TRT-8h to ET, venues per Ajansspor's updated programme. No Süper Lig matches Dec 22, 2026-Jan 14, 2027 (Süper Kupa Jan 4-5 and Turkish Cup last-16 Jan 12-14 excluded).",
+  "fixtures_note": "Full next matchday: Matchweek 17 (9 matches) after the winter break, Jan 15-18, 2027, in the revised Dec 28 TFF order (Turkish Cup last-16 Jan 12-14), re-confirmed Jan 2 against Fanatik's TFF programme report. Kickoffs converted TRT-8h to ET, venues as in prior edition. No Süper Lig matches Dec 22, 2026-Jan 14, 2027 (Süper Kupa Jan 4-5 and Turkish Cup last-16 Jan 12-14 excluded).",
   "fixtures": [
     {
       "date": "2027-01-15",
@@ -493,5 +494,5 @@
       "url": "https://www.youtube-nocookie.com/embed/KbyMvUs7F-k?rel=0"
     }
   ],
-  "sections_note": "News: five Jan 1, 2027 TRT-morning winter-break transfer items before the snapshot (Fanatik live blog and Ajansspor on Fenerbahçe's striker search/Balogun offer prep, NTV Spor Transfer Hattı, Ajansspor on Galatasaray-Ilenikhena, NTV Spor morning headlines; Süper Kupa talk is cup news only, not league stats). Fixtures: full Matchweek 17 (9 matches, Jan 15-18, 2027) in the revised Dec 28 TFF order, re-confirmed Jan 1 against Fotomaç's TFF programme, TRT kickoffs converted to ET (TRT = ET+8). Highlights: no new league matches since Dec 21, so the five verified beIN SPORTS Türkiye videos from Matchweek 16 stand; no unverified links."
+  "sections_note": "News: five Jan 2, 2027 TRT-morning winter-break transfer items before the 12:00 TRT snapshot (Fanatik live blog on the Beşiktaş/Fenerbahçe Rrahmani chase, NTV Spor Transfer Hattı, Fotomaç on Balogun-Fenerbahçe, Ilenikhena-Galatasaray and Galatasaray's three contract agreements). Fixtures: full Matchweek 17 (9 matches, Jan 15-18, 2027) in the revised Dec 28 TFF order, TRT kickoffs converted to ET (TRT = ET+8). Highlights: no new league matches since Dec 21, so the five verified beIN SPORTS Türkiye videos from Matchweek 16 stand (Trabzonspor-Kocaelispor re-verified in search Jan 2); no unverified links."
 }

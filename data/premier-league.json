@@ -2,14 +2,14 @@
   "league": "Premier League",
   "slug": "premier-league",
   "season": "2026-27",
-  "as_of": "2027-01-01",
+  "as_of": "2027-01-02",
   "sources": [
-    "https://www.premierleague.com/en/stats?se=390&cl=1%2C988",
-    "https://www.premierleague.com/en/news/4814465/scout-selection-best-fantasy-team-for-gameweek-19",
-    "https://uniquescores.com/football/league/premier-league/",
-    "https://fedsportszone.com/en/soccer/standings/",
-    "https://premierleaguenewsnow.com/2026/12/10/premier-league-top-scorers/",
+    "https://www.premierleague.com/en/news/4815157/report",
+    "https://pitchlabstats.com/league/eng-premier-league",
     "https://www.topscorersfootball.com/premier-league",
+    "https://www.premierleaguefixtures.net/top-scorers",
+    "https://supersport.com/football/news/b2d32ef3-bd7c-4f86-a4b6-0d2353723362/farke-celebrates-new-deal-as-leeds-hammer-everton",
+    "https://www.nbcsports.com/watch/watch/premier-league/premier-league-extended-highlights-leeds-united-v-everton-matchweek-19",
     "https://www.espn.ph/football/story/_/id/50926349/premier-league-midseason-awards-2026-27-best-team-players",
     "https://www.nbcsportsphiladelphia.com/soccer/premier-league-matchweek-19-schedule-how-to-watch-2027/777835/"
   ],
@@ -52,6 +52,18 @@
     },
     {
       "pos": 4,
+      "team": "Leeds United",
+      "played": 19,
+      "won": 9,
+      "drawn": 6,
+      "lost": 4,
+      "gf": 30,
+      "ga": 15,
+      "gd": 15,
+      "points": 33
+    },
+    {
+      "pos": 5,
       "team": "Liverpool",
       "played": 18,
       "won": 9,
@@ -61,18 +73,6 @@
       "ga": 19,
       "gd": 10,
       "points": 33
-    },
-    {
-      "pos": 5,
-      "team": "Leeds United",
-      "played": 18,
-      "won": 8,
-      "drawn": 6,
-      "lost": 4,
-      "gf": 27,
-      "ga": 14,
-      "gd": 13,
-      "points": 30
     },
     {
       "pos": 6,
@@ -173,13 +173,13 @@
     {
       "pos": 14,
       "team": "Everton",
-      "played": 18,
+      "played": 19,
       "won": 4,
       "drawn": 7,
-      "lost": 7,
-      "gf": 18,
-      "ga": 25,
-      "gd": -7,
+      "lost": 8,
+      "gf": 19,
+      "ga": 28,
+      "gd": -9,
       "points": 19
     },
     {
@@ -266,7 +266,7 @@
       "rank": 2,
       "player": "Dominic Calvert-Lewin",
       "team": "Leeds United",
-      "goals": 11
+      "goals": 12
     },
     {
       "rank": 3,
@@ -379,8 +379,20 @@
       "assists": 5
     }
   ],
-  "notes": "COMPLETE Matchweek 18, snapshot Fri Jan 1, 2027 04:00 ET: no Premier League matches on Thu Dec 31, so table/scorers/assists unchanged from Dec 31 edition; all ten MW18 matches (Tue Dec 29-Wed Dec 30) included, 180 matches played, all 20 clubs on 18 played, nothing in progress, and no Jan 1 Matchweek 19 fixture (Leeds United v Everton 15:00 ET) included. Table verified row-for-row identical between UniqueScores (updated Jan 1) and FED Sports (ESPN-sourced); premierleague.com stats search snippet agrees Haaland 16 and Manzambi/Wirtz 8 assists (official stats page itself rendered no table on fetch, so cross-checks carry full lists). Arsenal 41 lead Manchester City 35 by six; Brighton third 34, Liverpool fourth 33; Fulham, Crystal Palace and Ipswich Town bottom three on 13. No points deductions. Scorers/assists through Dec 30 cross-checked Premier League News Now (correct as of Dec 31, official PL/BBC-based) vs TopScorersFootball (updated Dec 31 13:00 CET): identical totals. Tie groups at cut: Thierno Barry and Alexander Isak also on 7 goals, and Pascal Groß and Bruno Fernandes also on 5 assists, sit just outside following prior edition order. PROVIDER DISAGREEMENTS: (1) FPL-definition assists differ (Wirtz 10, Manzambi 9, Gvardiol 8) and Calvert-Lewin shows 10 in FPL data vs 11 in PL-definition lists - followed PL definition. (2) StatsRoom lists Gvardiol on 7 assists vs 6 in PL-aligned lists; stale provider pages (Sportradar, GoalClip) lag MW18 player totals - not followed. Assists are provider-defined.",
+  "notes": "Matchweek 19 in progress, snapshot Sat Jan 2, 2027 04:00 ET: one of ten MW19 fixtures completed and included - Fri Jan 1 Leeds United 3-1 Everton (Okafor 9, Longstaff 24, Calvert-Lewin 45; Alcaraz 80) - lifting Leeds to 4th on 33 points from 19 played, above Liverpool (33 from 18) on goal difference; Everton stay 14th on 19 from 19, winless in nine. Remaining nine MW19 fixtures Sat Jan 2-Sun Jan 3 NOT included; nothing in progress at snapshot. 181 matches played. Arsenal 41 lead Manchester City 35 by six; Brighton third 34; Fulham, Crystal Palace and Ipswich Town bottom three on 13. No points deductions. Table cross-checked PitchLab (updated Jan 2, 181 matches) vs prior verified MW18 table plus Jan 1 result, and premierleague.com match report (Leeds 4th 33, Everton 14th 19). Scorers/assists: TopScorersFootball updated Fri Jan 1 23:26 CET (Haaland 16, Calvert-Lewin 12 - his 12th vs Everton per Sky/BBC reports, Wirtz/Manzambi 8 assists). PROVIDER DISAGREEMENTS: football-data.org-fed lists (premierleaguefixtures.net updated Jan 2 06:00 GMT, 181/181 matches; sportsbetscout) show Calvert-Lewin on 11 goals in 19 apps - one short of the 12 reported by Sky/BBC/SuperSport and TopScorersFootball; followed 12. StatsRoom lists Gvardiol 7 assists vs 6 in PL-aligned lists; FPL-definition assists differ as before. Assists are provider-defined. Tie groups at cut: Thierno Barry and Alexander Isak also on 7 goals, Pascal Gross and Bruno Fernandes also on 5 assists, sit just outside following prior edition order.",
   "news": [
+    {
+      "date": "2027-01-01",
+      "headline": "Farke celebrates new deal as Leeds hammer Everton",
+      "source": "SuperSport",
+      "url": "https://supersport.com/football/news/b2d32ef3-bd7c-4f86-a4b6-0d2353723362/farke-celebrates-new-deal-as-leeds-hammer-everton"
+    },
+    {
+      "date": "2027-01-01",
+      "headline": "Leeds eases past struggling Everton to climb into fourth place in Premier League",
+      "source": "TSN",
+      "url": "https://www.tsn.ca/soccer/article/leeds-eases-past-struggling-everton-to-climb-into-fourth-place-in-premier-league/"
+    },
     {
       "date": "2026-12-31",
       "headline": "ESPN's Premier League midseason awards 2026-27",
@@ -395,32 +407,13 @@
     },
     {
       "date": "2026-12-31",
-      "headline": "All change as memorable year ends well for Cherries",
-      "source": "BBC Sport",
-      "url": "https://www.atlasnews.ai/articles/sport/all-change-as-memorable-year-ends-well-for-cherries"
-    },
-    {
-      "date": "2026-12-31",
       "headline": "Scout Selection: Best Fantasy team for Gameweek 19",
       "source": "Premier League",
       "url": "https://www.premierleague.com/en/news/4814465/scout-selection-best-fantasy-team-for-gameweek-19"
-    },
-    {
-      "date": "2026-12-30",
-      "headline": "Key talking points from Wednesday's matches",
-      "source": "Premier League",
-      "url": "https://www.premierleague.com/en/news/4811134/key-talking-points-from-wednesdays-matches"
     }
   ],
-  "fixtures_note": "Full Matchweek 19 set (10 fixtures), Fri Jan 1-Sun Jan 3, 2027, in date order. Kickoffs ET verified vs NBC Sports MW19 schedule (GMT = ET+5 in winter); venues as listed in prior edition.",
+  "fixtures_note": "Remaining nine Matchweek 19 fixtures, Sat Jan 2-Sun Jan 3, 2027, in date order (Leeds United 3-1 Everton Fri Jan 1 already played). Kickoffs ET verified vs NBC Sports MW19 schedule / PitchLab UTC times (GMT = ET+5 in winter); venues as listed in prior edition.",
   "fixtures": [
-    {
-      "date": "2027-01-01",
-      "time_et": "15:00",
-      "home": "Leeds United",
-      "away": "Everton",
-      "venue": "Elland Road"
-    },
     {
       "date": "2027-01-02",
       "time_et": "07:30",
@@ -487,6 +480,12 @@
   ],
   "highlights": [
     {
+      "match": "Leeds United 3-1 Everton",
+      "title": "Extended HLs: Leeds United v. Everton Matchweek 19",
+      "source": "NBC Sports",
+      "url": "https://www.nbcsports.com/watch/watch/premier-league/premier-league-extended-highlights-leeds-united-v-everton-matchweek-19"
+    },
+    {
       "match": "Aston Villa 2-5 Liverpool",
       "title": "Extended HLs: Aston Villa v. Liverpool MWK 18",
       "source": "NBC Sports",
@@ -509,13 +508,7 @@
       "title": "Extended HLs: Man United v. Sunderland MWK 18",
       "source": "NBC Sports",
       "url": "https://www.nbcsports.com/watch/watch/premier-league/extended-highlights-manchester-united-2-sunderland-0-matchweek-18"
-    },
-    {
-      "match": "Newcastle United 2-2 Nottingham Forest",
-      "title": "Extended HLs: Newcastle v. Forest Matchweek 18",
-      "source": "NBC Sports",
-      "url": "https://www.nbcsports.com/watch/watch/premier-league/extended-highlights-newcastle-united-2-nottingham-forest-2-matchweek-18"
     }
   ],
-  "sections_note": "News (5, Dec 30-31: ESPN midseason awards, NBC MW19 preview, BBC Bournemouth year-end, PL Scout Selection, PL MW18 talking points), fixtures (full Matchweek 19, 10 fixtures Jan 1-3, none yet played at snapshot) and highlights (5 verified NBC Sports registry extended highlights, all Wed Dec 30 MW18; no Dec 31 matches) as of Jan 1, 2027 04:00 ET."
+  "sections_note": "News (5, Dec 31-Jan 1), fixtures (remaining 9 MW19 fixtures Jan 2-3) and highlights (5 verified NBC Sports registry extended highlights: Fri Jan 1 Leeds-Everton MW19 plus four Wed Dec 30 MW18) as of Jan 2, 2027 04:00 ET."
 }

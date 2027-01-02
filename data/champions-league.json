@@ -1,5 +1,5 @@
 {
-  "as_of": "2027-01-01",
+  "as_of": "2027-01-02",
   "assists": [
     {
       "assists": 5,
@@ -134,7 +134,7 @@
       "venue": "Şükrü Saracoğlu Stadium"
     }
   ],
-  "fixtures_note": "Matchday 7 (league phase), Tue 19 - Wed 20 Jan 2027: the competition resumes after the winter break with 18 matches over two nights; the next 10 fixtures in date order are listed (the 9 Tuesday matches plus the first Wednesday match, Fenerbahçe vs Villarreal; Sabah vs Napoli also kicks off at the same early Wednesday time). Kick-off times re-verified for the 1 Jan edition against fixture listings read 1 Jan 2027 (18:45/21:00 CET = 12:45/15:00 ET; Sportradar lists the same ET times). Matchday 8, the final league-phase round, follows Wed 27 Jan 2027.",
+  "fixtures_note": "Matchday 7 (league phase), Tue 19 - Wed 20 Jan 2027: the competition resumes after the winter break with 18 matches over two nights; the next 10 fixtures in date order are listed (the 9 Tuesday matches plus the first Wednesday match, Fenerbahçe vs Villarreal; Sabah vs Napoli also kicks off at the same early Wednesday time). Kick-off times re-verified for the 2 Jan edition against UEFA's fixture list (18:45/21:00 CET = 12:45/15:00 ET) and Sportradar listings read 2 Jan 2027 showing the same ET times and venues. Matchday 8, the final league-phase round, follows Wed 27 Jan 2027.",
   "highlights": [
     {
       "match": "Matchday 6 - Arsenal 2-4 Real Madrid",
@@ -170,6 +170,18 @@
   "league": "UEFA Champions League",
   "news": [
     {
+      "date": "2027-01-01",
+      "headline": "A demanding January ahead",
+      "source": "FCBarcelona.com",
+      "url": "https://www.fcbarcelona.com/en/football/first-team/news/4628752/a-demanding-january-ahead"
+    },
+    {
+      "date": "2027-01-01",
+      "headline": "Alfred Schreuder Returns to Lead Club Brugge",
+      "source": "Soccerzz",
+      "url": "https://www.soccerzz.com/news/alfred-schreuder-returns-to-lead-club-brugge/1299522"
+    },
+    {
       "date": "2026-12-31",
       "headline": "Roll of honour 2026: All the UEFA trophy winners",
       "source": "UEFA.com",
@@ -177,30 +189,18 @@
     },
     {
       "date": "2026-12-31",
-      "headline": "Latest Champions League Injuries & Suspensions – Club by Club",
-      "source": "SoccerNews",
-      "url": "https://www.soccernews.com/soccer-stats/uefa-champions-league/injuries-suspensions/"
-    },
-    {
-      "date": "2026-12-31",
       "headline": "Club Brugge sack Ivan Leko and bring back Schreuder mid-Champions League",
       "source": "Golo Global",
-      "url": "https://gologlobal.com/en/articles/club-brugge-sack-leko-schreuder-returns-champions-league-december-2026"
-    },
-    {
-      "date": "2026-12-31",
-      "headline": "Alfred Schreuder appointed as new coach of VfB Stuttgart's next Champions League opponent",
-      "source": "StuttgartVfBNews",
-      "url": "https://stuttgartvfbnews.de/en/news/alfred-schreuder-neuer-trainer-des-naechsten-vfb-gegners"
+      "url": "https://www.gologlobal.com/en/articles/club-brugge-sack-leko-schreuder-returns-champions-league-december-2026"
     },
     {
       "date": "2026-12-30",
-      "headline": "UEFA: Year in review 2026",
-      "source": "FIFA.com",
-      "url": "https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026/articles/uefa-year-review-2026"
+      "headline": "Real Madrid lead Barcelona by three, and Como still have to face both chasers",
+      "source": "Football Live Score",
+      "url": "https://football-live-score.com/en/article/real-madrid-lead-barcelona-by-three-and-como-still-have-to-face-both-chasers"
     }
   ],
-  "notes": "Snapshot as of 04:00 ET Fri 1 Jan 2027. No men's Champions League matches were played Thu 10 Dec 2026 - Thu 31 Dec 2026 (Matchday 6 completed Tue 8-Wed 9 Dec; competition on winter break until Matchday 7, 19-20 Jan 2027; no fixtures on Thu 31 Dec or Fri 1 Jan are included, and Women's/CAF/AFC Champions League matches in that window do not affect this table), so standings, scorers and assists are unchanged from the 31 Dec edition, re-verified today: full 36-team order/points/W-D-L/GF/GA cross-checked row-by-row against The Dugout's league-phase table last updated 1 Jan 2027 06:00 GMT (Real Madrid 18 pts, 6 wins; Barcelona 15; Paris Saint-Germain 14; Arsenal 9th on 11; Club Brugge 15th on 9; Slovan Bratislava 36th on 0), agreeing exactly with yesterday's UEFA/FBref-checked table; scorers/assists against UEFA.com's official statistics/top-scorer pages (Mbappé 8; Tresoldi, Suárez, Douvikas, Haaland 6; Guirassy, Malen, Raphinha 5; ranks 9-10 a subset of the six-player 4-goal tie group, Batrakov and Bruno Fernandes both on 4). Assists per UEFA: Arda Güler and Nico Paz 5; Lamine Yamal, Carlos Forbs, Brahim Díaz, Zlatko Tripić 4; ranks 7-10 a subset of the large 3-assist group (Malen, Dembélé, Kane, João Neves all on 3). CONFLICT FLAGS: (1) Some providers count qualifying rounds and list Sabah's Veljko Simić on 7 goals, Tymoteusz Puchacz on 6 assists, and Guirassy on 6 goals in 8 appearances; UEFA's league-phase-only list is used here, consistent with prior editions. (2) Assists are provider-defined: Sofascore-derived lists credit Güler and Brahim Díaz with 4 assists and Paz alone on 5 (and Forbs/Malen/João Neves lower), not UEFA's 5/5/4; UEFA figures followed as primary. (3) Some 30 Dec Club Brugge coaching reports place Brugge 14th in the league phase; UEFA/FBref/The Dugout place them 15th on 9 points, used here. No points deductions apply. No match was in progress at snapshot time.",
+  "notes": "Snapshot as of 04:00 ET Sat 2 Jan 2027. No men's Champions League matches were played Thu 10 Dec 2026 - Fri 1 Jan 2027 (Matchday 6 completed Tue 8-Wed 9 Dec; competition on winter break until Matchday 7, 19-20 Jan 2027; no fixtures on Fri 1 Jan or Sat 2 Jan are included, and Women's/CAF/AFC Champions League matches in that window do not affect this table), so standings, scorers and assists are unchanged from the 1 Jan edition, re-verified today: full 36-team order/points/W-D-L/GF/GA cross-checked row-by-row against The Dugout's league-phase table (Matchday 6; Real Madrid 18 pts, 6 wins; Barcelona 15; Paris Saint-Germain 14; Arsenal 9th on 11; Club Brugge 15th on 9; Slovan Bratislava 36th on 0) and FBref, agreeing exactly with yesterday's UEFA-checked table; scorers/assists against UEFA.com's official top-scorer page (Mbappé 8; Douvikas, Haaland, Suárez, Tresoldi 6; Guirassy, Malen, Raphinha 5; ranks 9-10 a subset of the six-player 4-goal tie group, Aleksei Batrakov and Bruno Fernandes both on 4, per UEFA's list). Assists per UEFA: Nico Paz and Arda Güler 5; Brahim Díaz, Carlos Forbs, Zlatko Tripić, Lamine Yamal 4; ranks 7-10 a subset of the large 3-assist group (Malen, Dembélé, Kane, João Neves all on 3; Statistico lists a different 3-assist subset — Fábio Silva, Rio Ngumoha, Konstantinos Tsimikas, Iliman Ndiaye, +12 more — confirming the tie group is large). CONFLICT FLAGS: (1) Some providers count qualifying rounds and list Sabah's Veljko Simić on 7 goals, Tymoteusz Puchacz on 6 assists, and Guirassy on 6 goals in 8 appearances; UEFA's league-phase-only list is used here, consistent with prior editions. (2) Assists are provider-defined: Sofascore-derived lists credit Güler and Brahim Díaz with 4 assists and Paz alone on 5, not UEFA's 5/5/4; UEFA figures followed as primary. (3) Some Club Brugge coaching reports (e.g. theScore) place Brugge 14th in the league phase; UEFA/FBref/The Dugout place them 15th on 9 points, used here. No points deductions apply. No match was in progress at snapshot time.",
   "scorers": [
     {
       "goals": 8,
@@ -252,7 +252,7 @@
     },
     {
       "goals": 4,
-      "player": "Aleksey Batrakov",
+      "player": "Aleksei Batrakov",
       "rank": 9,
       "team": "Galatasaray"
     },
@@ -264,18 +264,20 @@
     }
   ],
   "season": "2026-27",
-  "sections_note": "News refreshed 2027-01-01 (5 items dated 30-31 Dec 2026 and published before 04:00 ET 1 Jan: UEFA.com's 2026 roll of honour, SoccerNews' injuries/suspensions list updated 31 Dec, Golo Global and StuttgartVfBNews on Club Brugge replacing Ivan Leko with Alfred Schreuder ahead of the 19 Jan Stuttgart match, FIFA.com's UEFA year-in-review; men's news is thin during the winter break and Women's/CAF/AFC items were excluded). Fixtures: next 10 in date order, Matchday 7 Tue 19-Wed 20 Jan 2027, re-verified 1 Jan; times ET. Highlights: 5 verified Matchday 6 links (no men's matches since), carried from the 31 Dec edition with all five links re-confirmed verbatim via search 1 Jan: three CBS Sports Golazo extended highlights (Arsenal-Real Madrid, Liverpool-Porto, Dortmund-Inter) plus Arsenal.com highlights and LiverpoolFC.com extended action/full match.",
+  "sections_note": "News refreshed 2027-01-02 (5 items dated 30 Dec 2026 - 1 Jan 2027, all published before 04:00 ET 2 Jan: FC Barcelona on its January schedule including Sporting CP away 20 Jan and Como at home 27 Jan, Soccerzz on Alfred Schreuder's return to Club Brugge, UEFA.com's 2026 roll of honour, Golo Global on Brugge replacing Ivan Leko with Schreuder, and a 30 Dec league-phase run-in piece; men's news is thin during the winter break and Women's/CAF/AFC items were excluded). Fixtures: next 10 in date order, Matchday 7 Tue 19-Wed 20 Jan 2027, re-verified 2 Jan against UEFA and Sportradar; times ET. Highlights: 5 verified Matchday 6 links (no men's matches since), carried from the 1 Jan edition; the Arsenal.com highlights link and CBS Sports Golazo Arsenal-Real Madrid extended-highlights title were re-confirmed via search 2 Jan, the remaining links are carried verbatim from the prior verified edition.",
   "slug": "champions-league",
   "sources": [
     "https://www.uefa.com/uefachampionsleague/news/02a9-218f8e669a0a-debba167a199-1000--champions-league-top-scorer-nicolo-tresoldi/",
     "https://www.thedugout.football/standings/champions-league",
     "https://fbref.com/en/comps/8/",
+    "https://statistico.pro/competitions/uefa-champions-league/stats",
+    "https://www.uefa.com/uefachampionsleague/news/02a8-2174c9e9019d-f909a77bd77a-1000--2026-27-champions-league-all-/",
     "https://sportradar.com/?q=6804642120119600896",
+    "https://www.fcbarcelona.com/en/football/first-team/news/4628752/a-demanding-january-ahead",
+    "https://www.soccerzz.com/news/alfred-schreuder-returns-to-lead-club-brugge/1299522",
     "https://www.uefa.com/uefachampionsleague/news/02ac-227009843f05-43c905c8c2e4-1000--roll-of-honour-2026-all-the-uefa-trophy-winners/",
-    "https://www.soccernews.com/soccer-stats/uefa-champions-league/injuries-suspensions/",
-    "https://gologlobal.com/en/articles/club-brugge-sack-leko-schreuder-returns-champions-league-december-2026",
-    "https://stuttgartvfbnews.de/en/news/alfred-schreuder-neuer-trainer-des-naechsten-vfb-gegners",
-    "https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026/articles/uefa-year-review-2026",
+    "https://www.gologlobal.com/en/articles/club-brugge-sack-leko-schreuder-returns-champions-league-december-2026",
+    "https://football-live-score.com/en/article/real-madrid-lead-barcelona-by-three-and-como-still-have-to-face-both-chasers",
     "https://www.youtube.com/watch?v=Gf1AXEbhacc",
     "https://www.youtube.com/watch?v=raauoWTuzy8",
     "https://www.youtube.com/watch?v=l4JkXMj9YjQ",

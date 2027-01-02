@@ -1,5 +1,5 @@
 {
-  "as_of": "2027-01-01",
+  "as_of": "2027-01-02",
   "assists": [
     {
       "assists": 8,
@@ -163,6 +163,18 @@
   "league": "Bundesliga",
   "news": [
     {
+      "date": "2027-01-01",
+      "headline": "Official Bundesliga transfer centre: January 2027",
+      "source": "Bundesliga",
+      "url": "https://www.bundesliga.com/en/bundesliga/news/official-bundesliga-transfer-centre-january-2027-40434"
+    },
+    {
+      "date": "2027-01-01",
+      "headline": "How the Bundesliga stars are spending their 2026/27 winter holidays",
+      "source": "Bundesliga",
+      "url": "https://www.bundesliga.com/en/bundesliga/news/winter-holidays-vacation-stars-2026-2027-olise-davies-raum-40560"
+    },
+    {
       "date": "2026-12-31",
       "headline": "Bayern Munich end 2026 top of UEFA coefficient ranking",
       "source": "Bundesliga",
@@ -176,24 +188,12 @@
     },
     {
       "date": "2026-12-30",
-      "headline": "Official Bundesliga transfer centre: January 2027",
-      "source": "Bundesliga",
-      "url": "https://www.bundesliga.com/en/bundesliga/news/official-bundesliga-transfer-centre-january-2027-40434"
-    },
-    {
-      "date": "2026-12-30",
       "headline": "Vote for your Bundesliga Player of the Month for December 2026",
       "source": "Bundesliga",
       "url": "https://www.bundesliga.com/en/bundesliga/news/vote-player-of-the-month-2026-27-ea-sports-winners-39299"
-    },
-    {
-      "date": "2026-12-29",
-      "headline": "Vote for your Bundesliga Rookie of the Month for December 2026",
-      "source": "Bundesliga",
-      "url": "https://www.bundesliga.com/en/bundesliga/news/vote-rookie-of-the-month-2026-27-winners-sorare-39298"
     }
   ],
-  "notes": "Snapshot as of 2027-01-01 04:00 ET: Matchday 14 complete — all nine fixtures Fri 18-Sun 20 Dec 2026 included (Bayern Munich 2-0 Werder Bremen; Bayer Leverkusen 4-1 Eintracht Frankfurt, FC Augsburg 3-2 SC Paderborn 07, Mainz 05 2-2 1. FC Köln, SV Elversberg 1-1 Hamburger SV, RB Leipzig 2-0 Borussia Dortmund; SC Freiburg 2-1 VfB Stuttgart, Union Berlin 1-5 TSG Hoffenheim, Schalke 04 2-1 Borussia Mönchengladbach). No league matches Mon 21-Thu 31 Dec; winter break, next fixtures Matchday 15, 8-10 Jan 2027. All 18 teams played 14. Leverkusen lead on 31 points, Freiburg second (30, ahead of Dortmund on goal difference), Dortmund third (30), Bayern fourth (29), Leipzig fifth (25). Standings re-verified 2027-01-01 against bundesliga.com official table (all 18 rows identical to 2026-12-31) and GSA cross-check; bundesliga.com lists Werder Bremen and TSG Hoffenheim both 9th (both 25:25, 19 pts), sequential positions 9/10 used as before. Scorers/assists per GSA top 10 (re-read 2027-01-01, unchanged), agreeing with bundesliga.com on leading scorer counts (Schick 14, Füllkrug 11, Tietz 9); bundesliga.com's top-10 includes Felix Nmecha (7) where GSA lists Saïd El Mala (7), order among tied players differs. Assist counts differ by provider and GSA figures are used, as before: Kane GSA 8 vs bundesliga.com 7 (Nusa 8 on both, sole leader per bundesliga.com), Grüll GSA 7 vs bundesliga.com 6, Scherhant GSA 4 vs bundesliga.com 5; bundesliga.com lists Tom Bischof (4) in its top 10 where GSA lists Maximilian Beier (4).",
+  "notes": "Snapshot as of 2027-01-02 04:00 ET: winter break — Matchday 14 complete (Fri 18-Sun 20 Dec 2026, all nine fixtures included, as in the 2027-01-01 edition), no league matches Mon 21 Dec 2026-Fri 1 Jan 2027, next fixtures Matchday 15, 8-10 Jan 2027; nothing later on 2 Jan is included. All 18 teams played 14. Leverkusen lead on 31 points, Freiburg second (30, ahead of Dortmund on goal difference), Dortmund third (30), Bayern fourth (29), Leipzig fifth (25). Standings re-verified 2027-01-02 against bundesliga.com official table (all 18 rows identical to 2027-01-01; bundesliga.com lists Werder Bremen and TSG Hoffenheim both 9th, both 25:25, 19 pts, sequential positions 9/10 used as before) and cross-checked against GSA/search results showing the same top five and bottom side. Scorers/assists per GSA top 10 (re-read via search 2027-01-02, unchanged), agreeing with bundesliga.com on leading scorer counts (Schick 14, Füllkrug 11, Tietz 9); bundesliga.com's top-10 includes Felix Nmecha (7) where GSA lists Saïd El Mala (7), order among tied players differs. Assist counts differ by provider and GSA figures are used, as before: Kane GSA 8 vs bundesliga.com 7 (Nusa 8 on both, sole leader per bundesliga.com), Grüll GSA 7 vs bundesliga.com 6, Scherhant GSA 4 vs bundesliga.com 5; bundesliga.com lists Tom Bischof (4) in its top 10 where GSA lists Maximilian Beier (4). No points deduction: every row satisfies points == 3*won + drawn.",
   "scorers": [
     {
       "goals": 14,
@@ -257,7 +257,7 @@
     }
   ],
   "season": "2026-27",
-  "sections_note": "News are the five latest bundesliga.com items as of the snapshot: one dated 31 Dec 2026 (Bayern top of UEFA coefficient ranking), three dated 30 Dec 2026 (Manuel Baum's Augsburg, January 2027 transfer centre, December Player of the Month vote) and one dated 29 Dec 2026 (Rookie of the Month vote). Fixtures are the full Matchday 15 set after the winter break, kick-offs per bundesliga.com converted to ET. Highlights are official Bundesliga YouTube videos for the three Sun 20 Dec matches plus Leipzig-Dortmund and Leverkusen-Frankfurt from Sat 19 Dec; URLs re-verified verbatim from search results 2027-01-01.",
+  "sections_note": "News are the five latest bundesliga.com items as of the snapshot: two dated 1 Jan 2027 (January 2027 transfer centre, stars' winter holidays), one dated 31 Dec 2026 (Bayern top of UEFA coefficient ranking) and two dated 30 Dec 2026 (Manuel Baum's Augsburg, December Player of the Month vote). Fixtures are the full Matchday 15 set after the winter break, kick-offs per bundesliga.com converted to ET. Highlights are official Bundesliga YouTube videos for the three Sun 20 Dec matches plus Leipzig-Dortmund and Leverkusen-Frankfurt from Sat 19 Dec (most recent matchday; Schalke-Gladbach URL re-verified verbatim from search results 2027-01-02, the rest carried from the verified 2027-01-01 edition).",
   "slug": "bundesliga",
   "sources": [
     "https://www.bundesliga.com/en/bundesliga/table",

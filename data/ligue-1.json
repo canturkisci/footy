@@ -2,18 +2,18 @@
   "league": "Ligue 1",
   "slug": "ligue-1",
   "season": "2026-27",
-  "as_of": "2027-01-01",
+  "as_of": "2027-01-02",
   "sources": [
     "https://ligue1.com/en/competitions/ligue1mcdonalds/standings",
     "https://globalsportsarchive.com/en/soccer/competition/ligue-1-mcdonalds-2026-2027/80398",
     "https://sportradar.com/?q=1907454439988103919",
-    "https://www.vavel.com/en/data/ligue-1/stats/",
     "https://www.soccernews.com/soccer-stats/ligue-1/top-scorers-assists/",
-    "https://www.abovethespread.com/articles/ligue-1-daily-report-2026-12-31-monaco-expect-camara-to-stay-despite-liverpool-2971",
-    "https://www.soyfutbol.com/en/news/fenerbahce-open-talks-to-sign-monaco-striker-folarin-balogun-20261231-0013.html",
-    "https://www.football.london/arsenal-fc/transfer-news/arsenal-transfer-news-folarin-balogun-35122183",
-    "https://fansweek.com/story/2026-12-31-arsenal-join-psg-in-race-for-juventus-starboy-kenan-yildiz",
-    "https://en.parisfans.fr/transfer-news-yildiz-is-a-priority-for-psg-but-not-the-only-option.html",
+    "https://www.vavel.com/en/data/ligue-1/stats/",
+    "https://www.abovethespread.com/articles/ligue-1-daily-report-2027-01-01-lens-end-franjo-ivanovics-loan-early-2979",
+    "https://football-live-score.com/en/article/marseille-take-five-straight-away-wins-to-brest-beaten-in-last-two-league-games",
+    "https://clutchbrief.com/football/article/lamine-camara-transfer-monaco-rule-out-january-exit",
+    "https://www.football-transfer.news/rumours/modou-keba-cisse-marseille",
+    "https://elhasel.com/en/sports/17683",
     "https://www.youtube.com/watch?v=-LyQcUBYhvc",
     "https://www.youtube.com/watch?v=3L7fEGHbGzk",
     "https://www.youtube.com/watch?v=MMv5MwAqK80",
@@ -363,40 +363,40 @@
       "assists": 3
     }
   ],
-  "notes": "Snapshot Fri 2027-01-01 04:00 ET: Matchday 14 complete (Dec 11-13); no Ligue 1 matches Dec 14-31, none in progress — winter break until Matchday 15 Jan 2-3, 2027. Coupe de France ties excluded from league table/stats. POINTS DEDUCTION still applies, re-verified Jan 1: official ligue1.com standings (crawled Dec 31) and Global Sports Archive (crawled Jan 1) both show Olympique Marseille 2nd on 26 from 14 (9-0-5, 29-18), not 27 on pitch — Thu Dec 17 DNCG deducted 1 point immediate for missing summer wage-reduction targets; club chose not to appeal. points_deduction=1, points=3W+D-1. FLAG some providers (VIVASPORT, TuringStats, Golden Predictions and other football-data.org-derived tables, checked Jan 1) still show Marseille 27 (deduction not applied). FLAG tie ordering: official ligue1.com order followed — Lille 7th ahead of Lorient 8th (both 22, GD +3, GF 16 vs 14; GSA reverses them), Monaco 5th ahead of Rennes 6th (both 23, GD +3 vs +2), Lens 10th ahead of Nice 11th (both 20, GD +5 vs +3). Scorers/assists unchanged in winter break, cross-checked ligue1.com/GSA/Sportradar/Vavel: Lepaul 12, Gouiri 11, Wahi/Sinayoko 9; Thauvin assists leader, Casseres Jr. 6, Sinayoko/Nagida 5. FLAG assists provider-defined: ligue1.com/Sportradar/soccernews/Vavel list Thauvin 10, GSA/xGstats/ESPN-derived lists 9 — following GSA (Thauvin 9) as in prior editions for consistency; Vavel/GSA also differ on 4-assist tie members (Godts/Golovin vs Faivre/Sulc at 3 in GSA top-10). FLAG tie ordering provider-defined at 6 goals (Sima/El Ouazzani/Tengstedt/Torres in top-10 here; Ajorque/Mafouta/Maja also 6 per other providers, Vavel lists El Ouazzani 5 vs 6 elsewhere) and 3 assists (Hakimi/Thomasson 9-10, many tied).",
+  "notes": "Snapshot Sat 2027-01-02 04:00 ET: Matchday 14 complete (Dec 11-13); no Ligue 1 matches Dec 14-Jan 1, none in progress at snapshot — winter break ends Matchday 15 Jan 2-3, 2027 (later Jan 2 fixtures NOT included). Coupe de France excluded. POINTS DEDUCTION STILL APPLIES, re-verified Jan 2: ligue1.com order/points via official match-page standings snippet, Global Sports Archive (crawled Jan 2 08:59 UTC) and Sportradar all show Olympique Marseille 2nd on 26 from 14 (9-0-5, 29-18), raw 3W+D=27 minus 1 — Dec 17 DNCG deducted 1 point immediate for missing summer wage-reduction/financial targets; club chose not to appeal. points_deduction=1, points=3W+D-1; do NOT fudge W/D/L. FLAG some providers (ESPN-derived/Sports Mole/Betalzer and other football-data.org-derived tables, checked Jan 2) still show Marseille 27 (deduction not applied). FLAG tie ordering: official ligue1.com order followed — Lille 7th ahead of Lorient 8th (both 22, GD +3, GF 16 vs 14; GSA reverses them), Monaco 5th ahead of Rennes 6th (both 23, GD +3 vs +2), Lens 10th ahead of Nice 11th (both 20, GD +5 vs +3). Scorers/assists unchanged in winter break, cross-checked GSA/soccernews/Vavel: Lepaul 12, Gouiri 11, Wahi/Sinayoko 9; Thauvin assists leader, Casseres Jr. 6, Sinayoko/Nagida 5. FLAG assists provider-defined: soccernews/Vavel list Thauvin 10, GSA lists 9 — following GSA (Thauvin 9) as in prior editions for consistency; tie members at 6 goals and 3 assists are provider-defined (GSA top-10 scorers include Ajorque/Mafouta at 6 and assists Faivre/Sulc at 3, vs Sima/El Ouazzani and Hakimi/Thomasson here per prior official-order edition).",
   "news": [
     {
-      "date": "2026-12-31",
-      "headline": "Ligue 1 Daily Report - 2026-12-31: Monaco expect Camara to stay despite Liverpool interest",
+      "date": "2027-01-01",
+      "headline": "Ligue 1 Daily Report - 2027-01-01: Lens end Franjo Ivanovic’s loan early",
       "source": "Above The Spread",
-      "url": "https://www.abovethespread.com/articles/ligue-1-daily-report-2026-12-31-monaco-expect-camara-to-stay-despite-liverpool-2971"
+      "url": "https://www.abovethespread.com/articles/ligue-1-daily-report-2027-01-01-lens-end-franjo-ivanovics-loan-early-2979"
     },
     {
-      "date": "2026-12-31",
-      "headline": "Fenerbahçe Open Talks to Sign Monaco Striker Folarin Balogun",
-      "source": "Soy Futbol",
-      "url": "https://www.soyfutbol.com/en/news/fenerbahce-open-talks-to-sign-monaco-striker-folarin-balogun-20261231-0013.html"
+      "date": "2027-01-01",
+      "headline": "Marseille take five straight away wins to Brest, beaten in last two league games",
+      "source": "football-live-score.com",
+      "url": "https://football-live-score.com/en/article/marseille-take-five-straight-away-wins-to-brest-beaten-in-last-two-league-games"
     },
     {
-      "date": "2026-12-31",
-      "headline": "Arsenal finally in line for January transfer cash boost as Man Utd offered striker",
-      "source": "football.london",
-      "url": "https://www.football.london/arsenal-fc/transfer-news/arsenal-transfer-news-folarin-balogun-35122183"
+      "date": "2027-01-01",
+      "headline": "Lamine Camara transfer, Monaco rule out January exit",
+      "source": "ClutchBrief",
+      "url": "https://clutchbrief.com/football/article/lamine-camara-transfer-monaco-rule-out-january-exit"
     },
     {
-      "date": "2026-12-31",
-      "headline": "Arsenal join PSG in race for Juventus starboy Kenan Yildiz",
-      "source": "Fansweek",
-      "url": "https://fansweek.com/story/2026-12-31-arsenal-join-psg-in-race-for-juventus-starboy-kenan-yildiz"
+      "date": "2027-01-01",
+      "headline": "Modou Kéba Cissé to Marseille - Rumour",
+      "source": "Football Transfer News",
+      "url": "https://www.football-transfer.news/rumours/modou-keba-cisse-marseille"
     },
     {
-      "date": "2026-12-31",
-      "headline": "Transfer News - Yildiz is a priority for PSG, but not the only option",
-      "source": "Paris Fans",
-      "url": "https://en.parisfans.fr/transfer-news-yildiz-is-a-priority-for-psg-but-not-the-only-option.html"
+      "date": "2027-01-01",
+      "headline": "Monaco aim to keep Lamine Camara amid Liverpool interest",
+      "source": "Elhasel Sport",
+      "url": "https://elhasel.com/en/sports/17683"
     }
   ],
-  "fixtures_note": "Next matchday in full: Matchday 15 after winter break, Sat Jan 2 (5) and Sun Jan 3, 2027 (4) — 9 fixtures. Kick-offs ET re-verified Jan 1 against Sportradar (EST listings) and Global Sports Archive (Jan 2 17:00/21:00 CET = 11:00/15:00 ET; Jan 3 15:00/17:15/20:45 CET = 09:00/11:15/14:45 ET; CET = ET + 6h). FLAG some listings still show Marseille on 27 pts (deduction not applied) in fixture previews; table here uses 26.",
+  "fixtures_note": "Next matchday in full: Matchday 15 after winter break, Sat Jan 2 (5) and Sun Jan 3, 2027 (4) — 9 fixtures, none included in table (all after 04:00 ET Jan 2 snapshot). Kick-offs ET re-verified Jan 2 against Global Sports Archive CET listings (Jan 2 17:00/21:00 CET = 11:00/15:00 ET; Jan 3 15:00/17:15/20:45 CET = 09:00/11:15/14:45 ET; CET = ET + 6h). FLAG some listings still show Marseille on 27 pts (deduction not applied); table here uses 26.",
   "fixtures": [
     {
       "date": "2027-01-02",
@@ -494,5 +494,5 @@
       "url": "https://www.youtube.com/watch?v=4PriN7AocXk"
     }
   ],
-  "sections_note": "Highlights: 5 verified from registry channel beIN SPORTS USA (YouTube), Lyon-Marseille re-verified Jan 1 — Best Goals Week 14, Lyon-Marseille, Rennes-Monaco, Lorient-Lille (Sun Dec 13) and PSG-Paris FC extended (Sat Dec 12); no newer Ligue 1 matches since (winter break; Coupe de France excluded). News: 5, dated Dec 31, 2026 (before 04:00 ET Jan 1 snapshot). Fixtures: full Matchday 15 (9, Jan 2-3), kick-offs re-verified Jan 1."
+  "sections_note": "Highlights: 5 verified from registry channel beIN SPORTS USA (YouTube), Lyon-Marseille re-verified Jan 2 — Best Goals Week 14, Lyon-Marseille, Rennes-Monaco, Lorient-Lille (Sun Dec 13) and PSG-Paris FC extended (Sat Dec 12); no newer Ligue 1 matches since (winter break; Coupe de France excluded). News: 5, dated Jan 1, 2027. Fixtures: full Matchday 15 (9, Jan 2-3), kick-offs re-verified Jan 2."
 }

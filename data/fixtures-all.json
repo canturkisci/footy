@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01T04:03:41-05:00",
+ "generatedAt": "2027-01-02T04:00:47-05:00",
  "season": "2026-27",
  "source": "ESPN public scoreboard endpoints (site.api.espn.com)",
  "competitions": {
@@ -16330,7 +16330,7 @@
    "kickoffUtc": "2027-01-01T20:00Z",
    "date": "2027-01-01",
    "tbd": false,
-   "status": "scheduled",
+   "status": "played",
    "round": null,
    "venue": "Elland Road"
   },

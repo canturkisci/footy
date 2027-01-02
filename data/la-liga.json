@@ -2,12 +2,12 @@
   "league": "La Liga",
   "slug": "la-liga",
   "season": "2026-27",
-  "as_of": "2027-01-01",
+  "as_of": "2027-01-02",
   "sources": [
     "https://www.laliga.com/en-SI/laliga-easports/standing",
     "https://globalsportsarchive.com/en/soccer/competition/la-liga-ea-sports-2026-2027/80342",
     "https://www.vavel.com/en-us/data/laliga/stats/",
-    "https://laligaupdate.com/match-updates/laliga-schedule/",
+    "https://www.vavel.com/en-us/data/laliga/fixtures/",
     "https://hoofoot.net/full-matches/la-liga/athletic-club-vs-real-betis-highlights-december-21-2026/"
   ],
   "standings": [
@@ -376,8 +376,26 @@
       "assists": 5
     }
   ],
-  "notes": "Snapshot as of Fri Jan 1, 2027 04:00 ET. Winter break: no La Liga matches Dec 22-Jan 1 and none in progress; Matchday 17 completed Mon Dec 21 (Athletic Club 2-1 Real Betis, last match of 2026), league resumes Matchday 18 Jan 2-4, 2027. Standings unchanged from Dec 31 edition: Barcelona 51 from 18, 8 clear of Real Madrid 43 from 18, Atlético Madrid 38, Real Betis 31, Sevilla 29, Athletic Club 27 (level Villarreal, ahead on GD); drop zone Levante/Elche/Málaga. Official laliga.com standing page (crawled Jan 1) confirms Barcelona/Real Madrid/Atlético/Real Betis top four, Sevilla/Athletic European spots and Levante/Elche/Málaga drop zone (full numeric table not readable in crawl); full 20 rows, scorers and assists re-verified Jan 1 Global Sports Archive (registry, crawled Jan 1 09:00 UTC) — identical to Dec 31; scorers/assists cross-checked Vavel/Sportradar. sum(GF)=sum(GA)=524, 172 matches. Provider disagreements flagged (assists provider-defined): Vavel lists Bellingham 7 assists (GSA 6) and Álex Berenguer 6 (outside GSA top 10), some providers list Raphinha 4 assists vs GSA/Vavel 5, and Vavel orders 9-goal scorers Roberto Fernández 7th/Adrián Niño 8th and 8-goal scorers Grimaldo 9th/Mikautadze 10th/Boyé 11th vs GSA Niño 7th/Roberto 8th, Mikautadze 9th/Boyé 10th (Grimaldo also 8, tie at cutoff); followed GSA. Assists cutoff is a multi-way tie on 5 (Raphinha/Gordon kept 9-10 per GSA). Played counts uneven (17-18) due to brought-forward fixtures. No points deductions.",
+  "notes": "Snapshot as of Sat Jan 2, 2027 04:00 ET. Winter break: no La Liga matches Dec 22-Jan 1 and none in progress at snapshot; Matchday 17 completed Mon Dec 21 (Athletic Club 2-1 Real Betis, last match of 2026), league resumes Matchday 18 Jan 2-4, 2027, with Jan 2 fixtures (first kickoff 08:00 ET) NOT included. Standings unchanged from Jan 1 edition: Barcelona 51 from 18, 8 clear of Real Madrid 43 from 18, Atlético Madrid 38, Real Betis 31, Sevilla 29, Athletic Club 27 (level Villarreal, ahead on GD); drop zone Levante/Elche/Málaga. Official laliga.com standing page (crawled Jan 2) confirms Barcelona/Real Madrid/Atlético/Real Betis top four, Sevilla/Athletic European spots and Levante/Elche/Málaga drop zone (full numeric table not readable in crawl); full 20 rows, scorers and assists re-verified Jan 2 Global Sports Archive (registry, crawled Jan 2 08:59 UTC) — identical to Jan 1; scorers/assists cross-checked Vavel/Sportradar. sum(GF)=sum(GA)=524, 172 matches. Provider disagreements flagged (assists provider-defined): Vavel lists Bellingham 7 assists (GSA 6) and Álex Berenguer 6 (outside GSA top 10), some providers list Raphinha 4 assists vs GSA/Vavel 5, and Vavel orders 9-goal scorers Roberto Fernández 7th/Adrián Niño 8th and 8-goal scorers Grimaldo 9th/Mikautadze 10th/Boyé 11th vs GSA Niño 7th/Roberto 8th, Mikautadze 9th/Boyé 10th (Grimaldo also 8, tie at cutoff); followed GSA. Assists cutoff is a multi-way tie on 5 (Raphinha/Gordon kept 9-10 per GSA). Played counts uneven (17-18) due to brought-forward fixtures. No points deductions.",
   "news": [
+    {
+      "date": "2027-01-01",
+      "headline": "Hansi Flick: 'Eric, Joan and Lamine Yamal are available for the derby'",
+      "source": "FC Barcelona",
+      "url": "https://www.fcbarcelona.com/en/news/4630063/hansi-flick-eric-joan-and-lamine-yamal-are-available-for-the-derby"
+    },
+    {
+      "date": "2027-01-01",
+      "headline": "Barcelona's Lamine Yamal available for Espanyol derby after month out",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/sports/soccer/barcelonas-lamine-yamal-available-espanyol-derby-after-month-out-2027-01-01/"
+    },
+    {
+      "date": "2027-01-01",
+      "headline": "First training session of 2027",
+      "source": "Real Madrid",
+      "url": "https://www.realmadrid.com/en-US/news/football/first-team/trainings/el-real-madrid-se-esta-entrenando-01-01-2027"
+    },
     {
       "date": "2026-12-31",
       "headline": "Real Madrid's Endrick to undergo foot surgery, club says",
@@ -389,27 +407,9 @@
       "headline": "Real Madrid goalkeeper Courtois suffers ankle injury",
       "source": "Reuters",
       "url": "https://www.reuters.com/sports/soccer/real-madrid-goalkeeper-courtois-suffers-ankle-injury-2026-12-31/"
-    },
-    {
-      "date": "2026-12-31",
-      "headline": "La Liga Daily Report - 2026-12-31: Courtois diagnosed with right ankle sprain",
-      "source": "Above The Spread",
-      "url": "https://www.abovethespread.com/articles/la-liga-daily-report-2026-12-31-courtois-diagnosed-with-right-ankle-sprain-2968"
-    },
-    {
-      "date": "2026-12-31",
-      "headline": "Football: Derbies galore as La Liga returns to action with local rivalry to the fore",
-      "source": "The Freedom Press",
-      "url": "https://thefreedompress.in/football-derbies-galore-as-la-liga-returns-to-action-with-local-rivalry-to-the-fore/"
-    },
-    {
-      "date": "2026-12-31",
-      "headline": "A very special training session to bid farewell to the year",
-      "source": "Real Madrid",
-      "url": "https://www.realmadrid.com/en-US/news/football/first-team/trainings/el-equipo-completo-un-entrenamiento-muy-especial-31-12-2026"
     }
   ],
-  "fixtures_note": "Matchday 18 in full (10 fixtures) after winter break, Jan 2-4, 2027. Kickoffs converted CET=ET+6 (14:00 CET=08:00 ET, 16:15=10:15, 18:30=12:30, 21:00=15:00), re-verified Jan 1 (GSA + official LaLiga schedule). Betis venue Estadio La Cartuja.",
+  "fixtures_note": "Matchday 18 in full (10 fixtures) after winter break, Jan 2-4, 2027; none included in Jan 2 04:00 ET snapshot. Kickoffs converted CET=ET+6 (14:00 CET=08:00 ET, 16:15=10:15, 18:30=12:30, 21:00=15:00), re-verified Jan 2 (GSA + Vavel). Betis venue Estadio La Cartuja.",
   "fixtures": [
     {
       "date": "2027-01-02",
@@ -514,5 +514,5 @@
       "url": "https://hoofoot.net/full-matches/la-liga/getafe-vs-levante-highlights-december-20-2026/"
     }
   ],
-  "sections_note": "Highlights: 5 verified Dec 20-21 Matchday 17, all Hoofoot (registry); no newer matches in winter break. News: 5 items Dec 31. Fixtures: full Matchday 18, Jan 2-4, 2027 (CET=ET+6)."
+  "sections_note": "Highlights: 5 verified Dec 20-21 Matchday 17, all Hoofoot (registry); no newer matches in winter break. News: 5 items Jan 1 / Dec 31. Fixtures: full Matchday 18, Jan 2-4, 2027 (CET=ET+6)."
 }
